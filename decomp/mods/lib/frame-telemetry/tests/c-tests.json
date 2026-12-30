@@ -1,0 +1,7 @@
+{
+  "ring": {
+    "sources": ["frame_telemetry_check.c", "../frame_telemetry.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O2", "-Wall", "-Wextra", "-Werror"]
+  }
+}

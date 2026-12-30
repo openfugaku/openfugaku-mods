@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: commit the settings profile in stock's deadline power-off when stock's POWER shutdown has not",
+  "prefix": "FM_RestartSettings",
+  "stock_package": "target"
+}

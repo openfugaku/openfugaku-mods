@@ -1,0 +1,27 @@
+{
+  "name": "tone-effects-xpp",
+  "description": "X-Processor Pro still tone effects: VIGNETTE, HIGHLIGHT ROLLOFF, SPLIT TONING and monochromatic WARM / COOL and MAGENTA / GREEN via lib/still-passes/xpp's tone pass (order 120, after COLOR CHROME), single-frame drive, tone-effects settings section",
+  "targets": [
+    "x100f-212"
+  ],
+  "sources": [
+    "x100f-212/tone_effects.c",
+    "pass.c"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "SETUP_REC"
+    ],
+    "persistent_writes": []
+  },
+  "libs": [
+    "libc",
+    "menu",
+    "menu-shooting",
+    "settings",
+    "tone-effects",
+    "xpp-settings",
+    "still-passes"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro and 4 millisecond clock over the stock dispatch clock",
+  "stock_package": "target",
+  "symbols": [
+    "dispatch_get_milliseconds",
+    "software_timer_cancel",
+    "software_timer_start"
+  ],
+  "owns_stock": [
+    "software_timer_start",
+    "software_timer_cancel"
+  ]
+}

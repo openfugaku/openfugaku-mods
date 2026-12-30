@@ -1,0 +1,8 @@
+{
+  "name": "desqueeze",
+  "layer": "feature",
+  "description": "DESQUEEZE: show the live view of an anamorphic adapter at its corrected shape",
+  "feature": {
+    "key": 60
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "description": "A film's built-in table as a still pass (README.md): film-tables/still on the bodies listed with it (target_libs), nothing on the others.",
+  "target_libs": {
+    "x100s-121": [],
+    "x100t-111": [],
+    "x100f-212": [],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": [],
+    "x70-110": [
+      "film-tables/still"
+    ],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xe2-411": [
+      "film-tables/still"
+    ],
+    "xe2s-111": [
+      "film-tables/still"
+    ],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xt1-552": [],
+    "xt1-552-usb-select": [],
+    "xt10-131": [
+      "film-tables/still"
+    ],
+    "xt20-211": [
+      "film-tables/still"
+    ],
+    "xt3-511": [],
+    "xt30-201": [],
+    "xt4-212": [],
+    "xs10-311": [],
+    "xe4-201": [],
+    "xt30ii-204": []
+  }
+}

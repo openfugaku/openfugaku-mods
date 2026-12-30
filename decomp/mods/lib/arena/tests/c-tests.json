@@ -1,0 +1,7 @@
+{
+  "arena": {
+    "sources": ["arena_check.c", "../arena.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

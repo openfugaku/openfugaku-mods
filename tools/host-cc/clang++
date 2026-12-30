@@ -1,0 +1,5 @@
+#!/bin/sh
+# Its own file, never a link to c++: ccache takes a c++ that is the same file
+# as the clang++ beside it for clang, and passes it flags g++ refuses.
+[ ! -x /usr/bin/clang++ ] || exec /usr/bin/clang++ "$@"
+exec /usr/bin/c++ "$@"

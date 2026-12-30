@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the recording mode in the MakerNote of a movie.",
+  "prefix": "FM_PictureMetadata",
+  "stock_package": "target",
+  "events": [
+    "FM_MovieRecordingQuery"
+  ]
+}

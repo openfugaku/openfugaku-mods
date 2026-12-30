@@ -1,0 +1,79 @@
+manual_page = 'about-this-version'
+
+[[feature]]
+id = 'build_overlay'
+menu = 'build_overlay_item'
+group = 'system'
+order = 27
+icon = 'build-overlay'
+summary = 'Show the running FujiMod version on the screen.'
+[[feature.controls]]
+menu = 'build_overlay_item'
+primary = true
+choices = ['ON', 'OFF']
+
+[[card]]
+menu = 'build_overlay_item'
+summary = 'Shows the body, version and build date in the corner of menus and option popups, and the Fujimod mark with its version in live view. Playback hides it so photo information stays clear. The choice is saved on the SD card.'
+[card.choices]
+'ON' = 'Draw the build overlay.'
+'OFF' = 'Hide the build overlay.'
+
+[[card]]
+menu = 'fujimod_setup_item'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Updates Fujimod over Wi-Fi, backs up the camera’s internal data to the SD card, installs the bootloader for automatic boot and lists the build’s mods.'
+
+[[card]]
+menu = 'fujimod_setup'
+targets = ['xt4-212']
+summary = 'Chooses how the camera starts, backs up the camera’s internal data to the SD card, sets the menu style and lists the build’s mods.'
+
+[[card]]
+menu = 'quick_start_item'
+targets = ['x70-110']
+summary = 'Keeps the camera ready after it is turned off, so it starts shooting at once when turned on again. Uses more battery.'
+[card.choices]
+'OFF' = 'The camera shuts down fully.'
+'10 MIN' = 'Ready to start quickly for 10 minutes after turning off.'
+'23 MIN' = 'Ready to start quickly for 23 minutes after turning off.'
+
+[[row]]
+menu = 'fujimod_setup.build.mods'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x100f-212', 'xt2-441', 'xt20-211', 'xt4-212']
+summary = 'Lists the mods in this Fujimod version. Mods this camera cannot run are listed apart.'
+
+[[row]]
+menu = 'fujimod_setup.appearance'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x100f-212', 'xt2-441', 'xt20-211']
+summary = 'Choose the REC, SET-UP and PLAY colors and the BACKGROUND COLOR of the FUJIMOD menu style.'
+
+[[manual_row]]
+path = ['SET-UP', 'POWER MANAGEMENT']
+targets = ['x70-110', 'xt4-212']
+page = 'power-management'
+summary = "Adjust power and standby settings."
+
+[[manual_row]]
+path = ['SET-UP', 'POWER MANAGEMENT', 'QUICK START']
+targets = ['x70-110']
+page = 'power-management'
+
+[[manual_row]]
+path = ['SET-UP', 'DEVTOOLS', 'BUILD OVERLAY']
+page = 'devtools-bug-reports'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'FIRMWARE']
+page = 'about-this-version'
+summary = "Shows the installed firmware version."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'BUILT']
+page = 'about-this-version'
+summary = "Shows when the running firmware was built."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'COMMIT']
+page = 'about-this-version'
+summary = "Shows the revision of the running build."

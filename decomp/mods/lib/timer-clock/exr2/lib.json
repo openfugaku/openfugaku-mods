@@ -1,0 +1,19 @@
+{
+  "description": "EXR II timer-clock implementation",
+  "stock_package": "target",
+  "target_fields": [
+    "kernel_tick_word_address",
+    "ui_timer_oneshot_id",
+    "ui_timer_late_release_table"
+  ],
+  "allow_raw": true,
+  "layer": "implementation",
+  "prefix": "FM_TimerClockProvider",
+  "replaces_stock": {
+    "dispatch_get_milliseconds": "FM_TimerClock_milliseconds"
+  },
+  "owns_stock": [
+    "ui_sys_start_timer",
+    "ui_sys_stop_timer"
+  ]
+}

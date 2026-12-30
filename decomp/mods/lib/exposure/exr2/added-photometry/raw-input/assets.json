@@ -1,0 +1,4 @@
+{
+  "prefix": "exposure_raw_input",
+  "generate": [{"script": "raw_input_target.py", "target": true}]
+}

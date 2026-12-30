@@ -1,0 +1,6 @@
+{
+  "name": "movie-film",
+  "layer": "feature",
+  "description": "An independent film simulation in MOVIE SET-UP",
+  "feature": {"key": 207}
+}

@@ -1,0 +1,5 @@
+{
+  "name": "menu-presentation-probe",
+  "description": "Declarative page presentation scopes and shared opener contexts.",
+  "libs": ["event", "menu-shooting", "menu/card-pages"]
+}

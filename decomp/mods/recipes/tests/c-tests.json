@@ -1,0 +1,438 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "marks": {
+    "sources": [
+      "marks_check.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "../../lib/recipe-files/names.c",
+      "../../lib/recipe-files/places.c",
+      "$settings/recipes.c"
+    ],
+    "includes": [
+      "$settings",
+      "marks_host",
+      "..",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/event/include",
+      "../../include",
+      "../../lib/custom-settings/include",
+      "../../lib/custom-settings/exr2/include",
+      "../../lib/films/include",
+      "../../lib/film-engine/include",
+      "../../lib/event/include",
+      "../../lib/recipe-files/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Wno-misleading-indentation"
+    ]
+  },
+  "select": {
+    "sources": [
+      "select_check.c",
+      "../select.c"
+    ],
+    "includes": [
+      "$settings",
+      "select_host",
+      "..",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../include",
+      "../../lib/custom-settings/include",
+      "../../lib/custom-settings/exr2/include",
+      "../../lib/recipe-files/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "receive_fields": {
+    "sources": [
+      "../receive_fields.c",
+      "../upgrade.c",
+      "receive_fields_check.c",
+      "../../lib/settings/generated/recipe.c",
+      "../../lib/settings/generated/stock_choices.generated.c",
+      "../../lib/custom-settings/xpp/custom_settings.generated.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "../../lib/tone-effects/text/tone_text.c"
+    ],
+    "includes": [
+      "..",
+      "../..",
+      "../../lib/settings/include",
+      "../../lib/settings/generated",
+      "../../lib/tone-effects/include",
+      "../../lib/tone-effects/text/include",
+      "$settings",
+      "../../lib/custom-settings/include",
+      "../../lib/custom-settings/xpp/include",
+      "../../include",
+      "../../lib/json/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wno-unused-function"
+    ]
+  },
+  "import_document": {
+    "sources": [
+      "import_document_check.c",
+      "../upgrade.c",
+      "import_document_stubs.c",
+      "../xpp/fields.c",
+      "../../lib/settings/generated/recipe.c",
+      "../../lib/settings/generated/stock_choices.generated.c",
+      "../../lib/settings/generated/recipes.c",
+      "../../lib/custom-settings/xpp/custom_settings.generated.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "../../lib/tone-effects/text/tone_text.c",
+      "../../lib/recipe-files/names.c",
+      "../../lib/recipe-files/listing.c",
+      "../../lib/recipe-files/places.c",
+      "../../lib/recipe-files/document.c",
+      "../../lib/recipe-files/iso.c",
+      "../../lib/recipe-codes/recipe_codes.c"
+    ],
+    "includes": [
+      "xpp_host",
+      ".",
+      "..",
+      "../xpp",
+      "../../include",
+      "../../..",
+      "../../../include",
+      "../../../app",
+      "$settings",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/settings/generated",
+      "../../lib/custom-settings/xpp/include",
+      "../../lib/custom-settings/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/menu/include",
+      "../../lib/menu-kind/include",
+      "../../lib/event/include",
+      "../../lib/resources/include",
+      "../../lib/stock-menu/exr2/abi/include",
+      "../../lib/json/include",
+      "../../lib/owner/include",
+      "../../lib/safe-files/include",
+      "../../lib/xpp-hook/include",
+      "../../lib/acoustic-modem/include",
+      "../../lib/recipe-share/include",
+      "../../lib/heatshrink/include",
+      "../../lib/base64url/include",
+      "../../lib/tone-effects/include",
+      "../../lib/tone-effects/text/include",
+      "../../lib/film-look-xpp/include",
+      "../../lib/recipe-files/include",
+      "../../lib/recipe-codes/include"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "flags": [
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-std=gnu99",
+      "-O1",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unused-function",
+      "-Wno-unused-variable",
+      "-Wno-misleading-indentation",
+      "-DXPP_RECIPES_FULL=1",
+      "-DXPP_RECIPES_FILES=1",
+      "-DX70_INIT_LATE(fn)=",
+      "-include",
+      "mods/targets/xt20-211.h"
+    ],
+    "generated": [
+      {
+        "script": "../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x100t-111"
+      }
+    ]
+  },
+  "receive_by_sound": {
+    "sources": [
+      "receive_check.c",
+      "../upgrade.c",
+      "import_document_stubs.c",
+      "card_stubs.c",
+      "../receive.c",
+      "../receive_fields.c",
+      "../xpp/fields.c",
+      "../../lib/settings/generated/recipe.c",
+      "../../lib/settings/generated/stock_choices.generated.c",
+      "../../lib/settings/generated/recipes.c",
+      "../../lib/custom-settings/xpp/custom_settings.generated.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "../../lib/tone-effects/text/tone_text.c",
+      "../../lib/acoustic-modem/am_compact.c",
+      "../../lib/acoustic-modem/am_tlv.c",
+      "../../lib/recipe-bundle/recipe_bundle.c",
+      "../../lib/recipe-share/bundle_json.c",
+      "../../lib/recipe-share/recipe_share.c",
+      "../../lib/base64url/decode.c",
+      "../../lib/heatshrink/decode.c",
+      "../../lib/recipe-files/names.c",
+      "../../lib/recipe-files/listing.c",
+      "../../lib/recipe-files/places.c",
+      "../../lib/recipe-files/document.c",
+      "../../lib/recipe-files/iso.c",
+      "../../lib/recipe-codes/recipe_codes.c"
+    ],
+    "includes": [
+      "xpp_host",
+      ".",
+      "..",
+      "../xpp",
+      "../../include",
+      "../../..",
+      "../../../include",
+      "../../../app",
+      "$settings",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/settings/generated",
+      "../../lib/custom-settings/xpp/include",
+      "../../lib/custom-settings/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/menu/include",
+      "../../lib/menu-kind/include",
+      "../../lib/event/include",
+      "../../lib/resources/include",
+      "../../lib/stock-menu/exr2/abi/include",
+      "../../lib/json/include",
+      "../../lib/owner/include",
+      "../../lib/safe-files/include",
+      "../../lib/xpp-hook/include",
+      "../../lib/acoustic-modem/include",
+      "../../lib/recipe-share/include",
+      "../../lib/heatshrink/include",
+      "../../lib/base64url/include",
+      "../../lib/tone-effects/include",
+      "../../lib/tone-effects/text/include",
+      "../../lib/film-look-xpp/include",
+      "../../lib/recipe-files/include",
+      "../../lib/recipe-codes/include",
+      "../../lib/recipe-bundle/include"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "flags": [
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-std=gnu99",
+      "-O1",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unused-function",
+      "-Wno-unused-variable",
+      "-Wno-misleading-indentation",
+      "-DXPP_RECIPES_FULL=1",
+      "-DXPP_RECIPES_FILES=1",
+      "-DX70_INIT_LATE(fn)=",
+      "-include",
+      "xt20_receive1.h"
+    ],
+    "generated": [
+      {
+        "script": "../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x100t-111"
+      }
+    ],
+    "source_flags": {
+      "../../lib/heatshrink/decode.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-unused-function"
+      ],
+      "../../lib/recipe-share/recipe_share.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-unused-function"
+      ],
+      "../../lib/base64url/decode.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-unused-function"
+      ],
+      "../../lib/acoustic-modem/am_compact.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-unused-function"
+      ],
+      "../../lib/acoustic-modem/am_tlv.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-unused-function"
+      ]
+    }
+  },
+  "preview": {
+    "sources": ["preview_check.c", "../preview.c", "../live_current.c"],
+    "includes": ["preview_host", "$settings", "../../lib/stock-settings/include", "../../lib/settings/include",
+                 "../../lib/custom-settings/include", "../../lib/custom-settings/exr2/include", "../../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Wno-misleading-indentation"]
+  },
+  "editor_store": {
+    "sources": [
+      "editor_store_check.c",
+      "../upgrade.c",
+      "import_document_stubs.c",
+      "../xpp/fields.c",
+      "../xpp/lut.c",
+      "../../lib/settings/generated/recipe.c",
+      "../../lib/settings/generated/stock_choices.generated.c",
+      "../../lib/settings/generated/recipes.c",
+      "../../lib/custom-settings/xpp/custom_settings.generated.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "../../lib/tone-effects/text/tone_text.c",
+      "../../lib/recipe-store/recipe_store.c",
+      "../../lib/focal-editor-json/editor_recipe_json.c",
+      "../../lib/focal-editor/editor_recipe.c",
+      "../../lib/recipe-files/names.c",
+      "../../lib/recipe-files/listing.c",
+      "../../lib/recipe-files/places.c",
+      "../../lib/recipe-files/document.c",
+      "../../lib/recipe-files/iso.c",
+      "../../lib/recipe-codes/recipe_codes.c",
+      "../../lib/film-recipe/film_recipe.c"
+    ],
+    "includes": [
+      "xpp_host",
+      ".",
+      "..",
+      "../xpp",
+      "../../include",
+      "../../..",
+      "../../../include",
+      "../../../app",
+      "$settings",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/settings/generated",
+      "../../lib/custom-settings/xpp/include",
+      "../../lib/custom-settings/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/menu/include",
+      "../../lib/menu-kind/include",
+      "../../lib/film-look-xpp/include",
+      "../../lib/recipe-files/include",
+      "../../lib/recipe-codes/include",
+      "../../lib/event/include",
+      "../../lib/resources/include",
+      "../../lib/stock-menu/exr2/abi/include",
+      "../../lib/json/include",
+      "../../lib/owner/include",
+      "../../lib/safe-files/include",
+      "../../lib/xpp-hook/include",
+      "../../lib/acoustic-modem/include",
+      "../../lib/recipe-share/include",
+      "../../lib/heatshrink/include",
+      "../../lib/base64url/include",
+      "../../lib/tone-effects/include",
+      "../../lib/tone-effects/text/include",
+      "../../lib/recipe-store/include",
+      "../../lib/focal-editor/include",
+      "../../lib/focal-editor-json/include",
+      "../../lib/film-recipe/include"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "flags": [
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-std=gnu99",
+      "-O1",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unused-function",
+      "-Wno-unused-variable",
+      "-Wno-misleading-indentation",
+      "-DXPP_RECIPES_FULL=1",
+      "-DXPP_RECIPES_FILES=1",
+      "-DXPP_RECIPES_EDITOR=1",
+      "-DX70_INIT_LATE(fn)=",
+      "-include",
+      "mods/targets/xt20-211.h"
+    ],
+    "generated": [
+      {
+        "script": "../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x100t-111"
+      }
+    ]
+  },
+  "slots": {
+    "sources": [
+      "slots_check.c",
+      "../../lib/recipe-files/names.c",
+      "../../lib/recipe-files/listing.c"
+    ],
+    "includes": [
+      "slots_host",
+      "preview_host",
+      "boot_load_host",
+      "$settings",
+      "..",
+      "../../lib/stock-settings/include",
+      "../../include",
+      "../../lib/work/include",
+      "../../lib/event/include",
+      "../../lib/critical-sections/include",
+      "../../lib/memory/include",
+      "../../lib/timer-clock/include",
+      "../../lib/poll/include",
+      "../../lib/camera-state/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/features/include",
+      "../../lib/input/include",
+      "../../lib/custom-settings/include",
+      "../../lib/films/include",
+      "../../lib/recipe-files/include",
+      "../../lib/custom-settings/exr2/include",
+      "../../../app"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-Wno-unused-variable",
+      "-DFM_WORK_HOST_TEST",
+      "-DFM_FEATURE_KEY=270"
+    ]
+  }
+}

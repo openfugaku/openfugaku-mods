@@ -1,0 +1,14 @@
+{
+  "name": "fast-processing",
+  "layer": "feature",
+  "description": "FAST PROCESSING on the FUJIMOD page: ON (default) lets still processing use core 1; OFF keeps every job on CPU0",
+  "libs": [
+    "event",
+    "settings",
+    "core1-job",
+    "core-jobs",
+    "actions",
+    "menu-tree",
+    "fujimod-page"
+  ]
+}

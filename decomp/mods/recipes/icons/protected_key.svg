@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" viewBox="0 0 45 30">
+  <title>Protected setting: a key</title>
+  <path fill-rule="evenodd" d="M 4.5 15 A 9 9 0 1 1 22.5 15 A 9 9 0 1 1 4.5 15 Z M 8.5 15 A 5 5 0 1 0 18.5 15 A 5 5 0 1 0 8.5 15 Z"/>
+  <path d="M 21 13 H 39.5 V 17 H 21 Z M 29 17 H 33.5 V 23 H 29 Z M 35.5 17 H 39.5 V 21 H 35.5 Z"/>
+</svg>

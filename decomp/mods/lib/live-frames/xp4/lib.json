@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 live frames through stock's PC-shooting service, as a tether host gets them: the live size and PC priority device properties, start and stop live image, image info for the frame's memory chunks and delete image to release it. A frame is announced to the connection's USB function as the object Z:\\LIVE....JPG.",
+  "stock_package": "target"
+}

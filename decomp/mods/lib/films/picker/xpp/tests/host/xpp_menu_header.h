@@ -1,0 +1,1 @@
+/* No generated target header on the host. */

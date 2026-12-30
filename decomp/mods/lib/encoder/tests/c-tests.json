@@ -1,0 +1,12 @@
+{
+  "jpeg-output-demand": {
+    "sources": ["demand_check.c", "../exr2/demand.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "jpeg-quality-profiles": {
+    "sources": ["profile_check.c", "../exr2/canvas/canvas.c", "../exr2/profiles/profiles.c"],
+    "includes": ["host", "../include", "../../../../app"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

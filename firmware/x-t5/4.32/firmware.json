@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "xt5-432",
+  "model": "X-T5",
+  "model_slug": "x-t5",
+  "version": "4.32",
+  "generation": {
+    "sensor": "X-Trans CMOS 5 HR",
+    "sensor_id": "x-trans-5-hr",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "ARMv8-A AArch64",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-t5/4.32/original/FWUP0030.DAT.zst",
+    "filename": "FWUP0030.DAT.zst",
+    "size": 44400481,
+    "sha256": "986cecf7d40fafd22dae6a9f5ed234bfc1751a09eee1e111e92137812d763906",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0030.DAT",
+      "size": 109365284,
+      "sha256": "99b8b71607b5cc94435447b704427c780669b94758e8cc8ffbc136f0ced885f9"
+    },
+    "url": null,
+    "page": null,
+    "downloaded_at": null,
+    "release_date": null,
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00300274",
+        "dat_offset": "0x300274",
+        "packed_size": 5354741,
+        "decoded_size": 11743456,
+        "sha256": "5b2efc49ac1920e852a83320e38954388913887a0d07cdb921ee6d471baf3a2f",
+        "header_word_bits": 64,
+        "base": "0x1101000",
+        "initialized_size": "0xb34000",
+        "executable": true
+      },
+      {
+        "name": "stream-00820274",
+        "dat_offset": "0x820274",
+        "packed_size": 7328465,
+        "decoded_size": 15446016,
+        "sha256": "17d9daedeab793a7f24d27b2d2521dc59d713e6d2cfbf318e7cb453d5d2bf7f6",
+        "header_word_bits": 64,
+        "base": "0x28eb000",
+        "initialized_size": "0xebb000",
+        "executable": true
+      },
+      {
+        "name": "stream-00f20274",
+        "dat_offset": "0xf20274",
+        "packed_size": 7537575,
+        "decoded_size": 14499840,
+        "sha256": "e78718fa58e5689689d4fc43bf06ad44f6c190fdfa77dd697b42e92cc2056bec"
+      },
+      {
+        "name": "stream-024a0274",
+        "dat_offset": "0x24a0274",
+        "packed_size": 3763342,
+        "decoded_size": 7336440,
+        "sha256": "bc4ed69b2d6781da36146a73a720a72cdd8a1fcc976a77167763540cedaf20e5"
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "loader-00060274",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "size": "0x1e280",
+        "base": "0x40000",
+        "header_word_bits": 64,
+        "entry_point": "0x58420",
+        "executable": true,
+        "sha256": "84a2cfa813d6ce289a4dbd86488da73d943bc22661d72ef14d305a8a35f5f8d3"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt5-432"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-t5/4.31/walkthrough.json",
+    "sha256": "d2ed8dba9e0a8cb2e20003e91c33c0df179c878da802e29afaefcce455e96d9d"
+  }
+}

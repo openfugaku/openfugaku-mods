@@ -1,0 +1,14 @@
+{
+  "raster": {
+    "sources": ["raster_check.c", "../raster.c", "../../glyphs/glyphs.c"],
+    "includes": ["..", "../../glyphs/include", "../../../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  },
+  "raster_pool": {
+    "sources": ["raster_check.c", "../raster.c", "../../glyphs/glyphs.c"],
+    "includes": ["..", "../../glyphs/include", "../../memory/include", "../../../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-DFM_GLYPH_BUFFERS_IN_POOL"],
+    "libraries": []
+  }
+}

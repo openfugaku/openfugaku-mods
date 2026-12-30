@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 provider of fast Clarity (X-T4 2.12): 66 hooks and table words in the still pipeline, live view and the menu, 385 words of DSP program 7, three worker threads and 400 KB of work space. Most of it is generated from gen/ (gen/generate.py)",
+  "assets": true,
+  "stock_package": "xt4-212"
+}

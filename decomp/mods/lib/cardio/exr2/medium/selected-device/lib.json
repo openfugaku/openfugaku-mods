@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "What stock's storage device word means: -1 while no SD card is selected",
+  "flags": "-Os",
+  "stock_package": "target"
+}

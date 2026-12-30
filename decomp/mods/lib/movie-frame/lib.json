@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Ask features for the frame a movie recording hands its encoder: size, row length and scaler output.",
+  "prefix": "FM_MovieFrame"
+}

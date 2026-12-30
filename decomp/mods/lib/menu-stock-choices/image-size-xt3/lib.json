@@ -1,0 +1,93 @@
+{
+  "description": "IMAGE SIZE in stock's own lists as a size alone, beside an aspect chosen apart from it. EXR II (exr2/): the L, M and S rows of the menu, Q and Fn pickers, their sizes and the PIXEL action; a body whose stock footer draws IMAGE SIZE in a routine of its own selects footer_drawer.c for footer_dispatcher.c in its wiring (X100T). X-T20 (xpp/): the same of the I.Q., MY MENU, Q and Fn lists. X-Processor 4 (size_only.c): stock's lists without the 16:9 and 1:1 rows, one source of lists per key layout: image_size.c (X-T3, property 0x2d5, keys size * 4 + aspect), step7/image_size.c (X-Pro3 property 0x3b9, X-S10 0x427, X-T4 0x40f, X-E4 0x411: keys size * 7 + aspect, the target's XP4_IMAGE_SIZE_PROPERTY); and ASPECT RATIO as a choice of the X-Pro3's rear dial (dial/).",
+  "sources": [
+    "exr2/image_size_menu.c",
+    "exr2/image_size_ui.c",
+    "exr2/footer_dispatcher.c",
+    "exr2/image_size_hooks.S",
+    "exr2/stock_pixel.c"
+  ],
+  "xp4": {
+    "sources": [],
+    "target_sources": {
+      "xt3-511": [
+        "image_size.c",
+        "size_only.c"
+      ],
+      "xpro3-200-xp4": [
+        "step7/image_size.c",
+        "size_only.c",
+        "dial/dial.c",
+        "dial/dial_lists.c"
+      ],
+      "xs10-311": [
+        "step7/image_size.c",
+        "size_only.c"
+      ],
+      "xt4-212": [
+        "step7/image_size.c",
+        "size_only.c"
+      ],
+      "xe4-201": [
+        "step7/image_size.c",
+        "size_only.c"
+      ]
+    },
+    "libs": [
+      "menu-stock-rows",
+      "menu-stock-choices",
+      "stock-settings/xp4/picture-aspect"
+    ]
+  },
+  "libs": [
+    "event",
+    "decimal",
+    "actions",
+    "shape-state",
+    "framing",
+    "menu",
+    "resources",
+    "resources/qfn-stock-menu",
+    "resources/catalog",
+    "menu/card-pages",
+    "features",
+    "stock-settings/exr2/input-fields"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/stock_image_size.c",
+      "xpp/dimensions.c",
+      "xpp/icons.generated.c"
+    ],
+    "libs": [
+      "menu",
+      "xpp-icons",
+      "menu-stock-rows",
+      "shape-state"
+    ],
+    "audit": {
+      "stock_reads": [
+        {
+          "data": "FM_XppImageSize_l_badge",
+          "reader": "assignment_icon_record_reads"
+        },
+        {
+          "data": "FM_XppImageSize_rows",
+          "reader": "xt20_native_option_row_readers"
+        },
+        {
+          "data": "FM_XppImageSize_iq",
+          "reader": "xt20_native_option_resource_readers"
+        },
+        {
+          "data": "FM_XppImageSize_fn",
+          "reader": "xt20_native_option_resource_readers"
+        },
+        {
+          "data": "FM_XppImageSize_quick",
+          "reader": "xt20_native_option_resource_readers"
+        }
+      ]
+    }
+  }
+}

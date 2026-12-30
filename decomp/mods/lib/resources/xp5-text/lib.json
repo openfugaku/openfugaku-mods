@@ -1,0 +1,8 @@
+{
+  "description": "XP5 custom UTF-16 captions in reserved UILIB slots, installed after the text overlay loads.",
+  "architectures": ["aarch64"],
+  "sources": ["text.c", "hooks.S"],
+  "libs": ["patching", "lifetime"],
+  "target_fields": ["uilib_text_ready", "uilib_text_width", "uilib_text_height", "uilib_text_pitch", "uilib_text_utf16", "uilib_text_first", "uilib_text_last", "uilib_text_layout_id", "uilib_text_stock_last", "uilib_text_bound_sites"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only"}
+}

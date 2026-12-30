@@ -1,0 +1,24 @@
+{
+  "name": "LEICA X",
+  "base": "classic-chrome",
+  "icon": "classic-chrome",
+  "description": "approximation, needs color-chrome mod",
+  "position": "after_color",
+  "matrix": [
+    1379,
+    -272,
+    -83,
+    17,
+    1025,
+    -18,
+    87,
+    -293,
+    1230
+  ],
+  "chroma": [
+    1178,
+    6,
+    100,
+    1232
+  ]
+}

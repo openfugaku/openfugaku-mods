@@ -1,0 +1,23 @@
+{
+  "text_lease": {
+    "sources": [
+      "text_lease_check.c"
+    ],
+    "includes": [
+      "../../include",
+      "../../../menu-kind/include",
+      "../../../spare-memory/include",
+      "../../../memory/include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  }
+}

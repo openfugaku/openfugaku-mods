@@ -1,0 +1,1874 @@
+{
+  "description": "PHOTOMETRY as a stock option list for lib/menu-stock-choices: two native menu aliases, Fn chooser, and Q list, with the rows and artwork of HIGHLIGHT and RAW HIGHLIGHT. One source per body: photometry.c (X-T20 2.11, UI_SETP_PHOTOMETRYMODE 0x2d3), xp4/photometry.c (X-Pro3 2.00, 0x385; also the X-S10 3.11, 0x3ee, and the X-T4 2.12, 0x3d8, through XPP_SETP_PHOTOMETRY). ../README.md.",
+  "targets": [
+    "xt20-211",
+    "xpro3-200-xp4",
+    "xs10-311",
+    "xt4-212"
+  ],
+  "sources": [
+    "photometry.c",
+    "rows.c",
+    "icons.generated.c"
+  ],
+  "libs": [
+    "menu-stock-choices",
+    "xpp-icons",
+    "exposure"
+  ],
+  "xpp": {
+    "audit": {
+      "stock_reads": [
+        {
+          "data": "xpp_stock_photometry_menu_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_photometry_menu_rows",
+          "reader": "menu_value_resource_read_2"
+        },
+        {
+          "data": "xpp_stock_photometry_menu_rows",
+          "reader": "menu_value_resource_read_4"
+        },
+        {
+          "data": "xpp_stock_photometry_menu_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_stock_photometry_menu_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_stock_photometry_menu_records",
+          "reader": "menu_value_resource_read_3"
+        },
+        {
+          "data": "xpp_stock_photometry_fn_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_photometry_q_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "highlight_xpp_badge_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "highlight_xpp_badge_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "highlight_xpp_badge_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "highlight_xpp_badge_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "highlight_xpp_status_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "highlight_xpp_status_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "highlight_xpp_status_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "highlight_xpp_status_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "highlight_xpp_standard_status_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "highlight_xpp_standard_status_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "highlight_xpp_standard_status_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "highlight_xpp_standard_status_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "highlight_xpp_fn_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "highlight_xpp_fn_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "highlight_xpp_fn_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "highlight_xpp_fn_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "highlight_xpp_q_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "highlight_xpp_q_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "highlight_xpp_q_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "highlight_xpp_q_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "raw_highlight_xpp_badge_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "raw_highlight_xpp_status_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "raw_highlight_xpp_status_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_status_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_status_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_status_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_standard_status_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "raw_highlight_xpp_fn_gvff",
+          "reader": "icon_vector_stock_read_40"
+        },
+        {
+          "data": "raw_highlight_xpp_q_icon",
+          "reader": "icon_width_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_q_icon",
+          "reader": "icon_height_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_q_icon",
+          "reader": "icon_kind_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_q_icon",
+          "reader": "icon_data_record_read"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_00"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_01"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_02"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_03"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_04"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_05"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_06"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_07"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_08"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_09"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_10"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_11"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_12"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_13"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_14"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_15"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_16"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_17"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_18"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_19"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_20"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_21"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_22"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_23"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_24"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_25"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_26"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_27"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_28"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_29"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_30"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_31"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_32"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_33"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_34"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_35"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_36"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_37"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_38"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_39"
+        },
+        {
+          "data": "raw_highlight_xpp_q_gvff",
+          "reader": "icon_vector_stock_read_40"
+        }
+      ]
+    }
+  },
+  "xp4": {
+    "sources": [
+      "rows.c",
+      "icons.generated.c"
+    ],
+    "target_sources": {
+      "xpro3-200-xp4": [
+        "xp4/photometry.c"
+      ],
+      "xs10-311": [
+        "xp4/photometry.c"
+      ],
+      "xt4-212": [
+        "xp4/photometry.c"
+      ]
+    }
+  }
+}

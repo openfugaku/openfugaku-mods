@@ -1,0 +1,13 @@
+{
+  "cardio-worker-quiesce": {
+    "sources": ["worker_check.c", "../worker.c"],
+    "includes": ["../../include", "../../../include", "../../../../cardio-job-engine/include", "../../../../../include", "../../../../camera-state/include", "../../../../event/include", "../../../../work/include", "../../../../lifetime/include", "../../../../tasks/include", "../../../../stack-budget/include"],
+    "flags": ["-DA7_CARD_TARGET=1", "-DXPP_CARDIO_WORKER=1", "-DXPP_CARDIO_TASK_ISSUE=1", "-DXPP_CARDIO_REQUEST_TIMEOUT_MS=1", "-DXPP_CARDIO_STOCK_GATE=1", "-DXPP_CARDIO_ASYNC_OPEN=1", "-DXPP_CARDIO_WATCHDOG=1", "-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-pthread"]
+  },
+  "cardio-worker-stale-deadline": {
+    "sources": ["worker_check.c", "../worker.c"],
+    "includes": ["../../include", "../../../include", "../../../../cardio-job-engine/include", "../../../../../include", "../../../../camera-state/include", "../../../../event/include", "../../../../work/include", "../../../../lifetime/include", "../../../../tasks/include", "../../../../stack-budget/include"],
+    "flags": ["-DA7_CARD_TARGET=1", "-DXPP_CARDIO_WORKER=1", "-DXPP_CARDIO_TASK_ISSUE=1", "-DXPP_CARDIO_REQUEST_TIMEOUT_MS=1", "-DXPP_CARDIO_STOCK_GATE=1", "-DXPP_CARDIO_ASYNC_OPEN=1", "-DXPP_CARDIO_WATCHDOG=1", "-DFM_WORKER_TEST_STALE_DEADLINE=1", "-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-pthread"]
+  }
+}
+

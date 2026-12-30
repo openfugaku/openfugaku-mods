@@ -1,0 +1,98 @@
+{
+  "description": "Bind any physical control to any stock or mod action (DESIGN.md): generated per-target control and action tables, the binding store in controls.dial, the UI key filter and virtual dials.",
+  "sources": [
+    "core/bindings.c",
+    "core/actions.c",
+    "core/control_api.c",
+    "core/control_rows.c",
+    "core/ring.c",
+    "core/change.c",
+    "core/change_event.c",
+    "core/indicator.c",
+    "core/buttons.c",
+    "core/keys.c"
+  ],
+  "flags": "-Os",
+  "libs": [
+    "input",
+    "event",
+    "actions",
+    "settings",
+    "menu",
+    "menu/card-pages",
+    "resources",
+    "resources/settings",
+    "resources/qfn-stock-menu",
+    "osd-image",
+    "screen-cache",
+    "lifetime"
+  ],
+  "events": ["FM_BindingChanged"],
+  "xpp": {
+    "sources": ["xpp/bindings.c", "xpp/button.c", "xpp/declared.c", "xpp/native_fn.c", "xpp/menu_options.c", "xpp/dial_page.c", "core/control_api.c", "core/control_rows.c", "core/keys.c"],
+    "target_sources": {
+      "xe3-132": ["xpp/xe3-132/stock.c", "xpp/positions_queued.c"],
+      "xt3-511": ["xpp/xt3-511/stock.c", "xpp/xt3-511/aperture.c", "xpp/positions_queued.c", "xpp/stock_key_actions.c", "xpp/xt3-511/stock_keys.c"],
+      "xt20-211": ["xpp/stock_effective.c", "xpp/xt20-211/defaults.c", "xpp/positions_queued.c"],
+      "xt2-441": ["xpp/stock_effective.c", "xpp/xt2-441/defaults.c", "xpp/positions_direct.c"]
+    },
+    "include": "xpp/include",
+    "include_dirs": ["include"],
+    "libs": ["event", "input", "actions", "settings", "menu", "menu-buttons", "xpp-settings", "xpp-stock-settings", "lifetime"],
+    "assets": true,
+    "target_libs": {
+      "xe3-132": [],
+      "xt20-211": [],
+      "xt2-441": [],
+      "xt3-511": ["stock-settings", "stock-settings/xp4"],
+      "xt4-212": [],
+      "xt30-201": [],
+      "xs10-311": []
+    }
+  },
+  "architectures": [
+    "arm32"
+  ],
+  "target_libs": {
+    "x100s-121": ["bindings/indicator-x70"],
+    "x100t-111": ["bindings/indicator-x30"],
+    "x100vi-131": ["bindings/indicator-x70"],
+    "x20-103": ["bindings/indicator-x70"],
+    "x30-103": ["bindings/indicator-x30"],
+    "x70-110": ["bindings/indicator-x70"],
+    "xa1-150": ["bindings/indicator-x70"],
+    "xa2-130": ["bindings/indicator-x70"],
+    "xe2-411": ["bindings/indicator-x70"],
+    "xe2s-111": ["bindings/indicator-x70"],
+    "xm1-150": ["bindings/indicator-x70"],
+    "xm5-130": ["bindings/indicator-x70"],
+    "xq1-121": ["bindings/indicator-x70"],
+    "xq2-101": ["bindings/indicator-x70"],
+    "xt1-552": ["bindings/indicator-x70"],
+    "xt10-131": ["bindings/indicator-x70"]
+  },
+  "xpp_targets": {
+    "xe3-132": {"audit": {"persistent_writes": ["settings_bank0"]}},
+    "x100f-212": {"audit": {"persistent_writes": ["settings_bank0", "settings_bank_slots"]}}
+  },
+  "xp4_targets": {
+    "xt4-212": {
+      "sources": ["xp4/bindings_xp4.c", "core/control_api.c"],
+      "include": "xp4/include",
+      "libs": ["input", "actions", "settings", "xpp-settings", "menu", "lifetime"],
+      "compile_flags": ["-DBINDINGS_XP4_TARGET_XT4=1"]
+    },
+    "xt30-201": {
+      "sources": ["xp4/bindings_xp4.c", "core/control_api.c"],
+      "include": "xp4/include",
+      "libs": ["input", "actions", "settings", "xpp-settings", "menu", "lifetime"],
+      "compile_flags": ["-DBINDINGS_XP4_TARGET_XT30=1"]
+    },
+    "xs10-311": {
+      "sources": ["xp4/bindings_xp4.c", "core/control_api.c"],
+      "include": "xp4/include",
+      "libs": ["input", "actions", "settings", "xpp-settings", "menu", "lifetime"],
+      "compile_flags": ["-DBINDINGS_XP4_TARGET_XT4=1"]
+    }
+  }
+}

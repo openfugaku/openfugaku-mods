@@ -1,0 +1,413 @@
+{
+ "schema": 3,
+ "firmware_id": "xt2-441",
+ "firmware_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+ "controls": [
+  {
+   "id": "quick_menu_button",
+   "physical_id": "q_button",
+   "label": "Q BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "q_button",
+    "action": "press",
+    "event": 42,
+    "scanner_index": 25,
+    "physical_key": 23
+   }
+  },
+  {
+   "id": "ae_lock_button",
+   "physical_id": "ae_l_button",
+   "label": "AE-L",
+   "kind": "button",
+   "input": {
+    "control_id": "ae_l_button",
+    "action": "press",
+    "event": 8227,
+    "scanner_index": 6,
+    "physical_key": 39
+   }
+  },
+  {
+   "id": "af_lock_button",
+   "physical_id": "af_l_button",
+   "label": "AF-L",
+   "kind": "button",
+   "input": {
+    "control_id": "af_l_button",
+    "action": "press",
+    "event": 8228,
+    "scanner_index": 9,
+    "physical_key": 40
+   }
+  },
+  {
+   "id": "fn1_button",
+   "physical_id": "fn1_button",
+   "label": "Fn1",
+   "kind": "button",
+   "input": {
+    "control_id": "fn1_button",
+    "action": "press",
+    "event": 32,
+    "scanner_index": 28,
+    "physical_key": 28
+   }
+  },
+  {
+   "id": "selector_up_button",
+   "physical_id": "selector_up_button",
+   "label": "UP BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "selector_up_button",
+    "action": "press",
+    "event": 2,
+    "scanner_index": 20,
+    "physical_key": 24
+   }
+  },
+  {
+   "id": "selector_right_button",
+   "physical_id": "selector_right_button",
+   "label": "RIGHT BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "selector_right_button",
+    "action": "press",
+    "event": 5,
+    "scanner_index": 23,
+    "physical_key": 27
+   }
+  },
+  {
+   "id": "selector_down_button",
+   "physical_id": "selector_down_button",
+   "label": "DOWN BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "selector_down_button",
+    "action": "press",
+    "event": 3,
+    "scanner_index": 21,
+    "physical_key": 25
+   }
+  },
+  {
+   "id": "selector_left_button",
+   "physical_id": "selector_left_button",
+   "label": "LEFT BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "selector_left_button",
+    "action": "press",
+    "event": 4,
+    "scanner_index": 22,
+    "physical_key": 26
+   }
+  },
+  {
+   "id": "command_dial_press",
+   "physical_id": "rear_command_dial",
+   "label": "COMMAND DIAL BUTTON",
+   "kind": "button",
+   "input": {
+    "control_id": "rear_command_dial",
+    "action": "press",
+    "event": 8223,
+    "scanner_index": 101,
+    "physical_key": 34
+   }
+  },
+  {
+   "id": "exposure_compensation_dial",
+   "physical_id": "exposure_compensation_dial",
+   "label": "EV DIAL",
+   "kind": "position"
+  },
+  {
+   "id": "command_control",
+   "physical_id": "front_command_dial",
+   "label": "FRONT COMMAND DIAL",
+   "kind": "turning"
+  },
+  {
+   "id": "command_dial",
+   "physical_id": "rear_command_dial",
+   "label": "REAR COMMAND DIAL",
+   "kind": "turning"
+  },
+  {
+   "id": "drive_dial",
+   "physical_id": "drive_dial",
+   "label": "DRIVE DIAL",
+   "kind": "position"
+  },
+  {
+   "id": "shutter_speed_dial",
+   "physical_id": "shutter_speed_dial",
+   "label": "SHUTTER DIAL",
+   "kind": "position"
+  },
+  {
+   "id": "focus_mode_selector",
+   "physical_id": "focus_mode_selector",
+   "label": "FOCUS MODE",
+   "kind": "position"
+  }
+ ],
+ "stock_fn_list": {
+  "rows": "0xe945c4",
+  "records": "0xee4264",
+  "row_count": 38,
+  "rows_sha256": "9528a1382ffc94f4228b98e3361efed55cd7bd42bc6dd7b972e3e4e8f56c4d02",
+  "records_sha256": "1143b371a5725cd77ae0d5c53eec6a46d5995f59e387778b21072d7e7b339101",
+  "functions": {
+   "ae_lock_button": "0x10",
+   "af_lock_button": "0x11",
+   "af_ae_lock_button": "0x13"
+  }
+ },
+ "stock_actions": [
+  {
+   "id": "iso",
+   "setting_name": "UI_SETP_ISO",
+   "setting": 612,
+   "menu_table_id": 4,
+   "menu_node_sha256": "17c91422153b0ea17a863f7f507d131f1630ae04932fdf5f99084650f2a86f25",
+   "children_sha256": "3af286b9562ecfb4764b630dd36ae974f601b5f7b9c103c79901473ee0017cd8",
+   "records_sha256": "7cfe29c82a41580fa0dd04a1cd238f605acac015552ff3737e99643c98241cf1",
+   "code_count": 35,
+   "code_sha256": "6a1ca4c1aa52b1315634add01892906e61796781ffc051c2f549a7798cd246e9",
+   "row_keys": [
+    32,
+    33,
+    34
+   ],
+   "non_numeric_labels": {
+    "32": "AUTO1",
+    "33": "AUTO2",
+    "34": "AUTO3"
+   }
+  },
+  {
+   "id": "film_simulation",
+   "setting_name": "UI_SETP_FILM_SIM",
+   "setting": 508,
+   "menu_table_id": 9,
+   "menu_node_sha256": "7c1bfe31422b55d085b36fb52fda64b4915e1dd76a62dd131719483e4fb7591c",
+   "children_sha256": "7cfe545e30fbc516cf0bb843a874cd8c62eff3a3afc9a80dd44c8b78a7a76ee5",
+   "records_sha256": "77c5f0618298558bbc10a4def71f0ed4c51591bbb7b8eaed58ff7ebe06e585f0",
+   "code_count": 20,
+   "code_sha256": "413ab91144ec05fdb584e7fdb488c05a0fa57bde5f7bf76a19988cf76099d417",
+   "row_keys": [
+    0,
+    3,
+    1,
+    14,
+    13,
+    12,
+    15,
+    7,
+    5
+   ],
+   "child_row_keys": [
+    15,
+    7
+   ],
+   "caption_records_sha256": "04ed236d0875e8cd2ece88eb6eb6789ee3a9f4dc519bc40cbd90e7ead5924e7b"
+  },
+  {
+   "id": "drange",
+   "setting_name": "UI_SETP_DRANGE",
+   "setting": 520,
+   "menu_table_id": 8,
+   "menu_node_sha256": "8ab95aaa236e2df35c4e7253c06d0e5b92889912bbaaa8e25d698d4e086a41bf",
+   "children_sha256": "dad6c5d8e8a30265cb1efcd8c5025958574f5831fc59ea0ad4d86004b701f4ed",
+   "records_sha256": "47dcb5e0d44a886cc3ba467b6a699e763eba71e0c75cecfd76ac2df59709ec0c",
+   "code_count": 6,
+   "code_sha256": "20b32ee6ed28a060049c4e4658a544b27208bfb2f16b31db9d9f20f9c37d60b5",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "caption_records_sha256": "d1a2a402bb4664cbd7601a8736697f012db2e1ed5c990483f1148d87b28f574a"
+  },
+  {
+   "id": "highlight",
+   "setting_name": "UI_SETP_HIGHLIGHT",
+   "setting": 533,
+   "menu_table_id": 192,
+   "menu_node": 15602212,
+   "menu_parent": 15422396,
+   "menu_parent_key": 32,
+   "menu_node_sha256": "79853faab5c737e8e94fd8d7d3fc9aa1635c7ade33ae56177e28a7bfb679c0f9",
+   "children_sha256": "e5861af9291c9375526f93310b293a929e0e8eefb315d138a56cb98485c167e9",
+   "records_sha256": "231b8379d72dcec7e43d53c3a812d41d1cc2a40e0cdb5866952ae4de346d7902",
+   "code_count": 7,
+   "code_sha256": "bd80ec0bcdbd6cce376ae28997d56e0ccc2bc99522cd7e6fbf4f25c4bce4e7db",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "caption_records_sha256": "110aa6439c5b8a016dd6b85582a46a232bca099219ba21bedc349d98a45b49be"
+  },
+  {
+   "id": "shadow",
+   "setting_name": "UI_SETP_SHADOW",
+   "setting": 534,
+   "menu_table_id": 193,
+   "menu_node": 15396468,
+   "menu_parent": 15422396,
+   "menu_parent_key": 33,
+   "menu_node_sha256": "dc80a4c31c0a0c194d7e1764e90f8b7803cad0b796abae0ecdcdfcf2e51e39ce",
+   "children_sha256": "e5861af9291c9375526f93310b293a929e0e8eefb315d138a56cb98485c167e9",
+   "records_sha256": "d40a0835ca730eb33bc3a24de4a71ad5e9af0dc558e90056ea1864fe43be4579",
+   "code_count": 7,
+   "code_sha256": "bd80ec0bcdbd6cce376ae28997d56e0ccc2bc99522cd7e6fbf4f25c4bce4e7db",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "caption_records_sha256": "32071ff4c95223168e2f5e6ee803dd2d1bd7dd07a1ab682042a211da1566ab1a"
+  },
+  {
+   "id": "stillcolor",
+   "setting_name": "UI_SETP_STILLCOLOR",
+   "setting": 531,
+   "menu_table_id": 194,
+   "menu_node": 15602240,
+   "menu_parent": 15422396,
+   "menu_parent_key": 3,
+   "menu_node_sha256": "5dae36f520f67d8fd7aa4e1740cd5427748edb6411861ac4c410fef6aa239ca2",
+   "children_sha256": "fc7b37712e79ad32115010daffeb1049a77ca1a5ea6eabe1b2f2f63a4983ad06",
+   "records_sha256": "b0dd2ac03f2dde31e235ac08d819f46027d759bd9a090e977c81883efce57d24",
+   "code_count": 9,
+   "code_sha256": "2d6b4628b33de8317f11c2228dc680c56389533b869baef32c41ae4870e4d50f",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "caption_records_sha256": "0f45bd23bbc1a81b75d02d639cb976fb05c973b48461acad9883861a1383ed9f"
+  },
+  {
+   "id": "sharpness",
+   "setting_name": "UI_SETP_SHARPNESS",
+   "setting": 532,
+   "menu_table_id": 195,
+   "menu_node": 15505192,
+   "menu_parent": 15422396,
+   "menu_parent_key": 31,
+   "menu_node_sha256": "ec84a02e1986314dc9e00c982105b590ce4a5f2e16e17b1f3a24118dec702a3c",
+   "children_sha256": "fc7b37712e79ad32115010daffeb1049a77ca1a5ea6eabe1b2f2f63a4983ad06",
+   "records_sha256": "f539e3246c7729ab8aca03eb45777a80e170f4efa36899d4d857a22513986bef",
+   "code_count": 9,
+   "code_sha256": "2f48157498267bf2f6fd4a4b0bcee0b1f786b9faa2ad1641f13679bc26e8c69c",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "caption_records_sha256": "990821ae954ad9cfa8dd8a314a54fb4e0871391fed2159eb1dc79fcb9c661ae5"
+  },
+  {
+   "id": "nr",
+   "setting_name": "UI_SETP_NR",
+   "setting": 465,
+   "menu_table_id": 196,
+   "menu_node": 15381616,
+   "menu_parent": 15422396,
+   "menu_parent_key": 35,
+   "menu_node_sha256": "10a06b5802c5a23dac9bdd9404b44c7a9774263e4c5bb758a8f9f5d1d71bd1a9",
+   "children_sha256": "6993246b50d06504c7042bcfd9d5552d9421fb49f198404afe24719dda9f9a57",
+   "records_sha256": "2c6f23c057fb905f699da110ad7288e958bfdadb25691904593d0f4aa6f2fa0d",
+   "code_count": 9,
+   "code_sha256": "ed6e62e9e58e06a6943103d2ac1a0d557804ad3cb42c0c17c95bbc25685b5c0e",
+   "row_keys": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "caption_records_sha256": "89ee35b0683e7e895a8c5ab7e4f1920b1a2536e8953c6e54523a98f6bbe91994"
+  },
+  {
+   "id": "quality",
+   "setting_name": "UI_SETP_QUALITY",
+   "setting": 497,
+   "menu_table_id": 7,
+   "menu_node_sha256": "e50f23481fb5b13d3dd7e4ec000899b7edd36e5c11b310bd9d065022c4de5624",
+   "children_sha256": "69fd2079c0870fba007a569c828f6162e49f13e2bc8906b9d37e3ec1300cdd82",
+   "records_sha256": "17c49e6acc449a9cb65bbedd218a9b312add293d0c7289ae68ec7a1d598e3f4a",
+   "code_count": 5,
+   "code_sha256": "808b42f93dced6fce3db687211f34176c9883ba18c912a5ae3be3896157be991",
+   "row_keys": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "caption_records_sha256": "0c00171f4166bea9be3542cd90231ab9b4d34b8102c0a51363ef815223887e4e"
+  },
+  {
+   "id": "selftimer",
+   "setting_name": "UI_SETP_SELFTIMER",
+   "setting": 606,
+   "menu_table_id": 5,
+   "menu_node_sha256": "f108f014fe5754676688abfe91f94678fedd3ec5c615432c79b8d47878aa3fef",
+   "children_sha256": "8b0818b4502ed445920209818bd824b302dc7a668cc8e2c0a94c6f5c470504b9",
+   "records_sha256": "d20f700bda5c8b1cc72130e07f8af9c7de35abe569af52a7f42e4c17b6dd0ca0",
+   "code_count": 7,
+   "code_sha256": "44ec0ccca5f9210e066945e0ce09c9f4bf0117f397bc489bd5ba5da8a3f4b9ab",
+   "row_keys": [
+    1,
+    0,
+    2
+   ],
+   "caption_records_sha256": "da0f4ff9c944ea82c94b3808afd06862aacb85a41ddc09f80426985a51bb42e0"
+  }
+ ],
+ "triggers": [
+  "next_photometry",
+  "next_framing_guideline",
+  "raw_view",
+  "snap_focus"
+ ],
+ "evidence": {
+  "control_id_document_sha256": "66c97ca52631c7b1bd3247d259afcaaa1cf27a3d95973cccf96ab6bf935c94cf",
+  "scanner_table_sha256": "c27aba57ac444900e2025fac084e0bd30043d1e4f0a0ba07a08bc2989ff06d4a",
+  "scanner_reader_sha256": "0e0dd91e9a61751541ebf229aebe5cc1d67690c99fc18d61036f64ef8d0ffd79"
+ }
+}

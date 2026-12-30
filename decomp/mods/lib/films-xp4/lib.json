@@ -1,0 +1,5 @@
+{
+  "description": "X-T30 2.01: the film conversion table behind ui_setting_code_tables slot 0x2fc, one 21-row four-column pair table whose compatibility handling is merged into its rows (no 2x13x3 pass). SYMBOLS.md.",
+  "targets": ["xt30-201"],
+  "symbols": ["ui_setting_code_tables"]
+}

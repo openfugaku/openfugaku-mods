@@ -1,0 +1,663 @@
+{
+ "schema": 1,
+ "firmware_id": "xt4-212",
+ "firmware_sha256": "853d273b5603d3a2b93493f0ebd6a762b0b4b6bdc70317777775ae5f8ed93bc5",
+ "fields": {
+  "CPU_WORKER_SEMAPHORES": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "INPUT_RECORD_MODE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_CALLBACK_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_INTEGER_DIVISION": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_OBJECT": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_OBJECT_POOL": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_PALETTE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000298": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000299": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00029A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002D4": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002D6": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002E9": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002EA": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002EB": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002EC": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002ED": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002EE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002EF": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002F0": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002F5": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002F8": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002FA": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002FC": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002FE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000301": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000302": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000304": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000305": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000306": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000307": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000308": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00030F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000310": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000311": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000313": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00031B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00031C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00031D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00031E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00031F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000320": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000321": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000322": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000323": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000324": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000325": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000326": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000327": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000328": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000329": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000330": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000331": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000332": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000333": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000334": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000335": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000336": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000337": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000338": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000339": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00033F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000340": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000341": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000342": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000343": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000344": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000345": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000346": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000347": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000348": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000349": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000350": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000351": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000352": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000353": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000354": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000355": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000356": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000357": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000358": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000359": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00035F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000360": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000361": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000362": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000363": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000364": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000365": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000366": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000367": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000368": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000369": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036B": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036C": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036D": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00036F": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000370": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000371": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000372": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000373": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000374": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000375": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000376": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000377": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000378": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000379": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00037A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0003D7": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0003D9": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0003E0": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0003E1": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004E4": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004E7": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004E8": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004EF": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004F0": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004F1": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004F2": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004F3": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004F4": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0004FB": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000639": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_SETUP_CHILDREN": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_SETUP_NODE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_SETUP_RECORDS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TEXT_ROLES": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_FOOTER_ICON_ROWS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_PRIMARY_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_SECONDARY_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_STATE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_VGC": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_VGLIB_OBJECT": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_VGLIB_PARAMETERS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "RAW_TELECONVERTER_COMPATIBILITY": {
+   "constants": {},
+   "status": "incomplete"
+  }
+ }
+}

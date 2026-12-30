@@ -1,0 +1,11 @@
+{
+  "name": "aspect-ratio",
+  "layer": "feature",
+  "description": "Independent still-picture aspect ratio",
+  "feature": {
+    "key": 20
+  },
+  "configurable": {
+    "FM_SAVED_ASPECT": {"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "default": 7}
+  }
+}

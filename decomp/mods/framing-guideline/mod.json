@@ -1,0 +1,10 @@
+{
+  "name": "framing-guideline",
+  "layer": "feature",
+  "description": "Golden Ratio, Golden Spiral and Dynamic Symmetry framing guides",
+  "configurable": {
+    "FM_OVERLAY_GUIDE": {"values": [4, 5, 6, 7, 8, 9], "default": 4}
+  },
+  "feature": {"key": 114},
+  "flags": "-fomit-frame-pointer"
+}

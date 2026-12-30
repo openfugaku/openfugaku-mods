@@ -1,0 +1,12 @@
+{
+  "film-edit": {
+    "sources": ["edit_check.c", "../film_edit.c"],
+    "includes": ["../include", "../../film-engine/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "film-edit-tools": {
+    "sources": ["film_edit_check.c", "../film_edit.c"],
+    "includes": ["../include", "../../film-engine/include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

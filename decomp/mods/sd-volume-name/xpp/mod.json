@@ -1,0 +1,38 @@
+{
+  "name": "sd-volume-name-xt20",
+  "description": "Names cards formatted in the camera after the camera date, e.g. 2026-10-22 (X-T20 2.11)",
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "x100f-212"
+  ],
+  "libs": [
+    "menu-save-data",
+    "save-data"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": ["menu-save-data", "save-data", "xpp-icons/stock-feel"],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  }
+}

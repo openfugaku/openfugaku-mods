@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Typed synchronous event delivery",
+  "prefix": "FM_Event"
+}

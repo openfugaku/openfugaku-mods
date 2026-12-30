@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Stock's input settings (ui_input_settings) read at the selected body's located offsets: fm_ui_input.h over a generated header",
+  "public_generated": true
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Both Cortex-A7 generations: fills the UserComment row's 256 source bytes with the comment a feature gives.",
+  "events": [
+    "FM_UserCommentQuery"
+  ]
+}

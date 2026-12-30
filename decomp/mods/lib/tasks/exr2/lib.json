@@ -1,0 +1,25 @@
+{
+  "layer": "implementation",
+  "description": "EXR II tasks over the stock automatic-id startup task and its parked safe points.",
+  "stock_package": "target",
+  "flags": "-ffunction-sections -fdata-sections",
+  "symbols": [
+    "dispatch_delay_ticks",
+    "dispatch_destroy_task_object",
+    "dispatch_startup_create_task",
+    "kernel_sleep_task",
+    "kernel0_interrupt_nesting",
+    "kernel0_running_task",
+    "kernel0_task_table",
+    "kernel1_interrupt_nesting",
+    "kernel1_running_task",
+    "kernel1_task_table"
+  ],
+  "owns_stock": [
+    "dispatch_startup_create_task",
+    "dispatch_destroy_task_object"
+  ],
+  "weak_calls": {
+    "dispatch_signal_task_or_current": "not located on every EXR II sibling; wake reports unavailable when absent"
+  }
+}

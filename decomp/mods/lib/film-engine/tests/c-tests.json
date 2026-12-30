@@ -1,0 +1,12 @@
+{
+  "contract": {
+    "sources": ["../../event/dispatch.c", "../film_engine.c", "../host/film_engine_host.c", "contract_check.c"],
+    "includes": ["../host/include", "../../event/include", "../../still-passes/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "xp5": {
+    "sources": ["../../event/dispatch.c", "../film_engine.c", "../xp5/film_engine_xp5.c", "xp5_check.c"],
+    "includes": ["../include", "../xp5/include", "../../event/include", "../../still-passes/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

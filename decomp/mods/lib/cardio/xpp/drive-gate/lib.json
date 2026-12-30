@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The SD card counts as present only once stock has mounted its drive",
+  "flags": "-Os",
+  "stock_package": "target"
+}

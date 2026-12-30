@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: a mod's status icon drawn in stock's late display pass.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

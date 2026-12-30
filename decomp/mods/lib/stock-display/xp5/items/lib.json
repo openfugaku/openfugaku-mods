@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: box and text records for the stock widget draw, with the body's item kinds as located values.",
+  "prefix": "FM_StockDisplayXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_item_box_kind",
+    "stock_item_text_kind",
+    "stock_item_small_text_kind",
+    "stock_item_digits_kind",
+    "stock_item_layer"
+  ]
+}

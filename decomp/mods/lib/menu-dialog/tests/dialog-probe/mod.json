@@ -1,0 +1,5 @@
+{
+  "name": "menu-dialog-probe",
+  "description": "RustBoard fixture: confirmation and notice from a custom SETUP row.",
+  "libs": ["menu-dialog/card-pages", "menu-setup"]
+}

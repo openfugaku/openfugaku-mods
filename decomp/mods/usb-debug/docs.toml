@@ -1,0 +1,30 @@
+manual_page = 'devtools-bug-reports'
+
+[[feature]]
+id = 'usb_debugging'
+menu = 'usb_debug_item'
+group = 'system'
+order = 28
+icon = 'usb'
+summary = "Turn on the camera's diagnostic USB mode."
+[[feature.controls]]
+menu = 'usb_debug_item'
+primary = true
+choices = ['OFF', 'ON']
+
+[[card]]
+menu = 'usb_debug_item'
+summary = "Enables the stock diagnostic USB path, which can change normal USB behavior. Disconnect USB before changing the setting, then reconnect it. The camera keeps the choice after it is turned off."
+[card.choices]
+'ON' = 'Enable the diagnostic USB path.'
+'OFF' = 'Use normal USB behavior.'
+
+[[manual_row]]
+path = ['SET-UP', 'DEVTOOLS']
+page = 'devtools-bug-reports'
+summary = "Open the diagnostic settings."
+
+[[manual_row]]
+path = ['SET-UP', 'DEVTOOLS', 'OVERLAY RENDERING']
+page = 'devtools-bug-reports'
+summary = "Choose how the camera draws overlays."

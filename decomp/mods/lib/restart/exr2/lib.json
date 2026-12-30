@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II freestanding alarm wake and cold power cycle.",
+  "flags": "-std=gnu99 -O2",
+  "prefix": "FM_RestartProvider"
+}

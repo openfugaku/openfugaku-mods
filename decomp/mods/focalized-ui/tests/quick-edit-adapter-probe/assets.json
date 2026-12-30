@@ -1,0 +1,8 @@
+{
+  "prefix": "focalized_ui_quick_edit_adapter_probe",
+  "generate": [
+    {"script": "../../gen_stock_screen.py", "target": true},
+    {"script": "../../gen_target_facts.py", "target": true},
+    {"script": "../../gen_assets.py", "target": true}
+  ]
+}

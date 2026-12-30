@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: ordered stages over the still JPEG encoder's window and the pixel size in its Exif record.",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target",
+  "target_fields": [
+    "exif_fill_call_offset",
+    "exif_fill_stack_words",
+    "exif_pixel_x_offset"
+  ]
+}

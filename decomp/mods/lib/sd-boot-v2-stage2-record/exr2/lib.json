@@ -1,0 +1,7 @@
+{
+  "description": "EXR II stage-2 handoff layout: the boot record, cycle total and boot timeline addresses",
+  "allow_raw": true,
+  "architectures": [
+    "arm32"
+  ]
+}

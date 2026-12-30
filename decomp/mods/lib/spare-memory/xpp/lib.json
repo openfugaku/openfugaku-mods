@@ -1,0 +1,8 @@
+{
+  "description": "XPP stock graphics allocator leases for uncached task storage",
+  "flags": "-O2 -mgeneral-regs-only",
+  "owns_stock": [
+    "graphics_allocate_raw",
+    "graphics_release"
+  ]
+}

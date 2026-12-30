@@ -1,0 +1,63 @@
+{
+  "name": "film-grain",
+  "description": "GRAIN EFFECT (STRENGTH, SIZE) after FILM SIMULATION: luma film grain on still JPEGs",
+  "feature": {
+    "key": 115
+  },
+  "architectures": ["arm32", "aarch64"],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only -Oz"
+  },
+  "aarch64": {
+    "sources": ["arch/aarch64/capture.c"],
+    "libs": ["event", "features", "grain/hashed", "still-passes"]
+  },
+  "boot_event_targets": ["xe5-112"],
+  "target_sources": {
+    "xe5-112": ["arch/aarch64/settings.c"]
+  },
+  "target_libs": {
+    "xe5-112": ["actions", "actions/still-effect-modes", "menu-tree", "settings", "json"]
+  },
+  "sources": ["grain.c"],
+  "libs": [
+    "event",
+    "custom-settings",
+    "grain",
+    "effect-arena",
+    "still-passes",
+    "menu-shooting",
+    "menu-raw-conversion",
+    "raw-conversion-events",
+    "makernote",
+    "makernote/short-value",
+    "menu/card-pages",
+    "settings",
+    "features",
+    "actions",
+    "actions/still-effect-modes",
+    "menu-tree",
+    "encoder",
+    "film-engine",
+    "log"
+  ],
+  "options": {
+    "FILM_GRAIN_STATUS": "0",
+    "FILM_GRAIN_TIMING": "0"
+  },
+  "configurable": {
+    "FM_GRAIN_LOOK": {"values": [0, 1, 2, 3, 4], "default": 0},
+    "FM_FILM_GRAIN_ROUGHNESS_LABEL": {"values": [0, 1], "default": 0}
+  },
+  "symbols": [
+    "metadata_begin_compression",
+    "metadata_submit_compression",
+    "metadata_request_state",
+    "image_warp_initialize",
+    "profile_read_counter",
+    "dispatch_delay_ticks",
+    "ui_input_settings",
+    "ui_shooting_menu_node",
+    "ui_raw_conversion_node"
+  ]
+}

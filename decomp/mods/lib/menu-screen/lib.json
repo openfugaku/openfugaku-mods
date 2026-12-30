@@ -1,0 +1,5 @@
+{
+  "description": "Append mod rows to the native SCREEN SET-UP submenu",
+  "libs": ["event", "menu", "menu/card-pages"],
+  "symbols": ["ui_screen_setup_node", "ui_screen_setup_children", "ui_screen_setup_records"]
+}

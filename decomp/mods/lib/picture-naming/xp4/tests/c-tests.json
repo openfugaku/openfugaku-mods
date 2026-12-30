@@ -1,0 +1,11 @@
+{
+  "picture_naming_xp4_grouped_names": {
+    "sources": ["grouped_names_check.c"],
+    "includes": [
+      "host",
+      "../../../development/include",
+      "../../../grouped-filenames/include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

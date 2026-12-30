@@ -1,0 +1,9 @@
+{
+  "layer": "interface",
+  "description": "Read and steer the focus: the position, moves by hand-focus units, autofocus tuning, and the manual-focus magnification stock shows while focusing by hand.",
+  "flags": "-std=gnu99 -ffreestanding",
+  "events": [
+    "FM_FocusDriveSent",
+    "FM_FocusPositionRead"
+  ]
+}

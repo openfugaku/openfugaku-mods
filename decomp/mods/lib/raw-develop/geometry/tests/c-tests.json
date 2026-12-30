@@ -1,0 +1,34 @@
+{
+  "raw-develop-crop": {
+    "sources": [
+      "raw_develop_crop_check.c",
+      "../raw_crop.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "raw-develop-turn": {
+    "sources": [
+      "raw_develop_turn_check.c",
+      "../raw_crop.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

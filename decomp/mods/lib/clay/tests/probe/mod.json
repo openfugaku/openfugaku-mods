@@ -1,0 +1,1 @@
+{"name":"clay-probe","sources":["probe.c","layout.c"],"flags":"-std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16 -Wno-missing-braces"}

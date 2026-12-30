@@ -1,0 +1,11 @@
+{
+  "name": "desqueeze-jpeg",
+  "layer": "feature",
+  "description": "DESQUEEZE JPEG: save the picture of an anamorphic adapter at its corrected shape",
+  "feature": {
+    "key": 70
+  },
+  "configurable": {
+    "FM_SAVED_DESQUEEZE": {"values": [0, 1, 2, 3, 4, 5, 6], "default": 0}
+  }
+}

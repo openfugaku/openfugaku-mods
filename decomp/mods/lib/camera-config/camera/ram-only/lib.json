@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Restrict a configuration change to the running camera."
+}

@@ -1,0 +1,22 @@
+manual_page = 'metering'
+
+[[feature]]
+id = 'focus_bkt'
+menu = 'focus_bkt_setting_item'
+group = 'photography'
+order = 63
+icon = 'bracket'
+summary = 'Take a series of frames with the focus stepping toward infinity, as on the X-T5 and X100VI.'
+[[feature.controls]]
+menu = 'focus_bkt_enabled_item'
+choices = ['OFF', 'ON']
+[[feature.controls]]
+menu = 'focus_bkt_step_item'
+choices = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+[[feature.controls]]
+menu = 'focus_bkt_interval_item'
+choices = ['0s', '1s', '2s', '3s', '4s', '5s', '6s', '7s', '8s', '9s', '10s']
+
+[[card]]
+menu = 'focus_bkt_setting_item'
+summary = 'Shown in STILL IMAGE drive. With FOCUS BKT ON, one press takes FRAMES photos, moving the focus STEP toward infinity before each next frame.'

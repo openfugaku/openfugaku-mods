@@ -1,0 +1,11 @@
+{
+  "description": "Nonblocking reservations in stock's image-buffer resource manager",
+  "sources": ["record_memory.c", "planes.c"],
+  "target_fields": [
+    "record_group_count",
+    "record_group_sets",
+    "record_group_reservation_bytes",
+    "record_group_reference_row",
+    "record_dram_end"
+  ]
+}

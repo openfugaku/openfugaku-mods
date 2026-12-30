@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "HALATION's glow drawn by the DSP beside fast Clarity, with the four cores' bytes: a drawer for the light pass on four cores, which draws whatever this one leaves",
+  "tests": ["tests/test_halation_dsp_words.py", "tests/test_dsp_pass.py"]
+}

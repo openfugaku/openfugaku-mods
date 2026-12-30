@@ -1,0 +1,7 @@
+{
+  "glyphs": {
+    "sources": ["seven_segment_test.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

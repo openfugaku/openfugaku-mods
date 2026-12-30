@@ -1,0 +1,7 @@
+{
+  "actions": {
+    "hdmi_rec_behavior.menu.icon": {
+      "svg": "icons/hdmi.svg"
+    }
+  }
+}

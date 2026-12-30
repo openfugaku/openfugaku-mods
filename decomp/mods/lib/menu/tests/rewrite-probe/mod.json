@@ -1,0 +1,5 @@
+{
+  "name": "menu-rewrite-probe",
+  "description": "Emulator fixture: a shooting row opens a live-view overlay and passes OK onward as stock BACK.",
+  "libs": ["menu-shooting"]
+}

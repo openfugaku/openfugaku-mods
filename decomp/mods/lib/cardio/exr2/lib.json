@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Listings, folders and capabilities over stock's EXR Processor II storage task",
+  "flags": "-Os",
+  "stock_package": "target"
+}

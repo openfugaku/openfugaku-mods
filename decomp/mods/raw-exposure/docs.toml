@@ -1,0 +1,7 @@
+manual_page = 'metering'
+
+[[choice]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x14
+label = 'RAW HIGHLIGHT'
+summary = 'Expose To The Right (ETTR): Exposure is set so that the brightest areas of the frame are recorded as brightly as possible without loss of detail in RAW images.'

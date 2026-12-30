@@ -1,0 +1,4 @@
+{
+  "name": "updater-allows-older-firmware",
+  "description": "Accept any firmware version in the X70 SD updater, preserving model and integrity checks"
+}

@@ -1,0 +1,19 @@
+{
+  "description": "X-Processor Pro live-view looks: core-zero processing of the LUT in effect over the live-view ring, on graphics-pool planes and the EVF external planes",
+  "layer": "implementation",
+  "flags": "-Os",
+  "stock_package": "target",
+  "cold_text_sources": [
+    "stream.c",
+    "worker.c",
+    "profile.c"
+  ],
+  "data_text_sources": [
+    "live_effects.c"
+  ],
+  "target_fields": [
+    "lv3d_ring_start",
+    "lv3d_ring_stride",
+    "lv3d_ring_slots"
+  ]
+}

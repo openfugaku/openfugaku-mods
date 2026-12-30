@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "firmware": "xe2-411",
+ "base_symbol": "record_controller_state",
+ "fields": {
+  "settings": {
+   "offset": "0x4094",
+   "accessor": "0x1117478"
+  },
+  "work": {
+   "offset": "0x4098"
+  }
+ }
+}

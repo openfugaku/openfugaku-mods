@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: a call hook where stock's display task takes its lock to show a finished screen, and records for the stock widget draw (NOTES.md).",
+  "prefix": "FM_StockScreensXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

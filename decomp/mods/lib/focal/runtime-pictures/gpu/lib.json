@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "A presenter for the pictures frames provider that draws the page with the body's graphics unit: the batch goes through Focal's GL renderer onto the output stock composes, in a kept GLES session",
+  "prefix": "Focal_RuntimePicturesGpu",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

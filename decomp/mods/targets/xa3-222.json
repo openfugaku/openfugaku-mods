@@ -1,0 +1,26 @@
+{
+  "name": "xa3-222",
+  "firmware": "xa3-222",
+  "firmware_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "settings_processor": "exr2",
+  "library_wiring": "exr2",
+  "stock_units": [
+    "main"
+  ],
+  "symbol_map": "firmware/x-a3/2.22/facts.json",
+  "layout_map": "firmware/x-a3/2.22/facts.json",
+  "regions": [],
+  "region": null,
+  "spill_regions": [],
+  "bss_clears": [],
+  "uncached_alias": "0xc0000000",
+  "region_status": "static memory-map and SD loader exclusions; execution unconfirmed",
+  "flash_update_refusal": "Flash-update policy requires a type-4 payload",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "generated_by": "tools.bringup.mod_target"
+}

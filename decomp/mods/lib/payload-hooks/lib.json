@@ -1,0 +1,7 @@
+{
+  "description": "Payload hooks: the stock words a payload-mode build patches (branches into the payload through veneers in the target's payload island, and FM_OVERRIDE), written by the payload at run time",
+  "architectures": ["aarch64"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only -Oz"},
+  "sources": ["install.c"],
+  "libs": ["patching", "caches"]
+}

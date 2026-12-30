@@ -1,0 +1,5 @@
+{
+  "xpp": {"arm_fast_path": true},
+  "description": "Display the native clock mark while an accepted playback request waits for still effects",
+  "flags": "-mgeneral-regs-only"
+}

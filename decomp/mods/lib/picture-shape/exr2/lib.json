@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: hand the selected frame's zoom to the capture crop, its Resize window and its metadata",
+  "prefix": "FM_capture_crop_digital"
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Offer unrecognized scanner payloads to installed features for explicit confirmation",
+  "prefix": "FM_QrAction",
+  "events": ["FM_QrActionOffered", "FM_QrActionScanRequested"]
+}

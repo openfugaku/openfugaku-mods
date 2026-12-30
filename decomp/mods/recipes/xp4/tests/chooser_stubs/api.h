@@ -1,0 +1,3 @@
+#ifndef CHOOSER_STUBS_API_H
+#define CHOOSER_STUBS_API_H
+#endif

@@ -1,0 +1,26 @@
+{
+  "layer": "implementation",
+  "description": "Passes over the first qualified primary JPEG plane, mapped cacheable for the run",
+  "flags": "-mgeneral-regs-only -Oz",
+  "stock_package": "target",
+  "events": [
+    "FM_StillEncoderCalled",
+    "FM_StillRunStarting",
+    "FM_StillRunFinished",
+    "FM_StillXP5RegisterPasses"
+  ],
+  "target_fields": [
+    "plane_remap",
+    "remap_window_start",
+    "second_buffer_start",
+    "heif_output_offset",
+    "remap_window_end",
+    "plane_page_size",
+    "max_buffer_bytes",
+    "run_budget_ms",
+    "run_cores",
+    "max_workspace",
+    "encoder_failure",
+    "shot_film"
+  ]
+}

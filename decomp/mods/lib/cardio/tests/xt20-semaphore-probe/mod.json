@@ -1,0 +1,7 @@
+{
+  "name": "cardio-xt20-semaphore-probe",
+  "description": "Emulator-only finite native semaphore contention with a still and mod SD card write",
+  "targets": ["xt20-211"],
+  "libs": ["cardio", "tasks", "lifetime/tasks", "camera-state"],
+  "audit": {"modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"]}
+}

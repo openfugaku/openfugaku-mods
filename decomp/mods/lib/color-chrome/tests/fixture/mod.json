@@ -1,0 +1,8 @@
+{
+  "name": "color-chrome-quality-reference",
+  "description": "Offline compiled pixel reference; no hooks, init, device calls or camera runner.",
+  "sources": ["reference.c"],
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-O2",
+  "allow_raw": false
+}

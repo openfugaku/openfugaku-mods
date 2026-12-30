@@ -1,0 +1,19 @@
+{
+  "firmware": "xq1-121",
+  "firmware_sha256": "c15f1b9cefdae73019af724de509f3a5007a59ec1bba78952d6d6573b7930e41",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xq1-121": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xq1-121/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xq1-121/facts.generated.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+/* The key filter's key numbers on the bodies with command dials and a focus lever (the X-T3, X-T4 and X-S10):
+ * the X-T20's (xpp/input_profile.c) for the buttons. The test (tests/test_xt3_root_native.py) drives the ADC
+ * ladder buttons. The dials, the lever and Q are each body's own numbers (FOCAL_XP4_KEY_* in its target header
+ * or defines; CMD_LEFT, CMD_RIGHT, CMD_PUSH, CMD2_L, CMD2_R, 8DIR_* and Q in
+ * fujimod/catalog/firmware/<body>/<version>/control-ids.generated.json): the rear dial adjusts and its press is OK.
+ * The focus lever moves as the selector does and its press is OK; its diagonals do nothing (Focalized_inputStickDiagonal). The front dial
+ * steps a page of rows (stock's page holds 8) in the X100VI menu. Everywhere else xt3_root.c makes each turn one
+ * step, so it adjusts as the rear dial does (a broken rear dial leaves it the only dial); the tone curve takes it
+ * there. */
+#include "input_bindings_xp4.h"
+
+enum {
+    XT3_KEY_UP = 2,
+    XT3_KEY_DOWN = 3,
+    XT3_KEY_LEFT = 4,
+    XT3_KEY_RIGHT = 5,
+    XT3_KEY_S1 = 7,
+    XT3_KEY_BACK = 9,
+    XT3_KEY_PLAY = 10,
+    XT3_KEY_REAR_DIAL_PUSH = FOCAL_XP4_KEY_REAR_DIAL_PUSH,
+    XT3_KEY_REAR_DIAL_LEFT = FOCAL_XP4_KEY_REAR_DIAL_LEFT,
+    XT3_KEY_REAR_DIAL_RIGHT = FOCAL_XP4_KEY_REAR_DIAL_RIGHT,
+    XT3_KEY_FRONT_DIAL_LEFT = FOCAL_XP4_KEY_FRONT_DIAL_LEFT,
+    XT3_KEY_FRONT_DIAL_RIGHT = FOCAL_XP4_KEY_FRONT_DIAL_RIGHT,
+    XT3_KEY_LEVER_UP = FOCAL_XP4_KEY_LEVER_UP,
+    XT3_KEY_LEVER_RIGHT = FOCAL_XP4_KEY_LEVER_RIGHT,
+    XT3_KEY_LEVER_DOWN = FOCAL_XP4_KEY_LEVER_DOWN,
+    XT3_KEY_LEVER_LEFT = FOCAL_XP4_KEY_LEVER_LEFT,
+    XT3_KEY_LEVER_PUSH = FOCAL_XP4_KEY_LEVER_PUSH,
+    XT3_FRONT_DIAL_ROWS = 8,
+    XT3_KEY_Q = FOCAL_XP4_KEY_Q,
+};
+
+const struct xp4_input_binding Focalized_xp4InputBindings[] = {
+    MOVE_BINDING(XT3_KEY_UP, X70_MENU_KEY_PRESS, FOCAL_UP),
+    MOVE_BINDING(XT3_KEY_UP, X70_MENU_KEY_REPEAT, FOCAL_UP),
+    MOVE_BINDING(XT3_KEY_DOWN, X70_MENU_KEY_PRESS, FOCAL_DOWN),
+    MOVE_BINDING(XT3_KEY_DOWN, X70_MENU_KEY_REPEAT, FOCAL_DOWN),
+    MOVE_BINDING(XT3_KEY_LEFT, X70_MENU_KEY_PRESS, FOCAL_LEFT),
+    MOVE_BINDING(XT3_KEY_LEFT, X70_MENU_KEY_REPEAT, FOCAL_LEFT),
+    MOVE_BINDING(XT3_KEY_RIGHT, X70_MENU_KEY_PRESS, FOCAL_RIGHT),
+    MOVE_BINDING(XT3_KEY_RIGHT, X70_MENU_KEY_REPEAT, FOCAL_RIGHT),
+    MOVE_BINDING(XT3_KEY_LEVER_UP, X70_MENU_KEY_PRESS, FOCAL_UP),
+    MOVE_BINDING(XT3_KEY_LEVER_UP, X70_MENU_KEY_REPEAT, FOCAL_UP),
+    MOVE_BINDING(XT3_KEY_LEVER_DOWN, X70_MENU_KEY_PRESS, FOCAL_DOWN),
+    MOVE_BINDING(XT3_KEY_LEVER_DOWN, X70_MENU_KEY_REPEAT, FOCAL_DOWN),
+    MOVE_BINDING(XT3_KEY_LEVER_LEFT, X70_MENU_KEY_PRESS, FOCAL_LEFT),
+    MOVE_BINDING(XT3_KEY_LEVER_LEFT, X70_MENU_KEY_REPEAT, FOCAL_LEFT),
+    MOVE_BINDING(XT3_KEY_LEVER_RIGHT, X70_MENU_KEY_PRESS, FOCAL_RIGHT),
+    MOVE_BINDING(XT3_KEY_LEVER_RIGHT, X70_MENU_KEY_REPEAT, FOCAL_RIGHT),
+    EVENT_BINDING(XP4_KEY_MENU_OK, FOCAL_ACTIVATE),
+    EVENT_BINDING(XT3_KEY_REAR_DIAL_PUSH, FOCAL_ACTIVATE),
+    EVENT_BINDING(XT3_KEY_LEVER_PUSH, FOCAL_ACTIVATE),
+    EVENT_BINDING(XT3_KEY_BACK, FOCAL_BACK),
+    ADJUST_BINDING(XT3_KEY_REAR_DIAL_LEFT, -1),
+    ADJUST_BINDING(XT3_KEY_REAR_DIAL_RIGHT, 1),
+    DIAL_BINDING(XT3_KEY_FRONT_DIAL_LEFT, -XT3_FRONT_DIAL_ROWS, FOCAL_DIAL_FRONT),
+    DIAL_BINDING(XT3_KEY_FRONT_DIAL_RIGHT, XT3_FRONT_DIAL_ROWS, FOCAL_DIAL_FRONT),
+    KEY_BINDING(XT3_KEY_Q, FOCALIZED_KEY_QUICK_MENU),
+    { XT3_KEY_Q, X70_MENU_KEY_RELEASE, FOCAL_KEY, 0, 0,
+      FOCALIZED_KEY_QUICK_MENU_RELEASE },
+    KEY_BINDING(XT3_KEY_PLAY, FOCALIZED_KEY_PLAYBACK),
+    KEY_BINDING(XT3_KEY_S1, FOCALIZED_KEY_CAPTURE),
+};
+const unsigned int Focalized_xp4InputBindingCount =
+    sizeof Focalized_xp4InputBindings / sizeof Focalized_xp4InputBindings[0];

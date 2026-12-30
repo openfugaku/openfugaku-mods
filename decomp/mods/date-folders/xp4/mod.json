@@ -1,0 +1,15 @@
+{
+  "name": "date-folders-xp4",
+  "description": "X-Processor 4 port of date-folders: one numbered DCIM folder per shooting day, named by the camera date (101_1029), on both SD card slots (X-T3 5.11, X-T30 2.01, X-E4 2.01, X-T4 2.12)",
+  "targets": [
+    "xt3-511",
+    "xt30-201",
+    "xe4-201",
+    "xs10-311",
+    "xt4-212"
+  ],
+  "libs": [
+    "menu-save-data",
+    "save-data"
+  ]
+}

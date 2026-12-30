@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://fujimod.com/schemas/ota-boot-state.schema.json",
+  "x-c-id": "ota_state",
+  "title": "FujiMod OTA boot state",
+  "description": "STATE.JSN records the boot attempt for each system manifest slot and for the stage-2 .NEW trial. Each slot entry names the gen it describes, so a newly committed release starts a fresh count. An unconfirmed entry that reaches two attempts is abandoned. A confirmed entry is not counted again. A torn or missing document starts a fresh count.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "a",
+    "b",
+    "stage2"
+  ],
+  "properties": {
+    "a": {
+      "$ref": "#/$defs/slot",
+      "description": "Trial state for A.JSN."
+    },
+    "b": {
+      "$ref": "#/$defs/slot",
+      "description": "Trial state for B.JSN."
+    },
+    "stage2": {
+      "$ref": "#/$defs/stage2",
+      "description": "Trial state for an unconfirmed FM_EXR2.NEW."
+    },
+    "last_boot": {
+      "$ref": "#/$defs/last_boot",
+      "description": "Outcome and available timings from the most recent boot."
+    }
+  },
+  "$defs": {
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gen",
+        "attempts",
+        "confirmed"
+      ],
+      "properties": {
+        "gen": {
+          "type": "integer",
+          "minimum": -1,
+          "maximum": 2147483647,
+          "default": -1,
+          "js2cType": "int32_t"
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000,
+          "default": 0,
+          "js2cType": "int32_t"
+        },
+        "confirmed": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "stage2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attempts",
+        "confirmed"
+      ],
+      "properties": {
+        "attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000,
+          "default": 0,
+          "js2cType": "int32_t"
+        },
+        "confirmed": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "last_boot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage1", "result", "error", "cycles_since_stage1"],
+      "properties": {
+        "slot": {"type": "string", "enum": ["a", "b"], "default": "a", "x-presence": true},
+        "gen": {"type": "integer", "minimum": -1, "maximum": 2147483647, "default": -1, "js2cType": "int32_t", "x-presence": true},
+        "attempt": {"type": "integer", "minimum": 0, "maximum": 2147483647, "default": 0, "js2cType": "int32_t", "x-presence": true},
+        "stage1": {"type": "string", "enum": ["sd-card", "internal-flash"]},
+        "result": {"type": "string", "enum": ["running", "confirmed", "patch-refused", "patch-incomplete", "no-release"]},
+        "error": {"anyOf": [
+          {"type": "string", "maxLength": 255},
+          {"type": "null"}
+        ]},
+        "cycles_since_stage1": {"$ref": "#/$defs/stage_cycles"}
+      }
+    },
+    "stage_cycles": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "stage2": {"type": "integer", "minimum": 0, "default": 0, "js2cType": "uint64_t", "x-presence": true},
+        "stage3": {"type": "integer", "minimum": 0, "default": 0, "js2cType": "uint64_t", "x-presence": true},
+        "patch": {"type": "integer", "minimum": 0, "default": 0, "js2cType": "uint64_t", "x-presence": true},
+        "rec": {"type": "integer", "minimum": 0, "default": 0, "js2cType": "uint64_t", "x-presence": true}
+      }
+    }
+  }
+}

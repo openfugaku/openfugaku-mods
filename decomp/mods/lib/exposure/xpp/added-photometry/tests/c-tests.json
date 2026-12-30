@@ -1,0 +1,3 @@
+{
+  "raw-input": {"sources": ["raw_input_check.c"], "includes": ["stub"]}
+}

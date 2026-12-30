@@ -1,0 +1,4 @@
+{
+  "prefix": "screen_cache",
+  "generate": [{"script": "generate.py", "target": true}]
+}

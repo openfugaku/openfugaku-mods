@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Keeps stock's close of the SD card at power-off and sleep back until every save that was asked for has ended",
+  "flags": "-Os",
+  "stock_package": "target"
+}

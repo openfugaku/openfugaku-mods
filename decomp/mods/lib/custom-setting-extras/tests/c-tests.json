@@ -1,0 +1,22 @@
+{
+  "custom_extra_base": {
+    "sources": ["../base.c", "../../custom-slots/slots.c", "../../custom-slots/xp4/arch/arm32/banks.c", "base_check.c"],
+    "includes": ["../include", "../../custom-slots/include", "../../stock-settings/include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "custom_extra_records": {
+    "sources": ["../records.c", "../codec.c", "../../json/json.c", "records_check.c"],
+    "includes": ["../include", "../../custom-slots/include", "../../stock-settings/include", "../../json/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation"]
+  },
+  "custom_extra_records_parent_links": {
+    "sources": ["../records.c", "../codec.c", "../../json/json.c", "records_check.c"],
+    "includes": ["../include", "../../custom-slots/include", "../../stock-settings/include", "../../json/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation", "-DFM_JSON_PARENT_LINKS"]
+  },
+  "custom_extra_records_limit_20": {
+    "sources": ["../records.c", "../codec.c", "../../json/json.c", "records_check.c"],
+    "includes": ["../include", "../../custom-slots/include", "../../stock-settings/include", "../../json/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation", "-DFM_CUSTOM_EXTRA_RECORD_LIMIT=20"]
+  }
+}

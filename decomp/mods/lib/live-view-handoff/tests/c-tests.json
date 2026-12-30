@@ -1,0 +1,7 @@
+{
+  "picture": {
+    "sources": ["../xpp/picture.c", "picture_check.c"],
+    "includes": ["../include", "../../event/include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-unknown-pragmas"]
+  }
+}

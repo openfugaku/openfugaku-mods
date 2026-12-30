@@ -1,0 +1,21 @@
+{
+  "description": "The one mod task for blocking network work.",
+  "sources": [
+    "worker.c"
+  ],
+  "libs": [
+    "lifetime",
+    "power-hold",
+    "libc",
+    "stack-budget"
+  ],
+  "xpp": {"libs": ["tasks", "lifetime/tasks", "power-hold", "libc", "stack-budget"]},
+  "architectures": [
+    "arm32"
+  ],
+  "target_fields": [
+    "net_worker_channel",
+    "nuttx_task_channel_first",
+    "nuttx_task_channel_second"
+  ]
+}

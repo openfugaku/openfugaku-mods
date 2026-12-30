@@ -1,0 +1,6 @@
+{
+  "name": "controls",
+  "layer": "feature",
+  "runtime_teardown": "complete",
+  "description": "Assign stock or mod settings to the body controls, keeping MENU/OK, DISP/BACK and LCD tilt stock."
+}

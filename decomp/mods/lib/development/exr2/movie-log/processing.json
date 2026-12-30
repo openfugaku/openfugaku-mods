@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "fields": [
+    {"offset": "0x004", "mask": "0x00100000", "value": 0, "purpose": "Disable the monochrome/sepia mixer (snapshot mode 43)"},
+    {"offset": "0x008", "mask": "0x00000001", "value": 0, "purpose": "Disable the detail stage (snapshot mode 49)"},
+    {"offset": "0x110", "mask": "0x01ff01ff", "value": 0, "purpose": "Zero the first two live noise-strength fields"},
+    {"offset": "0x114", "mask": "0x000001ff", "value": 0, "purpose": "Zero the third live noise-strength field"},
+    {"offset": "0x600", "mask": "0x000f0f0f", "value": 0, "purpose": "Use the ordinary color channel modes"},
+    {"offset": "0x624", "mask": "0x03ff03ff", "value": 0, "purpose": "Clear the extra color-mixer coefficients"},
+    {"offset": "0x628", "mask": "0x000007ff", "value": 0, "purpose": "Clear the extra color-mixer offset"},
+    {"offset": "0x62c", "mask": "0x1fff1fff", "value": 0, "purpose": "Clear the monochrome/sepia coefficients"},
+    {"offset": "0x630", "mask": "0x03ff03ff", "value": 0, "purpose": "Clear the second extra color-mixer coefficients"},
+    {"offset": "0x634", "mask": "0x000007ff", "value": 0, "purpose": "Clear the second extra color-mixer offset"},
+    {"offset": "0x638", "mask": "0x1fff1fff", "value": 0, "purpose": "Clear the second monochrome/sepia coefficients"},
+    {"offset": "0x63c", "mask": "0x001f001f", "value": 0, "purpose": "Clear the monochrome/sepia shifts"},
+    {"offset": "0x82c", "mask": "0x000000ff", "value": 0, "purpose": "Zero the detail gain"}
+  ]
+}

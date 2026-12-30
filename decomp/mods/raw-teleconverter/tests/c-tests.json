@@ -1,0 +1,20 @@
+{
+  "preview_crop": {
+    "sources": [
+      "preview_crop_check.c",
+      "../../lib/capture-crop/exr2/jpeg.c",
+      "../../lib/capture-crop/dimensions.c",
+      "../../lib/capture-crop/geometry.c"
+    ],
+    "includes": [
+      "../../lib/capture-crop/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

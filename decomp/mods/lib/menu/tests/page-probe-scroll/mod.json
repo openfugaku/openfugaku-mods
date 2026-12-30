@@ -1,0 +1,6 @@
+{
+  "name": "menu-page-scroll-probe",
+  "description": "Eight-row variant of the shared stock-card fixture.",
+  "flags": "-DPROBE_SCROLL",
+  "libs": ["menu-shooting", "menu/card-pages"]
+}

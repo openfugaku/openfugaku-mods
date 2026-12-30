@@ -1,0 +1,6 @@
+{
+  "description": "Caller-driven XT1 5.52 SETUP-root option binding; no stock hooks.",
+  "libs": ["menu/tree-xt1", "memory-range"],
+  "architectures": ["arm32"],
+  "symbols": ["ui_setup_menu_node", "menu_tree_roots"]
+}

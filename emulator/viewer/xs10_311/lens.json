@@ -1,0 +1,47 @@
+{
+  "device": "xp4-spi0",
+  "device_state": [
+    "input",
+    "lens",
+    "state"
+  ],
+  "identification": {
+    "address": 29902160,
+    "bytes": 128,
+    "code_bytes": 8,
+    "registration": [
+      8,
+      16
+    ]
+  },
+  "focus_position": {
+    "address": 28304532,
+    "width": 2,
+    "signed": true
+  },
+  "aperture_read_back": {
+    "address": 28304540,
+    "width": 1
+  },
+  "data": {
+    "store_pointer": 25441620,
+    "aperture_index": 4408832,
+    "f_numbers": 4334896,
+    "aperture_code_count": 4329346,
+    "zoom_step": 0
+  },
+  "aperture_command": {
+    "entry": 20014588,
+    "focus_mode": "afs"
+  },
+  "focus_commands": {
+    "target_entry": 20014124,
+    "stop_entry": 20013964
+  },
+  "af_result": {
+    "timeout_seconds": 2.0
+  },
+  "basis": "reviewed",
+  "basis_aperture": "reviewed",
+  "basis_focus": "reviewed"
+}

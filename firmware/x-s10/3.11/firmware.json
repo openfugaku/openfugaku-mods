@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "xs10-311",
+  "model": "X-S10",
+  "model_slug": "x-s10",
+  "version": "3.11",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7-A Cortex-A7 (instruction-state coverage not reviewed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-s10/3.11/original/FWUP0025.DAT",
+    "filename": "FWUP0025.DAT",
+    "size": 51081780,
+    "sha256": "141e8c3882dd456d3b954fd1dd3681b86e7d001f617dca2fb8d8dfd4f7eede53",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-s10-311-t3j28rmw/FWUP0025.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-s10/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2024-03-28",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "packed_size": 3914256,
+        "decoded_size": 8012912,
+        "sha256": "c86c9446a15a39e6e761c4ca96383e943cdb3a09cab6e609b85b3e48f3e91aff",
+        "header_word_bits": 32,
+        "base": "0x1021000",
+        "initialized_size": "0x7a5000",
+        "executable": true
+      },
+      {
+        "name": "stream-00620274",
+        "dat_offset": "0x620274",
+        "packed_size": 5298316,
+        "decoded_size": 9449472,
+        "sha256": "f0c4db782031a81c620d764317ebf0219d10bb4b52eb4fd5998b9ce39c3afb8c",
+        "header_word_bits": 32,
+        "base": "0x1eaf000",
+        "initialized_size": "0x903000",
+        "executable": true
+      },
+      {
+        "name": "stream-00b40274",
+        "dat_offset": "0xb40274",
+        "packed_size": 4563800,
+        "decoded_size": 10027008,
+        "sha256": "2625666839fd2fdb7ec92bc4486a5c5d6193441afd6f833f29cf0cf13524c5d7",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x38e7000",
+          "descriptor": "0xe201f0",
+          "basis": "Load-map unit 7 (role overlay-arena), decoded whole, as on the X-T4 2.12. The resident directory window (resident-descriptors) holds the second-table header at 0xe201ec: entries pointer 0xe201f8, then the pair (0x38e7000, 0x990000) at 0xe201f0, read through the pointer at 0xe20004; 0x990000 is the complete decoded size. Its three 0x18-byte entries split that range into consecutive banks 0, 2 and 3 (0x38e7000+0x669000 tag 0x4b, 0x3f50000+0x7000 tag 0x4d, 0x3f57000+0x320000 tag 0x4e). Static reading of the update only; no camera RAM dump of this arena is compared."
+        }
+      },
+      {
+        "name": "stream-01800274",
+        "dat_offset": "0x1800274",
+        "packed_size": 3480732,
+        "decoded_size": 6763104,
+        "sha256": "40af0c55a2b8694b99f0eea01a65b6404b6a78da529514d5f42dce931df9ae9c"
+      }
+    ],
+    "flash_dat_bias": "0x274",
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1b2e0",
+        "entry_point": "0x578c0",
+        "sha256": "73377e4a729e4de0329cc41db81417b2c5c8ac0faba7b3e158cb8437390487a4",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x140274",
+        "base": "0xe20000",
+        "size": "0x400",
+        "sha256": "81ffd62fe54f595042c79bb3fc3f7640cb077dcce33e2b4f027e978336648965",
+        "executable": false,
+        "basis": "Rooted nine-word section table; independently located raw kernel header and both resident stream headers agree on DAT bias 0x274 and destination extents."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x160274",
+        "base": "0xe20400",
+        "size": "0x240e0",
+        "sha256": "16d4b5887294e23350297d5ba50362e225e47011448b96070af7e5c5998f7c74",
+        "executable": true,
+        "basis": "Section-table row id 3 at DAT 0x140344 gives load 0xe20400, initialized bytes 0x240e0, flash offset 0x160000; checked DAT bias 0x274."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1e0274",
+        "base": "0xf20400",
+        "size": "0x240e0",
+        "sha256": "5bb1c5ec7e9ae3213bbe75e38300f5ba811d6587e64621b9a8643f483f083d80",
+        "executable": true,
+        "basis": "Section-table row id 4 at DAT 0x140368 gives load 0xf20400, initialized bytes 0x240e0, flash offset 0x1e0000; checked DAT bias 0x274."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x1dc0274",
+        "base": "0x8e0000",
+        "size": "0xa3ebd",
+        "sha256": "748de5756e3114a56ce6baeb86fd321e3ff2a036dd882a654d53c96534f8f844",
+        "executable": false,
+        "basis": "Section-table row id 2 at DAT 0x1402fc gives load 0x8e0000, initialized bytes 0xa3ebd, flash offset 0x1dc0000; checked DAT bias 0x274."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xs10-311"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "configuration_id": "xs10-311",
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 32768,
+      "sha256": "2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4"
+    }
+  },
+  "walkthrough": {
+    "path": "firmware/x-s10/3.11/walkthrough.json",
+    "size": 15245,
+    "sha256": "15a24f6267a0ebbc9eb8eaf08630b0f9ae5d53a47766a330ab7ea106bef5dda4"
+  }
+}

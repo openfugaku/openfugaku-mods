@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_image",
+  "x-output-basename": "recipe_image",
+  "x-caller-workspace": true,
+  "title": "Per-image sidecar (DCIM/NNN_FUJI/<STEM>.JSN)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1,
+      "default": 1
+    },
+    "captured": {
+      "type": "string",
+      "maxLength": 19,
+      "default": ""
+    },
+    "pick": {
+      "type": "string",
+      "enum": [
+        "none",
+        "pick",
+        "reject"
+      ],
+      "default": "none"
+    },
+    "rating": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5,
+      "default": 0
+    },
+    "ungrouped": {
+      "type": "boolean",
+      "default": false
+    },
+    "edits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "default": "A"
+        },
+        "variants": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "A": {
+              "$ref": "image_variant.schema.json"
+            },
+            "B": {
+              "$ref": "image_variant.schema.json"
+            },
+            "C": {
+              "$ref": "image_variant.schema.json"
+            },
+            "D": {
+              "$ref": "image_variant.schema.json"
+            }
+          }
+        }
+      }
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

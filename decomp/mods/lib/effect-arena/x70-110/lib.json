@@ -1,0 +1,9 @@
+{
+  "description": "X70 1.10 effect arena: the slices of HALATION, CLARITY, GRAIN EFFECT, COLOR CHROME and NEGATIVE, held for each still run in a main-JPEG recording slot, or in the graphics pool or stock heap where the recording bank has no spare main-JPEG slot.",
+  "libs": [
+    "libc",
+    "record-memory",
+    "memory/exr2/runtime",
+    "core1-job"
+  ]
+}

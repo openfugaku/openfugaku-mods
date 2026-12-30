@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Runs Focal on the camera's screen for the pages and overlays features attach: frames, input, drawing, and handing the screen to stock and back",
+  "prefix": "FM_FocalHost",
+  "flags": "-std=gnu99 -Wno-missing-braces"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "request-wait",
+  "layer": "feature",
+  "description": "A request of the camera's menu and control part waits up to two seconds when the shooting part has no room for it, instead of being lost for ever. No menu row and no setting."
+}

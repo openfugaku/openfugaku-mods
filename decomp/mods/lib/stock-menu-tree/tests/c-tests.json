@@ -1,0 +1,32 @@
+{
+  "stock_menu_tree": {
+    "sources": [
+      "check.c",
+      "../provider.c",
+      "../actions.c",
+      "../../stock-menu/xp5/provider.c",
+      "../../stock-menu/xp5/tests/stock.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../stock-menu/include",
+      "../../stock-menu/xp5/tests",
+      "../../stock-menu/xp5/tests/stub",
+      "../../stock-resources/include",
+      "../../menu-tree/include",
+      "../../actions/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../menu/xp5-tree/include",
+      "../../stock-settings/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

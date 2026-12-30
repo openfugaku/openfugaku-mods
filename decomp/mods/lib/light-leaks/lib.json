@@ -1,0 +1,43 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_host.py"],
+  "description": "Film-camera light leaks and an expired-film look on packed YYCbCr rasters: a seeded per-shot plan, leaks evaluated exactly at every pixel pair through per-leak light tables and screened over the picture in YCbCr. Caller owns rasters, field memory and caches.",
+  "sources": [
+    "light_leaks.c",
+    "arch/arm32/lit_glow.S"
+  ],
+  "flags": "-O2 -fno-strict-aliasing",
+  "configurable": {
+    "FM_LIGHT_LEAKS_R4": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  },
+  "aliases": {},
+  "xpp": {
+    "sources": [
+      "xpp/light_leaks_regs.c"
+    ],
+    "include": "xpp/include",
+    "arm_fast_path": true
+  },
+  "xp4": {
+    "sources": [
+      "light_leaks.c"
+    ],
+    "include": "include",
+    "compile_flags": [
+      "-fno-strict-aliasing",
+      "-fno-tree-loop-distribute-patterns"
+    ]
+  },
+  "aarch64": {"sources": ["light_leaks.c"]},
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only -Oz"},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "3001",
+  "author": "Shadi Mahayni (@shadi.3001)",
+  "author_url": "https://instagram.com/shadi.3001",
+  "source_url": "https://filmsimrecipes.com/project/3001/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "daylight",
+    "shift_red": 0,
+    "shift_blue": 0
+  },
+  "highlight": -1.5,
+  "shadow": 0.5,
+  "color": 3,
+  "sharpness": -2,
+  "noise_reduction": 0,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 640,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "highlight": -2,
+      "shadow": 1
+    }
+  }
+}

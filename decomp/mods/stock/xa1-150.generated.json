@@ -1,0 +1,19 @@
+{
+  "firmware": "xa1-150",
+  "firmware_sha256": "999afd6396cfaed54134a708326ed9a75d319bea2fac85133e66525cde540754",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xa1-150": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xa1-150/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xa1-150/facts.generated.json"
+      }
+    }
+  }
+}

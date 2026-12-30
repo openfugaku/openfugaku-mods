@@ -1,0 +1,7 @@
+{
+  "lens-identity": {
+    "sources": ["identity_check.c", "../lens.c"],
+    "includes": ["../include", "../../lens-link/include", "../../lens-observation/include", "../../event/include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

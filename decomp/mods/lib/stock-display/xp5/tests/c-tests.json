@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_packet": {
+    "sources": ["check.c"],
+    "includes": ["../include/target"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

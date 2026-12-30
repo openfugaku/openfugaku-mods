@@ -1,0 +1,6 @@
+{
+  "description": "EXR II control and touch bindings",
+  "layer": "implementation",
+  "flags": "-Os",
+  "stock_package": "target"
+}

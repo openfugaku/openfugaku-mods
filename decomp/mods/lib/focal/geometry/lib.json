@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Subpixel coverage of tangent cuts through a pixel, and every rounded-corner mask",
+  "flags": "-O2 -std=gnu99 -fno-math-errno",
+  "tests": ["tests/test_rim_mask.py"]
+}

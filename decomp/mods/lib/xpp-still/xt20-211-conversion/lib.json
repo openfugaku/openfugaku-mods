@@ -1,0 +1,16 @@
+{
+  "description": "XPP capture MakerNotes and native RAW conversion session values",
+  "libs": ["makernote", "makernote/short-value", "event", "camera-state", "raw-develop/geometry", "encoder", "picture-metadata"],
+  "events": ["FM_RawConversionRestore", "FM_XppFilmTableCaptureFingerprintAsked", "FM_RawEffectsRequestChanged"],
+  "weak_calls": {
+    "FM_filmCaptureId": "Only present when an XPP film-choice provider is selected",
+    "FM_filmRawRestore": "Only present when the RAW film picker is extended",
+    "FM_Xt20Clarity_capture": "clarity defines it and depends on this library, so naming it in libs would be a cycle",
+    "FM_Xt20Chrome_capture": "still-passes/xpp/raw-conversion defines it and depends on this library, so naming it in libs would be a cycle",
+    "FM_Xt20Tone_capture": "tone-steps defines it and depends on this library, so naming it in libs would be a cycle"
+  },
+  "flags": "-mgeneral-regs-only",
+  "symbols": [
+    "ui_mode"
+  ]
+}

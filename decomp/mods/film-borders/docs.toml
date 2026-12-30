@@ -1,0 +1,39 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'film_borders'
+name = 'Film Borders'
+group = 'recipes'
+order = 87
+summary = 'On the FILM EFFECTS page: frame JPEG photographs like a scanned negative, a slide, an instant print, a thin black border or a 35-to-120 conversion with the film simulation along the edge.'
+where = 'borders_item'
+[[feature.controls]]
+menu = 'borders_enabled_item'
+choices = ['OFF', 'ON']
+[[feature.controls]]
+menu = 'borders_style_item'
+choices = ['35MM NEGATIVE', '35MM SLIDE', 'INSTANT', 'THIN BLACK', '35-TO-120']
+[[feature.controls]]
+menu = 'negative_item'
+choices = ['OFF', 'ON']
+
+
+[[card]]
+menu = 'borders_enabled_item'
+summary = 'Burn the frame into every JPEG. Bursts in continuous drive are recorded without it.'
+related = [['setting_control', 'keep FILM BORDERS the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'borders_style_item'
+summary = 'Choose a 35 mm negative or slide rebate with sprocket holes and edge printing, an instant print border, a thin black frame, or a 35-to-120 conversion: the picture edge to edge with sprocket holes punched into it and the film simulation printed along the film edge.'
+
+[[card]]
+menu = 'negative_item'
+summary = 'Records JPEGs as color negatives on an orange film base, ready to invert in Negative Lab Pro or a similar tool.'
+related = [['setting_control', 'keep NEGATIVE the same for every custom setting, or give each its own']]
+drive_mode = 'single'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'FILM BORDERS']
+page = 'film-effects'
+summary = "Add a border to the photograph."

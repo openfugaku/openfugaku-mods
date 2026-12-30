@@ -1,0 +1,38 @@
+{
+  "name": "menu-order",
+  "description": "SHOOTING MENU rows in the X100VI's IMAGE QUALITY order (RECIPES under FILM SIMULATION), then focus, shooting, flash, movie, wireless and the mod tools; AE/AF-LOCK MODE and BUTTON on one AE/AF-LOCK page; the greyed shooting-mode row hidden.",
+  "sources": [
+    "order.c",
+    "ae_af_lock.c",
+    "more_shooting_options.c"
+  ],
+  "libs": [
+    "menu-shooting",
+    "menu/card-pages",
+    "menu-tree/exr2",
+    "menu-tree"
+  ],
+  "configurable": {
+    "FM_MENU_ORDER_AE_AF_PAGE": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "FM_MENU_ORDER_COLOR_CHROME_ROWS": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "FM_MENU_ORDER_MORE_SHOOTING_PAGE": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  }
+}

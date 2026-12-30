@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the weighted sum and the masked blend by NEON on the calling core. Stock's merge engine has no mask.",
+  "prefix": "FM_ImageCombinationXpp",
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=neon"
+}

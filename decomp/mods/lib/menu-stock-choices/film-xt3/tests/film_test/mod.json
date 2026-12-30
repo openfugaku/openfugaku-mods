@@ -1,0 +1,40 @@
+{
+  "name": "menu-stock-choices-film-xt3-test",
+  "description": "X-T3 test mod for the FILM SIMULATION binding of lib/menu-stock-choices (film-xt3): two extra film keys 0x20 and 0x21 over PROVIA, enrolled at FM_BootStartup, with labels in every role and no processing side",
+  "targets": [
+    "xt3-511"
+  ],
+  "libs": [
+    "compiler-runtime",
+    "event",
+    "menu-stock-choices",
+    "menu-stock-choices/film-xt3",
+    "xpp-settings"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ],
+    "stock_reads": [
+      {
+        "data": "xpp_stock_film_menu_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_film_fn_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_film_quick_rows",
+        "reader": "menu_table_boot_row_read"
+      }
+    ]
+  }
+}

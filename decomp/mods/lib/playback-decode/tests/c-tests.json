@@ -1,0 +1,7 @@
+{
+  "playback-decode": {
+    "sources": ["playback_decode_check.c", "../playback_decode.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

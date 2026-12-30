@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "firmware_id": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "root_table_address": 11437124,
+ "root_count": 185,
+ "root_table_sha256": "5cc731681fb558c892980cd5f2ba5b0d234411f7d9d127852859802583079b24",
+ "fn_view_root": 57,
+ "picker_root": 65,
+ "menu_page_roots": [
+  161
+ ]
+}

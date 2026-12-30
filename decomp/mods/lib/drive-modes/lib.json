@@ -1,0 +1,53 @@
+{
+  "description": "Extra modes in the body's stock DRIVE screen, or in BKT SELECT on an X-Processor Pro body; a body without an implementation takes none",
+  "sources": [
+    "none.c",
+    "picker_event.c"
+  ],
+  "libs": [
+    "drive-modes/rows",
+    "event"
+  ],
+  "events": [
+    "FM_DrivePickerChanged",
+    "FM_BktModesCollect"
+  ],
+  "soc_libs": {
+    "exr2": [
+      "drive-modes/exr2"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "xpp/bkt_modes.c",
+      "xpp/bkt_page.c",
+      "xpp/dial_none.c"
+    ],
+    "libs": [
+      "menu",
+      "menu-stock-choices",
+      "event",
+      "settings"
+    ],
+    "audit": {
+      "stock_reads": [
+        {
+          "data": "xpp_bkt_page_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_bkt_page_records",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "FM_BktModes_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "FM_BktModes_records",
+          "reader": "menu_table_boot_row_read"
+        }
+      ]
+    }
+  }
+}

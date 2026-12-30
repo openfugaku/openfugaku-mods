@@ -1,0 +1,413 @@
+{
+ "format_version": 1,
+ "kind": "xp4-flash-loader",
+ "firmware_id": "xpro3-200",
+ "source_sha256": "30ca22af2e1341c65d8f0637cc5e3ec675628cee8f517de0f1275bb5725c9f39",
+ "rom": {
+  "sha256": "2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4",
+  "reference": "x100v-301",
+  "functions": {
+   "boot_flash_initialize": "0xfff033c4",
+   "boot_flash_scan_sampling": "0xfff03490",
+   "boot_flash_scan_clock_sampling": "0xfff0352c",
+   "boot_load_serial_flash": "0xfff00730",
+   "boot_apply_header_operations": "0xfff0041c",
+   "boot_source_select": "0xfff00384"
+  }
+ },
+ "controller": {
+  "window": "0xf0000000",
+  "window_size": "0x04000000",
+  "control_reg": "0xfffd8000",
+  "control_clear": "0x00780000",
+  "control_add": "0x00080000",
+  "control_set": "0x00000040",
+  "control_clear2": "0x00000030",
+  "control_set_final": "0x00000001",
+  "pad_reg": "0xfff4108c",
+  "pad_value": "0xffff5545",
+  "clock_reg": "0xfffd8004",
+  "mode_reg": "0xfffd8014",
+  "sample_reg": "0xfffd8010",
+  "scan_clock": "0x0800000b",
+  "scan_mode": "0x00101002",
+  "sample_base": 1,
+  "sample_shift": 1,
+  "sample_count": 16,
+  "final_clock": "0x00000013",
+  "final_mode": "0x00101003",
+  "prefix": [
+   "0xffffffff",
+   "0x00000000",
+   "0xaaaaaaaa",
+   "0x55555555"
+  ],
+  "mode": 1,
+  "forbidden_registers": [
+   "0xfffd8090",
+   "0xfffd8094",
+   "0xfffd80a0"
+  ]
+ },
+ "stage": {
+  "unit": 6,
+  "address": "0x02000000",
+  "size": "0x10000",
+  "bss_offset": "0x8000",
+  "stack_top": "0x02010000"
+ },
+ "loader": {
+  "flash_offset": "0x00020000",
+  "size": "0x00012000",
+  "dest": "0x0",
+  "crc32": "d8da9004",
+  "applied_patches": [
+   {
+    "name": "green-led-default",
+    "address": "0x00009620",
+    "expected": "0xffff0000",
+    "replacement": "0xffff0008"
+   }
+  ],
+  "hook": {
+   "name": "handoff",
+   "address": "0x00000180",
+   "expected": "0xe1a0f003",
+   "kind": "b",
+   "target": "ffl_hook_handoff"
+  },
+  "cold_start_edits_ignored": [
+   {
+    "address": "0x5d8",
+    "size": 1
+   },
+   {
+    "address": "0x620",
+    "size": 1
+   },
+   {
+    "address": "0xc40",
+    "size": 1
+   }
+  ],
+  "not_loaded_in_flash_mode": [
+   {
+    "address": "0x12000",
+    "end": "0x40000",
+    "must_equal_flash_offset": "0x32000"
+   }
+  ]
+ },
+ "table": {
+  "address": "0x00d20000",
+  "size": "0x400",
+  "flash_offset": "0x00140000",
+  "ignored": [
+   {
+    "address": "0x00d20008",
+    "size": 1
+   }
+  ]
+ },
+ "identity": [
+  {
+   "id": 1,
+   "name": "header",
+   "flash_offset": "0x0",
+   "length": "0x800",
+   "crc32": "1f8db60e"
+  },
+  {
+   "id": 2,
+   "name": "table",
+   "flash_offset": "0x140000",
+   "length": "0x400",
+   "crc32": "7b25b805"
+  },
+  {
+   "id": 3,
+   "name": "record",
+   "flash_offset": "0x2fc0000",
+   "length": "0x20",
+   "crc32": "96be2e44"
+  },
+  {
+   "id": 4,
+   "name": "kernel.head",
+   "unit": 0,
+   "flash_offset": "0x60000",
+   "length": "0x1000",
+   "crc32": "51b7f8d1"
+  },
+  {
+   "id": 5,
+   "name": "module3.head",
+   "unit": 3,
+   "flash_offset": "0x160000",
+   "length": "0x1000",
+   "crc32": "ee5b235b"
+  },
+  {
+   "id": 6,
+   "name": "module4.head",
+   "unit": 4,
+   "flash_offset": "0x1e0000",
+   "length": "0x1000",
+   "crc32": "aeb9c770"
+  },
+  {
+   "id": 7,
+   "name": "unit5.head",
+   "unit": 5,
+   "flash_offset": "0x260000",
+   "length": "0x1000",
+   "crc32": "acc141db"
+  },
+  {
+   "id": 8,
+   "name": "unit6.head",
+   "unit": 6,
+   "flash_offset": "0x580000",
+   "length": "0x1000",
+   "crc32": "e409c29b"
+  },
+  {
+   "id": 9,
+   "name": "unit7.head",
+   "unit": 7,
+   "flash_offset": "0xa20000",
+   "length": "0x1000",
+   "crc32": "53899248"
+  },
+  {
+   "id": 10,
+   "name": "res1.head",
+   "unit": 1,
+   "flash_offset": "0x1800000",
+   "length": "0x1000",
+   "crc32": "659a2d5e"
+  },
+  {
+   "id": 11,
+   "name": "res2.head",
+   "unit": 2,
+   "flash_offset": "0x1dc0000",
+   "length": "0x1000",
+   "crc32": "7f90c9f1"
+  },
+  {
+   "id": 12,
+   "name": "unit5.tail",
+   "unit": 5,
+   "flash_offset": "0x57ac04",
+   "length": "0x1000",
+   "crc32": "9f91e5d4"
+  },
+  {
+   "id": 13,
+   "name": "unit6.tail",
+   "unit": 6,
+   "flash_offset": "0xa0eed0",
+   "length": "0x1000",
+   "crc32": "eae4d4cb"
+  },
+  {
+   "id": 14,
+   "name": "unit7.tail",
+   "unit": 7,
+   "flash_offset": "0x144b000",
+   "length": "0x1000",
+   "crc32": "67fbe965"
+  },
+  {
+   "id": 15,
+   "name": "unit5.interior1",
+   "unit": 5,
+   "flash_offset": "0x2ff000",
+   "length": "0x1000",
+   "crc32": "74b9e8f1"
+  },
+  {
+   "id": 16,
+   "name": "unit5.interior2",
+   "unit": 5,
+   "flash_offset": "0x39e000",
+   "length": "0x1000",
+   "crc32": "a6ee0f0c"
+  },
+  {
+   "id": 17,
+   "name": "unit5.interior3",
+   "unit": 5,
+   "flash_offset": "0x43d000",
+   "length": "0x1000",
+   "crc32": "f2470b7b"
+  },
+  {
+   "id": 18,
+   "name": "unit5.interior4",
+   "unit": 5,
+   "flash_offset": "0x4dc000",
+   "length": "0x1000",
+   "crc32": "42f74b02"
+  },
+  {
+   "id": 19,
+   "name": "unit6.interior1",
+   "unit": 6,
+   "flash_offset": "0x669000",
+   "length": "0x1000",
+   "crc32": "a6177e34"
+  },
+  {
+   "id": 20,
+   "name": "unit6.interior2",
+   "unit": 6,
+   "flash_offset": "0x753000",
+   "length": "0x1000",
+   "crc32": "05379833"
+  },
+  {
+   "id": 21,
+   "name": "unit6.interior3",
+   "unit": 6,
+   "flash_offset": "0x83c000",
+   "length": "0x1000",
+   "crc32": "0b5e5a6a"
+  },
+  {
+   "id": 22,
+   "name": "unit6.interior4",
+   "unit": 6,
+   "flash_offset": "0x926000",
+   "length": "0x1000",
+   "crc32": "38bfcdad"
+  },
+  {
+   "id": 23,
+   "name": "unit7.interior1",
+   "unit": 7,
+   "flash_offset": "0xc28000",
+   "length": "0x1000",
+   "crc32": "200fed4e"
+  },
+  {
+   "id": 24,
+   "name": "unit7.interior2",
+   "unit": 7,
+   "flash_offset": "0xe31000",
+   "length": "0x1000",
+   "crc32": "b0bf519f"
+  },
+  {
+   "id": 25,
+   "name": "unit7.interior3",
+   "unit": 7,
+   "flash_offset": "0x103a000",
+   "length": "0x1000",
+   "crc32": "d7edbef9"
+  },
+  {
+   "id": 26,
+   "name": "unit7.interior4",
+   "unit": 7,
+   "flash_offset": "0x1243000",
+   "length": "0x1000",
+   "crc32": "90739be9"
+  }
+ ],
+ "hooks": {
+  "unit6_load": {
+   "unit": 5,
+   "address": "0x0116276c",
+   "expected": "0xebff6269",
+   "kind": "bl",
+   "target": "ffl_hook_unit6",
+   "stock_function": "0x0113b118"
+  },
+  "overlay_pointer_movw": {
+   "unit": 5,
+   "address": "0x0113b3c8",
+   "expected": "0xe3013f94",
+   "kind": "movw",
+   "register": 3,
+   "target": "ffl_hook_overlay",
+   "stock_function": "0x01161f94"
+  },
+  "overlay_pointer_movt": {
+   "unit": 5,
+   "address": "0x0113b3cc",
+   "expected": "0xe3403116",
+   "kind": "movt",
+   "register": 3,
+   "target": "ffl_hook_overlay"
+  },
+  "overlay_final": {
+   "unit": 5,
+   "address": "0x0113b3e4",
+   "expected": "0xeb009aea",
+   "kind": "bl",
+   "target": "ffl_hook_overlay"
+  },
+  "preloaded_path_site": {
+   "unit": 5,
+   "address": "0x0113b38c",
+   "expected": "0xeb009b00",
+   "kind": "none"
+  },
+  "overlay_arena": {
+   "unit": 7,
+   "base": "0x03548000",
+   "banks_from": "update-load-map.json overlay_banks"
+  }
+ },
+ "patch_sets": {
+  "handoff": {
+   "units": [
+    5
+   ]
+  },
+  "unit6": {
+   "units": [
+    6
+   ]
+  },
+  "overlay": {
+   "units": [
+    7
+   ]
+  },
+  "forbidden_units": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   9
+  ]
+ },
+ "led": {
+  "register": "0xfff41380",
+  "on": "0x000c0004",
+  "off": "0x000c0000",
+  "half_period_cycles": 150000000
+ },
+ "regions": {
+  "target": "decomp/mods/targets/xpro3-200-xp4.json",
+  "code": "located-0",
+  "data": "located-0-data",
+  "resident": {
+   "align": 64
+  }
+ },
+ "limits": {
+  "max_ffboot_bytes": "0x400000",
+  "max_identity": 64,
+  "max_loader_patches": 16,
+  "max_copy_records": 256,
+  "max_zero_records": 256,
+  "max_patches_per_set": 4096,
+  "spin_limit": "0x80000000"
+ }
+}

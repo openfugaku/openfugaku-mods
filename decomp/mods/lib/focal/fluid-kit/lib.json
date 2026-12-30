@@ -1,0 +1,6 @@
+{
+  "debug_only": true,
+  "layer": "feature",
+  "description": "Fluid Kit's spring, Liquid Glass, Indicator, Drag, Morph, Layout, Lift, Scroll Edge, and Text interactions in FocalUI",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

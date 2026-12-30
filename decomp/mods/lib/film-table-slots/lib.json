@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The 3D color tables the image processor applies to the films that use one, by slot: check a table, install it for stills and live view, and read the stock one.",
+  "prefix": "FM_FilmTableSlot"
+}

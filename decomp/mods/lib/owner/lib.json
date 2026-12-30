@@ -1,0 +1,11 @@
+{
+  "description": "The owner section of FUJIMOD/SETTINGS.JSN: the camera owner's name and web address, for mods that sign what the owner makes.",
+  "libs": [
+    "event",
+    "settings"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

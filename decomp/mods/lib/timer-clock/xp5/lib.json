@@ -1,0 +1,12 @@
+{
+  "description": "X-Processor 5 timer-clock implementation over the architected virtual counter",
+  "stock_package": "target",
+  "architectures": [
+    "aarch64"
+  ],
+  "layer": "implementation",
+  "sources": [
+    "x70_timer_clock.c"
+  ],
+  "prefix": "FM_TimerClockProvider"
+}

@@ -1,0 +1,48 @@
+{
+  "description": "The stock menu provider: the camera's menus as a menu tree, read through lib/menu/rows, over the stock-menu catalog. include/fm_stock_menu_native.h.",
+  "sources": [
+    "fm_stock_menu.c",
+    "boot.c"
+  ],
+  "libs": [
+    "event",
+    "stock-menu",
+    "menu",
+    "menu/rows",
+    "menu-tree",
+    "resources",
+    "stock-resources",
+    "menu-tree/exr2"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "target_libs": {
+    "x70-110": [
+      "menu-provider-stock/exr2"
+    ],
+    "xe2-411": [
+      "menu-provider-stock/exr2"
+    ],
+    "xe2s-111": [
+      "menu-provider-stock/exr2"
+    ]
+  },
+  "xpp": {
+    "sources": [],
+    "libs": [
+      "menu-provider-stock/xpp"
+    ],
+    "target_libs": {
+      "xt20-211": [
+        "menu-provider-stock/xpp"
+      ],
+      "xt2-441": [
+        "menu-provider-stock/xpp"
+      ],
+      "xe3-132": [
+        "menu-provider-stock/xpp"
+      ]
+    }
+  }
+}

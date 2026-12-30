@@ -1,0 +1,8 @@
+{
+  "prefix": "hud_layout",
+  "actions": {
+    "hud_layout.menu.icon": {
+      "resource": "hud_layout_icon"
+    }
+  }
+}

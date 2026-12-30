@@ -1,0 +1,5 @@
+{
+  "name": "xe5-card-loader",
+  "description": "Load an X-E5 1.12 mod bundle after the SD card and UILIB are ready",
+  "flags": "-mgeneral-regs-only -Oz"
+}

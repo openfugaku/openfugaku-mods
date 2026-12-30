@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "A movie from stills mode with one press of a button: the camera changes to movie mode and records, and the next press stops it and brings the still settings back.",
+  "prefix": "FM_OneTouchMovie"
+}

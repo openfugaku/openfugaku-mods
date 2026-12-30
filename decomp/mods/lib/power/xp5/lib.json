@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the battery task's cached values, copied after each reading (NOTES.md).",
+  "prefix": "FM_PowerXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

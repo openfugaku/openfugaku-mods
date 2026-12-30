@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Stock's own records read for a diagnostic report: its page allocator's count, a task's deepest stack use, the SD card loader's outcome and the state of stock's UI, with a bounded read-only scan of memory for bytes that are not zero.",
+  "prefix": "FM_StockDiagnostics"
+}

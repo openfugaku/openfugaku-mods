@@ -1,0 +1,82 @@
+{
+  "firmware": "xt4-212",
+  "property": "0x42e",
+  "extra_rows": 14,
+  "extra_rows_note": "4 added films (lib/films/xt4 XT4_FILM_COUNT) + 10 card films (XT4_FILM_CARDS), keys 0x20 up (lib/films/three-film-choice FILM_BODY_FIRST)",
+  "lists": {
+    "menu": {
+      "stem": "recmenu_fsim",
+      "headers": [
+        "recmenu_fsim_table",
+        "recmenu_fsim_alt_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "recmenu_fsim_acros_table",
+          "property": "0x42f"
+        },
+        "0x7": {
+          "table": "recmenu_fsim_mono_table",
+          "property": "0x430"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": 1
+      },
+      "word_map": "unverified",
+      "evidence": "X-T4 2.12 image: header 0x1515920 (id 0x155) and the alternate header 0x1515940 (id 0xd2), property 0x42e (UI_SETP_FILM_SIM, menu_setting_names), share rows 0x15150c0 (12 rows: keys 0 3 1 e d c f 10 11 12 7 5; key 0x12 ACROS child 0x1514fa0 id 0x216 property 0x42f, key 7 MONO child 0x15155e8 id 0x217 property 0x430) and 0x30-byte records at 0x1515128. The setting-code table of property 0x42e (setp_conv_tables slot 0x42e, 0x14c2bb0) maps keys f, 10 and 11 to stored films 19 (Classic Neg.), 18 (ETERNA) and 20 (ETERNA BLEACH BYPASS). Records, words 0..4: title 0x2b8 in every row; word 1 list badge ff000999.. (zero in the child rows); word 2 name 0x2da..; word 3 description; word 4 picker icon ff0007cb.. (zero in the child rows): the X-T3 5.11 record pattern, whose word map is verified there. No X-T4 drawing routine for these records was traced. Read by tests/test_menu_tables.py."
+    },
+    "fn": {
+      "stem": "fn_fsim",
+      "headers": [
+        "fn_fsim_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "fn_fsim_acros_table",
+          "property": "0x42f"
+        },
+        "0x7": {
+          "table": "fn_fsim_mono_table",
+          "property": "0x430"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-T4 2.12 image: header 0x14ec298 (id 0x13, parent 0), property 0x42e, rows 0x14eb970 (the same 12 keys; key 0x12 child 0x14eb950 id 0xb1 property 0x42f, key 7 child 0x14ebe98 id 0xb2 property 0x430), records 0x14eb9d8; words as the I.Q. picker except word 1 is zero in every row (the X-T3 5.11 Fn pattern)."
+    },
+    "quick": {
+      "stem": "quickmenu_fsim",
+      "headers": [
+        "quickmenu_fsim_table"
+      ],
+      "children": {},
+      "words": {
+        "text": -1,
+        "second": -1,
+        "icon": -1,
+        "tile": 4,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-T4 2.12 image: header 0x15045d0 (id 0x83, parent 0x1501a68), property 0x42e, rows 0x1503d60 (18 flat keys: 0 3 1 e d c f 10 11 13 15 14 16 8 a 9 b 5; the ACROS and MONO filters inline in STD, Ye, R, G order by the setting-code table), records 0x1503df8. Word 0 is the title 0x833 in every row and word 4 a distinct icon ID ff00085e..ff00086f per row, as in the X-T3 5.11's Q list, whose tile word is not proven from code either."
+    }
+  },
+  "excluded": {},
+  "related_unlocated": {
+    "csave_fsim_table": "custom-setting editor: no X-T4 sibling row in firmware/xt4/2.12/facts.json; the X-T3 binding excludes it",
+    "bkt_fsim1_table": "film bracket picker: no X-T4 sibling row; bracket lists are not bound on the X-T3 either",
+    "bkt_fsim2_table": "film bracket picker: no X-T4 sibling row",
+    "bkt_fsim3_table": "film bracket picker: no X-T4 sibling row"
+  }
+}

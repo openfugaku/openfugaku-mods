@@ -1,0 +1,11 @@
+{
+  "layer": "feature",
+  "description": "The films of the SD card: loads FUJIMOD/FILMS into the film registry, saves an edited film with its read-back and removes one",
+  "flags": "-std=gnu99 -Os",
+  "configurable": {
+    "FM_FILM_FILES_SD_CARD": {
+      "values": [0, 1],
+      "default": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "film-recipe": {
+    "sources": ["film_recipe_check.c", "../film_recipe.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

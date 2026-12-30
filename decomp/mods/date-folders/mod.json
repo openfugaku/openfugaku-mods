@@ -1,0 +1,37 @@
+{
+  "name": "date-folders",
+  "description": "One numbered DCIM folder per shooting day, named by the camera date (101_1022); stock numbering, file names and playback unchanged.",
+  "sources": [
+    "date_folders.c"
+  ],
+  "libs": [
+    "save-data",
+    "menu-save-data",
+    "actions",
+    "menu-tree",
+    "features"
+  ],
+  "feature": {
+    "key": 47
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": [
+      "day_folders.c",
+      "day.c"
+    ],
+    "libs": [
+      "actions",
+      "calendar",
+      "event",
+      "features",
+      "menu-tree",
+      "menu-projection/xp5",
+      "picture-naming",
+      "save-data"
+    ]
+  }
+}

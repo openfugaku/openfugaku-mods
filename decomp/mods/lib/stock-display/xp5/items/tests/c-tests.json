@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_items": {
+    "sources": ["check.c", "../item.c"],
+    "includes": ["../include", "../../include/target", "stub"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

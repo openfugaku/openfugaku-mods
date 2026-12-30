@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Row windowing: the rows a scroll window touches, the rows worth having around it, and the rows a window move adds and removes",
+  "flags": "-Os -std=gnu99"
+}

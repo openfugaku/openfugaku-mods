@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "tests": ["tests/test_frame_crew.py"],
+  "description": "Helper threads for one frame's calculation, at most one per core: made at its start, run rows from a shared counter (lib/row-crew), give way to waiting camera threads, and are all gone at its end"
+}

@@ -1,0 +1,15 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock text: a stock text id as UTF-8 in the camera's language, read through the UI library's own text lookup once the library is loaded. Text only; artwork and stock's font are not served.",
+  "prefix": "FM_StockResources",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "uilib_text_ready",
+    "uilib_text_utf16",
+    "uilib_text_lines",
+    "uilib_text_last"
+  ]
+}

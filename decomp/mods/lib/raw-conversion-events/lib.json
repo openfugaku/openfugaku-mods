@@ -1,0 +1,15 @@
+{
+  "description": "Playback RAW CONVERSION opening: FM_RawConversionOpened, emitted when stock initializes the conversion's settings",
+  "events": ["FM_RawConversionOpened", "FM_RawConversionInvalidated"],
+  "libs": ["event"],
+  "architectures": ["arm32"],
+  "symbols": ["ui_initialize_raw_conversion_settings", "ui_menu_get_cursor_field_1368"],
+  "xpp": {
+    "sources": [],
+    "libs": []
+  },
+  "xp4": {
+    "sources": [],
+    "libs": []
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "xh2-530",
+  "model": "X-H2",
+  "model_slug": "x-h2",
+  "version": "5.30",
+  "generation": {
+    "sensor": "X-Trans CMOS 5 HR",
+    "sensor_id": "x-trans-5-hr",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "AArch64; checked initialized streams",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-h2/5.30/original/FWUP0028.DAT.zst",
+    "filename": "FWUP0028.DAT.zst",
+    "size": 44612711,
+    "sha256": "62dc2594fbfcdb5ad49a0ef937ea11d236e3e410baeb78cce41bfbce8503a07f",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0028.DAT",
+      "size": 110302544,
+      "sha256": "be47168cb075ef726e67cb4bb08175a896047a3b0de2bcb6e65333b22cfcb203"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-h2-530-12c02mdb/FWUP0028.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-h2/",
+    "downloaded_at": "2026-10-25",
+    "release_date": "2025-12-02",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00300274",
+        "dat_offset": "0x300274",
+        "packed_size": 5415597,
+        "decoded_size": 12042160,
+        "sha256": "3aacc331157312a03531266cd9aca0daea28597b9f3535bb6141105ad7354b4d",
+        "header_word_bits": 64,
+        "base": "0x1101000",
+        "initialized_size": "0xb7c000",
+        "executable": true
+      },
+      {
+        "name": "stream-00840274",
+        "dat_offset": "0x840274",
+        "packed_size": 7333229,
+        "decoded_size": 15515648,
+        "sha256": "a49b88c00d3724239207e6564f2dfbf9d0a59b41962012d44a05738455d2addd",
+        "header_word_bits": 64,
+        "base": "0x29ae000",
+        "initialized_size": "0xecc000",
+        "executable": true
+      },
+      {
+        "name": "stream-00f40274",
+        "dat_offset": "0xf40274",
+        "packed_size": 7670115,
+        "decoded_size": 14876672,
+        "sha256": "4a643ca7d6a90036c9a8c5e20abba9b2108b303fdb54c147dda70f7c9c040cf6",
+        "executable": false,
+        "runtime_code_unit": {
+          "base": "0x5081000",
+          "descriptor": "0x3851138",
+          "basis": "Resident stream-00840274 holds the 64-bit pair (0x5081000, 0xe30000) at 0x3851138, the slot X-H2S 7.30 uses for its lazy stream; 0xe30000 is the complete decoded size, and the segment table already maps the stream at 0x5081000 as data. The stream holds AArch64 code at about 0x5081000..0x5580000 and 0x5881000..0x5a40000 (about 9,500 frame-saving prologues; SQLite 3.35.2, the DMP dv720 driver), and the resident program calls into it 655 times (corpus xrefs.tsv). Its absolute pointers resolve to string starts at this base (308 of 9,442 in-range 64-bit words, against 59 to 79 at bases shifted by 0x10 or 0x1000), among them the FONT_*.FDL filename pointers at 0x54ce0a0..0x54ce168. Research notes describe the loader event 0x186f that maps it. Static evidence only; no camera read."
+        }
+      },
+      {
+        "name": "stream-024a0274",
+        "dat_offset": "0x24a0274",
+        "packed_size": 3814632,
+        "decoded_size": 7394632,
+        "sha256": "5ef015111ec8e50fda4d17570add47d032723af2a3d3ff2c4cf1c1992a4e87c0",
+        "executable": false
+      }
+    ],
+    "segment_table": {
+      "format": "section-table-64",
+      "dat_offset": "0x1a02c4",
+      "address": "0x10c0050",
+      "size": 640,
+      "sha256": "f6ea47e0c4d6c28cdeab234b59858d5891f70f5c690fe5dfca4e3873d715d1e9",
+      "flash_dat_bias": "0x274",
+      "address_bits": 32,
+      "records": [
+        {
+          "id": 0,
+          "size": 123712,
+          "sha256": "a73aee09924485ab65ba9b2747488403aced37b576378b1a2d1cc951fa5d80db",
+          "executable": true,
+          "header_word_bits": 64,
+          "entry_point": "0x58420"
+        },
+        {
+          "id": 1,
+          "size": 7394632,
+          "sha256": "5ef015111ec8e50fda4d17570add47d032723af2a3d3ff2c4cf1c1992a4e87c0",
+          "executable": false
+        },
+        {
+          "id": 2,
+          "size": 691251,
+          "sha256": "2503dde2421942fd6deb6620e890cd48ac4fa29f5f9ce19ddf2a78060187baaf",
+          "executable": false
+        },
+        {
+          "id": 4,
+          "size": 12042160,
+          "sha256": "3aacc331157312a03531266cd9aca0daea28597b9f3535bb6141105ad7354b4d",
+          "executable": true,
+          "header_word_bits": 64,
+          "entry_point": "0x14e1c4c"
+        },
+        {
+          "id": 5,
+          "size": 15515648,
+          "sha256": "a49b88c00d3724239207e6564f2dfbf9d0a59b41962012d44a05738455d2addd",
+          "executable": true,
+          "header_word_bits": 64,
+          "entry_point": "0x29f2fa4"
+        },
+        {
+          "id": 6,
+          "size": 14876672,
+          "sha256": "4a643ca7d6a90036c9a8c5e20abba9b2108b303fdb54c147dda70f7c9c040cf6",
+          "executable": false,
+          "runtime_descriptor": {
+            "dat_offset": "0x1a056c",
+            "address": "0x10c02f8",
+            "size": 64,
+            "sha256": "1b1f974cbc7b45a73ab61ee1e1f681d52c238b02e742d439e00b5abd9b08122c"
+          }
+        },
+        {
+          "id": 7,
+          "size": 131072,
+          "sha256": "638748ba8e45d5cd55501508e4918e988c6eb252b0f0da11ff6d157ade34aee0",
+          "executable": false
+        },
+        {
+          "id": 3,
+          "size": 203392,
+          "sha256": "85d29ade613aa01cc5b9518218fbdd74d7976ed69130ad679f5cd88339506b9e",
+          "executable": false
+        },
+        {
+          "id": 10,
+          "size": 27787264,
+          "sha256": "bd97327ec46dccba10b343c0d2e01d3596ce763ec9232755c23da25d9769b077",
+          "executable": false
+        }
+      ]
+    },
+    "entry_point": "0x58420"
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xh2-530"
+  },
+  "boot_reference": "x100vi-131",
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-h2/5.30/walkthrough.json",
+    "sha256": "99627ff10425a35f9d769ad2c6e83ae575b8c6f5c49234050981fa2f7298a154"
+  }
+}

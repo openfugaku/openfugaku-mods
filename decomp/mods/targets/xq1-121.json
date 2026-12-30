@@ -1,0 +1,78 @@
+{
+  "name": "xq1-121",
+  "library_wiring": "xq1-121",
+  "firmware": "xq1-121",
+  "firmware_sha256": "c15f1b9cefdae73019af724de509f3a5007a59ec1bba78952d6d6573b7930e41",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "kernel_tick_word_address": "0xfff004c4",
+  "ui_timer_oneshot_id": "0x10e",
+  "ui_timer_late_release_table": "0x009af9a8",
+  "settings_processor": "exr2",
+  "stock_units": [
+    "kernel0",
+    "main",
+    "overlay44",
+    "overlay46",
+    "overlay47"
+  ],
+  "symbol_map": "firmware/xq1/1.21/facts.json",
+  "layout_map": "firmware/xq1/1.21/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x3b0000",
+      "size": "0x50000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x4a0000",
+      "size": "0x20000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-2",
+      "address": "0x5a0000",
+      "size": "0x80000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-3",
+      "address": "0x11c2000",
+      "size": "0x1e000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "bss_clears": [
+    {
+      "start": "0x92a940",
+      "end": "0xc83560"
+    },
+    {
+      "start": "0x1540000",
+      "end": "0x1885be0"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x0295c800",
+  "memory_spare_end_0": "0x02a5c800",
+  "memory_spare_start_1": "0x1ff00000",
+  "memory_spare_end_1": "0x20000000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "still_plane_max_width": 4000,
+  "still_plane_max_height": 3000,
+  "still_plane_max_pitch": 8064,
+  "still_raf_preview_width": 2048,
+  "still_timer_reload": 30000,
+  "still_cont_mode_offset": 12,
+  "still_ccd_raw_offset": 104,
+  "generated_by": "tools.bringup.mod_target"
+}

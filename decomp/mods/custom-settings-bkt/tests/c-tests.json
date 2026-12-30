@@ -1,0 +1,31 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "custom_settings_bkt_drive": {
+    "sources": ["../../lib/stock-settings/stock_settings.c", "../../lib/stock-settings/exr2/settings.c",
+      "../../lib/stock-settings/tests/exr2/ready_host.c", "drive_activation.c"],
+    "includes": ["../../lib/stock-settings/tests/quality-none-fixture", "../../lib/stock-settings/include",
+      "../../lib/stock-settings/exr2", "../../lib/stock-settings/exr2/include", "../../lib/event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST",
+      "-DFM_STOCK_BRACKET_SETTING=0x270u", "-DFM_STOCK_DRIVE_SETTING=0x268u"]
+  },
+  "custom_settings_bkt_xpp_settings": {
+    "sources": ["xpp_settings_check.c", "../../lib/setting-bracket/setting_bracket.c", "../../lib/settings/json.c",
+      "../../lib/json/json.c", "$settings/actions.c", "$settings/bindings.c"],
+    "includes": ["$settings", "../../include", "../../lib/development/include", "../../lib/setting-bracket/include",
+      "../../lib/settings/include", "../../lib/xpp-settings/include", "../../lib/json/include", "../../lib/event/include",
+      "../../lib/event/host/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation"]
+  },
+  "custom_settings_bkt_xpp_settings_choice_row": {
+    "sources": ["xpp_settings_check.c", "../../lib/setting-bracket/setting_bracket.c", "../../lib/settings/json.c",
+      "../../lib/json/json.c", "$settings/actions.c", "$settings/bindings.c"],
+    "includes": ["$settings", "../../include", "../../lib/development/include", "../../lib/setting-bracket/include",
+      "../../lib/settings/include", "../../lib/xpp-settings/include", "../../lib/json/include", "../../lib/event/include",
+      "../../lib/event/host/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation"],
+    "source_flags": {"xpp_settings_check.c": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DXPP_BKT_CHOICE_ROW=1",
+      "-DXPP_BKT_CUSTOM_SLOTS=4"]}
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "quality": {
+    "address": 28092271,
+    "width": 1,
+    "raw": 4
+  },
+  "ccd_raw": {
+    "address": 28091898,
+    "width": 1,
+    "on": 1
+  },
+  "route": {
+    "rail": [
+      260,
+      261,
+      262,
+      263,
+      270,
+      269
+    ],
+    "tab": 260,
+    "item": 99,
+    "choice": 6
+  },
+  "basis": {
+    "quality": "reviewed",
+    "ccd_raw": "reviewed",
+    "route": "reviewed"
+  }
+}

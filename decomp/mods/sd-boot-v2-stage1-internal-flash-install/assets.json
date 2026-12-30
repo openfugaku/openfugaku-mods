@@ -1,0 +1,6 @@
+{
+  "prefix": "nand_bootloader",
+  "generate": [
+    {"script": "gen_blocks.py", "target": true}
+  ]
+}

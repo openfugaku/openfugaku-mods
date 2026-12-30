@@ -1,0 +1,36 @@
+manual_page = 'focus'
+
+[[feature]]
+id = 'zone_focus'
+menu = 'zone_focus_item'
+group = 'photography'
+order = 25
+summary = 'Show the focus distance, the near and far limits of sharp focus and the hyperfocal distance on the shooting display, and set the hyperfocal distance with a button.'
+[[feature.controls]]
+menu = 'zone_readout_item'
+choices = ['OFF', 'ON']
+[[feature.controls]]
+menu = 'zone_in_af_item'
+choices = ['OFF', 'ON']
+[[feature.controls]]
+menu = 'zone_coc_item'
+choices = ['STANDARD 0.020', 'STRICT 0.015']
+[[feature.controls]]
+menu = 'zone_units_item'
+choices = ['METERS', 'FEET']
+
+[[card]]
+menu = 'zone_readout_item'
+summary = 'Show the focus distance and the near and far limits of acceptable sharpness for the current aperture.'
+
+[[card]]
+menu = 'zone_in_af_item'
+summary = 'Show the readout in autofocus as well as manual focus.'
+
+[[card]]
+menu = 'zone_coc_item'
+summary = 'Choose how strictly sharpness is judged. STRICT narrows the zone, for large prints or close viewing.'
+
+[[card]]
+menu = 'zone_units_item'
+summary = 'Show distances in meters or feet.'

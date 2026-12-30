@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "The boot pump's EXR Processor II gates: powering off, a menu open, one key",
+  "flags": "-Os",
+  "stock_package": "target",
+  "target_fields": [
+    "camera_mode_offset"
+  ]
+}

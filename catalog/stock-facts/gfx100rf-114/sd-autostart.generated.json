@@ -1,0 +1,102 @@
+{
+ "kind": "xp5-sd-autostart",
+ "format_version": 1,
+ "firmware_id": "gfx100rf-114",
+ "update_filename": "GXUP0008.DAT",
+ "source_sha256": "414a5ddec3c858c24e0193f0a1c0e7720b95dc6f7d47422b60030c06a165db84",
+ "rom_sha256": "41d68e8cf37b5fb6ba14238fe678eb106cf7c471075ec8e71e8d838afab859eb",
+ "flash": {
+  "dat_origin": "0x2bc",
+  "xor": "0xff",
+  "mapped_address": "0xf0000000",
+  "subsector_size": "0x1000",
+  "sector_size": "0x20000",
+  "redirect_subsector_offset": "0x31000",
+  "redirect_subsector_sha256": "47156819d8e2ffe9c978a0756dbed43891d08efe2b09e2e701a03fdeeb7faeb5",
+  "redirect_offset": "0x31600",
+  "stock_continuation": "0x0",
+  "stub_offset": "0x60000",
+  "stub_max_size": "0x4000",
+  "scratch_subsector_offset": "0x7f000"
+ },
+ "rom": {
+  "clear_workspace": "0xfff07f80",
+  "mount": "0xfff03d58",
+  "open": "0xfff03df0",
+  "read": "0xfff03f20",
+  "close": "0xfff03d30",
+  "sd_clk_reg": "0xff90c32c",
+  "sd_clk_val": "0x0100007f",
+  "sd_rst_reg": "0xff90c940",
+  "sd_rst_val": "0x01000003",
+  "sd_pad_writes": [
+   [
+    "0xff90c150",
+    "0x0000001f"
+   ],
+   [
+    "0xff9072d0",
+    "0x00c00040"
+   ],
+   [
+    "0xff9072d0",
+    "0x03000100"
+   ],
+   [
+    "0xff90734c",
+    "0x03000100"
+   ]
+  ],
+  "sdhci_present_state": "0xff9b0024",
+  "sdhci_card_inserted_mask": "0x00010000",
+  "sdhci_present_polls": "0x40",
+  "sdhci_present_spin": "0x8000"
+ },
+ "sram": {
+  "auto_buffer": "0x20000000",
+  "auto_max_bytes": "0x40000",
+  "run_address": "0xff824000",
+  "workspace": "0xff826000",
+  "report": "0xff826400",
+  "crc_table": "0xff826800",
+  "stack_top": "0xff82c000"
+ },
+ "reset_stage": {
+  "flash_offset": "0x40000",
+  "ram_address": "0x0",
+  "size": "0x19000",
+  "crc32": "0x2dd6a640",
+  "sha256": "97717f6a1f9717a7ea05ddbd44fd9e861e8b2fc150409a97ece8b0972755496b",
+  "section4_call_site": "0x27e0",
+  "section4_call_old": "0x94000166",
+  "section4_decode_fn": "0x2d78",
+  "trampoline_address": "0x300",
+  "trampoline_max_bytes": "0x500"
+ },
+ "stage2": {
+  "mode": "direct",
+  "patch_min": "0x11c1000",
+  "patch_max": "0x1cf2000"
+ },
+ "region": {
+  "min": "0x600000",
+  "max": "0x680000"
+ },
+ "stage_one": {
+  "sram_base": "0xff800000",
+  "sram_length": "0x20000",
+  "flash_aperture": "0xf0000000",
+  "first_flash_offset": "0x800",
+  "continuation": "0xf00315d0",
+  "return_veneers": [
+   [
+    "0x31610",
+    "0xff817e84"
+   ],
+   [
+    "0x31620",
+    "0xff817e5c"
+   ]
+  ]
+ }
+}

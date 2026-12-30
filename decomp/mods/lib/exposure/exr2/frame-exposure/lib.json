@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X70 1.10: a shutter speed and AE/AF lock of a feature's own for each frame REC prepares, and stock's exposure verdict on it.",
+  "prefix": "FM_FrameExposure",
+  "stock_package": "target"
+}

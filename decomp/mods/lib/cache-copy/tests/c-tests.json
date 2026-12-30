@@ -1,0 +1,7 @@
+{
+  "cache_copy": {
+    "sources": ["../cache_copy.c", "check.c"],
+    "includes": ["..", "../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

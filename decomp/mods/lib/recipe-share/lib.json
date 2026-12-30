@@ -1,0 +1,5 @@
+{
+  "description": "Recipe share payloads: expand a heatshrink stream to a recipe JSON document and parse recipe/settings share URLs (recipe-qr-export's URLs)",
+  "flags": "-std=gnu99",
+  "layer": "pure"
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Shared X-Processor 4 FILM SIMULATION BKT custom-settings development provider (IQ, WB, dynamic frame count, active-bank deduplication, safe 1-frame fallback, per-shot RNum snapshots, and automatic single-RAF).",
+  "prefix": "FM_Development",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

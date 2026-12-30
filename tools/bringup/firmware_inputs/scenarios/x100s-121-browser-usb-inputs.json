@@ -1,0 +1,41 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-firmware-inputs.generated.schema.json",
+  "schema": 1,
+  "id": "x100s-121-browser-usb-inputs",
+  "firmware_id": "x100s-121",
+  "source_sha256": "bd0530be00e22d9e807f295acb51693c1ede47e5ee6d276169a67c7beb7cf08d",
+  "firmware": {
+    "usb_irq_wiring": {
+      "views": [
+        {
+          "name": "irq",
+          "address": 7981608,
+          "size": 12,
+          "sha256": "5cc548bd54d16b6bd80ce6376a79b9ccbc8a7b17e379bcab9c9b58e7f1ebcbb1",
+          "sampling": "immutable-source"
+        },
+        {
+          "name": "dma_irq",
+          "address": 7982268,
+          "size": 12,
+          "sha256": "879883a19c7732f9ec2115a2a01006f101c4762956464fd7107bc25166125600",
+          "sampling": "immutable-source"
+        }
+      ]
+    }
+  },
+  "nand_inputs": [],
+  "settings": {
+    "nand": "nand",
+    "requested": {
+      "debug": "on"
+    }
+  },
+  "manifest": {
+    "kind": "exr2",
+    "node": "usb"
+  },
+  "limits": [
+    "Explicit synthetic connected cable, charger status and endpoint timing; no physical-camera behavior qualification."
+  ]
+}

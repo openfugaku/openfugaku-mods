@@ -1,0 +1,12 @@
+{
+  "power_xp5_batteries": {
+    "sources": ["batteries_check.c"],
+    "includes": ["../include", "../xp5", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "power_off_event": {
+    "sources": ["../xp5/off/event.c", "../../event/dispatch.c", "power_off_check.c"],
+    "includes": ["../include", "../../event/include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

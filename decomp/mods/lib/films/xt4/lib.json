@@ -1,0 +1,14 @@
+{
+  "description": "X-T4 2.12, X-S10 3.11 and X-E4 2.01: the four added-film recipes (films.generated.c).",
+  "targets": [
+    "xt4-212",
+    "xs10-311",
+    "xe4-201"
+  ],
+  "sources": [
+    "films.generated.c"
+  ],
+  "libs": [
+    "film-engine"
+  ]
+}

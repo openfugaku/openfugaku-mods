@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "x100t-111",
+ "registration": {
+  "address": "0x9ccd8c",
+  "size": 44,
+  "sha256": "7eaec2b92ece2f620576e51d34c93127105bcf766c8c848c4c84bde2f02c4b23"
+ },
+ "producer": {
+  "address": "0x9cc898",
+  "size": 264,
+  "sha256": "5d39c7d02dcf5198fa114a2077d03cfc6b5666804ce74f3a1e0babdc31ca7bc5"
+ },
+ "wrapper": {
+  "address": "0x9ccd20",
+  "size": 28,
+  "sha256": "edaa00423fa74054aa4862611835e54734a5c2ca1c028119d7eb770f96205b1e"
+ }
+}

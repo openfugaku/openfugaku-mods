@@ -1,0 +1,7 @@
+{
+  "rows": {
+    "sources": ["osd_rle_test.c", "../osd_rle.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

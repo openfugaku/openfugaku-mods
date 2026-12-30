@@ -1,0 +1,8 @@
+{
+  "name": "cardio-fixture",
+  "description": "Card request ABI tests.",
+  "libs": [
+    "event",
+    "cardio"
+  ]
+}

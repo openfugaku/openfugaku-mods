@@ -1,0 +1,7 @@
+{
+  "film-lists-xpp": {
+    "sources": ["facts_check.c"],
+    "includes": ["../include", "../../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

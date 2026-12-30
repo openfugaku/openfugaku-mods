@@ -1,0 +1,62 @@
+{
+ "firmware_sha256": "0d48d2ae26ac7ebab9b0e4cac56324807ec1ea8ae30df06b0b9e79066dc0a14a",
+ "stock_selector": {
+  "ram_edits": [
+   {
+    "address": 11708,
+    "old": 4181722720,
+    "new": 3533963264,
+    "what": "reviewed"
+   },
+   {
+    "address": 22456372,
+    "old": 4181722720,
+    "new": 3533963264,
+    "what": "reviewed"
+   },
+   {
+    "address": 22457004,
+    "old": 4181722848,
+    "new": 3533963264,
+    "what": "reviewed"
+   }
+  ],
+  "cleared": [
+   {
+    "address": 266240,
+    "size": 221472,
+    "what": "reviewed"
+   }
+  ]
+ },
+ "evidence": {
+  "secondary_entry": {
+   "address": "0x21cc",
+   "words": [
+    "0x58001420",
+    "0xf9400000",
+    "0xf100041f",
+    "0x540002e0"
+   ],
+   "selector_literal": "0x2450"
+  },
+  "section_decode": {
+   "address": "0x2d50",
+   "section": 6,
+   "destination_load": "0x2dbc",
+   "call": "0x28ac"
+  },
+  "running_decode": {
+   "address": "0x156a7b8",
+   "section": 7,
+   "destination_load": "0x156a834",
+   "call": "0x15ad958"
+  },
+  "overlay_decode": {
+   "address": "0x156a9a8",
+   "section": 8,
+   "destination_load": "0x156aaac",
+   "call": "0x15adad8"
+  }
+ }
+}

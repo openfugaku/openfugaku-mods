@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "firmware_id": "xt10-131",
+ "replacements": [
+  {
+   "stock": "0xff0001a3",
+   "artwork": "jpeg_ultra_fine_size_s"
+  },
+  {
+   "stock": "0xff0001a4",
+   "artwork": "jpeg_ultra_fine_size_m"
+  },
+  {
+   "stock": "0xff0001a5",
+   "artwork": "jpeg_ultra_fine_size_l"
+  },
+  {
+   "stock": "0x335",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff0003e0",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff0005a4",
+   "artwork": "jpeg_ultra_fine_q"
+  },
+  {
+   "stock": "0xff000028",
+   "artwork": "jpeg_ultra_fine_message"
+  },
+  {
+   "stock": "0xff000532",
+   "artwork": "jpeg_ultra_fine_quality"
+  }
+ ],
+ "info_plate": "0xff000195",
+ "fn_captions": {
+  "fine": "0xc91",
+  "fine_raw": "0xc93"
+ }
+}

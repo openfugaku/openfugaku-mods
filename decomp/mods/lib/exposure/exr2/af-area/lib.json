@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II brightness at the autofocus area for the half-press that is focusing (the X70's S1 setup metric).",
+  "prefix": "FM_ExposureExr2AfArea",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

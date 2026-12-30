@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Bounded formatting for boot outcome messages.",
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-std=gnu99 -O2"
+}

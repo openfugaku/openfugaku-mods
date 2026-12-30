@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 power off: the entry of stock's system deinit",
+  "prefix": "FM_PowerXp5Off",
+  "stock_package": "target"
+}

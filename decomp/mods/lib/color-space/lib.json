@@ -1,0 +1,16 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_color_space.py", "tests/test_color_space_pairs.py"],
+  "description": "sRGB <-> Adobe RGB on packed YYCbCr rasters: per pixel through RGB in 1/16 codes, the encodings' decode, the linear 3 x 3 between the primaries and the output encoding, in place. Caller owns rasters, tables, cores and caches.",
+  "aarch64": {
+    "sources": [
+      "color_space.c"
+    ]
+  },
+  "flags": "-O2",
+  "aliases": {},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

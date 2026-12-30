@@ -1,0 +1,8 @@
+{
+  "model": {
+    "sources": ["model_check.c", "../catalog.c", "../navigation.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

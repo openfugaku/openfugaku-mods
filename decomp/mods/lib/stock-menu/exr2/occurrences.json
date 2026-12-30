@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "firmwares": {
+    "x100t-111": {
+      "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "0x2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "0x6"},
+        "shooting.dynamic_range": {"anchor": "dynamic_range", "page": "shooting", "key": "0x17"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x15"},
+        "shooting.film_simulation_bkt": {"anchor": "film_simulation_bkt", "page": "shooting", "key": "0x19"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1c"},
+        "shooting.image_quality": {"anchor": "image_quality", "page": "shooting", "key": "0x41"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3f"},
+        "shooting.interval_timer_shooting": {"anchor": "interval_timer_shooting", "page": "shooting", "key": "0x91"},
+        "shooting.mf_assist": {"anchor": "mf_assist", "page": "shooting", "key": "0x85"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x1f"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1d"}
+      }
+    },
+    "x30-103": {
+      "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "0x2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "0x6"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x15"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1c"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3f"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x1f"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1d"}
+      }
+    },
+    "x70-110": {
+      "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "6"},
+        "setup.button_dial_setting": {"anchor": "button_dial", "page": "setup", "key": "0x5a"},
+        "setup.power_management": {"anchor": "power_management", "page": "setup", "key": "0x7a"},
+        "setup.save_data_set_up": {"anchor": "save_data", "page": "setup", "key": "0x42"},
+        "setup.screen_set_up": {"anchor": "screen_setup", "page": "setup", "key": "0x79"},
+        "shooting.ae_af_lock_button": {"anchor": "ae_af_lock_button", "page": "shooting", "key": "0x54"},
+        "shooting.ae_af_lock_mode": {"anchor": "ae_af_lock_mode", "page": "shooting", "key": "0x57"},
+        "shooting.color": {"anchor": "color", "page": "shooting", "key": "0x03"},
+        "shooting.control_ring_setting": {"anchor": "control_ring_setting", "page": "shooting", "key": "0x5f"},
+        "shooting.digital_focal_length": {"anchor": "digital_focal_length", "page": "shooting", "key": "0x6b"},
+        "shooting.dynamic_range": {"anchor": "dynamic_range", "page": "shooting", "key": "0x18"},
+        "shooting.edit_custom_setting": {"anchor": "edit_custom_setting", "page": "shooting", "key": "0x69"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x16"},
+        "shooting.film_simulation_bkt": {"anchor": "film_simulation_bkt", "page": "shooting", "key": "0x1a"},
+        "shooting.flash_setup": {"anchor": "flash_setup", "page": "shooting", "key": "0x64"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1d"},
+        "shooting.image_quality": {"anchor": "image_quality", "page": "shooting", "key": "0x3d"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3b"},
+        "shooting.interlock_spot_ae_focus_area": {"anchor": "interlock_spot_ae_focus_area", "page": "shooting", "key": "0x15"},
+        "shooting.interval_timer_shooting": {"anchor": "interval_timer_shooting", "page": "shooting", "key": "0x8e"},
+        "shooting.iso": {"anchor": "iso", "page": "shooting", "key": "0x00"},
+        "shooting.long_exposure_nr": {"anchor": "long_exposure_nr", "page": "shooting", "key": "0x66"},
+        "shooting.mf_assist": {"anchor": "mf_assist", "page": "shooting", "key": "0x82"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x20"},
+        "shooting.photometry": {"anchor": "photometry", "page": "shooting", "key": "0x14"},
+        "shooting.scene_position": {"anchor": "scene_position", "page": "shooting", "key": "0x34"},
+        "shooting.self_timer": {"anchor": "self_timer", "page": "shooting", "key": "0x2b"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1e"},
+        "shooting.sharpness": {"anchor": "sharpness", "page": "shooting", "key": "0x1c"},
+        "shooting.shutter_type": {"anchor": "shutter_type", "page": "shooting", "key": "0x94"},
+        "shooting.touch_screen_mode": {"anchor": "touch_screen_mode", "page": "shooting", "key": "0xc7"},
+        "shooting.white_balance": {"anchor": "white_balance", "page": "shooting", "key": "0x1f"},
+        "shooting.wide_conversion_lens": {"anchor": "wide_conversion_lens", "page": "shooting", "key": "0x6e"},
+        "shooting.wireless_communication": {"anchor": "wireless_communication", "page": "shooting", "key": "0x55"}
+      }
+    },
+    "xe2-411": {
+      "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "6"},
+        "shooting.dynamic_range": {"anchor": "dynamic_range", "page": "shooting", "key": "0x18"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x16"},
+        "shooting.film_simulation_bkt": {"anchor": "film_simulation_bkt", "page": "shooting", "key": "0x1a"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1d"},
+        "shooting.image_quality": {"anchor": "image_quality", "page": "shooting", "key": "0x3d"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3b"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x20"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1e"},
+        "shooting.white_balance": {"anchor": "white_balance", "page": "shooting", "key": "0x1f"}
+      }
+    },
+    "xe2s-111": {
+      "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "6"},
+        "shooting.aperture_setting": {"anchor": "aperture_setting", "page": "shooting", "key": "0x6f"},
+        "shooting.dynamic_range": {"anchor": "dynamic_range", "page": "shooting", "key": "0x18"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x16"},
+        "shooting.film_simulation_bkt": {"anchor": "film_simulation_bkt", "page": "shooting", "key": "0x1a"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1d"},
+        "shooting.image_quality": {"anchor": "image_quality", "page": "shooting", "key": "0x3d"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3b"},
+        "shooting.interval_timer_shooting": {"anchor": "interval_timer_shooting", "page": "shooting", "key": "0x8e"},
+        "shooting.is_mode": {"anchor": "is_mode", "page": "shooting", "key": "0x3a"},
+        "shooting.lens_modulation_optimizer": {"anchor": "lens_modulation_optimizer", "page": "shooting", "key": "0x67"},
+        "shooting.mount_adaptor_setting": {"anchor": "mount_adaptor_setting", "page": "shooting", "key": "0x9"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x20"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1e"},
+        "shooting.shoot_without_lens": {"anchor": "shoot_without_lens", "page": "shooting", "key": "0xa"},
+        "shooting.white_balance": {"anchor": "white_balance", "page": "shooting", "key": "0x1f"}
+      }
+    },
+    "xt10-131": {
+      "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+      "rows": {
+        "raw_conversion.film_simulation": {"anchor": "raw_film_simulation", "page": "raw_conversion", "key": "2"},
+        "raw_conversion.sharpness": {"anchor": "raw_sharpness", "page": "raw_conversion", "key": "6"},
+        "shooting.dynamic_range": {"anchor": "dynamic_range", "page": "shooting", "key": "0x18"},
+        "shooting.film_simulation": {"anchor": "shooting_film_simulation", "page": "shooting", "key": "0x16"},
+        "shooting.highlight_tone": {"anchor": "highlight_tone", "page": "shooting", "key": "0x1d"},
+        "shooting.image_quality": {"anchor": "image_quality", "page": "shooting", "key": "0x3d"},
+        "shooting.image_size": {"anchor": "image_size", "page": "shooting", "key": "0x3b"},
+        "shooting.noise_reduction": {"anchor": "noise_reduction", "page": "shooting", "key": "0x20"},
+        "shooting.shadow_tone": {"anchor": "shadow_tone", "page": "shooting", "key": "0x1e"}
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "xt1-552",
+  "model": "X-T1",
+  "model_slug": "xt1",
+  "version": "5.52",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/xt1/5.52/original/FWUP0005.DAT",
+    "filename": "FWUP0005.DAT",
+    "size": 42599472,
+    "sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t1-552-9cy17ibx/FWUP0005.DAT",
+    "outer_type": 4
+  },
+  "boot_rom": {
+    "address": 2147483648,
+    "content": {
+      "size": 16384,
+      "sha256": "4ecedfbfc1910bde488d36abe4380621f8845e6afcfc6cf54a49a33ec0abf9be"
+    }
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "sha256": "38042d1d8756c7269ff6d1b2c9ae31dc19fefd296989aa9d524b8af6ed1b169f",
+        "header_word_bits": 32,
+        "base": "0x780400",
+        "initialized_size": "0x3eca68",
+        "executable": true
+      },
+      {
+        "name": "stream-0038025c",
+        "dat_offset": "0x38025c",
+        "sha256": "5eff6c793a875b9f4f4ac289cebc4dc521ed4d2d6ee554d68963850493bc3b04",
+        "header_word_bits": 32,
+        "base": "0xeff120",
+        "initialized_size": "0x6344c0",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x780000",
+      "size": "0x400",
+      "sha256": "2aef9759f4bdc4895231745107969465aafb79baf2f41659e6eb57b849cfe1e1",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay46",
+          "logical_id": 0,
+          "semaphore": "0x46",
+          "address": "0x1940000",
+          "size": "0x149f20",
+          "dat_offset": "0x70025c",
+          "sha256": "ece9179ea64a8350d2ee587b490b9a618246badb2150a599bd26b313c8d6ffb0"
+        },
+        {
+          "name": "overlay48",
+          "logical_id": 2,
+          "semaphore": "0x48",
+          "address": "0x1aa0000",
+          "size": "0x1d420",
+          "dat_offset": "0x86025c",
+          "sha256": "668157fb89d0bcd5f249544f60474a31bc2c9538c4b8c3e13f6dd8489cf3ad0b"
+        },
+        {
+          "name": "overlay49",
+          "logical_id": 3,
+          "semaphore": "0x49",
+          "address": "0x1ac0000",
+          "size": "0x27d160",
+          "dat_offset": "0x88025c",
+          "sha256": "d005f0741ce5c1ef49240bf245ec4cdad8918330d9b3fbf6a32d3ae4da4773b4"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt1-552"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "configuration_id": "xt1-552"
+}

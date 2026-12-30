@@ -1,0 +1,32 @@
+{
+  "description": "XP4 mod values beside stock banks, stored by settings with CSLOTS.BIN import.",
+  "sources": [],
+  "libs": [],
+  "flags": "-Os -std=gnu99 -mlong-calls",
+  "architectures": [
+    "arm32"
+  ],
+  "events": [
+    "FM_CustomSettingRecalled",
+    "FM_CustomSlotMoment"
+  ],
+  "xp4": {
+    "sources": [
+      "extras.c",
+      "base.c",
+      "records.c",
+      "codec.c"
+    ],
+    "libs": [
+      "event",
+      "work", "lifetime/work",
+      "actions",
+      "cardio",
+      "libc",
+      "settings",
+      "json",
+      "custom-slots",
+      "memory"
+    ]
+  }
+}

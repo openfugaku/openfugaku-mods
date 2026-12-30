@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "Switch stacks with the XP4 kernel bounds widened for the callback.",
+  "local_symbols": [
+    "FM_Tasks_callOnStack"
+  ],
+  "stock_package": "target"
+}

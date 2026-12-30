@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: exposure during an interval timer run (X-E2S 1.11): each AE report smoothed, and the still's shutter speed kept within the interval.",
+  "prefix": "FM_Exposure",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

@@ -1,0 +1,540 @@
+{
+  "schema": 1,
+  "description": "Hardware and stock-settings capabilities of the EXR Processor II and Milbeaut EV9XES bodies, and of other bodies that opt in with their own entry (stock_features: what the stock firmware already offers, with manual pages). Hand-authored from the owner's manuals and catalog controls; custom-bank counts are checked against the located menu facts where available. Read by tools/bringup/applicability.py.",
+  "bodies": {
+    "x70": {
+      "model": "X70",
+      "firmware": ["x70-110"],
+      "controls": "fujimod/catalog/bodies/x70/controls.json",
+      "manual": ["firmware/x70/manual/X70_OMW_EN_S_F_02.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": true,
+        "custom_banks": 7,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro-type-d",
+        "lens": "fixed 18.5 mm f/2.8"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x70/1.10/facts.json",
+        "node": "154",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "TOUCH SCREEN MODE printed p. 96; DIGITAL TELE-CONV. p. 98; touchscreen, HDMI and wireless specifications pp. 143-144.",
+      "stock_features": {
+        "digital_teleconverter": "manual printed p. 98: SHOOTING MENU > DIGITAL TELE-CONV. crops the center of the 28mm-equivalent frame to 35mm or 50mm; setting UI_SETP_SUPER_RESOLUTION_ZOOM_STEP (0x14), SHOOTING MENU row key 0x6b (decomp/mods/digital-focal-length/NOTES.md)"
+      }
+    },
+    "xe2": {
+      "model": "X-E2",
+      "firmware": ["xe2-411"],
+      "controls": "fujimod/catalog/bodies/xe2/controls.json",
+      "manual": ["firmware/xe2/manual/fujifilm_xe2_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.5 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/xe2/4.11/facts.json",
+        "node": "154",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "HDMI and wireless specifications printed p. 145."
+    },
+    "xe2s": {
+      "model": "X-E2S",
+      "firmware": ["xe2s-111"],
+      "controls": "fujimod/catalog/bodies/xe2s/controls.json",
+      "manual": ["firmware/x-e2s/manual/x-e2s_omw_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.5 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x-e2s/1.11/facts.json",
+        "node": "154",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "Specifications printed pp. 147-148."
+    },
+    "xt1": {
+      "model": "X-T1",
+      "firmware": ["xt1-552"],
+      "controls": "fujimod/catalog/bodies/xt1/controls.json",
+      "manual": ["firmware/xt1/manual/fujifilm_xt1_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.5 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/xt1/5.52/facts.json",
+        "node": "152",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "HDMI printed p. 128; wireless specifications."
+    },
+    "xt10": {
+      "model": "X-T10",
+      "firmware": ["xt10-131"],
+      "controls": "fujimod/catalog/bodies/xt10/controls.json",
+      "manual": ["firmware/x-t10/manual/x-t10-owner-manual-en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.39 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro-type-d",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x-t10/1.31/facts.json",
+        "node": "154",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "HDMI printed p. 149; wireless specifications."
+    },
+    "x100s": {
+      "model": "X100S",
+      "firmware": ["x100s-121"],
+      "controls": "fujimod/catalog/bodies/x100s/controls.json",
+      "manual": ["firmware/x100s/manual/owner-manual-en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "eye-fi",
+        "digital_teleconverter": false,
+        "custom_banks": 3,
+        "viewfinder": "hybrid OVF + EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "fixed 23 mm f/2"
+      },
+      "custom_banks_source": "manual printed p. 70: 'Save up to 3 sets of custom camera settings'",
+      "notes": "Eye-Fi TRANSFER printed p. 92; HDMI p. 122; no WIRELESS COMMUNICATION menu."
+    },
+    "x100t": {
+      "model": "X100T",
+      "firmware": ["x100t-111"],
+      "controls": "fujimod/catalog/bodies/x100t/controls.json",
+      "manual": ["firmware/x100t/manual/x100t_om-full_en_01.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "hybrid OVF + EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "fixed 23 mm f/2"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x100t/1.11/facts.json",
+        "node": "144",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "WIRELESS COMMUNICATION and WIRELESS SETTINGS menus; Micro HDMI connector; custom-bank list is menu_tree node 144 with seven rows."
+    },
+    "x20": {
+      "model": "X20",
+      "firmware": ["x20-103"],
+      "controls": "fujimod/catalog/bodies/x20/controls.json",
+      "manual": ["firmware/x20/manual/fujifilm_x20_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "eye-fi",
+        "digital_teleconverter": false,
+        "custom_banks": 2,
+        "viewfinder": "optical zoom VF only",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "fixed 25-100 mm"
+      },
+      "custom_banks_source": "manual printed p. 31: C1/C2 CUSTOM MODE",
+      "notes": "Eye-Fi TRANSFER printed p. 115; HDMI p. 136; no WIRELESS COMMUNICATION menu."
+    },
+    "x30": {
+      "model": "X30",
+      "firmware": ["x30-103"],
+      "controls": "fujimod/catalog/bodies/x30/controls.json",
+      "manual": ["firmware/x30/manual/x30_om-full_en_01.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.39 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "fixed 25-100 mm"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x30/1.03/facts.json",
+        "node": "143",
+        "setting": "UI_SETP_CUSTOM_SET_CALL",
+        "value": 7
+      },
+      "notes": "WIRELESS COMMUNICATION menu; Micro HDMI connector; custom-bank list is menu_tree node 143 with seven rows."
+    },
+    "xm1": {
+      "model": "X-M1",
+      "firmware": ["xm1-101", "xm1-120", "xm1-150"],
+      "controls": "fujimod/catalog/bodies/xm1/controls.json",
+      "manual": ["firmware/x-m1/manual/fujifilm_xm1_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 1,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": false,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 44: Custom Mode (C), one custom mode",
+      "notes": "HDMI printed p. 125; no ELECTRONIC LEVEL section."
+    },
+    "xa1": {
+      "model": "X-A1",
+      "firmware": ["xa1-150"],
+      "controls": "fujimod/catalog/bodies/xa1/controls.json",
+      "manual": ["firmware/x-a1/manual/fujifilm_xa1_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 1,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": false,
+        "interchangeable_lens": true,
+        "sensor_cfa": "bayer",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 44: Custom Mode (C), one custom mode",
+      "notes": "HDMI printed p. 125; Bayer sensor; no ELECTRONIC LEVEL section."
+    },
+    "xa2": {
+      "model": "X-A2",
+      "firmware": ["xa2-130"],
+      "controls": "fujimod/catalog/bodies/xa2/controls.json",
+      "manual": ["firmware/x-a2/manual/fujifilm_xa2_manual_en.pdf"],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 1,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": false,
+        "interchangeable_lens": true,
+        "sensor_cfa": "bayer",
+        "hdmi": "mini",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 45: Custom Mode (C), one custom mode",
+      "notes": "HDMI printed p. 129; Bayer sensor; no ELECTRONIC LEVEL section."
+    },
+    "xa3": {
+      "model": "X-A3",
+      "firmware": ["xa3-222"],
+      "controls": "fujimod/catalog/bodies/xa3/controls.json",
+      "manual": ["firmware/x-a3/manual/x-a3_omw_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 1,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": false,
+        "interchangeable_lens": true,
+        "sensor_cfa": "bayer",
+        "hdmi": "micro-type-d",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 54: Custom Mode (C), one custom mode saved by K CUSTOM SET (p. 89)",
+      "notes": "Touch screen printed p. 24 and K TOUCH SCREEN SETTING p. 102; touch zoom p. 30 is digital zoom, no DIGITAL TELE-CONV. option; HDMI Micro (Type D) p. 118; wireless p. 110; hot shoe p. 75; LCD monitor only, no viewfinder (p. 5); CMOS with primary color filter, specifications p. 136; no ELECTRONIC LEVEL section."
+    },
+    "xq": {
+      "model": "XQ1/XQ2",
+      "firmware": ["xq1-121", "xq2-101"],
+      "controls": "fujimod/catalog/bodies/xq/controls.json",
+      "manual": [
+        "firmware/xq1/manual/fujifilm_xq1_manual_en.pdf",
+        "firmware/xq2/manual/fujifilm_xq2_manual_en.pdf"
+      ],
+      "capabilities": {
+        "touchscreen": false,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 1,
+        "viewfinder": "none",
+        "hot_shoe": false,
+        "level_sensor": true,
+        "interchangeable_lens": false,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "fixed 25-100 mm"
+      },
+      "custom_banks_source": "manual printed p. 41: C CUSTOM MODE, one custom mode",
+      "notes": "E-Fn button printed p. 49; HDMI p. 139; wireless p. 142; no hot shoe documented."
+    },
+    "xs10": {
+      "model": "X-S10",
+      "firmware": ["xs10-311"],
+      "controls": "fujimod/catalog/bodies/xs10/controls.json",
+      "manual": ["firmware/x-s10/manual/x-s10_omw_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 4,
+        "viewfinder": "0.39 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 66: mode dial C1 (CUSTOM 1) through C4 (CUSTOM 4), saved with EDIT/SAVE CUSTOM SETTING (p. 120)",
+      "stock_features": {
+        "multiple_exposure_control": "manual printed pp. 99-100: drive mode MULTIPLE EXPOSURE with the blend modes ADDITIVE, AVERAGE, BRIGHT and DARK, RETRY (focus stick left) after each shot and up to nine exposures per picture; setting UI_SETP_MULTI_EXPO_SETTING (1492) in firmware/x-s10/3.11/facts.json",
+        "monochromatic_color": "manual printed p. 110: IMAGE QUALITY SETTING > MONOCHROMATIC COLOR (warm/cool, magenta/green); menu_tree node 111 (UI_SETP_FILM_SIM_MONO) in firmware/x-s10/3.11/facts.json",
+        "color_chrome_fx_blue": "manual printed pp. 110-111: IMAGE QUALITY SETTING > COLOR CHROME EFFECT and COLOR CHROME FX BLUE (STRONG, WEAK, OFF); stock I.Q. menu rows 0x118 and 0x119",
+        "pixel_mapping": "manual printed p. 119: IMAGE QUALITY SETTING > PIXEL MAPPING, the camera's own defect mapping; setting UI_SETP_PIXELMAPPING",
+        "auto_iso_min_shutter_auto": "manual printed p. 84: AUTO ISO MIN. SHUTTER SPEED offers AUTO for AUTO1-AUTO3; menu_tree node 109 (UI_SETP_ISOAUTO_SET, 3 rows)",
+        "ae_bkt_setting": "manual printed p. 142: SHOOTING SETTING > AE BKT SETTING (FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS, SEQUENCE SETTING); menu_tree node 136 (UI_SETP_AE_BKT_SETTING, 3 rows)",
+        "color_space": "manual printed p. 119: IMAGE QUALITY SETTING > COLOR SPACE (sRGB, Adobe RGB), applied by the stock X-Processor 4 still pipeline to every film simulation; setting UI_SETP_COLOR_SPACE",
+        "d_range_priority": "manual printed p. 116: SHOOTING MENU > IMAGE QUALITY SETTING > D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF",
+        "tone_half_steps": "manual printed p. 116: TONE CURVE HIGHLIGHTS and SHADOWS -2 to +4 (half steps: 13-row conversion tables for properties 0x471 and 0x473) and COLOR -4 to +4",
+        "clarity": "manual printed p. 118: SHOOTING MENU > IMAGE QUALITY SETTING > CLARITY from -5 to +5 (menu tables UIMENUCOM_RECMENU_CLARITY_TBL, QUICKMENU_CLARITY_TBL)",
+        "hdmi_display_mirror": "manual printed p. 159 (SET UP > CONNECTION SETTING > HDMI OUTPUT INFO DISPLAY: HDMI devices mirror the information in the camera display) and p. 276 (the contents of the camera display are shown on the HDMI device)",
+        "f_log_recording": "manual printed p. 157: MOVIE SETTING > F-Log RECORDING (ON records movies with a soft gamma curve and wide gamut for post-production, ISO 640 to 12800)",
+        "interval_timer_infinity": "manual printed p. 141: INTERVAL TIMER SHOOTING continues until the remaining exposures are used when the number of shots is set to \u221e; the per-shot run step 0x0206ae88 counts UI_SETP_INTERVAL_COUNT (994) up to 99999 without ending the run when UI_SETP_INTERVAL_TIMES (991) is 0",
+        "interval_exposure_smoothing": "manual printed p. 141: SHOOTING SETTING > INTERVAL TIMER SHOOTING EXPOSURE SMOOTHING (ON, OFF); setting UI_SETP_INTERVAL_STABILIZATION (986), passed to the capture inputs as eIntervalStabilization by 0x0115b694"
+      },
+      "notes": "Touch screen printed p. 227; hot shoe p. 265; HDMI Micro connector (Type D) and wireless (Bluetooth, wireless LAN) in the specifications from p. 322; 0.39-in. 2360k-dot OLED viewfinder; X-Trans CMOS sensor. The located menu facts come from firmware/x-s10/3.11/facts.json."
+    },
+    "xt4": {
+      "model": "X-T4",
+      "firmware": ["xt4-212"],
+      "controls": "fujimod/catalog/bodies/xt4/controls.json",
+      "manual": ["firmware/xt4/manual/x-t4_omw_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.5 in 3.69 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 115: IMAGE QUALITY SETTING > SELECT CUSTOM SETTING recalls any of seven banks, CUSTOM 1 through CUSTOM 7",
+      "stock_features": {
+        "monochromatic_color": "manual printed p. 106: IMAGE QUALITY SETTING > MONOCHROMATIC COLOR (WARM-COOL and G-M axes for ACROS and MONOCHROME); setting UI_SETP_FILM_SIM_MONO in firmware/xt4/2.12/facts.json",
+        "color_chrome_fx_blue": "manual printed pp. 106-107: IMAGE QUALITY SETTING > COLOR CHROME EFFECT and COLOR CHROME FX BLUE (STRONG, WEAK, OFF)",
+        "pixel_mapping": "manual printed p. 115: IMAGE QUALITY SETTING > PIXEL MAPPING, the camera's own defect mapping",
+        "auto_iso_min_shutter_auto": "manual printed p. 147: AUTO ISO MIN. SHUTTER SPEED offers AUTO for AUTO1-AUTO3",
+        "ae_bkt_setting": "manual printed p. 137: SHOOTING SETTING > BKT SETTING, AE BKT (FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS, SEQUENCE SETTING); setting UI_SETP_AE_BKT_SETTING",
+        "color_space": "manual printed p. 114: IMAGE QUALITY SETTING > COLOR SPACE (sRGB, Adobe RGB), applied by the stock X-Processor 4 still pipeline to every film simulation; setting UI_SETP_COLOR_SPACE",
+        "d_range_priority": "manual printed p. 112: IMAGE QUALITY SETTING > D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF",
+        "tone_half_steps": "manual printed p. 112: TONE CURVE HIGHLIGHTS and SHADOWS -2 to +4, in half steps (13-row conversion tables for UI_SETP_HIGHLIGHT 0x456 and UI_SETP_SHADOW 0x458 in setp_conv_tables 0x01700694, values -20 to 40 by 5), and p. 113: COLOR -4 to +4",
+        "clarity": "manual printed p. 114: IMAGE QUALITY SETTING > CLARITY from -5 to +5; setting UI_SETP_CLARITY",
+        "multiple_exposure_control": "manual printed pp. 93-94 and 148: drive mode MULTIPLE EXPOSURE with ADDITIVE, AVERAGE, BRIGHT and DARK, RETRY after each shot and up to nine exposures per picture; setting UI_SETP_ADV_MULTI_EXPO",
+        "f_log_recording": "manual printed p. 157: MOVIE SETTING > F-Log/HLG RECORDING; setting UI_SETP_FLOGHLG_SETTING",
+        "hdmi_display_mirror": "manual printed p. 159: MOVIE SETTING > HDMI OUTPUT INFO DISPLAY: with ON, HDMI devices to which the camera is connected mirror the information in the camera display"
+      },
+      "notes": "X-Trans CMOS sensor printed p. 332; 0.5-in. 3690k-dot OLED viewfinder and HDMI Micro connector p. 335; hot shoe p. 335; wireless LAN p. 337; touch screen pp. 20 and 27; electronic level p. 13. No DIGITAL TELE-CONV. appears anywhere in the manual."
+    },
+    "xe4": {
+      "model": "X-E4",
+      "firmware": ["xe4-201"],
+      "controls": "fujimod/catalog/bodies/xe4/controls.json",
+      "manual": ["firmware/x-e4/manual/x-e4_manual_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 7,
+        "viewfinder": "0.39 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "interchangeable"
+      },
+      "custom_banks_source": "manual printed p. 118: IMAGE QUALITY SETTING > SELECT CUSTOM SETTING recalls CUSTOM 1 through CUSTOM 7, saved with EDIT/SAVE CUSTOM SETTING (CREATE NEW C1 through C7)",
+      "stock_features": {
+        "monochromatic_color": "manual printed p. 108: IMAGE QUALITY SETTING > MONOCHROMATIC COLOR (WARM-COOL and G-M axes for ACROS and MONOCHROME)",
+        "color_chrome_fx_blue": "manual printed pp. 108-109: IMAGE QUALITY SETTING > COLOR CHROME EFFECT and COLOR CHROME FX BLUE (STRONG, WEAK, OFF)",
+        "pixel_mapping": "manual printed p. 117: IMAGE QUALITY SETTING > PIXEL MAPPING, the camera's own defect mapping",
+        "auto_iso_min_shutter_auto": "manual printed pp. 82-83: AUTO ISO MIN. SHUTTER SPEED offers AUTO for AUTO1-AUTO3",
+        "ae_bkt_setting": "manual printed p. 144: SHOOTING SETTING > AE BKT SETTING (FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS, SEQUENCE SETTING)",
+        "color_space": "manual printed p. 117: IMAGE QUALITY SETTING > COLOR SPACE (sRGB, Adobe RGB), applied by the stock X-Processor 4 still pipeline to every film simulation",
+        "d_range_priority": "manual printed p. 114: IMAGE QUALITY SETTING > D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF",
+        "clarity": "manual printed p. 116: SHOOTING MENU > IMAGE QUALITY SETTING > CLARITY from -5 to +5",
+        "multiple_exposure_control": "manual printed pp. 98-99: drive mode MULTIPLE EXPOSURE with SHOOTING SETTING > MULTIPLE EXPOSURE CTRL (p. 145) choosing ADDITIVE, AVERAGE, BRIGHT or DARK, RETRY after each shot and up to nine exposures per picture",
+        "hdmi_display_mirror": "manual printed p. 160: HDMI OUTPUT INFO DISPLAY: with ON, HDMI devices to which the camera is connected mirror the information in the camera display"
+      },
+      "notes": "Touch screen printed pp. 21, 138 and 230; electronic level p. 17; hot shoe p. 267; HDMI Micro connector (Type D) pp. 282 and 332; wireless (Bluetooth, wireless LAN) pp. 284 and 333; 0.39-in. 2360k-dot OLED viewfinder and X-Trans CMOS 4 sensor in the specifications from p. 329. No DIGITAL TELE-CONV. appears in the manual's menu lists or index."
+    },
+    "xs20": {
+      "model": "X-S20",
+      "firmware": ["xs20-330"],
+      "controls": "fujimod/catalog/bodies/xs20/controls.json",
+      "manual": ["firmware/x-s20/manual/x-s20_manual_en_s_f.pdf"],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 4,
+        "viewfinder": "0.39 in 2.36 M OLED EVF",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x-s20/3.30/facts.json",
+        "node": "0x18464c8",
+        "setting": "UI_SETP_CUSTOM_SET_SAVE",
+        "value": 4
+      },
+      "stock_features": {
+        "movie_film_simulation": "manual printed p. 202: IMAGE QUALITY SETTING > F FILM SIMULATION in the movie shooting display, the still picture options adjusted separately; menu_tree node 0x17ef340 (UI_SETP_FILM_SIM_MOVIE, 14 rows) beside the still list 0x17ef538 (UI_SETP_FILM_SIM) in firmware/x-s20/3.30/facts.json",
+        "monochromatic_color": "manual printed p. 134 (stills) and p. 202 (movies): MONOCHROMATIC COLOR on the WARM-COOL and G-M axes for ACROS and MONOCHROME; menu_tree node 0x1844078 (UI_SETP_BLACK_TONE_TUNING, 2 axes); stock value tables -18 to +18 on each axis",
+        "d_range_priority": "manual printed p. 140: D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF; menu_tree node 0x17f6810 (UI_SETP_WIDEDRANGE, 4 rows)",
+        "tone_half_steps": "manual printed p. 141: TONE CURVE HIGHLIGHTS and SHADOWS -2 to +4 and COLOR -4 to +4; stock value tables of 13 rows in half steps for UI_SETP_HIGHLIGHT and UI_SETP_SHADOW and 9 rows for UI_SETP_STILLCOLOR",
+        "f_log_recording": "manual printed p. 195: MOVIE SETTING > F-Log/HLG RECORDING with film simulation, F-Log, F-Log2 and HLG; menu_tree node 0x1849558 (UI_SETP_FLOGHLG_SETTING, 4 rows)",
+        "color_chrome_fx_blue": "manual printed p. 135: IMAGE QUALITY SETTING > COLOR CHROME EFFECT and COLOR CHROME FX BLUE (STRONG, WEAK, OFF); menu_tree nodes 0x17e9bf8 (UI_SETP_SHADOWING) and 0x17e7b60 (UI_SETP_BLUE_EFFECT), 3 rows each",
+        "clarity": "manual printed p. 142: IMAGE QUALITY SETTING > CLARITY from -5 to +5; menu_tree node 0x17e9878 (UI_SETP_CLARITY, 11 rows)",
+        "color_space": "manual printed p. 143: IMAGE QUALITY SETTING > COLOR SPACE (sRGB, Adobe RGB); stock value table of 2 rows for UI_SETP_COLOR_SPACE",
+        "pixel_mapping": "manual printed p. 143: IMAGE QUALITY SETTING > PIXEL MAPPING, the camera's own defect mapping; row UI_MENUCOM_ITEM_PIXEL_MAPPING of the IMAGE QUALITY SETTING page",
+        "tone_curve_page": "manual printed p. 141: IMAGE QUALITY SETTING > TONE CURVE, one page with HIGHLIGHTS and SHADOWS, -2 to +4; menu_tree node 0x1892658 (UI_SETP_TONE, 2 rows)",
+        "auto_iso_min_shutter_auto": "manual printed p. 105: AUTO ISO MIN. SHUTTER SPEED offers AUTO for AUTO1-AUTO3; menu_tree node 0x17e7070 (UI_SETP_ISOAUTO_SET, 3 rows)",
+        "ae_bkt_setting": "manual printed p. 170: SHOOTING SETTING > AE BKT SETTING (FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS, SEQUENCE SETTING); menu_tree node 0x183a4b8 (UI_SETP_AE_BKT_SETTING, 3 rows)",
+        "focus_bkt": "manual printed pp. 113-114: FOCUS BKT, MANUAL with FRAMES, STEP and INTERVAL, and AUTO; menu_tree node 0x184c3f0 (UI_SETP_FOCUS_BKT_SETTING, 5 rows); stock value tables with STEP 1 to 10 and INTERVAL 0 to 10",
+        "interval_timer_options": "manual printed p. 174: INTERVAL TIMER SHOOTING with ∞ for the number of times and EXPOSURE SMOOTHING; p. 175: INTERVAL PRIORITY MODE; rows UI_MENUCOM_ITEM_INTERVAL, INTERVAL_STABILI and INTERVAL_PRIORIT of the SHOOTING SETTING page",
+        "multiple_exposure_control": "manual printed pp. 121-122: drive mode MULTIPLE EXPOSURE with ADDITIVE, AVERAGE, BRIGHT and DARK, RETRY (focus stick left) after each shot and up to nine exposures per picture; stock value table of 4 rows for UI_SETP_MULTI_EXPO_SETTING",
+        "hdmi_display_mirror": "manual printed pp. 51-52: shooting and playback displays are output to HDMI devices; p. 193: HDMI OUTPUT INFO DISPLAY chooses whether the shooting information is shown",
+        "x100vi_menu_order": "manual printed pp. 128-144: the IMAGE QUALITY SETTING tab from IMAGE SIZE through CUSTOM SETTING, in the X100VI's order as decomp/mods/menu-order/order.c lists it (without the rows other mods add, and with ISO in the SHOOTING SETTING tab); 25 stock rows in that order in firmware/x-s20/3.30/facts.json"
+      },
+      "notes": "The stock features were compared with every mod of the shared selection on 2026-12-24. No DIGITAL TELE-CONV.: the manual names it nowhere, and no page of the stock menu or the Q menu has its row (UI_MENUCOM_ITEM_DIGITAL_TELECONV); the firmware keeps the unused setting UI_SETP_STILL_DIGITAL_TELECONV (0x1f). Electronic level printed p. 282; touch screen monitor, hot shoe, 0.39-in. 2360k-dot OLED viewfinder and HDMI Micro connector (Type D) in the specifications, printed p. 391; X-Trans CMOS 4 sensor printed p. 388."
+    },
+    "xm5": {
+      "model": "X-M5",
+      "firmware": [
+        "xm5-130"
+      ],
+      "controls": "fujimod/catalog/bodies/xm5/controls.json",
+      "manual": [
+        "firmware/x-m5/manual/x-m5_manual_en.pdf"
+      ],
+      "capabilities": {
+        "touchscreen": true,
+        "wireless": "built-in",
+        "digital_teleconverter": false,
+        "custom_banks": 4,
+        "viewfinder": "none",
+        "hot_shoe": true,
+        "level_sensor": true,
+        "interchangeable_lens": true,
+        "sensor_cfa": "xtrans",
+        "hdmi": "micro",
+        "lens": "interchangeable"
+      },
+      "custom_banks_fact": {
+        "path": "firmware/x-m5/1.30/facts.json",
+        "node": "0x19983f8",
+        "setting": "UI_SETP_CUSTOM_SET_SAVE",
+        "value": 4
+      },
+      "stock_features": {
+        "movie_film_simulation": "manual printed p. 209: IMAGE QUALITY SETTING > F FILM SIMULATION in the movie shooting display, \"Options are the same as those for still photography, but settings must be adjusted separately\"; menu_tree node 0x1937498 (UI_SETP_FILM_SIM_MOVIE, 14 rows) beside the still list 0x1937690 (UI_SETP_FILM_SIM, 15 rows) in firmware/x-m5/1.30/facts.json",
+        "monochromatic_color": "manual printed p. 136 (stills) and p. 209 (movies): MONOCHROMATIC COLOR on the WARM-COOL and G-M axes for ACROS and MONOCHROME; menu_tree node 0x1995fa8 (UI_SETP_BLACK_TONE_TUNING, 2 axes); stock value tables of 37 rows, -18 to +18, for UI_SETP_BLACK_TONE and UI_SETP_BLACK_TONE_RG",
+        "d_range_priority": "manual printed p. 143: D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF; menu_tree node 0x193f340 (UI_SETP_WIDEDRANGE, 4 rows)",
+        "tone_half_steps": "manual printed p. 144: TONE CURVE HIGHLIGHTS and SHADOWS -2 to +4 and COLOR -4 to +4; stock value tables of 13 rows in half steps for UI_SETP_HIGHLIGHT and UI_SETP_SHADOW and 9 rows for UI_SETP_STILLCOLOR",
+        "f_log_recording": "manual printed p. 202: MOVIE SETTING > F-Log/HLG RECORDING with film simulation, F-Log, F-Log2 and HLG; menu_tree node 0x199b610 (UI_SETP_FLOGHLG_SETTING, 4 rows)",
+        "color_chrome_fx_blue": "manual printed p. 137: IMAGE QUALITY SETTING > COLOR CHROME EFFECT and COLOR CHROME FX BLUE (STRONG, WEAK, OFF); menu_tree nodes 0x1931500 (UI_SETP_SHADOWING) and 0x192f2e0 (UI_SETP_BLUE_EFFECT), 3 rows each",
+        "clarity": "manual printed p. 145: IMAGE QUALITY SETTING > CLARITY from -5 to +5; menu_tree node 0x1931180 (UI_SETP_CLARITY, 11 rows)",
+        "color_space": "manual printed p. 146: IMAGE QUALITY SETTING > COLOR SPACE (sRGB, Adobe RGB); stock value table of 2 rows for UI_SETP_COLOR_SPACE",
+        "pixel_mapping": "manual printed p. 146: IMAGE QUALITY SETTING > PIXEL MAPPING, the camera's own defect mapping; row UI_MENUCOM_ITEM_PIXEL_MAPPING of the IMAGE QUALITY SETTING page (menu_tree node 0x19ac128, 27 rows)",
+        "tone_curve_page": "manual printed p. 144: IMAGE QUALITY SETTING > TONE CURVE, one page with HIGHLIGHTS and SHADOWS, -2 to +4; menu_tree node 0x19ea328 (UI_SETP_TONE, 2 rows)",
+        "auto_iso_min_shutter_auto": "manual printed p. 109: MIN. SHUTTER SPEED \"¼–30 SEC, AUTO\" for AUTO1, AUTO2 and AUTO3; menu_tree node 0x192e198 (UI_SETP_ISOAUTO_SET, 3 rows)",
+        "ae_bkt_setting": "manual printed p. 175: SHOOTING SETTING > AE BKT SETTING (FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS, SEQUENCE SETTING); menu_tree node 0x19870c8 (UI_SETP_AE_BKT_SETTING, 3 rows)",
+        "focus_bkt": "manual printed pp. 116-117: FOCUS BKT, MANUAL with FRAMES, STEP and INTERVAL, and AUTO; menu_tree node 0x199e438 (UI_SETP_FOCUS_BKT_SETTING, 5 rows); stock value tables with STEP 1 to 10 and INTERVAL 0 to 10",
+        "interval_timer_options": "manual printed p. 179: ∞ for the number of shots; p. 180: INTERVAL TIMER SHOOTING EXPOSURE SMOOTHING and INTERVAL PRIORITY MODE; rows UI_MENUCOM_ITEM_INTERVAL, INTERVAL_STABILI and INTERVAL_PRIORIT of the SHOOTING SETTING page (menu_tree node 0x19e0340, 20 rows)",
+        "multiple_exposure_control": "manual printed pp. 125-127: drive mode MULTIPLE EXPOSURE with ADDITIVE, AVERAGE, BRIGHT and DARK, a retake of the last shot (focus stick left) and up to nine exposures per picture; stock value table of 4 rows for UI_SETP_MULTI_EXPO_SETTING",
+        "hdmi_display_mirror": "manual printed pp. 51-52: camera shooting and playback displays are output to HDMI devices; p. 200: HDMI OUTPUT INFO DISPLAY chooses whether the information in the camera display is mirrored",
+        "x100vi_menu_order": "manual printed pp. 130-147: the IMAGE QUALITY SETTING tab from IMAGE SIZE through CUSTOM SETTING; IMAGE SIZE, IMAGE QUALITY, FILM SIMULATION, GRAIN EFFECT, WHITE BALANCE, DYNAMIC RANGE, TONE CURVE, COLOR, SHARPNESS, HIGH ISO NR and CLARITY are in the X100VI's order (decomp/mods/menu-order/order.c), with ISO in the SHOOTING SETTING tab, on the 27-row page at menu_tree node 0x19ac128"
+      },
+      "notes": "The stock features are those the X-S20 entry lists, each read again from the X-M5 manual and 1.30 update image; static reading, no camera or emulator run. Page rows are item names of ui_name_ui_menucom_item (0x01251e4c) at the children of the facts.json page nodes; value tables are behind the pointers at 0x01da8000 that menu_setting_value_map_impl (0x013e7f70) reads. No DIGITAL TELE-CONV.: the manual names it nowhere, and no page of the stock menu or the Q menu has its row (UI_MENUCOM_ITEM_DIGITAL_TELECONV); the firmware keeps the unused setting UI_SETP_STILL_DIGITAL_TELECONV (0x1f). SPORTS FINDER MODE (printed p. 173) is a 1.25× crop, not a teleconverter. Virtual horizon printed p. 20; four custom banks C1 to C4 printed p. 86; X-Trans CMOS 4 sensor printed p. 427; FUJIFILM X mount printed p. 428; 3.0-in. touch screen LCD monitor, hot shoe and no electronic viewfinder printed p. 430; HDMI Micro connector (type D) printed p. 431; built-in wireless LAN and Bluetooth printed p. 433."
+    }
+  }
+}

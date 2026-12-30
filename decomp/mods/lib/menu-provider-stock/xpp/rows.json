@@ -1,0 +1,1688 @@
+{
+  "schema": 1,
+  "firmwares": {
+    "xt20-211": {
+      "firmware_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+      "rows": {
+        "shooting.image_size": {
+          "tab": "image",
+          "keys": [
+            61
+          ],
+          "label": "IMAGE SIZE"
+        },
+        "shooting.image_quality": {
+          "tab": "image",
+          "keys": [
+            63
+          ],
+          "label": "IMAGE QUALITY"
+        },
+        "shooting.raw_recording": {
+          "tab": "image",
+          "keys": [
+            200
+          ],
+          "label": "RAW RECORDING"
+        },
+        "shooting.film_simulation": {
+          "tab": "image",
+          "keys": [
+            24
+          ],
+          "label": "FILM SIMULATION"
+        },
+        "shooting.grain_effect": {
+          "tab": "image",
+          "keys": [
+            201
+          ],
+          "label": "GRAIN EFFECT"
+        },
+        "shooting.dynamic_range": {
+          "tab": "image",
+          "keys": [
+            25
+          ],
+          "label": "DYNAMIC RANGE"
+        },
+        "shooting.white_balance": {
+          "tab": "image",
+          "keys": [
+            31
+          ],
+          "label": "WHITE BALANCE"
+        },
+        "shooting.highlight_tone": {
+          "tab": "image",
+          "keys": [
+            29
+          ],
+          "label": "HIGHLIGHT TONE"
+        },
+        "shooting.shadow_tone": {
+          "tab": "image",
+          "keys": [
+            30
+          ],
+          "label": "SHADOW TONE"
+        },
+        "shooting.color": {
+          "tab": "image",
+          "keys": [
+            3
+          ],
+          "label": "COLOR"
+        },
+        "shooting.sharpness": {
+          "tab": "image",
+          "keys": [
+            28
+          ],
+          "label": "SHARPNESS"
+        },
+        "shooting.noise_reduction": {
+          "tab": "image",
+          "keys": [
+            32
+          ],
+          "label": "NOISE REDUCTION"
+        },
+        "shooting.long_exposure_nr": {
+          "tab": "image",
+          "keys": [
+            94
+          ],
+          "label": "LONG EXPOSURE NR"
+        },
+        "shooting.lens_modulation_optimizer": {
+          "tab": "image",
+          "keys": [
+            95
+          ],
+          "label": "LENS MODULATION OPTIMIZER"
+        },
+        "shooting.color_space": {
+          "tab": "image",
+          "keys": [
+            93
+          ],
+          "label": "COLOR SPACE"
+        },
+        "shooting.pixel_mapping": {
+          "tab": "image",
+          "keys": [
+            202
+          ],
+          "label": "PIXEL MAPPING"
+        },
+        "shooting.custom_setting": {
+          "tab": "image",
+          "keys": [
+            96
+          ],
+          "label": "SELECT CUSTOM SETTING"
+        },
+        "shooting.edit_custom_setting": {
+          "tab": "image",
+          "keys": [
+            97
+          ],
+          "label": "EDIT/SAVE CUSTOM SETTING"
+        },
+        "af_mf.focus_area": {
+          "tab": "focus",
+          "keys": [
+            50
+          ],
+          "label": "FOCUS AREA"
+        },
+        "af_mf.af_mode": {
+          "tab": "focus",
+          "keys": [
+            40
+          ],
+          "label": "AF MODE"
+        },
+        "af_mf.af_c_custom_settings": {
+          "tab": "focus",
+          "keys": [
+            42
+          ],
+          "label": "AF-C CUSTOM SETTINGS"
+        },
+        "af_mf.af_point_display": {
+          "tab": "focus",
+          "keys": [
+            43
+          ],
+          "label": "AF POINT DISPLAY"
+        },
+        "af_mf.number_of_focus_points": {
+          "tab": "focus",
+          "keys": [
+            203
+          ],
+          "label": "NUMBER OF FOCUS POINTS"
+        },
+        "af_mf.pre_af": {
+          "tab": "focus",
+          "keys": [
+            13
+          ],
+          "label": "PRE-AF"
+        },
+        "af_mf.af_illuminator": {
+          "tab": "focus",
+          "keys": [
+            81
+          ],
+          "label": "AF ILLUMINATOR"
+        },
+        "af_mf.face_eye_detection": {
+          "tab": "focus",
+          "keys": [
+            19
+          ],
+          "label": "FACE/EYE DETECTION SETTING"
+        },
+        "af_mf.af_mf": {
+          "tab": "focus",
+          "keys": [
+            205
+          ],
+          "label": "AF+MF"
+        },
+        "shooting.mf_assist": {
+          "tab": "focus",
+          "keys": [
+            125
+          ],
+          "label": "MF ASSIST"
+        },
+        "af_mf.focus_check": {
+          "tab": "focus",
+          "keys": [
+            123
+          ],
+          "label": "FOCUS CHECK"
+        },
+        "shooting.interlock_spot_ae_focus_area": {
+          "tab": "focus",
+          "keys": [
+            23
+          ],
+          "label": "INTERLOCK SPOT AE & FOCUS AREA"
+        },
+        "af_mf.instant_af_setting": {
+          "tab": "focus",
+          "keys": [
+            206
+          ],
+          "label": "INSTANT AF SETTING"
+        },
+        "af_mf.depth_of_field_scale": {
+          "tab": "focus",
+          "keys": [
+            207
+          ],
+          "label": "DEPTH-OF-FIELD SCALE"
+        },
+        "af_mf.release_focus_priority": {
+          "tab": "focus",
+          "keys": [
+            208
+          ],
+          "label": "RELEASE/FOCUS PRIORITY"
+        },
+        "shooting.touch_screen_mode": {
+          "tab": "focus",
+          "keys": [
+            82
+          ],
+          "label": "TOUCH SCREEN MODE"
+        },
+        "shooting.scene_position": {
+          "tab": "rec",
+          "keys": [
+            54
+          ],
+          "label": "SCENE POSITION"
+        },
+        "shooting.drive_setting": {
+          "tab": "rec",
+          "keys": [
+            133
+          ],
+          "label": "DRIVE SETTING"
+        },
+        "shooting.self_timer": {
+          "tab": "rec",
+          "keys": [
+            45
+          ],
+          "label": "SELF-TIMER"
+        },
+        "shooting.interval_timer_shooting": {
+          "tab": "rec",
+          "keys": [
+            135
+          ],
+          "label": "INTERVAL TIMER SHOOTING"
+        },
+        "shooting.photometry": {
+          "tab": "rec",
+          "keys": [
+            22
+          ],
+          "label": "PHOTOMETRY"
+        },
+        "shooting.shutter_type": {
+          "tab": "rec",
+          "keys": [
+            140
+          ],
+          "label": "SHUTTER TYPE"
+        },
+        "shooting.is_mode": {
+          "tab": "rec",
+          "keys": [
+            60
+          ],
+          "label": "IS MODE"
+        },
+        "shooting.iso": {
+          "tab": "rec",
+          "keys": [
+            0
+          ],
+          "label": "ISO"
+        },
+        "shooting.mount_adaptor_setting": {
+          "tab": "rec",
+          "keys": [
+            11
+          ],
+          "label": "MOUNT ADAPTOR SETTING"
+        },
+        "shooting.wireless_communication": {
+          "tab": "rec",
+          "keys": [
+            83
+          ],
+          "label": "WIRELESS COMMUNICATION"
+        },
+        "shooting.flash_setup": {
+          "tab": "flash",
+          "keys": [
+            91
+          ],
+          "label": "FLASH FUNCTION SETTING"
+        },
+        "flash.red_eye_removal": {
+          "tab": "flash",
+          "keys": [
+            211
+          ],
+          "label": "RED EYE REMOVAL"
+        },
+        "flash.ttl_lock_mode": {
+          "tab": "flash",
+          "keys": [
+            214
+          ],
+          "label": "TTL-LOCK MODE"
+        },
+        "flash.led_light_setting": {
+          "tab": "flash",
+          "keys": [
+            210
+          ],
+          "label": "LED LIGHT SETTING"
+        },
+        "flash.master_setting": {
+          "tab": "flash",
+          "keys": [
+            212
+          ],
+          "label": "MASTER SETTING"
+        },
+        "flash.ch_setting": {
+          "tab": "flash",
+          "keys": [
+            213
+          ],
+          "label": "CH SETTING"
+        },
+        "movie.movie_mode": {
+          "tab": "movie",
+          "keys": [
+            5
+          ],
+          "label": "MOVIE MODE"
+        },
+        "movie.movie_af_mode": {
+          "tab": "movie",
+          "keys": [
+            41
+          ],
+          "label": "MOVIE AF MODE"
+        },
+        "movie.hdmi_output_info_display": {
+          "tab": "movie",
+          "keys": [
+            8
+          ],
+          "label": "HDMI OUTPUT INFO DISPLAY"
+        },
+        "movie.movie_output_4k": {
+          "tab": "movie",
+          "keys": [
+            9
+          ],
+          "label": "4K MOVIE OUTPUT"
+        },
+        "movie.hdmi_rec_control": {
+          "tab": "movie",
+          "keys": [
+            138
+          ],
+          "label": "HDMI REC CONTROL"
+        },
+        "movie.mic_level_adjustment": {
+          "tab": "movie",
+          "keys": [
+            137
+          ],
+          "label": "MIC LEVEL ADJUSTMENT"
+        },
+        "movie.mic_remote_release": {
+          "tab": "movie",
+          "keys": [
+            59
+          ],
+          "label": "MIC/REMOTE RELEASE"
+        },
+        "setup.user_setting": {
+          "tab": "setup",
+          "keys": [
+            158
+          ],
+          "label": "USER SETTING"
+        },
+        "setup.sound_set_up": {
+          "tab": "setup",
+          "keys": [
+            112
+          ],
+          "label": "SOUND SET-UP"
+        },
+        "setup.screen_set_up": {
+          "tab": "setup",
+          "keys": [
+            113
+          ],
+          "label": "SCREEN SET-UP"
+        },
+        "setup.button_dial_setting": {
+          "tab": "setup",
+          "keys": [
+            88
+          ],
+          "label": "BUTTON/DIAL SETTING"
+        },
+        "setup.power_management": {
+          "tab": "setup",
+          "keys": [
+            114
+          ],
+          "label": "POWER MANAGEMENT"
+        },
+        "setup.save_data_set_up": {
+          "tab": "setup",
+          "keys": [
+            67
+          ],
+          "label": "SAVE DATA SET-UP"
+        },
+        "setup.connection_setting": {
+          "tab": "setup",
+          "keys": [
+            14
+          ],
+          "label": "CONNECTION SETTING"
+        },
+        "setup.format": {
+          "tab": "setup",
+          "keys": [
+            158,
+            127
+          ],
+          "label": "FORMAT"
+        },
+        "setup.date_time": {
+          "tab": "setup",
+          "keys": [
+            158,
+            111
+          ],
+          "label": "DATE/TIME"
+        },
+        "setup.time_difference": {
+          "tab": "setup",
+          "keys": [
+            158,
+            144
+          ],
+          "label": "TIME DIFFERENCE"
+        },
+        "setup.language": {
+          "tab": "setup",
+          "keys": [
+            158,
+            129
+          ],
+          "label": "/LANG."
+        },
+        "setup.my_menu_setting": {
+          "tab": "setup",
+          "keys": [
+            158,
+            159
+          ],
+          "label": "MY MENU SETTING"
+        },
+        "setup.sensor_cleaning": {
+          "tab": "setup",
+          "keys": [
+            158,
+            160
+          ],
+          "label": "SENSOR CLEANING"
+        },
+        "setup.sound_flash": {
+          "tab": "setup",
+          "keys": [
+            158,
+            139
+          ],
+          "label": "SOUND & FLASH"
+        },
+        "setup.reset": {
+          "tab": "setup",
+          "keys": [
+            158,
+            152
+          ],
+          "label": "RESET"
+        },
+        "setup.af_beep_volume": {
+          "tab": "setup",
+          "keys": [
+            112,
+            116
+          ],
+          "label": "AF BEEP VOL."
+        },
+        "setup.self_timer_beep_volume": {
+          "tab": "setup",
+          "keys": [
+            112,
+            117
+          ],
+          "label": "SELF-TIMER BEEP VOL."
+        },
+        "setup.operation_volume": {
+          "tab": "setup",
+          "keys": [
+            112,
+            115
+          ],
+          "label": "OPERATION VOL."
+        },
+        "setup.shutter_volume": {
+          "tab": "setup",
+          "keys": [
+            112,
+            119
+          ],
+          "label": "SHUTTER VOLUME"
+        },
+        "setup.shutter_sound": {
+          "tab": "setup",
+          "keys": [
+            112,
+            120
+          ],
+          "label": "SHUTTER SOUND"
+        },
+        "setup.playback_volume": {
+          "tab": "setup",
+          "keys": [
+            112,
+            124
+          ],
+          "label": "PLAYBACK VOLUME"
+        },
+        "setup.evf_brightness": {
+          "tab": "setup",
+          "keys": [
+            113,
+            222
+          ],
+          "label": "EVF BRIGHTNESS"
+        },
+        "setup.evf_color": {
+          "tab": "setup",
+          "keys": [
+            113,
+            223
+          ],
+          "label": "EVF COLOR"
+        },
+        "setup.lcd_brightness": {
+          "tab": "setup",
+          "keys": [
+            113,
+            224
+          ],
+          "label": "LCD BRIGHTNESS"
+        },
+        "setup.lcd_color": {
+          "tab": "setup",
+          "keys": [
+            113,
+            225
+          ],
+          "label": "LCD COLOR"
+        },
+        "setup.image_display": {
+          "tab": "setup",
+          "keys": [
+            113,
+            226
+          ],
+          "label": "IMAGE DISP."
+        },
+        "setup.evf_autorotate_displays": {
+          "tab": "setup",
+          "keys": [
+            113,
+            227
+          ],
+          "label": "EVF AUTOROTATE DISPLAYS"
+        },
+        "setup.preview_exposure_white_balance_in_manual_mode": {
+          "tab": "setup",
+          "keys": [
+            113,
+            228
+          ],
+          "label": "PREVIEW EXP./WB IN MANUAL MODE"
+        },
+        "setup.preview_picture_effect": {
+          "tab": "setup",
+          "keys": [
+            113,
+            229
+          ],
+          "label": "PREVIEW PIC. EFFECT"
+        },
+        "setup.framing_guideline": {
+          "tab": "setup",
+          "keys": [
+            113,
+            230
+          ],
+          "label": "FRAMING GUIDELINE"
+        },
+        "setup.autorotate_playback": {
+          "tab": "setup",
+          "keys": [
+            113,
+            231
+          ],
+          "label": "AUTOROTATE PB"
+        },
+        "setup.focus_scale_units": {
+          "tab": "setup",
+          "keys": [
+            113,
+            232
+          ],
+          "label": "FOCUS SCALE UNITS"
+        },
+        "setup.display_custom_setting": {
+          "tab": "setup",
+          "keys": [
+            113,
+            233
+          ],
+          "label": "DISP. CUSTOM SETTING"
+        },
+        "setup.large_indicators_mode_evf": {
+          "tab": "setup",
+          "keys": [
+            113,
+            235
+          ],
+          "label": "LARGE INDICATORS MODE(EVF)"
+        },
+        "setup.large_indicators_mode_lcd": {
+          "tab": "setup",
+          "keys": [
+            113,
+            236
+          ],
+          "label": "LARGE INDICATORS MODE(LCD)"
+        },
+        "setup.large_indicators_display_setting": {
+          "tab": "setup",
+          "keys": [
+            113,
+            237
+          ],
+          "label": "LARGE INDICATORS DISP. SETTING"
+        },
+        "setup.edit_save_quick_menu": {
+          "tab": "setup",
+          "keys": [
+            88,
+            239
+          ],
+          "label": "EDIT/SAVE QUICK MENU"
+        },
+        "setup.fn_ae_l_af_l_button_setting": {
+          "tab": "setup",
+          "keys": [
+            88,
+            240
+          ],
+          "label": "Fn/AE-L/AF-L BUTTON SETTING"
+        },
+        "setup.selector_button_setting": {
+          "tab": "setup",
+          "keys": [
+            88,
+            242
+          ],
+          "label": "SELECTOR BUTTON SETTING"
+        },
+        "setup.command_dial_setting": {
+          "tab": "setup",
+          "keys": [
+            88,
+            241
+          ],
+          "label": "COMMAND DIAL SETTING"
+        },
+        "setup.shutter_af": {
+          "tab": "setup",
+          "keys": [
+            88,
+            244
+          ],
+          "label": "SHUTTER AF"
+        },
+        "setup.shutter_ae": {
+          "tab": "setup",
+          "keys": [
+            88,
+            245
+          ],
+          "label": "SHUTTER AE"
+        },
+        "setup.shoot_without_lens": {
+          "tab": "setup",
+          "keys": [
+            88,
+            246
+          ],
+          "label": "SHOOT WITHOUT LENS"
+        },
+        "setup.focus_ring": {
+          "tab": "setup",
+          "keys": [
+            88,
+            247
+          ],
+          "label": "FOCUS RING"
+        },
+        "shooting.ae_af_lock_mode": {
+          "tab": "setup",
+          "keys": [
+            88,
+            249
+          ],
+          "label": "AE/AF-LOCK MODE"
+        },
+        "setup.aperture_setting": {
+          "tab": "setup",
+          "keys": [
+            88,
+            251
+          ],
+          "label": "APERTURE SETTING"
+        },
+        "setup.touch_screen_setting": {
+          "tab": "setup",
+          "keys": [
+            88,
+            252
+          ],
+          "label": "TOUCH SCREEN SETTING"
+        },
+        "setup.auto_power_off": {
+          "tab": "setup",
+          "keys": [
+            114,
+            0
+          ],
+          "label": "AUTO POWER OFF"
+        },
+        "setup.performance": {
+          "tab": "setup",
+          "keys": [
+            114,
+            3
+          ],
+          "label": "PERFORMANCE"
+        },
+        "setup.frame_number": {
+          "tab": "setup",
+          "keys": [
+            67,
+            216
+          ],
+          "label": "FRAME NO."
+        },
+        "setup.save_org_image": {
+          "tab": "setup",
+          "keys": [
+            67,
+            217
+          ],
+          "label": "SAVE ORG IMAGE"
+        },
+        "setup.edit_file_name": {
+          "tab": "setup",
+          "keys": [
+            67,
+            218
+          ],
+          "label": "EDIT FILE NAME"
+        },
+        "setup.copyright_info": {
+          "tab": "setup",
+          "keys": [
+            67,
+            70
+          ],
+          "label": "COPYRIGHT INFO"
+        },
+        "setup.wireless_settings": {
+          "tab": "setup",
+          "keys": [
+            14,
+            0
+          ],
+          "label": "WIRELESS SETTINGS"
+        },
+        "setup.pc_auto_save_setting": {
+          "tab": "setup",
+          "keys": [
+            14,
+            1
+          ],
+          "label": "PC AUTO SAVE SETTING"
+        },
+        "setup.geotagging_set_up": {
+          "tab": "setup",
+          "keys": [
+            14,
+            2
+          ],
+          "label": "GEOTAGGING SET-UP"
+        },
+        "setup.printer_connection_setting": {
+          "tab": "setup",
+          "keys": [
+            14,
+            3
+          ],
+          "label": "PRINTER CONNECTION SETTING"
+        },
+        "setup.pc_connection_mode": {
+          "tab": "setup",
+          "keys": [
+            14,
+            4
+          ],
+          "label": "PC CONNECTION MODE"
+        }
+      }
+    },
+    "xe3-132": {
+      "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+      "rows": {
+        "shooting.image_size": {
+          "tab": "image",
+          "keys": [
+            62
+          ],
+          "label": "IMAGE SIZE"
+        },
+        "shooting.image_quality": {
+          "tab": "image",
+          "keys": [
+            64
+          ],
+          "label": "IMAGE QUALITY"
+        },
+        "shooting.raw_recording": {
+          "tab": "image",
+          "keys": [
+            203
+          ],
+          "label": "RAW RECORDING"
+        },
+        "shooting.film_simulation": {
+          "tab": "image",
+          "keys": [
+            25
+          ],
+          "label": "FILM SIMULATION"
+        },
+        "shooting.grain_effect": {
+          "tab": "image",
+          "keys": [
+            204
+          ],
+          "label": "GRAIN EFFECT"
+        },
+        "shooting.dynamic_range": {
+          "tab": "image",
+          "keys": [
+            26
+          ],
+          "label": "DYNAMIC RANGE"
+        },
+        "shooting.white_balance": {
+          "tab": "image",
+          "keys": [
+            32
+          ],
+          "label": "WHITE BALANCE"
+        },
+        "shooting.highlight_tone": {
+          "tab": "image",
+          "keys": [
+            30
+          ],
+          "label": "HIGHLIGHT TONE"
+        },
+        "shooting.shadow_tone": {
+          "tab": "image",
+          "keys": [
+            31
+          ],
+          "label": "SHADOW TONE"
+        },
+        "shooting.color": {
+          "tab": "image",
+          "keys": [
+            3
+          ],
+          "label": "COLOR"
+        },
+        "shooting.sharpness": {
+          "tab": "image",
+          "keys": [
+            29
+          ],
+          "label": "SHARPNESS"
+        },
+        "shooting.noise_reduction": {
+          "tab": "image",
+          "keys": [
+            33
+          ],
+          "label": "NOISE REDUCTION"
+        },
+        "shooting.long_exposure_nr": {
+          "tab": "image",
+          "keys": [
+            95
+          ],
+          "label": "LONG EXPOSURE NR"
+        },
+        "shooting.lens_modulation_optimizer": {
+          "tab": "image",
+          "keys": [
+            96
+          ],
+          "label": "LENS MODULATION OPTIMIZER"
+        },
+        "shooting.color_space": {
+          "tab": "image",
+          "keys": [
+            94
+          ],
+          "label": "COLOR SPACE"
+        },
+        "shooting.pixel_mapping": {
+          "tab": "image",
+          "keys": [
+            205
+          ],
+          "label": "PIXEL MAPPING"
+        },
+        "shooting.custom_setting": {
+          "tab": "image",
+          "keys": [
+            97
+          ],
+          "label": "SELECT CUSTOM SETTING"
+        },
+        "shooting.edit_custom_setting": {
+          "tab": "image",
+          "keys": [
+            98
+          ],
+          "label": "EDIT/SAVE CUSTOM SETTING"
+        },
+        "af_mf.focus_area": {
+          "tab": "focus",
+          "keys": [
+            51
+          ],
+          "label": "FOCUS AREA"
+        },
+        "af_mf.af_mode": {
+          "tab": "focus",
+          "keys": [
+            41
+          ],
+          "label": "AF MODE"
+        },
+        "af_mf.af_c_custom_settings": {
+          "tab": "focus",
+          "keys": [
+            43
+          ],
+          "label": "AF-C CUSTOM SETTINGS"
+        },
+        "af_mf.af_point_display": {
+          "tab": "focus",
+          "keys": [
+            44
+          ],
+          "label": "AF POINT DISPLAY"
+        },
+        "af_mf.number_of_focus_points": {
+          "tab": "focus",
+          "keys": [
+            206
+          ],
+          "label": "NUMBER OF FOCUS POINTS"
+        },
+        "af_mf.pre_af": {
+          "tab": "focus",
+          "keys": [
+            13
+          ],
+          "label": "PRE-AF"
+        },
+        "af_mf.af_illuminator": {
+          "tab": "focus",
+          "keys": [
+            82
+          ],
+          "label": "AF ILLUMINATOR"
+        },
+        "af_mf.face_eye_detection": {
+          "tab": "focus",
+          "keys": [
+            20
+          ],
+          "label": "FACE/EYE DETECTION SETTING"
+        },
+        "af_mf.af_mf": {
+          "tab": "focus",
+          "keys": [
+            208
+          ],
+          "label": "AF+MF"
+        },
+        "shooting.mf_assist": {
+          "tab": "focus",
+          "keys": [
+            126
+          ],
+          "label": "MF ASSIST"
+        },
+        "af_mf.focus_check": {
+          "tab": "focus",
+          "keys": [
+            124
+          ],
+          "label": "FOCUS CHECK"
+        },
+        "shooting.interlock_spot_ae_focus_area": {
+          "tab": "focus",
+          "keys": [
+            24
+          ],
+          "label": "INTERLOCK SPOT AE & FOCUS AREA"
+        },
+        "af_mf.instant_af_setting": {
+          "tab": "focus",
+          "keys": [
+            209
+          ],
+          "label": "INSTANT AF SETTING"
+        },
+        "af_mf.depth_of_field_scale": {
+          "tab": "focus",
+          "keys": [
+            210
+          ],
+          "label": "DEPTH-OF-FIELD SCALE"
+        },
+        "af_mf.release_focus_priority": {
+          "tab": "focus",
+          "keys": [
+            211
+          ],
+          "label": "RELEASE/FOCUS PRIORITY"
+        },
+        "shooting.touch_screen_mode": {
+          "tab": "focus",
+          "keys": [
+            83
+          ],
+          "label": "TOUCH SCREEN MODE"
+        },
+        "shooting.scene_position": {
+          "tab": "rec",
+          "keys": [
+            55
+          ],
+          "label": "SCENE POSITION"
+        },
+        "shooting.self_timer": {
+          "tab": "rec",
+          "keys": [
+            46
+          ],
+          "label": "SELF-TIMER"
+        },
+        "shooting.interval_timer_shooting": {
+          "tab": "rec",
+          "keys": [
+            136
+          ],
+          "label": "INTERVAL TIMER SHOOTING"
+        },
+        "shooting.photometry": {
+          "tab": "rec",
+          "keys": [
+            23
+          ],
+          "label": "PHOTOMETRY"
+        },
+        "shooting.shutter_type": {
+          "tab": "rec",
+          "keys": [
+            141
+          ],
+          "label": "SHUTTER TYPE"
+        },
+        "shooting.is_mode": {
+          "tab": "rec",
+          "keys": [
+            61
+          ],
+          "label": "IS MODE"
+        },
+        "shooting.iso": {
+          "tab": "rec",
+          "keys": [
+            0
+          ],
+          "label": "ISO"
+        },
+        "shooting.mount_adaptor_setting": {
+          "tab": "rec",
+          "keys": [
+            11
+          ],
+          "label": "MOUNT ADAPTOR SETTING"
+        },
+        "shooting.wireless_communication": {
+          "tab": "rec",
+          "keys": [
+            84
+          ],
+          "label": "WIRELESS COMMUNICATION"
+        },
+        "shooting.flash_setup": {
+          "tab": "flash",
+          "keys": [
+            92
+          ],
+          "label": "FLASH FUNCTION SETTING"
+        },
+        "flash.red_eye_removal": {
+          "tab": "flash",
+          "keys": [
+            214
+          ],
+          "label": "RED EYE REMOVAL"
+        },
+        "flash.ttl_lock_mode": {
+          "tab": "flash",
+          "keys": [
+            217
+          ],
+          "label": "TTL-LOCK MODE"
+        },
+        "flash.led_light_setting": {
+          "tab": "flash",
+          "keys": [
+            213
+          ],
+          "label": "LED LIGHT SETTING"
+        },
+        "flash.master_setting": {
+          "tab": "flash",
+          "keys": [
+            215
+          ],
+          "label": "MASTER SETTING"
+        },
+        "flash.ch_setting": {
+          "tab": "flash",
+          "keys": [
+            216
+          ],
+          "label": "CH SETTING"
+        },
+        "movie.movie_mode": {
+          "tab": "movie",
+          "keys": [
+            5
+          ],
+          "label": "MOVIE MODE"
+        },
+        "movie.movie_af_mode": {
+          "tab": "movie",
+          "keys": [
+            42
+          ],
+          "label": "MOVIE AF MODE"
+        },
+        "movie.hdmi_output_info_display": {
+          "tab": "movie",
+          "keys": [
+            8
+          ],
+          "label": "HDMI OUTPUT INFO DISPLAY"
+        },
+        "movie.movie_output_4k": {
+          "tab": "movie",
+          "keys": [
+            9
+          ],
+          "label": "4K MOVIE OUTPUT"
+        },
+        "movie.hdmi_rec_control": {
+          "tab": "movie",
+          "keys": [
+            139
+          ],
+          "label": "HDMI REC CONTROL"
+        },
+        "movie.mic_level_adjustment": {
+          "tab": "movie",
+          "keys": [
+            138
+          ],
+          "label": "MIC LEVEL ADJUSTMENT"
+        },
+        "movie.mic_remote_release": {
+          "tab": "movie",
+          "keys": [
+            60
+          ],
+          "label": "MIC/REMOTE RELEASE"
+        },
+        "setup.user_setting": {
+          "tab": "setup",
+          "keys": [
+            159
+          ],
+          "label": "USER SETTING"
+        },
+        "setup.sound_set_up": {
+          "tab": "setup",
+          "keys": [
+            113
+          ],
+          "label": "SOUND SET-UP"
+        },
+        "setup.screen_set_up": {
+          "tab": "setup",
+          "keys": [
+            114
+          ],
+          "label": "SCREEN SET-UP"
+        },
+        "setup.button_dial_setting": {
+          "tab": "setup",
+          "keys": [
+            89
+          ],
+          "label": "BUTTON/DIAL SETTING"
+        },
+        "setup.power_management": {
+          "tab": "setup",
+          "keys": [
+            115
+          ],
+          "label": "POWER MANAGEMENT"
+        },
+        "setup.save_data_set_up": {
+          "tab": "setup",
+          "keys": [
+            68
+          ],
+          "label": "SAVE DATA SET-UP"
+        },
+        "setup.connection_setting": {
+          "tab": "setup",
+          "keys": [
+            14
+          ],
+          "label": "CONNECTION SETTING"
+        },
+        "setup.format": {
+          "tab": "setup",
+          "keys": [
+            159,
+            128
+          ],
+          "label": "FORMAT"
+        },
+        "setup.date_time": {
+          "tab": "setup",
+          "keys": [
+            159,
+            112
+          ],
+          "label": "DATE/TIME"
+        },
+        "setup.time_difference": {
+          "tab": "setup",
+          "keys": [
+            159,
+            145
+          ],
+          "label": "TIME DIFFERENCE"
+        },
+        "setup.language": {
+          "tab": "setup",
+          "keys": [
+            159,
+            130
+          ],
+          "label": "/LANG."
+        },
+        "setup.my_menu_setting": {
+          "tab": "setup",
+          "keys": [
+            159,
+            160
+          ],
+          "label": "MY MENU SETTING"
+        },
+        "setup.sensor_cleaning": {
+          "tab": "setup",
+          "keys": [
+            159,
+            161
+          ],
+          "label": "SENSOR CLEANING"
+        },
+        "setup.reset": {
+          "tab": "setup",
+          "keys": [
+            159,
+            153
+          ],
+          "label": "RESET"
+        },
+        "setup.af_beep_volume": {
+          "tab": "setup",
+          "keys": [
+            113,
+            117
+          ],
+          "label": "AF BEEP VOL."
+        },
+        "setup.self_timer_beep_volume": {
+          "tab": "setup",
+          "keys": [
+            113,
+            118
+          ],
+          "label": "SELF-TIMER BEEP VOL."
+        },
+        "setup.operation_volume": {
+          "tab": "setup",
+          "keys": [
+            113,
+            116
+          ],
+          "label": "OPERATION VOL."
+        },
+        "setup.shutter_volume": {
+          "tab": "setup",
+          "keys": [
+            113,
+            120
+          ],
+          "label": "SHUTTER VOLUME"
+        },
+        "setup.shutter_sound": {
+          "tab": "setup",
+          "keys": [
+            113,
+            121
+          ],
+          "label": "SHUTTER SOUND"
+        },
+        "setup.playback_volume": {
+          "tab": "setup",
+          "keys": [
+            113,
+            125
+          ],
+          "label": "PLAYBACK VOLUME"
+        },
+        "setup.evf_brightness": {
+          "tab": "setup",
+          "keys": [
+            114,
+            225
+          ],
+          "label": "EVF BRIGHTNESS"
+        },
+        "setup.evf_color": {
+          "tab": "setup",
+          "keys": [
+            114,
+            226
+          ],
+          "label": "EVF COLOR"
+        },
+        "setup.lcd_brightness": {
+          "tab": "setup",
+          "keys": [
+            114,
+            227
+          ],
+          "label": "LCD BRIGHTNESS"
+        },
+        "setup.lcd_color": {
+          "tab": "setup",
+          "keys": [
+            114,
+            228
+          ],
+          "label": "LCD COLOR"
+        },
+        "setup.image_display": {
+          "tab": "setup",
+          "keys": [
+            114,
+            229
+          ],
+          "label": "IMAGE DISP."
+        },
+        "setup.evf_autorotate_displays": {
+          "tab": "setup",
+          "keys": [
+            114,
+            230
+          ],
+          "label": "EVF AUTOROTATE DISPLAYS"
+        },
+        "setup.preview_exposure_white_balance_in_manual_mode": {
+          "tab": "setup",
+          "keys": [
+            114,
+            231
+          ],
+          "label": "PREVIEW EXP./WB IN MANUAL MODE"
+        },
+        "setup.preview_picture_effect": {
+          "tab": "setup",
+          "keys": [
+            114,
+            232
+          ],
+          "label": "PREVIEW PIC. EFFECT"
+        },
+        "setup.framing_guideline": {
+          "tab": "setup",
+          "keys": [
+            114,
+            233
+          ],
+          "label": "FRAMING GUIDELINE"
+        },
+        "setup.autorotate_playback": {
+          "tab": "setup",
+          "keys": [
+            114,
+            234
+          ],
+          "label": "AUTOROTATE PB"
+        },
+        "setup.focus_scale_units": {
+          "tab": "setup",
+          "keys": [
+            114,
+            235
+          ],
+          "label": "FOCUS SCALE UNITS"
+        },
+        "setup.display_custom_setting": {
+          "tab": "setup",
+          "keys": [
+            114,
+            236
+          ],
+          "label": "DISP. CUSTOM SETTING"
+        },
+        "setup.large_indicators_mode_evf": {
+          "tab": "setup",
+          "keys": [
+            114,
+            238
+          ],
+          "label": "LARGE INDICATORS MODE(EVF)"
+        },
+        "setup.large_indicators_mode_lcd": {
+          "tab": "setup",
+          "keys": [
+            114,
+            239
+          ],
+          "label": "LARGE INDICATORS MODE(LCD)"
+        },
+        "setup.large_indicators_display_setting": {
+          "tab": "setup",
+          "keys": [
+            114,
+            240
+          ],
+          "label": "LARGE INDICATORS DISP. SETTING"
+        },
+        "setup.edit_save_quick_menu": {
+          "tab": "setup",
+          "keys": [
+            89,
+            242
+          ],
+          "label": "EDIT/SAVE QUICK MENU"
+        },
+        "setup.fn_ae_l_af_l_button_setting": {
+          "tab": "setup",
+          "keys": [
+            89,
+            243
+          ],
+          "label": "Fn/AE-L/AF-L BUTTON SETTING"
+        },
+        "setup.command_dial_setting": {
+          "tab": "setup",
+          "keys": [
+            89,
+            244
+          ],
+          "label": "COMMAND DIAL SETTING"
+        },
+        "setup.shutter_af": {
+          "tab": "setup",
+          "keys": [
+            89,
+            251
+          ],
+          "label": "SHUTTER AF"
+        },
+        "setup.shutter_ae": {
+          "tab": "setup",
+          "keys": [
+            89,
+            252
+          ],
+          "label": "SHUTTER AE"
+        },
+        "setup.shoot_without_lens": {
+          "tab": "setup",
+          "keys": [
+            89,
+            253
+          ],
+          "label": "SHOOT WITHOUT LENS"
+        },
+        "setup.focus_ring": {
+          "tab": "setup",
+          "keys": [
+            89,
+            255
+          ],
+          "label": "FOCUS RING"
+        },
+        "shooting.ae_af_lock_mode": {
+          "tab": "setup",
+          "keys": [
+            89,
+            257
+          ],
+          "label": "AE/AF-LOCK MODE"
+        },
+        "setup.aperture_setting": {
+          "tab": "setup",
+          "keys": [
+            89,
+            259
+          ],
+          "label": "APERTURE SETTING"
+        },
+        "setup.touch_screen_setting": {
+          "tab": "setup",
+          "keys": [
+            89,
+            260
+          ],
+          "label": "TOUCH SCREEN SETTING"
+        },
+        "setup.auto_power_off": {
+          "tab": "setup",
+          "keys": [
+            115,
+            0
+          ],
+          "label": "AUTO POWER OFF"
+        },
+        "setup.performance": {
+          "tab": "setup",
+          "keys": [
+            115,
+            3
+          ],
+          "label": "PERFORMANCE"
+        },
+        "setup.frame_number": {
+          "tab": "setup",
+          "keys": [
+            68,
+            219
+          ],
+          "label": "FRAME NO."
+        },
+        "setup.save_org_image": {
+          "tab": "setup",
+          "keys": [
+            68,
+            220
+          ],
+          "label": "SAVE ORG IMAGE"
+        },
+        "setup.edit_file_name": {
+          "tab": "setup",
+          "keys": [
+            68,
+            221
+          ],
+          "label": "EDIT FILE NAME"
+        },
+        "setup.copyright_info": {
+          "tab": "setup",
+          "keys": [
+            68,
+            71
+          ],
+          "label": "COPYRIGHT INFO"
+        },
+        "setup.pc_auto_save_setting": {
+          "tab": "setup",
+          "keys": [
+            14,
+            2
+          ],
+          "label": "PC AUTO SAVE SETTING"
+        },
+        "setup.printer_connection_setting": {
+          "tab": "setup",
+          "keys": [
+            14,
+            5
+          ],
+          "label": "PRINTER CONNECTION SETTING"
+        },
+        "setup.pc_connection_mode": {
+          "tab": "setup",
+          "keys": [
+            14,
+            6
+          ],
+          "label": "PC CONNECTION MODE"
+        }
+      }
+    }
+  }
+}

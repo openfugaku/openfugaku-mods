@@ -1,0 +1,2 @@
+{"prefix":"menu_setup","generate":[{"script":"menu_setup.py","target":true}],
+ "icons":{"menu_style_item.menu.icon":{"svg":"icons/menu_style.svg"}}}

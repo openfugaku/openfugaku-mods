@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_clip_length",
+  "x-output-basename": "clip_length.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "length": {"type": "string", "enum": ["stock", "29m59s", "unlimited"], "default": "stock"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

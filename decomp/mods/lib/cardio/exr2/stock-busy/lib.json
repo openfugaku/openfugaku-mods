@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "Whether stock's storage is busy, from its completion tokens and pending operations",
+  "flags": "-Os",
+  "stock_package": "target",
+  "aliases": {
+    "completion_token_slots": "storage_completion_token_acquire:completion_token_slots"
+  }
+}

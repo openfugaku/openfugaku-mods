@@ -1,0 +1,32 @@
+{
+  "description": "Loads, relocates, runs and unloads extension images from the SD card pack.",
+  "libs": [
+    "libc",
+    "event",
+    "work", "lifetime/work",
+    "cardio",
+    "checksum",
+    "caches",
+    "lifetime",
+    "spare-memory"
+  ],
+  "target_fields": [
+    "uncached_alias"
+  ],
+  "target_libs": {
+    "x70-110": ["extension/x70-110", "memory/exr2/runtime"],
+    "xt10-131": ["extension/xt10-131"],
+    "x100t-111": ["extension/xt10-131"],
+    "xt20-211": ["extension/xt20-211"],
+    "xt30-201": []
+  },
+  "events": [
+    "FM_ExtensionChanged"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "sources": [
+    "loader.c"
+  ]
+}

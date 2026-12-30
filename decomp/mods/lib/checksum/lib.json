@@ -1,0 +1,2 @@
+{"layer": "pure",
+"description":"CRC32/IEEE for on-card records and memory transports.","architectures":["arm32","aarch64"]}

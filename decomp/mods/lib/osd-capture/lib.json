@@ -1,0 +1,10 @@
+{
+  "description": "Stock's shooting-display objects, copied each display update for a client that draws them",
+  "soc_libs": {
+    "exr2": [
+      "osd-capture/exr2"
+    ]
+  },
+  "flags": "-O2 -std=gnu99",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"}
+}

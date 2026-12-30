@@ -1,0 +1,7 @@
+{
+  "name": "sunset-flash",
+  "layer": "feature",
+  "description": "SUNSET FLASH in SHOOTING SETTING: a deep, slightly dark background with people in focus and lit by the flash, without setting exposure or flash compensation",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "feature": {"key": 4191}
+}

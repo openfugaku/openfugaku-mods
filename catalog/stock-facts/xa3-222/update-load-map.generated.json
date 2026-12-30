@@ -1,0 +1,194 @@
+{
+ "format_version": 2,
+ "firmware_id": "xa3-222",
+ "firmware_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+ "facts": {
+  "load_map": {
+   "value": {
+    "table_dat": 4352,
+    "table_address": 4096,
+    "flash_dat_bias": 256,
+    "loader_dat": 256,
+    "loader_size": 5888,
+    "units": [
+     {
+      "id": 0,
+      "name": "vector",
+      "descriptor_dat": 256,
+      "address": 0,
+      "declared_size": 68,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 256,
+       "size": 68,
+       "compression": "raw",
+       "decoded_size": 68,
+       "sha256": "b8e4a5b47f5403ec723d19b8339f652a0326f646ff7750173ea4c0de26ab7bdb"
+      },
+      "role": "resident"
+     },
+     {
+      "id": 1,
+      "name": "itcm",
+      "descriptor_dat": 384,
+      "address": 128,
+      "declared_size": 236,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 384,
+       "size": 236,
+       "compression": "raw",
+       "decoded_size": 236,
+       "sha256": "9552d983896bf25b6f9a9074a2e43d20af720976fb84ba20ae9a8d606ced2619"
+      },
+      "role": "resident"
+     },
+     {
+      "id": 2,
+      "name": "secinfo",
+      "descriptor_dat": 4352,
+      "address": 4096,
+      "declared_size": 1792,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 4352,
+       "size": 1792,
+       "compression": "raw",
+       "decoded_size": 1792,
+       "sha256": "b38bc9dd2d7ce37a80cff3dd909dbde2f633c340f3a3f02a2debfce6605cfd1d"
+      },
+      "role": "data"
+     },
+     {
+      "id": 3,
+      "name": "syscall",
+      "descriptor_dat": 6400,
+      "address": 6144,
+      "declared_size": 12,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 6400,
+       "size": 12,
+       "compression": "raw",
+       "decoded_size": 12,
+       "sha256": "f5ecea818fd68dc7af46d56a7d304ccf5db09630579a782fe22234c10731f9c1"
+      },
+      "role": "resident"
+     },
+     {
+      "id": 4,
+      "name": "text",
+      "descriptor_dat": 8448,
+      "address": 8192,
+      "declared_size": 5334680,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 8448,
+       "size": 3633347,
+       "compression": "ghs-lzss",
+       "decoded_size": 5334680,
+       "sha256": "296a56b32cebbfaacd1cc53e967e1dd9c748a9402ef7f5cea200427fa0938ad9"
+      },
+      "role": "resident"
+     },
+     {
+      "id": 5,
+      "name": "rodata",
+      "descriptor_dat": 3643648,
+      "address": 5343232,
+      "declared_size": 8872684,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 3643648,
+       "size": 2954699,
+       "compression": "ghs-lzss",
+       "decoded_size": 8872684,
+       "sha256": "23b494641285463b4b6d34659df29a555b7e461543db24f38e43b0b544354693"
+      },
+      "role": "data"
+     },
+     {
+      "id": 6,
+      "name": "data",
+      "descriptor_dat": 6598912,
+      "address": 3235442688,
+      "declared_size": 291688,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "source": {
+       "dat_offset": 6598912,
+       "size": 121891,
+       "compression": "ghs-lzss",
+       "decoded_size": 291688,
+       "sha256": "c40f4863c5754f342fcf8d9071a88ce4125420c3a0de535b981b3ccec7c3f4db"
+      },
+      "role": "data"
+     }
+    ],
+    "overlay_banks": []
+   },
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  },
+  "integrity": {
+   "value": {
+    "update_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+    "units": "decoded SHA-256 in load_map",
+    "stock_checks": "len-sections container verified",
+    "checks_complete": true
+   },
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  },
+  "ram_plans": {
+   "value": {
+    "full": {
+     "units": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  },
+  "blank_storage": {
+   "value": null,
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  },
+  "sd_packaging": {
+   "value": {
+    "strategy": "len-sections-payload",
+    "format": "LEN"
+   },
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  },
+  "qualification": {
+   "value": {
+    "accepted": true
+   },
+   "locator": "sd_boot.locate.len_sections",
+   "emulator_confirmed": false
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Bounded slices for long asset preparation, over the caller's clock and wait",
+  "prefix": "Focal_AssetWork",
+  "flags": "-O2 -std=gnu99"
+}

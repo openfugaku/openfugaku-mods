@@ -1,0 +1,9 @@
+{
+  "name": "multiple-exposure-control",
+  "layer": "feature",
+  "description": "MULTIPLE EXPOSURE CONTROL for the stock MULTIPLE EXPOSURE, after the newer bodies",
+  "flags": "-std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 350
+  }
+}

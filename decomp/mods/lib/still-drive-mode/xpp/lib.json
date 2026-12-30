@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "STILL IMAGE modes of features on X-Processor Pro: a value of BKT SELECT and DRIVE DIAL over the single-frame drive",
+  "prefix": "FM_StillDriveMode",
+  "flags": "-std=gnu99"
+}

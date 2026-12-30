@@ -1,0 +1,51 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "The Rewinder",
+  "author": "Nathalie Boucry (Fujifilm FS RECIPE)",
+  "source_url": "https://www.fujifilm-x.com/en-us/stories/classic-neg-fs-recipe-x-nathalie-boucry",
+  "source_attribution": "Fujifilm; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 1,
+    "shift_blue": -5
+  },
+  "highlight": 0.5,
+  "shadow": -1.5,
+  "color": -1,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "clarity": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "highlight": 1,
+      "shadow": -2
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF; ISO not given -> AUTO 1 (200-6400, 1/60)"
+}

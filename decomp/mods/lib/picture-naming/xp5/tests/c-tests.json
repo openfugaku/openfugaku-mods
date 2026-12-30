@@ -1,0 +1,17 @@
+{
+  "picture_naming_xp5_folder": {
+    "sources": [
+      "folder_check.c"
+    ],
+    "includes": [
+      "..",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "cardio_stock_idle": {
+    "sources": ["stock_idle_check.c", "../arch/aarch64/stock_idle.c"],
+    "includes": ["../arch/aarch64", "../../../../../../../repos/utest.h"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

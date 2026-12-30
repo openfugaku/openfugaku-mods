@@ -1,0 +1,4 @@
+{
+  "description": "X70 1.10 UI half-press sender and native completion adapter",
+  "libs": ["event", "record-half-press", "menu", "lifetime"]
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Remove one verified original JPEG and refresh the camera's image catalog.",
+  "prefix": "FM_RecErase"
+}

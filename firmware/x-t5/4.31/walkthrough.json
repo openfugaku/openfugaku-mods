@@ -1,0 +1,663 @@
+{
+  "schema": 1,
+  "firmware_id": "xt5-431",
+  "firmware_sha256": "790d6deecf26766188b0e506e40645e6b816addfeba39a52334349405421724e",
+  "body_id": "xt5",
+  "implementations": {
+    "camera": "emulator.viewer.xp5.walkthrough:XP5Camera",
+    "inventory": "emulator.viewer.xp5.mod_build:ModBuild"
+  },
+  "profile": {
+    "kind": "configuration",
+    "configuration_id": "xt5-431",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "menu_ok_button": "MENU",
+      "disp_back_bluetooth_button": "BACK",
+      "selector_up_button": "UP",
+      "selector_down_button": "DOWN",
+      "selector_left_button": "LEFT",
+      "selector_right_button": "RIGHT",
+      "quick_menu_button": "Q",
+      "playback_button": "PLAY",
+      "delete_button": "DELETE",
+      "view_mode_button": "VIEW",
+      "fn1_button": "FN1",
+      "fn2_button": "FN2",
+      "ael_button": "AEL",
+      "af_on_button": "AFON",
+      "rear_command_dial": "REAR_PUSH",
+      "front_command_dial": "FRONT_PUSH"
+    },
+    "pads": {
+      "focus_stick": {
+        "up": "STICK_UP",
+        "down": "STICK_DOWN",
+        "left": "STICK_LEFT",
+        "right": "STICK_RIGHT",
+        "up_left": "STICK_UL",
+        "up_right": "STICK_UR",
+        "down_left": "STICK_DL",
+        "down_right": "STICK_DR",
+        "press": "STICK_PUSH"
+      }
+    },
+    "turns": {
+      "rear_command_dial": {
+        "increase": "REAR+",
+        "decrease": "REAR-"
+      },
+      "front_command_dial": {
+        "increase": "FRONT+",
+        "decrease": "FRONT-"
+      }
+    },
+    "positions": {
+      "drive_dial": {
+        "dial": "drive",
+        "positions": {
+          "panorama": "PANO",
+          "ADV.": "ADV",
+          "BKT": "BKT",
+          "CH": "CH",
+          "CL": "CL",
+          "S": "S",
+          "HDR": "HDR"
+        }
+      },
+      "exposure_compensation_dial": {
+        "dial": "ev",
+        "positions": {
+          "C": "C",
+          "−3": "-3",
+          "−2": "-2",
+          "−1": "-1",
+          "0": "0",
+          "+1": "+1",
+          "+2": "+2",
+          "+3": "+3"
+        }
+      },
+      "shutter_speed_dial": {
+        "dial": "ss",
+        "positions": {
+          "A": "A",
+          "B": "B",
+          "T": "T",
+          "30 s–1/8000 s": "250"
+        }
+      },
+      "sensitivity_dial": {
+        "dial": "iso",
+        "positions": {
+          "A": "A",
+          "C": "C",
+          "125–12800": "800"
+        }
+      },
+      "focus_mode_selector": {
+        "dial": "focus",
+        "positions": {
+          "S": "S",
+          "C": "C",
+          "M": "M"
+        }
+      },
+      "still_movie_mode_dial": {
+        "dial": "mode",
+        "positions": {
+          "STILL": "STILL",
+          "MOVIE": "MOVIE"
+        }
+      },
+      "power_switch": {
+        "dial": "power",
+        "positions": {
+          "ON": "ON",
+          "OFF": "OFF"
+        }
+      }
+    },
+    "lens_ring": {
+      "control": "aperture_ring",
+      "initial": "A",
+      "word": {
+        "address": 38453176,
+        "width": 2
+      },
+      "lenses": [
+        "xf18-55-lens",
+        "xf50mmf1.0-r-wr-lens"
+      ],
+      "basis": "reviewed"
+    },
+    "key_basis": "reviewed",
+    "position_basis": "reviewed",
+    "shutter": {
+      "half": [
+        0,
+        0
+      ],
+      "full": [
+        0,
+        1
+      ],
+      "pressed_high": false,
+      "basis": "reviewed"
+    },
+    "key_hold_seconds": 0.15,
+    "acceptance": {
+      "scanner": {
+        "base": 29400232,
+        "stride": 40,
+        "stable_offset": 33
+      },
+      "keys": {
+        "MENU": 13,
+        "BACK": 15,
+        "AEL": 19,
+        "STICK_PUSH": 40,
+        "UP": 21,
+        "DOWN": 22,
+        "LEFT": 23,
+        "RIGHT": 24,
+        "AFON": 18,
+        "FN2": 26,
+        "VIEW": 28,
+        "DELETE": 16,
+        "Q": 17,
+        "FN1": 25,
+        "PLAY": 14,
+        "STICK_UP": 41,
+        "STICK_DOWN": 42,
+        "STICK_RIGHT": 43,
+        "STICK_LEFT": 44,
+        "STICK_UR": 45,
+        "STICK_DR": 46,
+        "STICK_UL": 47,
+        "STICK_DL": 48,
+        "REAR_PUSH": 30,
+        "FRONT_PUSH": 31,
+        "REAR+": 141,
+        "REAR-": 140,
+        "FRONT+": 142,
+        "FRONT-": 143
+      },
+      "positions": {
+        "drive": {
+          "PANO": [
+            139,
+            1,
+            70
+          ],
+          "ADV": [
+            138,
+            1,
+            71
+          ],
+          "BKT": [
+            133,
+            1,
+            72
+          ],
+          "CH": [
+            134,
+            1,
+            73
+          ],
+          "CL": [
+            135,
+            1,
+            74
+          ],
+          "S": [
+            136,
+            1,
+            75
+          ],
+          "HDR": [
+            137,
+            1,
+            76
+          ]
+        },
+        "ev": {
+          "C": [
+            88,
+            1,
+            69
+          ],
+          "-3": [
+            87,
+            1,
+            50
+          ],
+          "-2": [
+            84,
+            1,
+            53
+          ],
+          "-1": [
+            81,
+            1,
+            56
+          ],
+          "0": [
+            78,
+            1,
+            59
+          ],
+          "+1": [
+            75,
+            1,
+            62
+          ],
+          "+2": [
+            72,
+            1,
+            65
+          ],
+          "+3": [
+            69,
+            1,
+            68
+          ]
+        },
+        "ss": {
+          "A": [
+            89,
+            1,
+            10
+          ],
+          "B": [
+            106,
+            1,
+            26
+          ],
+          "T": [
+            105,
+            1,
+            25
+          ],
+          "250": [
+            95,
+            1,
+            16
+          ]
+        },
+        "iso": {
+          "A": [
+            107,
+            1,
+            27
+          ],
+          "C": [
+            108,
+            1,
+            28
+          ],
+          "800": [
+            117,
+            1,
+            41
+          ]
+        },
+        "focus": {
+          "S": [
+            130,
+            1,
+            77
+          ],
+          "C": [
+            131,
+            1,
+            78
+          ],
+          "M": [
+            132,
+            1,
+            79
+          ]
+        },
+        "mode": {
+          "STILL": [
+            29,
+            0,
+            7
+          ],
+          "MOVIE": [
+            29,
+            1,
+            7
+          ]
+        },
+        "power": {
+          "ON": [
+            12,
+            1,
+            0
+          ],
+          "OFF": [
+            12,
+            0,
+            0
+          ]
+        }
+      },
+      "basis": "reviewed"
+    },
+    "unsupported": {
+      "lens": "Lens identity, aperture and focus drive are observed (observation.lens)."
+    }
+  },
+  "execution": {
+    "max_render_instructions": 1500000000,
+    "step_instructions": 10000000,
+    "scheduling_quantum": 100,
+    "engine": "unicorn",
+    "execution_policy": "exact",
+    "basis": "reviewed"
+  },
+  "stock_budget": {
+    "guest_seconds": 75.0,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "boot": {
+    "budget": 12000000000,
+    "rec_settle_seconds": 2.0,
+    "ready_seconds": 23.0,
+    "camera_settings": {
+      "setup": "done",
+      "language": "en"
+    },
+    "positions": {
+      "drive_dial": "S",
+      "exposure_compensation_dial": "0",
+      "focus_mode_selector": "M"
+    },
+    "run_defaults": {
+      "shutter_speed_dial": "A",
+      "sensitivity_dial": "A",
+      "exposure_compensation_dial": "−3",
+      "drive_dial": "HDR",
+      "focus_mode_selector": "C",
+      "still_movie_mode_dial": "STILL",
+      "power_switch": "ON"
+    },
+    "environment": {
+      "XT5_STILL_PATH": "real",
+      "XT5_MOVIE_PATH": "real",
+      "XT5_LENS": "xf18-55"
+    },
+    "picture": "bars",
+    "picture_focus": "25%",
+    "card_files": {
+      "FUJIMOD.TXT": "FujiMod X-T5 stock walkthrough SD card\n"
+    },
+    "second_card_files": {
+      "FUJIMOD.TXT": "FujiMod X-T5 stock walkthrough SD card, slot 2\n"
+    },
+    "ready_basis": "reviewed",
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3
+  },
+  "observation": {
+    "display_output": 1,
+    "jpeg_decoder": "xp5-jpeg-decoder",
+    "movie_extension": ".MOV",
+    "key_event": {
+      "pointer": 33726232,
+      "handlers": [
+        20166952,
+        46656200
+      ],
+      "arguments": [
+        "x0",
+        "x1"
+      ],
+      "basis": "reviewed"
+    },
+    "basis": "reviewed",
+    "playback": {
+      "page": {
+        "address": 39309011,
+        "width": 1
+      },
+      "pages": {
+        "standard": 0,
+        "information_off": 1,
+        "information": 2
+      },
+      "osd_layers": {
+        "device": "lcdc",
+        "index": 1,
+        "register": 8,
+        "bits": [
+          20,
+          16
+        ]
+      },
+      "basis": "reviewed"
+    },
+    "lens": {
+      "device": "xp5-x-mount-lens",
+      "identification": {
+        "address": 37490616,
+        "bytes": 128,
+        "code_bytes": 8,
+        "registration": [
+          8,
+          16
+        ]
+      },
+      "focus_position": {
+        "address": 35764620,
+        "width": 2,
+        "signed": true
+      },
+      "basis": "reviewed",
+      "data": {
+        "store_pointer": 33975696,
+        "aperture_index": 7554560,
+        "f_numbers": 7480624,
+        "aperture_code_count": 7475074,
+        "zoom_step": 0,
+        "basis": "reviewed"
+      },
+      "aperture_command": {
+        "entry": 22239720,
+        "focus_mode": "afs"
+      },
+      "aperture_read_back": {
+        "address": 35764628,
+        "width": 4
+      },
+      "focus_commands": {
+        "target_entry": 22239252,
+        "stop_entry": 22239072
+      },
+      "af_result": {
+        "entry": 47054656,
+        "timeout_seconds": 2.0,
+        "evaluation_entry": 49976036
+      },
+      "basis_aperture": "reviewed",
+      "basis_focus": "reviewed"
+    },
+    "image_quality": {
+      "raw": {
+        "address": 39308072,
+        "width": 4,
+        "raw_with_jpeg": [
+          2
+        ]
+      },
+      "quality": {
+        "address": 39308504,
+        "width": 1
+      },
+      "fine_raw": 2,
+      "basis": "reviewed"
+    },
+    "raw_conversion": {
+      "settle_seconds": 1.0,
+      "create_seconds": 1.5,
+      "save_seconds": 10,
+      "basis": "reviewed"
+    },
+    "movie_playback": {
+      "state": {
+        "address": 64569352,
+        "width": 4
+      },
+      "descriptor": {
+        "address": 64569400,
+        "width": 8,
+        "states": {
+          "standby": 52226488,
+          "playing": 52226608,
+          "paused": 52226656
+        }
+      },
+      "states": {
+        "standby": 0,
+        "playing": 2,
+        "paused": 4
+      },
+      "codec": "xp5-codec",
+      "stream": {
+        "bank0": 89664,
+        "bank_size": 89696,
+        "high_index": 3
+      },
+      "image_banks": 89824,
+      "keys": {
+        "play": "down",
+        "pause": "down",
+        "stop": "up"
+      },
+      "standby_seconds": 5,
+      "play_seconds": 1.0,
+      "hold_seconds": 0.3,
+      "step_instructions": 1000000,
+      "basis": "reviewed"
+    },
+    "menu": {
+      "settle_seconds": 0.4,
+      "basis": "reviewed"
+    },
+    "card_slots": {
+      "nodes": [
+        "0xff9b0000",
+        "0xff9b4000"
+      ],
+      "kinds": [
+        "sd",
+        "sd"
+      ],
+      "selection": {
+        "select": {
+          "address": 39308153,
+          "width": 1,
+          "values": [
+            0,
+            1
+          ]
+        },
+        "setting": {
+          "address": 39308833,
+          "width": 1,
+          "sequential": 0,
+          "backup": 1,
+          "separate": 2
+        },
+        "route": {
+          "id": "select-slot",
+          "tab_down": 5,
+          "rows": [
+            5,
+            3
+          ]
+        },
+        "basis": "reviewed"
+      }
+    },
+    "ibis": {
+      "setting": {
+        "address": 39308059,
+        "width": 1
+      },
+      "route": {
+        "id": "is-mode",
+        "tab_down": 2,
+        "rows": [
+          12
+        ]
+      },
+      "modes": [
+        {
+          "id": "shooting-only",
+          "label": "IS MODE: SHOOTING ONLY",
+          "value": 1,
+          "operation": 3,
+          "companion_mode": 2
+        },
+        {
+          "id": "off",
+          "label": "IS MODE: OFF",
+          "value": 2,
+          "operation": 1,
+          "companion_mode": 0
+        },
+        {
+          "id": "continuous",
+          "label": "IS MODE: CONTINUOUS",
+          "value": 0,
+          "operation": 2,
+          "companion_mode": 1
+        }
+      ],
+      "companion": {
+        "operation": {
+          "address": 4196618812,
+          "width": 4
+        },
+        "state": {
+          "address": 4196619004,
+          "width": 1,
+          "running": 2
+        },
+        "mode": {
+          "address": 4196637388,
+          "width": 1
+        }
+      },
+      "stage": {
+        "device": "input-capture",
+        "settle_seconds": 0.3,
+        "frames": 1000,
+        "tolerance": 8
+      },
+      "basis": "reviewed"
+    },
+    "focus_result": {
+      "address": 79352840,
+      "width": 4,
+      "focused": [
+        0,
+        1
+      ],
+      "target": {
+        "address": 79352844,
+        "width": 2,
+        "signed": true
+      },
+      "basis": "reviewed"
+    }
+  }
+}

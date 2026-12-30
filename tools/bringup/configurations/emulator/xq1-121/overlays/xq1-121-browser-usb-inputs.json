@@ -1,0 +1,23 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "xq1-121-browser-usb-inputs",
+  "configuration_id": "xq1-121",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "secondary_bus_profile": "disabled"
+      },
+      "limits": [
+        "Explicit synthetic connected cable, charger status and endpoint timing; no physical-camera behavior qualification."
+      ],
+      "usb_connected": true,
+      "firmware_inputs_id": "xq1-121-browser-usb-inputs",
+      "hardware_notes": {
+        "/soc/register_maps/usb/basis": "reviewed",
+        "/board/service_controllers/usb/basis": "reviewed"
+      }
+    }
+  }
+}

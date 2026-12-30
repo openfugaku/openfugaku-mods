@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 40.5 36">
+  <title>RAW VIEW live-view indicator: RAW lettered over an open eye</title>
+  <path id="plate" fill-rule="evenodd" d="M7 3H33.5A5 5 0 0 1 38.5 8V28A5 5 0 0 1 33.5 33H7A5 5 0 0 1 2 28V8A5 5 0 0 1 7 3Z
+M5 19V6H10.5A3.5 3.5 0 0 1 11.6 12.8L14 19H11L8.9 13.5H8V19Z
+M8 8.5V11H10.2A1.25 1.25 0 0 0 10.2 8.5Z
+M14.2 19L18 6H21L24.8 19H22L21.4 16.5H17.6L17 19Z
+M18.2 14H20.8L19.5 9Z
+M24.6 6H27.4L28.4 13.5L29.6 9H31.4L32.6 13.5L33.6 6H36.4L34.2 19H31.8L30.5 14.5L29.2 19H26.8Z
+M7 26Q20.25 15.5 33.5 26Q20.25 36.5 7 26Z"/>
+  <path id="iris" d="M20.25 22.5A3.5 3.5 0 0 1 20.25 29.5A3.5 3.5 0 0 1 20.25 22.5Z"/>
+</svg>

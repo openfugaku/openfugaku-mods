@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "The film for movies as this camera's menus offer it: a list of its own, or the added films in the camera's own list.",
+  "prefix": "FM_MovieFilms"
+}

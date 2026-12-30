@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Cortex-R4 bodies with adjustment_capture_weighted_history located: its three per-cell 32-bit divides through the Thumb UDIV.",
+  "stock_package": "target",
+  "allow_raw": true
+}

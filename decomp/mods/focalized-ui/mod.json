@@ -1,0 +1,1218 @@
+{
+  "name": "focalized-ui",
+  "runtime_teardown": "complete",
+  "description": "Stock-backed SET-UP list pages rendered with Clay and GL",
+  "feature": {
+    "key": 110
+  },
+  "configurable": {
+    "FM_FOCALIZED_UI_NATIVE_REC": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  },
+  "requires_mods": [
+    "fujimod"
+  ],
+  "target_requires_mods": {
+    "x70-110": [
+      "controls"
+    ],
+    "xt20-211": [
+      "controls",
+      "card-films"
+    ]
+  },
+  "libs": [
+    "custom-settings",
+    "event",
+    "startup",
+    "osd-capture",
+    "gl-display",
+    "actions",
+    "actions/still-effect-modes",
+    "bindings",
+    "menu-tree",
+    "stock-menu",
+    "menu-provider-stock",
+    "menu-tree/exr2",
+    "action-provider-stock",
+    "stock-settings",
+    "resources/qfn-stock",
+    "resources/qfn-native",
+    "tasks",
+    "clay",
+    "focal/gl-renderer",
+    "screen-cache",
+    "focal/ui",
+    "focal/banners",
+    "focal-host",
+    "focal/components",
+    "stock-display",
+    "screen",
+    "memory",
+    "image-resample",
+    "spare-memory",
+    "settings",
+    "menu",
+    "menu/rows",
+    "menu-driver",
+    "drive-modes",
+    "menu-setup",
+    "fujimod-setup-page",
+    "fujimod-setup-page/body",
+    "glyphs",
+    "vectors",
+    "icons",
+    "camera-state",
+    "input",
+    "frame-telemetry",
+    "timer-clock",
+    "lifetime",
+    "log",
+    "features",
+    "work"
+  ],
+  "debug_sources": [
+    "perf_gpu_x70_110.c",
+    "telemetry_renderer.c",
+    "telemetry_x70_110.c"
+  ],
+  "flags": "-std=gnu99 -Wno-missing-braces",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16",
+    "aarch64": "-O2 -DFOCALIZED_STOCK_FACTS_ABSENT=1 -DFOCALIZED_FRAMES=Focal_RuntimePictures_frames -DFOCALIZED_XP5_STRIP_ROWS=48 -DFOCALIZED_XP5_RUNTIME_STORAGE=0xa5000"
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "requires_mods": [],
+    "debug_sources": [],
+    "sources": [
+      "focalized_log.c",
+      "session_log.c",
+      "menu_observation.c",
+      "menu_row_query.c",
+      "menu_stack_changed.c",
+      "MenuListPage.c",
+      "MenuConfirmation.c",
+      "MenuEditor.c",
+      "MenuModal.c",
+      "MenuSlider.c",
+      "MenuLivePicker.c",
+      "StockScreen.c",
+      "xp5/session.c",
+      "xp5/input.c",
+      "xp5/absent.c",
+      "xp5/artwork.c",
+      "xp5/camera.c",
+      "xp5/glyphs.c",
+      "xp5/menu_root.c",
+      "xp5/style.c",
+      "xp5/renderer.c",
+      "xp5/prewarm.c",
+      "xp5/timing.c",
+      "xp5/features.c",
+      "xp5/features_none.c",
+      "xp5/about.c",
+      "xp5/diagnostics.c",
+      "xp5/savelog.c",
+      "MenuActions.c",
+      "MenuPicker.c",
+      "MenuRows.c",
+      "MenuStack.c",
+      "MenuTabsPage.c",
+      "menu_tabs_marks.c",
+      "menu_rows.c",
+      "root.c",
+      "runtime_app.c",
+      "session.c",
+      "session_close.c",
+      "session_handoff.c",
+      "session_handover.c",
+      "session_input.c",
+      "session_lifecycle.c",
+      "session_publication.c",
+      "session_retry.c",
+      "session_teardown.c",
+      "shooting_layer.c"
+    ],
+    "libs": [
+      "event",
+      "actions",
+      "actions/still-effect-modes",
+      "menu-tree",
+      "stock-menu",
+      "stock-settings",
+      "clay",
+      "focal/gl-renderer",
+      "focal/ui",
+      "focal/banners",
+      "focal-host",
+      "focal/runtime-pictures",
+      "focal/runtime-pictures/icons",
+      "focal/runtime-pictures/gpu",
+      "gpu-session",
+      "json",
+      "icons",
+      "focal/components",
+      "menu",
+      "glyphs",
+      "glyphs-baked/pages",
+      "focal/latin-font",
+      "vectors",
+      "input",
+      "stock-display",
+      "log",
+      "resources",
+      "stock-menu-tree",
+      "stock-resources",
+      "stock-diagnostics",
+      "build-identity",
+      "fujimod-setup-page/body",
+      "settings",
+      "menu-projection/xp5",
+      "tasks"
+    ],
+    "feature": false
+  },
+  "sources": [
+    "alerts.c",
+    "appearance.c",
+    "appearance_colors.c",
+    "artwork_x70_110.c",
+    "badge_x70_110.c",
+    "component_resources_x70_110.c",
+    "confirmation_x70_110.c",
+    "direct_actions_x70_110.c",
+    "editor_date_time_x70_110.c",
+    "editor_interval_x70_110.c",
+    "editor_instax_x70_110.c",
+    "editor_time_difference_x70_110.c",
+    "menu_editor_x70_110.c",
+    "fn_setting.c",
+    "assignment_tabs.c",
+    "fn_setting_x70_110.c",
+    "footer_x70_110.c",
+    "frames_x70_110.c",
+    "frame_log_x70_110.c",
+    "focalized_log.c",
+    "session_log.c",
+    "focalized_main.c",
+    "host_settings_x70_110.c",
+    "input_profile_x70_110.c",
+    "open_keys.c",
+    "live_picker_x70_110.c",
+    "live_slider_x70_110.c",
+    "menu_artwork_x70_110.c",
+    "menu_labels_x70_110.c",
+    "menu_stack_changed.c",
+    "menu_tabs_x70_110.c",
+    "menu_views_x70_110.c",
+    "menu_observation.c",
+    "menu_row_query.c",
+    "MenuListPage.c",
+    "MenuActions.c",
+    "MenuConfirmation.c",
+    "MenuEditor.c",
+    "MenuFrames.c",
+    "MenuLivePicker.c",
+    "MenuModal.c",
+    "MenuKeyboard.c",
+    "MenuPicker.c",
+    "MenuQuickSlots.c",
+    "MenuRows.c",
+    "MenuSlider.c",
+    "MenuStack.c",
+    "MenuTabsPage.c",
+    "menu_tabs_marks.c",
+    "menu_quick_edit_x70_110.c",
+    "menu_rows.c",
+    "menu_structure_x70_110.c",
+    "custom_settings_x70_110.c",
+    "menu_style.c",
+    "menu_writes_x70_110.c",
+    "page_modal_x70_110.c",
+    "perf_gpu_x70_110.c",
+    "presentation_clock_x70_110.c",
+    "q_menu_ui.c",
+    "q_menu_view.c",
+    "q_menu_view_state.c",
+    "q_value.c",
+    "q_assignment_ui.c",
+    "q_assignment_view.c",
+    "q_menu_x70_110.c",
+    "q_value.c",
+    "setting_change.c",
+    "runtime_app.c",
+    "root.c",
+    "rec_display.c",
+    "shooting_layer.c",
+    "rows_x70_110.c",
+    "session.c",
+    "session_close.c",
+    "session_handoff.c",
+    "session_handover.c",
+    "session_input.c",
+    "session_lifecycle.c",
+    "session_publication.c",
+    "session_retry.c",
+    "session_root_x70_110.c",
+    "session_stock_opening.c",
+    "session_teardown.c",
+    "session_tree_x70_110.c",
+    "StockDisplay.c",
+    "StockScreen.c",
+    "stock_overlays_x70_110.c",
+    "session_x70_110.c",
+    "setup_menu_links.c",
+    "shooting_drive_x70_110.c",
+    "shooting_menu.c",
+    "shooting_menu_fallback.c",
+    "stock_screen.c",
+    "telemetry_renderer.c",
+    "telemetry_x70_110.c",
+    "touch_params_x70_110.c",
+    "MenuNetworkDetails_x70_110.c",
+    "MenuNetworkOperation_x70_110.c",
+    "raw_conversion_x70_110.c",
+    "shooting_shortcuts_x70_110.c",
+    "assigned_fn_picker_x70_110.c"
+  ],
+  "xpp": {
+    "sources": [
+      "artwork_xt20_211.c",
+      "xt20_image_quality.c",
+      "xpp/input_profile.c",
+      "xt20_main.c",
+      "touch_params_xt20_211.c",
+      "xt20_tone_curve.c",
+      "xt20_film_editor.c",
+      "xt20_flight.c",
+      "xpp/stock_text.c",
+      "xpp/confirmation.c",
+      "xpp/scene_cover.c",
+      "xt20_scene.c",
+      "xpp/tap_navigation.c",
+      "xpp/mode_switch.c",
+      "xpp/root.c",
+      "xpp/body_notice_none.c",
+      "xpp/root_menu_page.c",
+      "xpp/menu_model.c",
+      "xpp/text_fields.c",
+      "xpp/editors.c",
+      "xt20_calendar.c",
+      "xpp/menu_arrangement.c",
+      "xpp/live_slider.c",
+      "fn_setting.c",
+      "assignment_tabs.c",
+      "xpp/fn_setting.c",
+      "xpp/assignment_places.c",
+      "xpp/q_screen.c",
+      "q_menu_view.c",
+      "q_menu_view_state.c",
+      "q_assignment_view.c",
+      "q_value.c",
+      "xpp/banner.c",
+      "xpp/menu_state.c",
+      "xt20_film_editor_page.c"
+    ],
+    "libs": [
+      "focal/ui",
+      "vectors",
+      "icons",
+      "focal-host",
+      "focal/components",
+      "focal/stock-text",
+      "xpp-settings",
+      "lifetime",
+      "menu/xpp-layout",
+      "features",
+      "cardio",
+      "camera-state",
+      "custom-settings"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots",
+        "settings_bank0_mirror",
+        "canonical_block",
+        "serialised_copy",
+        "flash_record_buffers"
+      ],
+      "stock_reads": [
+        {
+          "data": "flight_line",
+          "reader": "storage_copy_byte_read"
+        },
+        {
+          "data": "flight_line",
+          "reader": "storage_copy_word_read"
+        },
+        {
+          "data": "flight_line",
+          "reader": "storage_copy_half_read"
+        },
+        {
+          "data": "flight_line",
+          "reader": "storage_copy_tail_read"
+        },
+        {
+          "data": "flight_file",
+          "reader": "storage_copy_byte_read"
+        },
+        {
+          "data": "flight_file",
+          "reader": "storage_copy_word_read"
+        },
+        {
+          "data": "flight_file",
+          "reader": "storage_copy_half_read"
+        },
+        {
+          "data": "flight_file",
+          "reader": "storage_copy_tail_read"
+        },
+        {
+          "data": "xpp_menu_entries_func_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_quick_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_selectable_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_setup_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_image_resources",
+          "reader": "menu_row_resource_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_4"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_value_resource_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_availability_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_3"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_option_info_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_info_read_4"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_info_read_5"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_option_info_read_5"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_option_info_read_6"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_count_read_1"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_navigation_key_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_initialize_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_last_available_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_initialize_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_current_row_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_current_row_child_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_current_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_previous_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_4"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_5"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_8"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_9"
+        },
+        {
+          "data": "xpp_gl_session_stack",
+          "reader": "smaph_record_queue_flag_read"
+        },
+        {
+          "data": "xpp_gl_session_stack",
+          "reader": "smaph_record_queue_kind_read"
+        },
+        {
+          "data": "xpp_gl_session_stack",
+          "reader": "smaph_record_queue_copy_read"
+        },
+        {
+          "data": "icons_raster_pixels",
+          "reader": "gles_texel_copy_read"
+        }
+      ]
+    }
+  },
+  "target_sources": {
+    "x70-110": [
+      "rec_display_x70_110.c",
+      "alerts_x70_110.c",
+      "standby_release.c",
+      "MyMenuViews.c",
+      "MenuPlaybackOperation_x70_110.c",
+      "FocusArea_x70_110.c"
+    ],
+    "xe2s-111": [
+      "packed_artwork.c",
+      "output_switch.c",
+      "standby_release.c"
+    ],
+    "xe2-411": [
+      "packed_artwork.c",
+      "MenuPlaybackOperation_x70_110.c",
+      "FocusArea_x70_110.c"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "xt3_root.c",
+      "xt3_record_mode_none.c",
+      "xt3_tree_none.c",
+      "xt3_fujimod_rows.c",
+      "xt3_stock_menu_entry.c",
+      "xt3_stock_handoff.c",
+      "xt3_menu_screen.c",
+      "xt3_select_slot.c",
+      "xt3_quick_screen.c",
+      "xt3_q_page.c",
+      "xt3_q_content.c",
+      "q_menu_view.c",
+      "q_menu_view_state.c",
+      "q_value.c",
+      "xt3_quick_edit.c",
+      "q_assignment_view.c",
+      "xt3_film_icons.c",
+      "xt3_menu_style.c",
+      "date_time_editor.c",
+      "date_time_clock_xt3_511.c",
+      "xt3_text_editor.c",
+      "xt3_tone_curve.c",
+      "artwork_xt3_511.c",
+      "input_profile_xp4.c",
+      "input_my_menu_none.c",
+      "touch_params_xt3_511.c"
+    ],
+    "libs": [
+      "focal/ui",
+      "focal-host",
+      "focal/components",
+      "focal/xpp-menu-model",
+      "xpp-settings",
+      "focal/text-entry",
+      "xpp-gl",
+      "glyphs-xpp",
+      "vectors",
+      "icons",
+      "features",
+      "memory",
+      "stock-messages"
+    ],
+    "audit": {
+      "modes": [
+        "REC"
+      ],
+      "persistent_writes": []
+    },
+    "target_sources": {
+      "xt3-511": [
+        "update_rec_xp4.c",
+        "xt3_flash_unit.c",
+        "input_bindings_xp4_dials.c",
+        "xt3_zone_frame.c"
+      ],
+      "xt4-212": [
+        "input_bindings_xp4_dials.c",
+        "xt3_zone_frame_none.c"
+      ],
+      "xe4-201": [
+        "input_bindings_xe4_201.c",
+        "xt3_zone_frame_none.c"
+      ],
+      "xs10-311": [
+        "update_rec_xp4.c",
+        "input_bindings_xp4_dials.c",
+        "xt3_zone_frame_none.c"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xt3-511": {
+      "sources": [
+        "xt3_root.c",
+        "xt3_record_mode.c",
+        "xt3_stock_menu_entry.c",
+        "xt3_stock_handoff.c",
+        "xt3_menu_screen.c",
+        "xt3_select_slot.c",
+        "xt3_quick_screen.c",
+        "xt3_q_page.c",
+        "xt3_q_content.c",
+        "q_menu_view.c",
+        "q_menu_view_state.c",
+        "q_value.c",
+        "xt3_quick_edit.c",
+        "q_assignment_view.c",
+        "xt3_film_icons.c",
+        "xt3_menu_style.c",
+        "date_time_editor.c",
+        "date_time_clock_xt3_511.c",
+        "MenuEditor.c",
+        "xt3_wheel_editor.c",
+        "xt3_text_editor.c",
+        "xt3_tone_curve.c",
+        "xt3_tone_curve_view.c",
+        "artwork_xt3_511.c",
+        "input_profile_xp4.c",
+        "input_my_menu_xt3_511.c",
+        "touch_params_xt3_511.c",
+        "xt3_menu_tree.c",
+        "xt3_fujimod_setup.c",
+        "xt3_fujimod_rows_none.c",
+        "xt3_live_views.c",
+        "xt3_my_menu.c",
+        "appearance.c",
+        "appearance_colors.c",
+        "MenuStack.c",
+        "menu_stack_changed.c",
+        "MenuTabsPage.c",
+        "menu_tabs_stock_rail.c",
+        "MenuRows.c",
+        "MenuListPage.c",
+        "MenuPicker.c",
+        "MenuSlider.c",
+        "MenuLivePicker.c",
+        "MenuActions.c",
+        "MenuModal.c",
+        "menu_observation.c",
+        "MyMenuViews.c"
+      ],
+      "libs": [
+        "focal/ui",
+        "focal-host",
+        "focal/components",
+        "focal/xpp-menu-model",
+        "xpp-settings",
+        "focal/text-entry",
+        "xpp-gl",
+        "glyphs-xpp",
+        "vectors",
+        "icons",
+        "features",
+        "memory",
+        "stock-messages",
+        "stock-display",
+        "menu-tree",
+        "actions",
+        "my-menu",
+        "menu-provider-stock/xp4",
+        "fujimod-setup-page",
+        "fujimod-setup-page/body"
+      ],
+      "audit": {
+        "modes": [
+          "REC"
+        ],
+        "persistent_writes": []
+      },
+      "include": [
+        "../lib/menu-tree/include",
+        "../lib/actions/include",
+        "../lib/resources/include",
+        "../lib/glyphs/include"
+      ]
+    },
+    "xt4-212": {
+      "sources": [
+        "xp4_choice_check.c",
+        "xt3_root.c",
+        "xt3_record_mode.c",
+        "xt3_stock_menu_entry.c",
+        "xt3_stock_handoff.c",
+        "xt3_menu_screen.c",
+        "xt3_select_slot.c",
+        "xt3_quick_screen.c",
+        "xt3_q_page.c",
+        "xt3_q_content.c",
+        "q_menu_view.c",
+        "q_menu_view_state.c",
+        "q_value.c",
+        "xt3_quick_edit.c",
+        "q_assignment_view.c",
+        "xt3_film_icons.c",
+        "xt3_menu_style.c",
+        "date_time_editor.c",
+        "date_time_clock_xt3_511.c",
+        "MenuEditor.c",
+        "xt4_own_settings.c",
+        "xt4_my_menu_setting.c",
+        "xt3_wheel_editor.c",
+        "xt3_text_editor.c",
+        "xt3_tone_curve.c",
+        "xt3_tone_curve_view.c",
+        "artwork_xt3_511.c",
+        "input_profile_xp4.c",
+        "input_my_menu_xt3_511.c",
+        "touch_params_xt3_511.c",
+        "xt3_menu_tree.c",
+        "xt3_fujimod_setup.c",
+        "xt3_fujimod_rows_none.c",
+        "xt3_live_views.c",
+        "xt4_film_boxes.c",
+        "xt3_fn_page.c",
+        "xt3_my_menu.c",
+        "appearance.c",
+        "appearance_colors.c",
+        "MenuStack.c",
+        "menu_stack_changed.c",
+        "MenuTabsPage.c",
+        "menu_tabs_stock_rail.c",
+        "MenuRows.c",
+        "MenuListPage.c",
+        "MenuPicker.c",
+        "MenuSlider.c",
+        "MenuLivePicker.c",
+        "MenuActions.c",
+        "MenuModal.c",
+        "menu_observation.c",
+        "MyMenuViews.c"
+      ],
+      "libs": [
+        "focal/ui",
+        "focal-host",
+        "focal/components",
+        "focal/xpp-menu-model",
+        "xpp-settings",
+        "focal/text-entry",
+        "xpp-gl",
+        "glyphs-xpp",
+        "vectors",
+        "icons",
+        "features",
+        "memory",
+        "stock-messages",
+        "stock-display",
+        "menu-tree",
+        "actions",
+        "my-menu",
+        "menu-provider-stock/xp4",
+        "fujimod-setup-page",
+        "fujimod-setup-page/body"
+      ],
+      "audit": {
+        "modes": [
+          "REC"
+        ],
+        "persistent_writes": []
+      },
+      "include": [
+        "../lib/menu-tree/include",
+        "../lib/actions/include",
+        "../lib/resources/include",
+        "../lib/glyphs/include"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "libs": [
+        "focal/ui",
+        "vectors",
+        "icons",
+        "focal-host",
+        "focal/components",
+        "focal/stock-text",
+        "xpp-settings",
+        "lifetime",
+        "menu/xpp-layout",
+        "features",
+        "focal/text-entry",
+        "fujimod-page",
+        "custom-settings",
+        "fujimod-setup-page/body",
+        "focal/xpp-menu-model",
+        "menu/rows",
+        "menu-provider-stock",
+        "action-provider-stock",
+        "my-menu",
+        "menu-provider-stock/xpp",
+        "stock-display",
+        "camera-state"
+      ],
+      "sources": [
+        "artwork_xt20_211.c",
+        "xpp/stock_text.c",
+        "xt20_image_quality.c",
+        "xpp/input_profile.c",
+        "xpp/confirmation.c",
+        "xpp/scene_cover.c",
+        "xt20_scene.c",
+        "xpp/tap_navigation.c",
+        "xpp/mode_switch.c",
+        "xpp/root.c",
+        "xpp/body_notice_none.c",
+        "xpp/root_menu_tree.c",
+        "xt20_main.c",
+        "touch_params_xt20_211.c",
+        "xpp/menu_model.c",
+        "xpp/text_fields.c",
+        "xpp/editors.c",
+        "xt20_calendar.c",
+        "xpp/menu_arrangement.c",
+        "xpp/menu_state.c",
+        "xpp/live_slider.c",
+        "fn_setting.c",
+        "assignment_tabs.c",
+        "xpp/fn_setting.c",
+        "xpp/assignment_places.c",
+        "xt20_tone_curve.c",
+        "xt20_film_editor.c",
+        "xt20_film_editor_page.c",
+        "xt20_receive_by_sound.c",
+        "xt20_receive_by_sound_page.c",
+        "xpp/q_screen.c",
+        "q_menu_view.c",
+        "q_assignment_view.c",
+        "q_menu_view_state.c",
+        "q_value.c",
+        "xt20_flight.c",
+        "xpp/banner.c",
+        "appearance.c",
+        "appearance_colors.c",
+        "MenuStack.c",
+        "menu_stack_changed.c",
+        "MenuTabsPage.c",
+        "menu_tabs_stock_rail.c",
+        "MenuRows.c",
+        "MenuListPage.c",
+        "MenuPicker.c",
+        "MenuSlider.c",
+        "MenuEditor.c",
+        "MenuLivePicker.c",
+        "MenuActions.c",
+        "menu_observation.c",
+        "xpp/menu_tree.c",
+        "xpp/my_menu_stock.c",
+        "MyMenuViews.c"
+      ],
+      "include": [
+        "../lib/menu-tree/include",
+        "../lib/actions/include",
+        "../lib/resources/include",
+        "../lib/glyphs/include"
+      ],
+      "cold_text_sources": [
+        "xt20_receive_by_sound_page.c",
+        "xt20_film_editor_page.c"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots",
+          "settings_bank0_mirror",
+          "canonical_block"
+        ]
+      }
+    },
+    "xt20-211": {
+      "libs": [
+        "bindings",
+        "focal/ui",
+        "vectors",
+        "icons",
+        "focal-host",
+        "focal/components",
+        "osd-image",
+        "focal/stock-text",
+        "xpp-settings",
+        "lifetime",
+        "menu/xpp-layout",
+        "features",
+        "focal/text-entry",
+        "fujimod-page",
+        "custom-settings",
+        "fujimod-setup-page/body",
+        "focal/xpp-menu-model",
+        "menu/rows",
+        "menu-provider-stock",
+        "action-provider-stock",
+        "audio-capture",
+        "acoustic-modem",
+        "my-menu",
+        "my-menu-slots",
+        "menu-provider-stock/xpp",
+        "stock-display",
+        "luts",
+        "luts/xpp/convert",
+        "xpp-icons"
+      ],
+      "sources": [
+        "artwork_xt20_211.c",
+        "xpp/stock_text.c",
+        "xt20_image_quality.c",
+        "xt20_lut_ui.c",
+        "xt20_lut_page.c",
+        "xpp/input_profile.c",
+        "xpp/confirmation.c",
+        "xpp/scene_cover.c",
+        "xpp/stock_hints.c",
+        "xt20_scene.c",
+        "xpp/tap_navigation.c",
+        "xpp/mode_switch.c",
+        "look.c",
+        "look_build.c",
+        "appearance_colors.c",
+        "xpp/root.c",
+        "xpp/root_menu_tree.c",
+        "xt20_main.c",
+        "touch_params_xt20_211.c",
+        "xpp/menu_model.c",
+        "xpp/text_fields.c",
+        "xpp/editors.c",
+        "xpp/infinity_icon.generated.c",
+        "xt20_calendar.c",
+        "xpp/menu_arrangement.c",
+        "xpp/menu_state.c",
+        "xpp/live_slider.c",
+        "fn_setting.c",
+        "assignment_tabs.c",
+        "xpp/fn_setting.c",
+        "xpp/assignment_places.c",
+        "xpp/dial_art.c",
+        "xpp/dial_setting.c",
+        "xt20_tone_curve.c",
+        "xt20_tone_curve_page.c",
+        "xt20_film_editor.c",
+        "xt20_film_editor_page.c",
+        "xt20_receive_by_sound.c",
+        "xt20_receive_by_sound_page.c",
+        "xpp/q_screen.c",
+        "q_menu_view.c",
+        "q_menu_view_state.c",
+        "q_assignment_view.c",
+        "q_value.c",
+        "xt20_flight.c",
+        "xpp/banner.c",
+        "MenuStack.c",
+        "menu_stack_changed.c",
+        "MenuTabsPage.c",
+        "menu_tabs_stock_rail.c",
+        "MenuRows.c",
+        "MenuListPage.c",
+        "MenuPicker.c",
+        "MenuSlider.c",
+        "MenuEditor.c",
+        "MenuLivePicker.c",
+        "MenuActions.c",
+        "menu_observation.c",
+        "xpp/menu_tree.c",
+        "xpp/my_menu_stock.c",
+        "MyMenuViews.c"
+      ],
+      "include": [
+        "../lib/menu-tree/include",
+        "../lib/actions/include",
+        "../lib/resources/include",
+        "../lib/glyphs/include"
+      ],
+      "cold_text_sources": [
+        "look_build.c",
+        "appearance_colors.c",
+        "xt20_receive_by_sound_page.c",
+        "xt20_film_editor_page.c",
+        "xt20_lut_page.c",
+        "xt20_tone_curve_page.c",
+        "q_assignment_view.c",
+        "q_menu_view.c",
+        "xpp/dial_art.c",
+        "xpp/dial_setting.c"
+      ],
+      "data_text_sources": [
+        "look.c","xpp/menu_model.c", "xpp/q_screen.c", "xpp/editors.c", "xpp/tap_navigation.c", "xpp/mode_switch.c", "menu_observation.c",
+        "xpp/fn_setting.c", "xpp/assignment_places.c", "xt20_flight.c", "xpp/confirmation.c"]
+    },
+    "xt2-441": {
+      "libs": [
+        "focal/ui",
+        "vectors",
+        "icons",
+        "focal-host",
+        "focal/components",
+        "focal/stock-text",
+        "xpp-settings",
+        "lifetime",
+        "menu/xpp-layout",
+        "features",
+        "focal/text-entry",
+        "fujimod-page",
+        "custom-settings",
+        "fujimod-setup-page/body",
+        "focal/xpp-menu-model",
+        "menu/rows",
+        "menu-provider-stock",
+        "action-provider-stock",
+        "my-menu",
+        "menu-provider-stock/xpp",
+        "stock-display",
+        "camera-state"
+      ],
+      "sources": [
+        "artwork_xt20_211.c",
+        "xpp/stock_text.c",
+        "xt20_image_quality.c",
+        "xpp/input_profile.c",
+        "xpp/confirmation.c",
+        "xpp/scene_cover.c",
+        "xt20_scene.c",
+        "xpp/tap_navigation.c",
+        "xpp/mode_switch.c",
+        "xpp/root.c",
+        "xpp/body_notice_none.c",
+        "xpp/root_menu_tree.c",
+        "xt20_main.c",
+        "touch_params_xt20_211.c",
+        "xpp/menu_model.c",
+        "xpp/text_fields.c",
+        "xpp/editors.c",
+        "xt20_calendar.c",
+        "xpp/menu_arrangement.c",
+        "xpp/menu_state.c",
+        "xpp/live_slider.c",
+        "fn_setting.c",
+        "assignment_tabs.c",
+        "xpp/fn_setting.c",
+        "xpp/assignment_places.c",
+        "xt20_tone_curve.c",
+        "xt20_film_editor.c",
+        "xt20_film_editor_page.c",
+        "xt20_receive_by_sound.c",
+        "xt20_receive_by_sound_page.c",
+        "xpp/q_screen.c",
+        "q_menu_view.c",
+        "q_assignment_view.c",
+        "q_menu_view_state.c",
+        "q_value.c",
+        "xt20_flight.c",
+        "xpp/banner.c",
+        "appearance.c",
+        "appearance_colors.c",
+        "MenuStack.c",
+        "menu_stack_changed.c",
+        "MenuTabsPage.c",
+        "menu_tabs_stock_rail.c",
+        "MenuRows.c",
+        "MenuListPage.c",
+        "MenuPicker.c",
+        "MenuSlider.c",
+        "MenuEditor.c",
+        "MenuLivePicker.c",
+        "MenuActions.c",
+        "menu_observation.c",
+        "xpp/menu_tree.c",
+        "xpp/my_menu_stock.c",
+        "MyMenuViews.c"
+      ],
+      "include": [
+        "../lib/menu-tree/include",
+        "../lib/actions/include",
+        "../lib/resources/include",
+        "../lib/glyphs/include"
+      ],
+      "cold_text_sources": [
+        "xt20_receive_by_sound_page.c",
+        "xt20_film_editor_page.c"
+      ]
+    },
+    "x100f-212": {
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "rec_menu": "mod-page",
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots",
+          "settings_bank0_mirror",
+          "canonical_block",
+          "serialised_copy",
+          "flash_record_buffers"
+        ]
+      }
+    }
+  },
+  "target_libs": {
+    "xe2-411": [
+      "text-entry",
+      "packed-artwork"
+    ],
+    "xe2s-111": [
+      "packed-artwork"
+    ],
+    "x70-110": [
+      "my-menu",
+      "text-entry",
+      "stock-display/exr2/rec-sprites"
+    ]
+  }
+}

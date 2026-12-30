@@ -1,0 +1,5 @@
+{
+  "description": "X70-compatible mod setting current-value entry gate.",
+  "libs": ["resources"],
+  "architectures": ["arm32"]
+}

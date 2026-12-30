@@ -1,0 +1,6 @@
+{
+  "name": "menu-page-choices-probe",
+  "description": "Eight-choice scrolling popup over the three-row stock card; current value starts on the last row.",
+  "flags": "-DPROBE_CHOICES8",
+  "libs": ["menu-shooting", "menu/card-pages"]
+}

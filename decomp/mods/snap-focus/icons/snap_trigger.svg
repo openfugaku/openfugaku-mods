@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" viewBox="0 0 45 30">
+  <title>Snap focus: focus runs along the distance scale to its mark</title>
+  <path fill-rule="evenodd" d="M3 0H41Q44 0 44 3V27Q44 30 41 30H3Q0 30 0 27V3Q0 0 3 0Z
+M5 18H39V21H37V26H34V21H30V24H27V21H23.5V26H20.5V21H17V24H14V21H10V26H7V21H5Z
+M24 5H38L31 16Z
+M6 9H14V5L21 10.5L14 16V12H6Z"/>
+</svg>

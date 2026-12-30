@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Resize a packed still crop into a borrowed JPEG source canvas and encode it synchronously"
+}

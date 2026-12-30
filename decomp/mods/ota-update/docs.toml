@@ -1,0 +1,39 @@
+manual_page = 'check-for-updates'
+
+[[feature]]
+id = 'updates'
+name = 'Updates'
+group = 'system'
+order = 30
+icon = 'update'
+where = 'fujimod_setup_item'
+summary = 'Check for and install a FujiMod update from the update server.'
+
+[[row]]
+menu = 'fujimod_setup.build.updates'
+feature = 'updates'
+summary = 'Connect to fujimod.com over Wi-Fi to update FUJIMOD on your SD card. Keeps your current version installed, and automatically reverts to it if new version crashes during start-up.'
+
+[[row]]
+menu = 'fujimod_setup.build.updates.wifi'
+summary = 'Join a Wi-Fi network. Connection details are kept on internal storage shared with PC AUTO SAVE.'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHECK FOR UPDATES', 'CHECK AGAIN']
+page = 'check-for-updates'
+summary = "Check whether an update is available."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHECK FOR UPDATES', 'CONNECT WI-FI', 'SEARCH AGAIN']
+page = 'check-for-updates'
+summary = "Scan again for Wi-Fi networks."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHECK FOR UPDATES', 'DOWNLOAD']
+page = 'check-for-updates'
+summary = "Download the available update to the SD card."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHECK FOR UPDATES', 'RESTART TO UPDATE']
+page = 'check-for-updates'
+summary = "Restart the camera to load the downloaded update."

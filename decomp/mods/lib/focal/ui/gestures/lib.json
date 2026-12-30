@@ -1,0 +1,14 @@
+{
+  "description": "Touch objects and gesture recognizers for bodies with a touch panel",
+  "libs": [
+    "focal/ui"
+  ],
+  "flags": "-Os -fomit-frame-pointer -std=gnu99 -Wno-missing-braces",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  }
+}

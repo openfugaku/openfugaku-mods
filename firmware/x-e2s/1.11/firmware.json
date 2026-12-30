@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "id": "xe2s-111",
+  "model": "X-E2S",
+  "model_slug": "x-e2s",
+  "version": "1.11",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb not assessed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x-e2s/1.11/original/FWUP0009.DAT",
+    "filename": "FWUP0009.DAT",
+    "size": 53085184,
+    "sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-e2s-111-p9j2em3l/FWUP0009.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-e2s/",
+    "downloaded_at": "2026-10-11",
+    "release_date": "2018-07-24",
+    "outer_type": 4
+  },
+  "boot_rom": {
+    "address": 2147483648,
+    "content": {
+      "size": 16384,
+      "sha256": "4ecedfbfc1910bde488d36abe4380621f8845e6afcfc6cf54a49a33ec0abf9be"
+    }
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1775896,
+        "decoded_size": 3523872,
+        "sha256": "2499a88196c5de7b9481b62c1619e593d78c7d99c09c005673aab8b101ba51b0",
+        "header_word_bits": 32,
+        "base": "0x8a0400",
+        "initialized_size": "0x35c548",
+        "executable": true
+      },
+      {
+        "name": "stream-0032025c",
+        "dat_offset": "0x32025c",
+        "packed_size": 3414983,
+        "decoded_size": 6072736,
+        "sha256": "3185544ec5c9211877f48c2a7d2089dc9b85ad2fb0bd6a6abd680189961e18f4",
+        "header_word_bits": 32,
+        "base": "0xf79620",
+        "initialized_size": "0x5ca9a0",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x8a0000",
+      "size": "0x400",
+      "sha256": "68d01bcde2e88c2b55860b429e46a71ffd78a9439440cfe4b4e1ef710ba0f723",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay48",
+          "logical_id": 0,
+          "semaphore": "0x48",
+          "address": "0x19c0000",
+          "size": "0x302960",
+          "dat_offset": "0x68025c",
+          "sha256": "76e5f83894b21a3baa2ae9c0fa60c75e1df9aead58191e00d345dc255badfc06"
+        },
+        {
+          "name": "overlay4a",
+          "logical_id": 2,
+          "semaphore": "0x4a",
+          "address": "0x1ce0000",
+          "size": "0x1d320",
+          "dat_offset": "0x9a025c",
+          "sha256": "58f5592f4c6129dbf8ed5b84542ba43e93e71e565e2cd0be23a7f83a83b6db34"
+        },
+        {
+          "name": "overlay4b",
+          "logical_id": 3,
+          "semaphore": "0x4b",
+          "address": "0x1d00000",
+          "size": "0x259f00",
+          "dat_offset": "0x9c025c",
+          "sha256": "35e19d715f7bebb6178f9c786aed094e52fa7b8f59c49af1ab2dfb4e02919a67"
+        }
+      ]
+    },
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xe2s-111",
+    "usb_buttons": "firmware/x-e2s/1.11/usb-buttons.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": {
+    "app80": "firmware/x-e2s/1.11/app80.json"
+  },
+  "browser_usb": {
+    "configuration_id": "xe2s-111-driver",
+    "private_overlays": [
+      "xe2s-111-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "xe2s-111-driver"
+}

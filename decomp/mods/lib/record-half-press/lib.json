@@ -1,0 +1,4 @@
+{
+  "description": "Completed native half-press request observations with exact request identity",
+  "architectures": ["arm32", "aarch64"]
+}

@@ -1,0 +1,7 @@
+{
+  "effective_aspect": {
+    "sources": ["effective_aspect_check.c"],
+    "includes": ["../aspect-input/include", "../../camera/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

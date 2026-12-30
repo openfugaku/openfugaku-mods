@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Asynchronous XLUT v1 selection from FUJIMOD/LUTS with one lifetime-owned allocation and a capture lease",
+  "prefix": "FM_Xlut",
+  "flags": "-Os -mgeneral-regs-only"
+}

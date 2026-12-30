@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "Supply the missing stock IMAGE SIZE descriptor for X-E5 USB tethering.",
+  "prefix": "FM_StockSettingsXp5Ptp",
+  "stock_package": "target",
+  "target_fields": ["ptp_image_size_setting"],
+  "flags": "-mgeneral-regs-only",
+  "weak_calls": {
+    "FM_TetherEnabled": "The tether feature selects this descriptor by link presence, without reading its UI visibility."
+  }
+}

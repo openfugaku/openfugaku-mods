@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Delete one file through stock's request, with its cancellation byte located in stock's own delete",
+  "flags": "-Os",
+  "stock_package": "target"
+}

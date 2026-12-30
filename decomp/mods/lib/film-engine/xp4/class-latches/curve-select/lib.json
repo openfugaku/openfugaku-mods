@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Tone curves where film_curve_select fills the three channels, LEICA X's Highlight, and stock's own tests for a film's rows",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

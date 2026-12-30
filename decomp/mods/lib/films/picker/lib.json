@@ -1,0 +1,305 @@
+{
+  "description": "The films as choices of the camera's own FILM SIMULATION setting: picker rows and records, SD card slots, visibility of rows",
+  "sources": [
+    "catalog.c",
+    "provide.c",
+    "film_descriptions.c",
+    "indicator.c",
+    "live_override.c",
+    "film_user_table.c",
+    "film_user.c",
+    "film_icon_build.c",
+    "thunks.S",
+    "visibility.c"
+  ],
+  "flags": "-Os",
+  "events": [
+    "FM_LutFilmAsked",
+    "FM_FilmConversionAsked",
+    "FM_FilmLutSelected",
+    "FM_FilmRowsHidden"
+  ],
+  "libs": [
+    "event",
+    "film-engine",
+    "still-passes",
+    "films",
+    "menu",
+    "stock-settings",
+    "libc",
+    "resources/catalog",
+    "stock-display",
+    "resources/native-state",
+    "films/live-policy"
+  ],
+  "symbols": [
+    "ui_film_conversion_slot",
+    "ui_film_bracket_0_conversion_slot",
+    "ui_film_bracket_1_conversion_slot",
+    "ui_film_bracket_2_conversion_slot",
+    "ui_input_set_fsim"
+  ],
+  "xpp": {
+    "sources": [
+      "film_user_table.c",
+      "xpp/choice.c",
+      "xpp/visibility.c",
+      "xpp/film_labels.c"
+    ],
+    "target_sources": {
+      "xt20-211": [
+        "xpp/cards.c",
+        "xpp/film_sources.generated.c"
+      ],
+      "xe3-132": [
+        "xpp/cards.c",
+        "xpp/film_sources.generated.c"
+      ],
+      "xt2-441": [
+        "xpp/cards.c",
+        "xpp/film_sources.generated.c"
+      ],
+      "x100f-212": [
+        "xpp/cards.c",
+        "xpp/film_sources.generated.c"
+      ],
+      "xt3-511": [
+        "xpp/cards.c",
+        "xpp/film_sources_xt3.generated.c"
+      ],
+      "xt4-212": [
+        "xpp/no_cards.c"
+      ],
+      "xs10-311": [
+        "xpp/cards.c",
+        "xpp/film_sources_xt4.generated.c"
+      ],
+      "xe4-201": [
+        "xpp/no_cards.c"
+      ],
+      "xt30ii-204": [
+        "xpp/no_cards.c",
+        "xt30ii-204/rows.c",
+        "xt30ii-204/films.generated.c"
+      ],
+      "xpro3-200-xp4": [
+        "xpro3-200-xp4/lut_cards.c",
+        "xpro3-200-xp4/rec_icon.c",
+        "xpro3-200-xp4/looks.c",
+        "xpro3-200-xp4/rows.c",
+        "xpro3-200-xp4/submon.c",
+        "xpro3-200-xp4/films.generated.c"
+      ]
+    },
+    "libs": [
+      "film-engine",
+      "films",
+      "films/live-policy",
+      "film-groups",
+      "menu",
+      "menu-stock-choices",
+      "lifetime",
+      "xpp-settings",
+      "event"
+    ],
+    "target_libs": {
+      "xe3-132": [
+        "menu-stock-choices/film",
+        "films/xt20-choice",
+        "films/xt20-brackets",
+        "films/xt20-raw-conversion"
+      ],
+      "xt20-211": [
+        "menu-stock-choices/film",
+        "films/xt20-choice",
+        "films/xt20-brackets",
+        "films/xt20-raw-conversion"
+      ],
+      "xt2-441": [
+        "menu-stock-choices/film",
+        "films/xt20-choice"
+      ],
+      "xpro2-511": [
+        "menu-stock-choices/film",
+        "films/xt20-choice"
+      ],
+      "x100f-212": [
+        "films/xt20-choice"
+      ],
+      "xt4-212": [
+        "films/three-film-choice"
+      ],
+      "xs10-311": [
+        "films/three-film-choice"
+      ],
+      "xe4-201": [
+        "films/three-film-choice"
+      ],
+      "xt30ii-204": [
+        "films/xt4-icons",
+        "menu-stock-choices/film-xt3",
+        "xpp-icons"
+      ],
+      "xt3-511": [
+        "films/xt3-choice",
+        "films/xt20-brackets",
+        "films/xt20-raw-conversion"
+      ],
+      "xt30-201": [
+        "films-xp4"
+      ],
+      "xpro3-200-xp4": [
+        "films/xt3-icons",
+        "menu-stock-choices/film-xt3",
+        "xpp-icons",
+        "menu",
+        "event",
+        "lz4",
+        "work",
+        "lifetime/work"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xt30-201": {
+      "sources": [],
+      "libs": []
+    },
+    "xpro3-200-xp4": {
+      "include": "include/xpro3-200-xp4"
+    },
+    "xt30ii-204": {
+      "include": "include/xt30ii-204"
+    }
+  },
+  "target_sources": {
+    "x70-110": [
+      "playback_icon.c"
+    ],
+    "xe2-411": [
+      "playback_icon.c"
+    ],
+    "xe2s-111": [
+      "playback_icon.c"
+    ],
+    "xt10-131": [
+      "playback_icon.c"
+    ],
+    "x100t-111": [
+      "playback_icon.c"
+    ],
+    "x30-103": [
+      "playback_icon.c"
+    ]
+  },
+  "target_libs": {
+    "x100s-121": [
+      "films/description-plate"
+    ],
+    "x100t-111": [
+      "films/description-plate",
+      "films/raw-conversion"
+    ],
+    "x100vi-131": [
+      "films/description-plate"
+    ],
+    "x20-103": [
+      "films/description-plate"
+    ],
+    "x30-103": [
+      "films/raw-conversion"
+    ],
+    "x70-110": [
+      "films/icon-packs",
+      "films/raw-conversion"
+    ],
+    "xa1-150": [
+      "films/description-plate"
+    ],
+    "xa2-130": [
+      "films/description-plate"
+    ],
+    "xe2-411": [
+      "films/description-plate",
+      "stock-settings/exr2/narrow-film-field",
+      "films/raw-conversion"
+    ],
+    "xe2s-111": [
+      "films/description-plate",
+      "stock-settings/exr2/narrow-film-field",
+      "films/raw-conversion"
+    ],
+    "xm1-150": [
+      "films/description-plate"
+    ],
+    "xm5-130": [
+      "films/description-plate"
+    ],
+    "xq1-121": [
+      "films/description-plate"
+    ],
+    "xq2-101": [
+      "films/description-plate"
+    ],
+    "xt1-552-usb-select": [
+      "films/description-plate"
+    ],
+    "xt1-552": [
+      "films/description-plate"
+    ],
+    "xt10-131": [
+      "films/description-plate"
+    ]
+  },
+  "soc_libs": {
+    "exr2": [
+      "films/exr2"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": [
+        "film_user_table.c",
+        "xpp/cards.c"
+      ]
+    }
+  },
+  "stock_fallbacks": [
+    {
+      "tables": ["ui_film_conversion", "ui_film_bracket_conversion"],
+      "values": [14, 15, 16, 17, 18, 19],
+      "stock": "PROVIA",
+      "targets": {
+        "x70-110": "Executed: decomp/mods/film-sims/rollback.md, checked paths.",
+        "xt10-131": "Static: decomp/mods/film-sims/rollback.md, other bodies."
+      }
+    },
+    {
+      "tables": ["ui_film_conversion", "ui_film_bracket_conversion"],
+      "values": [20, 21, 22, 23, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215],
+      "stock": "PROVIA",
+      "targets": {
+        "x70-110": "Static: decomp/mods/film-sims/rollback.md, other bodies.",
+        "xt10-131": "Static: decomp/mods/film-sims/rollback.md, other bodies."
+      }
+    },
+    {
+      "tables": ["ui_film_conversion", "ui_film_bracket_0_conversion_slot", "ui_film_bracket_1_conversion_slot", "ui_film_bracket_2_conversion_slot"],
+      "values": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215],
+      "stock": "PROVIA",
+      "targets": {
+        "x100t-111": "Static: decomp/mods/film-sims/rollback.md, other bodies.",
+        "x30-103": "Static: decomp/mods/film-sims/rollback.md, other bodies."
+      }
+    },
+    {
+      "tables": ["ui_film_bracket_3_conversion_slot", "ui_film_bracket_4_conversion_slot", "ui_film_bracket_5_conversion_slot"],
+      "values": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215],
+      "stock": "PROVIA",
+      "targets": {
+        "xe2-411": "Not stored: the second film bracket's pickers keep their stock list (rollback.md, other bodies).",
+        "xe2s-111": "Not stored: the second film bracket's pickers keep their stock list (rollback.md, other bodies)."
+      }
+    }
+  ]
+}

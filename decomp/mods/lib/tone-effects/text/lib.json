@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "Readable text of the tone effects for recipe files and EXIF: parses and writes \"vignette weak, rolloff strong, shadows cyan weak, highlights orange strong, balance +1\" and Fuji's \"WC +2 MG -1\" (MONOCHROMATIC COLOR, as recipe sites write it). No pixels, no tables.",
+  "flags": "-Os",
+  "aliases": {},
+  "architectures": ["arm32", "aarch64"]
+}

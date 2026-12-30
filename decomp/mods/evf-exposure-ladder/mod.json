@@ -1,0 +1,8 @@
+{
+  "name": "evf-exposure-ladder",
+  "layer": "feature",
+  "description": "The viewfinder's Classic Display shows exposure on a ladder of stops with a marker in place of the needle",
+  "feature": {
+    "key": 405
+  }
+}

@@ -1,0 +1,160 @@
+{
+ "format_version": 2,
+ "firmware_id": "xt10-131",
+ "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+ "controls": [
+  {
+   "id": "ae_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 36,
+   "name": "KEY_AE_LOCK",
+   "record": "0xb849ec"
+  },
+  {
+   "id": "af_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 48,
+   "name": "KEY_AF_LOCK",
+   "record": "0xb84a08"
+  },
+  {
+   "id": "delete_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 557,
+   "name": "KEY_DELETE",
+   "record": "0xb84ab0"
+  },
+  {
+   "id": "disp_back_button",
+   "kind": "button",
+   "bindable": false,
+   "key": 9,
+   "name": "KEY_DISP_BACK",
+   "record": "0xb842d0"
+  },
+  {
+   "id": "menu_ok_button",
+   "kind": "button",
+   "bindable": false,
+   "key": 1,
+   "name": "KEY_OK",
+   "record": "0xb84324"
+  },
+  {
+   "id": "movie_record_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 61,
+   "name": "KEY_FUNCTION3"
+  },
+  {
+   "id": "playback_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 11,
+   "name": "KEY_PLAY",
+   "record": "0xb84a78"
+  },
+  {
+   "id": "quick_menu_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 49,
+   "name": "KEY_Q",
+   "record": "0xb842ec"
+  },
+  {
+   "id": "view_mode_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 548,
+   "name": "KEY_VIEW",
+   "record": "0xb84a5c"
+  },
+  {
+   "id": "auto_mode_selector_lever",
+   "kind": "position",
+   "bindable": true,
+   "flag_group": {
+    "symbol": "ui_flag_group_7",
+    "address": "0x1393dd4"
+   },
+   "notches": [
+    {
+     "key": 1332,
+     "name": "KEY_RECL_AUTO",
+     "record": "0xb84998"
+    },
+    {
+     "key": 1333,
+     "name": "KEY_RECL_MANUAL",
+     "record": "0xb849b4"
+    }
+   ]
+  },
+  {
+   "id": "focus_mode_selector",
+   "kind": "position",
+   "bindable": true,
+   "flag_group": {
+    "symbol": "ui_flag_group_0",
+    "address": "0x1393c6c"
+   },
+   "notches": [
+    {
+     "key": 30,
+     "name": "KEY_FOCUS_AF",
+     "record": "0xb8443c"
+    },
+    {
+     "key": 31,
+     "name": "KEY_FOCUS_CAF",
+     "record": "0xb84420"
+    },
+    {
+     "key": 32,
+     "name": "KEY_FOCUS_MF",
+     "record": "0xb84458"
+    }
+   ]
+  },
+  {
+   "id": "power_switch",
+   "kind": "position",
+   "bindable": false,
+   "flag_group": {
+    "symbol": "ui_flag_group_2",
+    "address": "0x1393c8c"
+   },
+   "notches": [
+    {
+     "key": 6,
+     "name": "KEY_POWER",
+     "record": "0xb84a40"
+    }
+   ]
+  },
+  {
+   "id": "rear_command_dial",
+   "kind": "turning",
+   "bindable": true,
+   "decrease": {
+    "key": 43,
+    "name": "KEY_CMDL_LEFT"
+   },
+   "increase": {
+    "key": 44,
+    "name": "KEY_CMDL_RIGHT"
+   },
+   "push": {
+    "key": 42,
+    "name": "KEY_CMDL_PUSH",
+    "record": "0xb843b0"
+   }
+  }
+ ],
+ "assignment_settings": []
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the Exif IFD writer's entry, where the UserComment row's source bytes are filled.",
+  "stock_package": "target"
+}

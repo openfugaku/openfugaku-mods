@@ -1,0 +1,30 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Agfa Optima",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/03/22/fujifilm-x-t1-agfa-optima-provia-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Provia",
+  "dynamic_range": "dr100",
+  "white_balance": {
+    "mode": "daylight",
+    "shift_red": -3,
+    "shift_blue": 1
+  },
+  "highlight": -1,
+  "shadow": 1,
+  "color": -2,
+  "sharpness": 0,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 3200,
+        "min_shutter_denominator": 60
+      }
+    }
+  }
+}

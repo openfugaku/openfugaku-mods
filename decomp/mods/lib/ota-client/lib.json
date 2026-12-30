@@ -1,0 +1,18 @@
+{
+  "description": "OTA release check and resumable verified download over nuttx-net, coreHTTP and the atomic OTA store.",
+  "flags": "-std=gnu99 -O2",
+  "architecture_flags": {
+    "arm32": "-Imodinc/../lib/nuttx-net/include -Imodinc/../lib/nuttx-net/private -Imodinc/../lib/nuttx-net/private/arm"
+  },
+  "libs": [
+    "corehttp",
+    "sd-boot-v2-store",
+    "sd-boot-v2-documents",
+    "nuttx-net",
+    "settings",
+    "libc"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

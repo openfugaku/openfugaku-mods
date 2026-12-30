@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The held memory in stock's heap, or in the body's bulk region",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

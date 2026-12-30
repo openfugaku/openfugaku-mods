@@ -1,0 +1,31 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodacolor",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/02/03/my-fujifilm-x-t1-x-trans-ii-kodacolor-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 6300,
+    "shift_red": -3,
+    "shift_blue": -2
+  },
+  "highlight": 1,
+  "shadow": 1,
+  "color": -2,
+  "sharpness": 0,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: every stock grid caller, the information-off screens, the picture after a shot and the pickers drawn with the framing.",
+  "prefix": "FM_Exr2Framing",
+  "stock_package": "target"
+}

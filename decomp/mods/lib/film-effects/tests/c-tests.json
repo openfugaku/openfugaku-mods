@@ -1,0 +1,50 @@
+{
+  "xp4-film-effects-page": {
+    "sources": [
+      "xp4_page_check.c",
+      "xp4_page_provider.c",
+      "../../actions/still-effect-modes/still_effect_availability.c"
+    ],
+    "includes": [
+      "../include",
+      "../xp4/include",
+      "../../menu-tree/include",
+      "../../menu-kind/include",
+      "../../menu/include",
+      "../../actions/include",
+      "../../actions/still-effect-modes/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_FILM_EFFECTS_PAGES=1"
+    ]
+  },
+  "xp4-film-effects-page-absent": {
+    "sources": [
+      "xp4_page_absent_check.c",
+      "xp4_page_provider.c",
+      "../../actions/still-effect-modes/still_effect_availability.c"
+    ],
+    "includes": [
+      "../include",
+      "../xp4/include",
+      "../../menu-tree/include",
+      "../../menu-kind/include",
+      "../../menu/include",
+      "../../actions/include",
+      "../../actions/still-effect-modes/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_FILM_EFFECTS_PAGES=1"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+#ifndef FM_SCREEN_LIVE_FACTS_H
+#define FM_SCREEN_LIVE_FACTS_H
+
+#define FM_SCREEN_STRETCHES_LIVE 1
+
+#endif

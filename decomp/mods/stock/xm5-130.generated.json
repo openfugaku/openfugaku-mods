@@ -1,0 +1,17 @@
+{
+  "firmware": "xm5-130",
+  "firmware_sha256": "0ee53160737b770ca9927b11885140228df1142d2694ba2e8e32b127f205c03c",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xm5-130": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xm5-130/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xm5-130/symbols.generated.tsv"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+manual_page = 'film-editor'
+
+[[feature]]
+id = 'film_editor'
+menu = 'film_editor_item'
+group = 'recipes'
+order = 30
+icon = 'film'
+summary = 'Create and edit your own film simulations, saved as files on the memory card.'
+
+[[card]]
+menu = 'film_editor_item'
+summary = 'Create and edit film simulations, saved as files on the memory card.'

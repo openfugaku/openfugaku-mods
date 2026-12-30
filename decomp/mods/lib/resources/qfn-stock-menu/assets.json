@@ -1,0 +1,10 @@
+{
+  "prefix": "qfn_stock_menu",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true,
+      "selection": ["lib-drive-modes", "lib-drive-action"]
+    }
+  ]
+}

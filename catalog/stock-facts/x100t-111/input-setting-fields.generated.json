@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "firmware": "x100t-111",
+ "base_symbol": "ui_input_settings",
+ "fields": {
+  "media_write": {
+   "offset": "0x71c",
+   "setter": "0x9049a8"
+  }
+ }
+}

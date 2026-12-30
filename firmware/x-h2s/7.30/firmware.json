@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "xh2s-730",
+  "model": "X-H2S",
+  "model_slug": "x-h2s",
+  "version": "7.30",
+  "generation": {
+    "sensor": "unassessed",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "AArch64; checked initialized streams",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-h2s/7.30/original/FWUP0027.DAT.zst",
+    "filename": "FWUP0027.DAT.zst",
+    "size": 44477608,
+    "sha256": "57e4f8cfb5fc14e51899a57baeb0300c804e5741d798f8e2ec1274bb22f929dd",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0027.DAT",
+      "size": 110302568,
+      "sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-h2s-730-12c02mdb/FWUP0027.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-h2s/",
+    "downloaded_at": "2026-10-25",
+    "release_date": "2025-12-02",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "flash_dat_bias": "0x274",
+    "raw_regions": [
+      {
+        "name": "loader-00060274",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "size": "0x1e340",
+        "base": "0x40000",
+        "header_word_bits": 64,
+        "entry_point": "0x58420",
+        "executable": true,
+        "sha256": "2980c96368f02dbdb42ad70cdd9d5b0613d4cd391226b22321d359bbff7135a0"
+      },
+      {
+        "name": "boot-setup",
+        "method": "extent",
+        "dat_offset": "0xa74",
+        "size": "0x12000",
+        "base": "0xff800000",
+        "sha256": "c7b32c535c67394220e8d5f4428e830f6fffa37c67c51ab50d5bce2c211a6c83",
+        "executable": true
+      }
+    ],
+    "streams": [
+      {
+        "name": "stream-00300274",
+        "dat_offset": "0x300274",
+        "packed_size": 5404393,
+        "decoded_size": 12015376,
+        "sha256": "a32a90b7efefaebcf3b9c3f076cb23f82c1f4dda45bf828a024487fc0fb06c16",
+        "header_word_bits": 64,
+        "base": "0x1421000",
+        "initialized_size": "0xb76000",
+        "executable": true
+      },
+      {
+        "name": "stream-00840274",
+        "dat_offset": "0x840274",
+        "packed_size": 7162642,
+        "decoded_size": 14843904,
+        "sha256": "86c8c9f01ae6840f791bffea050e8442ff9e967b6b7cbbb7f9d8141dd41d764f",
+        "header_word_bits": 64,
+        "base": "0x2cca000",
+        "initialized_size": "0xe28000",
+        "executable": true
+      },
+      {
+        "name": "stream-00f20274",
+        "dat_offset": "0xf20274",
+        "packed_size": 7653561,
+        "decoded_size": 14823424,
+        "sha256": "835c88113270f440d1b3cc628930eb37169fb17f1b0070c6cb65633337909575",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x4ff7000",
+          "descriptor": "0x3ac7138",
+          "basis": "stock load map"
+        }
+      },
+      {
+        "name": "stream-024a0274",
+        "dat_offset": "0x24a0274",
+        "packed_size": 3759211,
+        "decoded_size": 7307744,
+        "sha256": "a109cbfecb5e1601678df8e6c1b9724bf21a7da22d010006548767d11b1d39cb",
+        "executable": false
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xh2s-730",
+    "status_lamp": "firmware/x-h2s/7.30/status-lamp.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-h2s/7.30/walkthrough.json",
+    "sha256": "e58e49cdd49f601309979579f886cc2b16a0c869ecadda35d06b5f9748820c76"
+  }
+}

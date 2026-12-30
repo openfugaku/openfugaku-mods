@@ -1,0 +1,8 @@
+{
+  "names": {
+    "sources": ["names_check.c", "../camera/gles_names.c"],
+    "includes": ["../include", "../../xpp-gles", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

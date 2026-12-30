@@ -1,0 +1,105 @@
+{
+  "description": "Retained screen overlay bitmaps with native rasterization and hardware window presentation",
+  "sources": [
+    "screen_cache.c",
+    "note.c"
+  ],
+  "weak_calls": {
+    "fujimod_overlay_preference_changed": "lib/fujimod declares its DEV TOOLS preference through the linked image and links lib/screen-cache, so naming it would make a cycle; the call saves that setting after the row changes."
+  },
+  "libs": [
+    "screen",
+    "osd-surface",
+    "dev-tools",
+    "libc",
+    "lifetime",
+    "actions",
+    "menu-tree",
+    "resources/native-state",
+    "resources"
+  ],
+  "target_fields": [
+    "uncached_alias"
+  ],
+  "flags": "-std=gnu99 -mfpu=vfpv3 -mfloat-abi=softfp",
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  },
+  "xpp": {
+    "target_fields": [],
+    "sources": [
+      "no_retention.c",
+      "xpp/note.c",
+      "xpp/rendering.c"
+    ],
+    "libs": [
+      "dev-tools",
+      "menu",
+      "menu/screen-overlays"
+    ],
+    "assets": true
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": [
+        "dev-tools",
+        "menu",
+        "menu/screen-overlays",
+        "xpp-icons"
+      ],
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "fm_stock_icon_overlay_rendering",
+            "reader": "assignment_icon_record_reads"
+          },
+          {
+            "data": "fm_stock_icon_overlay_rendering_gvff",
+            "reader": "filled_gvff_reads"
+          }
+        ]
+      }
+    },
+    "xt2-441": {
+      "libs": [
+        "dev-tools",
+        "menu",
+        "menu/screen-overlays",
+        "xpp-icons"
+      ]
+    },
+    "xe3-132": {
+      "libs": [
+        "dev-tools",
+        "menu",
+        "menu/screen-overlays",
+        "xpp-icons"
+      ]
+    }
+  },
+  "xp4": {
+    "target_fields": [],
+    "sources": [
+      "no_retention.c",
+      "xpp/note.c",
+      "xpp/rendering.c"
+    ],
+    "libs": [
+      "dev-tools",
+      "menu",
+      "menu/screen-overlays",
+      "resources/native-state"
+    ]
+  },
+  "aarch64": {
+    "target_fields": [],
+    "sources": [
+      "no_retention.c",
+      "aarch64/screen_cache_aarch64.c"
+    ],
+    "libs": [
+      "caches",
+      "libc"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "description": "Shared DEVTOOLS menu parent.",
+  "libs": [
+    "menu-setup",
+    "menu/card-pages",
+    "actions",
+    "menu-tree"
+  ],
+  "xpp": {
+    "target_libs": {
+      "xt20-211": [
+        "fujimod-page"
+      ],
+      "xt2-441": [
+        "fujimod-page"
+      ],
+      "xh1-215": [
+        "fujimod-page"
+      ],
+      "x100f-212": [],
+      "xe3-132": [],
+      "xpro2-511": []
+    },
+    "sources": [
+      "dev_tools.c"
+    ],
+    "libs": [
+      "menu-setup",
+      "menu/card-pages",
+      "actions",
+      "menu-tree"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "dev_tools.c"
+    ],
+    "libs": [
+      "menu-setup",
+      "menu/card-pages",
+      "actions",
+      "menu-tree"
+    ],
+    "target_libs": {
+      "gfx100s-213": [],
+      "xe4-201": [],
+      "xpro3-200-xp4": [],
+      "xt3-511": [],
+      "xt30-201": [],
+      "xt30ii-204": [],
+      "xt4-212": [],
+      "xs10-311": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Match attached lens identities to compatible profiles and apply checked startup-page edits.",
+  "prefix": "FM_LensProfile",
+  "flags": "-std=gnu99"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "bindings-action-presentation-fixture",
+  "description": "Native popup accessors for bindings action presentation tests",
+  "libs": ["event", "bindings", "resources/qfn-stock-menu"]
+}

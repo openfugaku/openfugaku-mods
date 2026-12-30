@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Bounded MakerNote snapshots, parse transactions, and RAF edits",
+  "prefix": "FM_PictureMetadata",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

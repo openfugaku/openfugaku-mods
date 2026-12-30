@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the rear LCD's picture load inside display_frame_commit (context 1's picture, at the located selector offset), handed to what a feature attached through FM_MoviePreview_attach. The UI task's tick is a variant per call site: message-step (X-E5) or receive-wrapper (GFX100RF), selected by the body wiring.",
+  "prefix": "FM_MoviePreview",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "movie_preview_lcd_selector"
+  ]
+}

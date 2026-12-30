@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Retain the last composed JPEG dimensions across encoder retries and playback."
+}

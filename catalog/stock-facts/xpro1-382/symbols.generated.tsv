@@ -1,0 +1,25 @@
+address	end	name	kind	signature	confidence	sha256	unit
+0x00042b04	0x00042b0c	xpro1_kernel0_dcache_clean_invalidate	function	void (unsigned int address, unsigned int size)	likely	8f0bd666ba3b42297514abf9c761bdce6b47235c638984ccaafe3e904027fe49	kernel0
+0x00042b0c	0x00042b14	xpro1_kernel0_dcache_clean	function	void (unsigned int address, unsigned int size)	likely	233a989b59c736bf7fcea05fae77d91b01a353fe4e3af8c701bb61c306a923b9	kernel0
+0x00042b14	0x00042b1c	xpro1_kernel0_dcache_invalidate	function	void (unsigned int address, unsigned int size)	likely	31f554673180fbb6a669dc9816cf62f69c0cfec46ddc9000cc074012ab847b41	kernel0
+0x00042b1c	0x00042c88	xpro1_kernel0_dcache_range	function	void (unsigned int address, unsigned int size, int operation)	likely	75c6039dfe24c200d85576d5b42cf868b2b5c7b0b085d16218bc5d956b5c4564	kernel0
+0x008a5c84	0x008a5c8c	xpro1_dcache_clean_invalidate	function	void (unsigned int address, unsigned int size)	likely	8f0bd666ba3b42297514abf9c761bdce6b47235c638984ccaafe3e904027fe49	main
+0x008a5c9c	0x008a5e08	xpro1_dcache_range	function	void (unsigned int address, unsigned int size, int operation)	likely	75c6039dfe24c200d85576d5b42cf868b2b5c7b0b085d16218bc5d956b5c4564	main
+0x014267d8	0x01426944	xpro1_osd_dispatch_message	function	void (void)	likely	3c85a8c58875de4a98eec32b5f86f5629bad2b0dd6f457bb422e92af12a0d7f6	main
+0x0143220c	0x01432250	overlay_get_palette_rgb	function	void (int index, unsigned char *rgb)	likely	2e57715582ca0bb4ba391987952dad19d541c2a07cf43a5230ce048a68e200a7	main
+0x014324e0	0x01432500	overlay_select_primary_palette_color	function	void (int color)	likely	0657e1d804411945c07e589eb39b36398f362503d210709c9188efa023562ab0	main
+0x014325a8	0x01432658	overlay_fill_pixel_rectangle	function	void (short x0, short y0, short x1, short y1, int font, int color, int alpha)	likely	55e23f2fd3c8002d5eb720d6ce18a2b8ad936e3e8bc08c7e6748a83a651ec5b0	main
+0x01432658	0x014327ec	overlay_draw_corner_frame	function	void (int x0, int y0, int x1, int y1, short corner_w, short corner_h, int thickness, int font, int color, int alpha)	likely	514c373883929d0b52cfdeb335187e589e86664ae3e314ea5ff8abde0ccb47f4	main
+0x014327ec	0x014328d4	overlay_fill_grid_cell_box	function	void (int col0, int row0, int col1, int row1, int font, int color, int alpha)	likely	a3b7efd7a1bd04582ca8e5d3977fccca3cd7e3dd952fa4e92cd829c469c96c8e	main
+0x01432cac	0x01432ec4	xpro1_osd_draw_image_scaled	function	void (short x, short y, short width, short height, unsigned int image)	likely	04973c5ec5f1346cdb66ca5b387ce881a9cdafe05998dee818dffa091c786bdb	main
+0x014333f0	0x0143340c	xpro1_osd_draw_image	function	void (short x, short y, unsigned int image)	likely	e5f30e34bd54b01401f04ec875efe94e447d7f8cbe0b925da07d33852ab71735	main
+0x01433604	0x01433620	overlay_draw_grid_resource	function	void (int col, int row, unsigned int image)	likely	8b041e8ad42f59502fd5f33d02a3539daad381ae297292d2e4745f40b87256ff	main
+0x01451bf4	0x01451ef4	overlay_draw_layout_resource	function	void (int kind, unsigned int layout, unsigned int image, int surface, int x_offset, int y_offset, int palette)	likely	e37f81a6cb594d5954bc66dd01db0a626c44d16b01d9852f7203694f490675f4	main
+0x01457e94	0x014586ec	xpro1_osd_histogram_image	function	unsigned int (const void *heights, unsigned int layout)	likely	c973f6df291e48b88c0fad0bb70da1dda26600bfb7edfd9e5c98f6c21836179b	main
+0x0145a260	0x0145aa2c	xpro1_osd_finder_image	function	unsigned int (unsigned int image)	likely	44c68bc69b72d4a66e216035af0d9a0d78fa808845eac3d452b8ed40c09fa9bb	main
+0x014642a4	0x01464574	xpro1_osd_draw_aperture	function	void (int layout, int arg1, int arg2, int arg3)	likely	37231bec1f71c46644a805983e3c8b8fba3d37bb12e8c4b89a39f3f11d19fc4c	main
+0x01464578	0x01464910	xpro1_osd_draw_shutter	function	void (int layout, int arg1, int arg2, int arg3)	likely	3a12aaed46d44a1aa78b68db3738a3dd0aa9184e02311b30ee6c9057c81f3525	main
+0x014654c8	0x01465bc8	xpro1_osd_draw_exposure_scale	function	void (int layout)	likely	e96cc64f5528b2ac155dfec92b564c10fe94e6f13592704263aa0a5b058f9368	main
+0x01470038	0x01470310	xpro1_osd_custom_setting_text	function	unsigned int (int unused, int page, int row)	likely	d0e67761b4f5b787bd2630252bbd6cfbdd92093335d63e1bef7aca9798b0957a	main
+0x0148c4b0	0x0148c51c	ov48b_bitmap_width	function	unsigned short (unsigned int image)	likely	f391528dc0a048e6558754dce6b7b3ee13af60d738e0346ac8c506866a7304fa	main
+0x0148c51c	0x0148c58c	ov48b_bitmap_height	function	unsigned short (unsigned int image)	likely	291760a193871c28ec1906659f0dee9878848d7644a4c0056292ff61b1ba3f3a	main

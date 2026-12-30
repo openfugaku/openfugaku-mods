@@ -1,0 +1,28 @@
+{
+  "layer": "implementation",
+  "description": "Read and apply XP5 aspect and IMAGE SIZE settings through stock interfaces.",
+  "prefix": "FM_Xp5Aspect",
+  "stock_package": "target",
+  "target_fields": [
+    "aspect_list_caller_first",
+    "aspect_list_caller_end",
+    "image_size_context_bytes",
+    "image_size_row_descriptor_words",
+    "image_size_popup_node_index",
+    "image_size_popup_node_setting",
+    "image_size_value_node_index",
+    "image_size_value_node_setting",
+    "image_size_storage_count_offset",
+    "aspect_ui_state_size_offset",
+    "aspect_ui_state_quality_offset",
+    "aspect_ui_state_aspect_offset",
+    "aspect_ui_state_flag_offset",
+    "aspect_ui_state_bank_offset",
+    "aspect_ui_state_display_offset",
+    "aspect_ui_state_dtc_offset",
+    "aspect_contrast_setting",
+    "aspect_large_classic_setting",
+    "aspect_large_classic_value"
+  ],
+  "flags": "-Os -std=gnu11 -mgeneral-regs-only"
+}

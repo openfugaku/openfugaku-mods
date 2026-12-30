@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "xe3-132",
+  "model": "X-E3",
+  "model_slug": "x-e3",
+  "version": "1.32",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-e3/1.32/original/FWUP0014.DAT",
+    "filename": "FWUP0014.DAT",
+    "size": 107104384,
+    "sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-e3-132-og6u23as/FWUP0014.DAT",
+    "outer_type": 5,
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-e3/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2026-06-23"
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "independent_streams": true,
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00230268",
+        "dat_offset": "0x230268",
+        "sha256": "3920d52daa1e021f9ae253e2252580e4023aa66d065b9ff7d013d0fba4fa3ba8",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x4a1000",
+        "executable": true
+      },
+      {
+        "name": "stream-00470268",
+        "dat_offset": "0x470268",
+        "sha256": "70bee837945d479f42a1464d4d92ca3327608ddceba611bd164698bdff751d74",
+        "header_word_bits": 32,
+        "base": "0x1417000",
+        "initialized_size": "0x6e8000",
+        "executable": true
+      },
+      {
+        "name": "stream-035426a8",
+        "dat_offset": "0x35426a8",
+        "sha256": "35ded5f7656cf27b8403605d311d15a34af7f14229635b4c5ac80cf7048cefd9",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x4a1000",
+        "executable": true
+      },
+      {
+        "name": "stream-037826a8",
+        "dat_offset": "0x37826a8",
+        "sha256": "da2cfc63e1ca27fc42560611629dc406101b986a068b70e50cdfcd06fd218df5",
+        "header_word_bits": 32,
+        "base": "0x1417000",
+        "initialized_size": "0x6ee000",
+        "executable": true
+      }
+    ],
+    "flash_dat_bias": "0x268"
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xe3-132"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "emulator": null,
+  "mods": null,
+  "service": null,
+  "walkthrough": {
+    "path": "firmware/x-e3/1.32/walkthrough.json",
+    "sha256": "51b6b7737f72192ddcb9160c0ee9b7bf0a5284b29778ac92a652a408a7f05e3a"
+  },
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+    }
+  }
+}

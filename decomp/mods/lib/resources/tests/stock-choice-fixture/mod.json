@@ -1,0 +1,4 @@
+{
+  "name": "stock-choice-fixture",
+  "libs": ["event", "menu", "resources/settings"]
+}

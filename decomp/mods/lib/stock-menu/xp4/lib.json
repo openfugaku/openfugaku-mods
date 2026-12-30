@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 stock menu catalog: checked menu tables, tabs, pages, rows and named places read in place.",
+  "prefix": "FM_StockMenuXp4_",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "jpeg-max",
+  "layer": "feature",
+  "description": "ULTRAFINE JPEG quality with optional RAW, finer than stock's FINE",
+  "configurable": {
+    "FM_JPEG_ULTRAFINE": {"values": [0, 1], "default": 0}
+  },
+  "feature": {
+    "key": 295
+  }
+}

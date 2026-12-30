@@ -1,0 +1,17 @@
+{
+  "preview": {
+    "sources": ["preview_check.c", "../preview.c", "../../event/dispatch.c"],
+    "includes": ["../include", "../../event/include", "../../event/host/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  },
+  "stock_display_rec_icon": {
+    "sources": ["rec_icon_check.c", "../xp4/rec_icon.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_display_collect": {
+    "sources": ["collect_check.c", "../collect.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

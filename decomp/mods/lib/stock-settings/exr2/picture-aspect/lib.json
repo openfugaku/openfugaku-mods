@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: stock's still aspect set apart from IMAGE SIZE, which keeps it.",
+  "stock_package": "target"
+}

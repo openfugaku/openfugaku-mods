@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the recorder's count of unfinished pictures, its shot number, and the settings that decide the file format (NOTES.md).",
+  "prefix": "FM_CaptureSequenceXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

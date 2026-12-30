@@ -1,0 +1,20 @@
+{
+  "description": "X-Processor Pro SD restart: reload the boot loader from the SD card through the boot ROM and hand off.",
+  "architectures": [
+    "arm32"
+  ],
+  "sources": [
+    "restart.c",
+    "redirect_records.c",
+    "redirect.S",
+    "handoff.S",
+    "reload.S"
+  ],
+  "libs": [
+    "cardio",
+    "checksum",
+    "sd-boot-v2-stage2-record",
+    "sd-boot-v2-store",
+    "xpp-cache-va"
+  ]
+}

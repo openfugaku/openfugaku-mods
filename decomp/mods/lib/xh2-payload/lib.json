@@ -1,0 +1,11 @@
+{
+  "layer": "interface",
+  "description": "X-H2 card payload contract: the file header a card loader checks and the payload entry points it calls",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "target_fields": [
+    "xh2_card_loader_firmware"
+  ]
+}

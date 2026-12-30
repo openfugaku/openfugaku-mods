@@ -1,0 +1,21 @@
+{
+  "description": "EXR II capture crop selection and RAF/MakerNote metadata writers",
+  "sources": [
+    "selection.c",
+    "preview.c",
+    "jpeg.c",
+    "exif.c"
+  ],
+  "libs": [
+    "capture-crop",
+    "event",
+    "libc",
+    "settings",
+    "stock-settings/exr2/input-fields"
+  ],
+  "targets": [
+    "x70-110",
+    "xe2-411",
+    "xe2s-111"
+  ]
+}

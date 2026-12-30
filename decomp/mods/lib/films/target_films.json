@@ -1,0 +1,23 @@
+{
+  "comment": "Static films a target's pickers offer, by generate.py slug, in picker order. Targets not listed offer every static film in PICKER_ORDER.",
+  "targets": {
+    "xe2-411": [
+      "provia", "velvia", "astia", "classic-chrome", "reala-ace", "pro-neg-hi", "pro-neg-std",
+      "classic-neg", "nostalgic-neg", "eterna", "bleach-bypass",
+      "acros", "acros-ye", "acros-r", "acros-g",
+      "monochrome", "mono-ye", "mono-r", "mono-g", "sepia"
+    ],
+    "xe2s-111": [
+      "provia", "velvia", "astia", "classic-chrome", "reala-ace", "pro-neg-hi", "pro-neg-std",
+      "classic-neg", "nostalgic-neg", "eterna", "bleach-bypass",
+      "acros", "acros-ye", "acros-r", "acros-g",
+      "monochrome", "mono-ye", "mono-r", "mono-g", "sepia"
+    ],
+    "xt10-131": [
+      "provia", "velvia", "astia", "classic-chrome", "reala-ace", "pro-neg-hi", "pro-neg-std",
+      "classic-neg", "nostalgic-neg", "eterna", "bleach-bypass",
+      "acros", "acros-ye", "acros-r", "acros-g",
+      "monochrome", "mono-ye", "mono-r", "mono-g", "sepia"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 30">
+  <title>RAW HIGHLIGHT metering, XPP standard status: drawn brackets around a right arrow, in the native 36x30 bracket footprint</title>
+  <path id="plate" fill="white" d="M0 0 L36 0 L36 30 L0 30 Z"/>
+  <path id="subject" fill="black" d="M10 2 L2 2 L2 28 L10 28 L10 24 L6 24 L6 6 L10 6 Z M34 2 L26 2 L26 6 L30 6 L30 24 L26 24 L26 28 L34 28 Z M17.28 5.9 L14.09 9.08 L17.75 12.75 L8.18 12.75 L8.18 17.25 L17.75 17.25 L14.09 20.91 L17.28 24.1 L26.38 15 Z"/>
+</svg>

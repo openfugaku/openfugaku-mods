@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_film_engine_exr2",
+  "generate": [{"script": "generate.py", "target": true}]
+}

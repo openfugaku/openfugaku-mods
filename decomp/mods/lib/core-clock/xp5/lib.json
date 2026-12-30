@@ -1,0 +1,18 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 (X-E5 1.12): the four A53 cores run from one divider (clock 0x77 of stock's clock manager). FM_CoreClock_begin votes it to its full rate through stock's own vote 0x014c9e3c as client 0x2c, which no code of the image uses, after comparing stock's level table and the clock's description with what the vote was built on and finding the client's entry as stock's start or our own release left it; FM_CoreClock_end gives the vote back with level 0x17. FM_CoreClock_watch gives it back before that when one of the six states of stock's temperature monitor (0x024bd838) leaves normal or after ten minutes, and leaves an entry alone that changed without us. No register is written; with `read` the divider is also read through stock's reader 0x014ca52c at each of the four looks.",
+  "prefix": "FM_CoreClock",
+  "stock_package": "target",
+  "flags": "-Os -mgeneral-regs-only",
+  "target_fields": [
+    "core_clock_vote",
+    "core_clock_votes",
+    "core_clock_client",
+    "core_clock_levels",
+    "core_clock_description",
+    "core_clock_read",
+    "core_clock_divider",
+    "core_clock_heat_states",
+    "core_clock_heat_processor"
+  ]
+}

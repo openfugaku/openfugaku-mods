@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_bitmap_font.py"],
+  "description": "Seven-row five-pixel bitmap font for development overlays: digits, uppercase letters and a small punctuation set",
+  "architectures": ["arm32", "aarch64"]
+}

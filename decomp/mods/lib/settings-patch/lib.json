@@ -1,0 +1,5 @@
+{
+  "description": "Prepare validated partial updates to a live settings section.",
+  "libs": ["libc", "settings"],
+  "flags": "-std=gnu99"
+}

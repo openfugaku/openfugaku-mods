@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "XLUT v1 validation and tetrahedral YCbCr still-row grading with caller-owned storage.",
+  "prefix": "FM_Xlut",
+  "flags": "-O3 -fomit-frame-pointer -mgeneral-regs-only"
+}

@@ -1,0 +1,20 @@
+{
+  "description": "X-T3 5.11, X-Pro3 2.00 and X-T30 II 2.04: FILM SIMULATION as a stock option list for lib/menu-stock-choices. X-T3 (UI_SETP_FILM_SIM 0x2fc): its I.Q. picker (and its alternate header), Fn chooser, EDIT/SAVE CUSTOM SETTING picker and Q list, generated from menu_tables.json and the stock image by lib/films/picker/xpp/generate.py (film.generated.c; the bracket pickers stay stock). X-Pro3 (0x3d4): its I.Q. picker (and alternate header), Fn chooser and Q list, restated in xpro3-200-xp4/film.c (lib/films/picker/xpro3-200-xp4). X-T30 II (0x409): its I.Q. picker (and My Menu header), Fn chooser and Q list, restated in xt30ii-204/film.c (lib/films/picker/xt30ii-204).",
+  "targets": ["xt3-511", "xpro3-200-xp4", "xt30ii-204"],
+  "sources": [],
+  "xp4": {
+    "audit": {
+      "persistent_writes": ["settings_bank0", "settings_bank_slots"],
+      "stock_reads": [
+        {"data": "xpp_stock_film_menu_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_fn_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_quick_rows", "reader": "menu_table_boot_row_read"}
+      ]
+    },
+    "target_sources": {
+      "xt3-511": ["film.generated.c"],
+      "xt30ii-204": ["xt30ii-204/film.c"],
+      "xpro3-200-xp4": ["xpro3-200-xp4/film.c"]
+    }
+  }
+}

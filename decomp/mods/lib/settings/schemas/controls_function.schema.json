@@ -1,0 +1,227 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "$id": "settings_controls_function",
+  "properties": {
+    "fn1": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn2": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn3": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn4": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn5": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "selector_up": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "selector_left": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "selector_right": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "selector_down": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn6": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn7": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "fn8": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "ae_af_l": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "t_fn1": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "t_fn2": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "t_fn3": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "t_fn4": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "ae_lock_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "af_on_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "q_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "iso_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "wb_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "rec_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "view_mode_button": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    }
+  }
+}

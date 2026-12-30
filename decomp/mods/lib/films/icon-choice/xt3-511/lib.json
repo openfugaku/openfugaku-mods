@@ -1,0 +1,16 @@
+{
+  "description": "X-T3 5.11 FILM ICONS: the STOCK / TILES / FRAMES choice on the FUJIMOD > FILM ICONS row and its SETTINGS.JSN section; selecting stores the 63 film icon data pointers.",
+  "libs": [
+    "libc",
+    "fujimod-page",
+    "menu",
+    "films/xt3-icons",
+    "films/xt3-packs",
+    "settings",
+    "xpp-icons",
+    "xpp-settings"
+  ],
+  "targets": [
+    "xt3-511"
+  ]
+}

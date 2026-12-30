@@ -1,0 +1,6 @@
+{
+  "description": "X-T3 5.11 binding of lib/films' stock-choice code (xpp/choice.c, xpp/cards.c, xpp/film_labels.c): the film property and keys, the recipe type, the card-film conversion (film_cards_body_xt3.h) and the rows' labels. README.md of lib/films/picker/xpp.",
+  "targets": ["xt3-511"],
+  "sources": ["custom_slot.c", "rows.c"],
+  "libs": ["film-groups", "films/xt3", "films/xt3-icons", "menu-stock-choices", "menu-stock-choices/film-xt3", "event", "custom-setting-extras"]
+}

@@ -1,0 +1,5 @@
+{
+  "description": "X-Processor 4 data-cache maintenance by virtual address: line size from CTR, no whole-cache walk",
+  "architectures": ["arm32"],
+  "flags": "-O2 -std=gnu99"
+}

@@ -1,0 +1,2849 @@
+{
+ "files": [
+  "decomp/mods/af/tests/test_af.py",
+  "decomp/mods/af/tests/test_donor_recovery.py",
+  "decomp/mods/af/tests/test_fallback.py",
+  "decomp/mods/af/tests/test_multiframe.py",
+  "decomp/mods/af/tests/test_pd_estimate.py",
+  "decomp/mods/af/tests/test_pd_far.py",
+  "decomp/mods/aspect-ratio/tests/test_capture_geometry.py",
+  "decomp/mods/aspect-ratio/tests/test_custom_aspect_ratios.py",
+  "decomp/mods/aspect-ratio/tests/test_image_size_text.py",
+  "decomp/mods/aspect-ratio/tests/test_native_size_artwork.py",
+  "decomp/mods/aspect-ratio/tests/test_review.py",
+  "decomp/mods/aspect-ratio/tests/test_shape_aspect.py",
+  "decomp/mods/aspect-ratio/tests/test_teleconverter_geometry.py",
+  "decomp/mods/aspect-ratio/walkthroughs/test_native_image_size.py",
+  "decomp/mods/bug-report/tests/test_native.py",
+  "decomp/mods/bug-report/tests/test_report.py",
+  "decomp/mods/bug-report/tests/test_ui_stall.py",
+  "decomp/mods/bug-report/xpp/tests/test_xt20_bug_report.py",
+  "decomp/mods/card-films/tests/test_builtin_films_native.py",
+  "decomp/mods/card-films/tests/test_card_films.py",
+  "decomp/mods/clarity/tests/test_clarity.py",
+  "decomp/mods/color-chrome/tests/test_acros_tone.py",
+  "decomp/mods/color-chrome/tests/test_color_chrome.py",
+  "decomp/mods/color-chrome/xp4/tests/test_color_chrome_effect.py",
+  "decomp/mods/color-chrome/xpp/tests/chrome_board.py",
+  "decomp/mods/controls/tests/test_action_cost.py",
+  "decomp/mods/controls/tests/test_bindings.py",
+  "decomp/mods/controls/tests/test_boot_order.py",
+  "decomp/mods/controls/tests/test_triggers.py",
+  "decomp/mods/controls/tests/test_xpp_stock_actions_native.py",
+  "decomp/mods/controls/tests/xpp_binding_native.py",
+  "decomp/mods/d-range-priority/tests/test_priority.py",
+  "decomp/mods/date-folders/xp4/tests/test_xt3_build.py",
+  "decomp/mods/date-folders/xpp/tests/date_folders_camera.py",
+  "decomp/mods/date-folders/xpp/tests/test_date_folders.py",
+  "decomp/mods/date-folders/xpp/tests/test_xt2_date_folders.py",
+  "decomp/mods/date-stamp/tests/test_date_stamp.py",
+  "decomp/mods/date-stamp/xp4/tests/test_xt3_date_stamp_effect.py",
+  "decomp/mods/desqueeze-jpeg/tests/test_playback.py",
+  "decomp/mods/desqueeze/tests/test_desqueeze.py",
+  "decomp/mods/digital-focal-length/tests/test_persistence.py",
+  "decomp/mods/digital-focal-length/tests/test_scaling.py",
+  "decomp/mods/f-log/tests/test_movie_mode.py",
+  "decomp/mods/film-borders/tests/test_film_effects.py",
+  "decomp/mods/film-borders/xp4/tests/test_xt3_film_borders_effect.py",
+  "decomp/mods/film-editor/tests/test_catalog.py",
+  "decomp/mods/film-editor/tests/test_editor.py",
+  "decomp/mods/film-editor/xpp/tests/test_editor_graph.py",
+  "decomp/mods/film-grain/tests/test_film_grain.py",
+  "decomp/mods/film-grain/xpp/tests/effects_board.py",
+  "decomp/mods/film-grain/xpp/tests/test_combined_still.py",
+  "decomp/mods/film-grain/xpp/tests/test_film_effects_build.py",
+  "decomp/mods/film-grain/xpp/tests/test_idle_workspaces.py",
+  "decomp/mods/film-grain/xpp/tests/test_playback_wait.py",
+  "decomp/mods/film-grain/xpp/tests/test_raw_conversion_effects.py",
+  "decomp/mods/film-grain/xpp/tests/test_secondary_still.py",
+  "decomp/mods/film-grain/xpp/tests/test_still_arena_capacity.py",
+  "decomp/mods/film-sims/tests/test_film_sims.py",
+  "decomp/mods/film-sims/walkthroughs/test_guides.py",
+  "decomp/mods/film-sims/xpp/tests/film_camera.py",
+  "decomp/mods/film-sims/xpp/tests/test_live_view.py",
+  "decomp/mods/focalized-ui/tests/test_handoff_return.py",
+  "decomp/mods/focalized-ui/tests/test_menu_hold.py",
+  "decomp/mods/focalized-ui/tests/test_menu_over_live_view.py",
+  "decomp/mods/focalized-ui/tests/test_mod_combination.py",
+  "decomp/mods/focalized-ui/tests/test_osd_capture.py",
+  "decomp/mods/focalized-ui/tests/test_playback_input.py",
+  "decomp/mods/focalized-ui/tests/test_quick_edit_adapter.py",
+  "decomp/mods/focalized-ui/tests/test_shooting_scroll_frames.py",
+  "decomp/mods/focalized-ui/tests/test_stock_artwork_colors.py",
+  "decomp/mods/focalized-ui/tests/test_xe2s_availability.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_child_lists_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_display_fixes_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_feature_display_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_film_choices_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_fn_selectors_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_image_size_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_menu_lists_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_menu_tabs_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_my_menu_setting_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_page_exits_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_page_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_setup_handoffs_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_setup_reopen_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_slider_apply_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_stock_under_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt20_storage_lease_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_boot_setup.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_cache_coherence.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_gpu_export_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_menu_model.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_menu_style.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_mod_rows_image_quality.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_mod_rows_noise_and_setup.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_page_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_page_rows.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_partial_paint_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_q_dial_latency_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_quick_model.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_quick_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_root_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_select_slot_native.py",
+  "decomp/mods/focalized-ui/tests/test_xt3_warm_open_native.py",
+  "decomp/mods/focalized-ui/tests/xt3_mod_rows_support.py",
+  "decomp/mods/fujimod/tests/test_overlay.py",
+  "decomp/mods/halation/tests/test_halation.py",
+  "decomp/mods/halation/xpp/tests/test_pass_reference.py",
+  "decomp/mods/hardware-divide/tests/test_divide.py",
+  "decomp/mods/hdmi-rec/tests/test_targets.py",
+  "decomp/mods/hide-films/tests/test_hidden_films.py",
+  "decomp/mods/hide-films/xpp/tests/hide_camera.py",
+  "decomp/mods/hide-films/xpp/tests/test_xt20_hide_films.py",
+  "decomp/mods/highlight-meter/tests/test_ui.py",
+  "decomp/mods/highlight-meter/xpp/tests/selection_graph.py",
+  "decomp/mods/hud-layout/xpp/tests/test_hud_layout_native.py",
+  "decomp/mods/internal-data-backup/tests/test_xpp_device_access.py",
+  "decomp/mods/jpeg-max/tests/test_jpeg_max.py",
+  "decomp/mods/jpeg-max/tests/xpp/conftest.py",
+  "decomp/mods/jpeg-max/tests/xpp/test_jpeg_max_graph.py",
+  "decomp/mods/jpeg-max/tests/xpp/test_xpp_build.py",
+  "decomp/mods/lib/actions/tests/test_assignment_catalog.py",
+  "decomp/mods/lib/allocators/tests/test_allocators.py",
+  "decomp/mods/lib/battery-meter/tests/test_battery_meter.py",
+  "decomp/mods/lib/bindings/tests/test_action_presentation.py",
+  "decomp/mods/lib/bindings/tests/test_xpp_button.py",
+  "decomp/mods/lib/bindings/tests/test_xpp_drive_modes.py",
+  "decomp/mods/lib/stock-display/tests/test_stock_display.py",
+  "decomp/mods/lib/cardio/tests/test_pace.py",
+  "decomp/mods/lib/cardio/tests/test_port_events.py",
+  "decomp/mods/lib/cardio/tests/test_presence_boot.py",
+  "decomp/mods/lib/cardio/tests/test_requests.py",
+  "decomp/mods/lib/cardio/tests/test_xt20_semaphore.py",
+  "decomp/mods/lib/clay/tests/test_clay.py",
+  "decomp/mods/lib/compositor/tests/test_compositor.py",
+  "decomp/mods/lib/compositor/tests/test_output_dimensions.py",
+  "decomp/mods/lib/compositor/tests/test_passive.py",
+  "decomp/mods/lib/compositor/tests/test_stock_prepare.py",
+  "decomp/mods/lib/core1-job/tests/test_core1_job.py",
+  "decomp/mods/lib/custom-setting-extras/tests/xt3_slots_harness.py",
+  "decomp/mods/lib/custom-settings/tests/test_registry.py",
+  "decomp/mods/lib/effect-arena/tests/test_effect_arena.py",
+  "decomp/mods/lib/event/tests/test_cardio_boot.py",
+  "decomp/mods/lib/event/tests/test_work_target.py",
+  "decomp/mods/lib/exr2-sd/tests/test_driver.py",
+  "decomp/mods/lib/fatfs/tests/test_fatfs.py",
+  "decomp/mods/lib/films/test_copy_cost.py",
+  "decomp/mods/lib/films/test_preview_refresh.py",
+  "decomp/mods/lib/films/xpp/tests/test_card_films_graph.py",
+  "decomp/mods/lib/films/xpp/tests/test_films_graph.py",
+  "decomp/mods/lib/films/xpp/tests/test_films_xpp.py",
+  "decomp/mods/lib/films/xt20-brackets/tests/test_brackets_graph.py",
+  "decomp/mods/lib/films/xt20-raw-conversion/tests/test_raw_conversion_graph.py",
+  "decomp/mods/lib/films/xt20/tests/test_xt2_processing.py",
+  "decomp/mods/lib/films/xt3/test_processing.py",
+  "decomp/mods/lib/fixed-memory/tests/test_claim.py",
+  "decomp/mods/lib/fixed-memory/tests/test_probe.py",
+  "decomp/mods/lib/focal/display-list/tests/test_display_list.py",
+  "decomp/mods/lib/focal/layer-layout/tests/test_layer_layout.py",
+  "decomp/mods/lib/focal/layer/tests/test_layer_tree.py",
+  "decomp/mods/lib/gl-display/tests/test_early_open.py",
+  "decomp/mods/lib/gl/tests/test_present.py",
+  "decomp/mods/lib/halation/tests/test_halation_arm.py",
+  "decomp/mods/lib/hdmi-events/tests/test_hdmi.py",
+  "decomp/mods/lib/icons/tests/test_icons.py",
+  "decomp/mods/lib/image-merge/x70-110/tests/test_geometry.py",
+  "decomp/mods/lib/image-registration/x70-110/tests/test_preparation.py",
+  "decomp/mods/lib/image-registration/x70-110/tests/test_stock_requests.py",
+  "decomp/mods/lib/late-hooks/tests/test_aarch64.py",
+  "decomp/mods/lib/libc/tests/test_string.py",
+  "decomp/mods/lib/lifetime/tests/xpp/test_native.py",
+  "decomp/mods/lib/log/tests/test_aarch64_build.py",
+  "decomp/mods/lib/log/tests/test_native.py",
+  "decomp/mods/lib/menu-dialog/tests/test_dialog.py",
+  "decomp/mods/lib/menu-driver/tests/test_readiness.py",
+  "decomp/mods/lib/menu-driver/tests/test_root_switch.py",
+  "decomp/mods/lib/menu-stock-choices/film-xt3/tests/test_menu_tables.py",
+  "decomp/mods/lib/menu-stock-choices/tests/conftest.py",
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_choices.py",
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_graph.py",
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_restore_graph.py",
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_show_graph.py",
+  "decomp/mods/lib/menu-stock-choices/tests/test_xt3_restore_graph.py",
+  "decomp/mods/lib/menu-stock-choices/xt3-511/test_value_readers.py",
+  "decomp/mods/lib/menu-stock-choices/xt4-212/test_value_readers.py",
+  "decomp/mods/lib/menu-text/tests/test_text.py",
+  "decomp/mods/lib/menu-tree/tests/test_declared_pages.py",
+  "decomp/mods/lib/menu/tests/conformance/test_compiler_layout.py",
+  "decomp/mods/lib/menu/tests/conformance/test_fixture.py",
+  "decomp/mods/lib/menu/tests/conformance/test_scoped_watch_native.py",
+  "decomp/mods/lib/menu/tests/test_active_item.py",
+  "decomp/mods/lib/menu/tests/test_canvas.py",
+  "decomp/mods/lib/menu/tests/test_canvas_adapter.py",
+  "decomp/mods/lib/menu/tests/test_canvas_host.py",
+  "decomp/mods/lib/menu/tests/test_canvas_plates.py",
+  "decomp/mods/lib/menu/tests/test_canvas_text.py",
+  "decomp/mods/lib/menu/tests/test_card_redraw.py",
+  "decomp/mods/lib/menu/tests/test_card_selection.py",
+  "decomp/mods/lib/menu/tests/test_card_values.py",
+  "decomp/mods/lib/menu/tests/test_deferred_redraw.py",
+  "decomp/mods/lib/menu/tests/test_key_filters.py",
+  "decomp/mods/lib/menu/tests/test_lookup_cost.py",
+  "decomp/mods/lib/menu/tests/test_overlay.py",
+  "decomp/mods/lib/menu/tests/test_overlay_info.py",
+  "decomp/mods/lib/menu/tests/test_overlay_picker_routes.py",
+  "decomp/mods/lib/menu/tests/test_page_root_leases.py",
+  "decomp/mods/lib/menu/tests/test_pages.py",
+  "decomp/mods/lib/menu/tests/test_picker.py",
+  "decomp/mods/lib/menu/tests/test_picker_extended.py",
+  "decomp/mods/lib/menu/tests/test_post.py",
+  "decomp/mods/lib/menu/tests/test_presentation_scope.py",
+  "decomp/mods/lib/menu/tests/test_resource_text.py",
+  "decomp/mods/lib/menu/tests/test_rewrite.py",
+  "decomp/mods/lib/menu/tests/test_shared_pages.py",
+  "decomp/mods/lib/menu/tests/test_shooting_capacity.py",
+  "decomp/mods/lib/menu/tests/test_teardown.py",
+  "decomp/mods/lib/menu/xp5-tree/tests/test_xh2s_menu_edits.py",
+  "decomp/mods/lib/menu/xpp/tests/conftest.py",
+  "decomp/mods/lib/menu/xpp/tests/test_assignment_artwork.py",
+  "decomp/mods/lib/menu/xpp/tests/test_capacity_build.py",
+  "decomp/mods/lib/menu/xpp/tests/test_caption_reads.py",
+  "decomp/mods/lib/menu/xpp/tests/test_catalog_item.py",
+  "decomp/mods/lib/menu/xpp/tests/test_film_text.py",
+  "decomp/mods/lib/menu/xpp/tests/test_fn_overview.py",
+  "decomp/mods/lib/menu/xpp/tests/test_halfpress.py",
+  "decomp/mods/lib/menu/xpp/tests/test_image_size_aspect.py",
+  "decomp/mods/lib/menu/xpp/tests/test_iq_pages.py",
+  "decomp/mods/lib/menu/xpp/tests/test_iq_stock_reads.py",
+  "decomp/mods/lib/menu/xpp/tests/test_menu_entries.py",
+  "decomp/mods/lib/menu/xpp/tests/test_menu_items.py",
+  "decomp/mods/lib/menu/xpp/tests/test_menu_only_assignments.py",
+  "decomp/mods/lib/menu/xpp/tests/test_menu_rendering.py",
+  "decomp/mods/lib/menu/xpp/tests/test_my_menu.py",
+  "decomp/mods/lib/menu/xpp/tests/test_nested_build.py",
+  "decomp/mods/lib/menu/xpp/tests/test_nested_pages.py",
+  "decomp/mods/lib/menu/xpp/tests/test_refused_menu.py",
+  "decomp/mods/lib/menu/xpp/tests/test_setup_list.py",
+  "decomp/mods/lib/menu/xpp/tests/test_stock_feel_quick.py",
+  "decomp/mods/lib/menu/xpp/tests/test_stock_lists.py",
+  "decomp/mods/lib/net-platform/tests/test_arm32.py",
+  "decomp/mods/lib/net-platform/tests/test_native.py",
+  "decomp/mods/lib/osd-image/xpp/tests/test_osd_image_graph.py",
+  "decomp/mods/lib/osd-image/xpp/tests/test_osd_image_xpp.py",
+  "decomp/mods/lib/osd-raster/xpp/tests/test_raster_graph.py",
+  "decomp/mods/lib/ota-client/tests/test_host.py",
+  "decomp/mods/lib/plane-bands/tests/test_plane_bands.py",
+  "decomp/mods/lib/quick-start/tests/test_quick_start.py",
+  "decomp/mods/lib/record-frame-sink/tests/test_sink.py",
+  "decomp/mods/lib/record-half-press/x70-110/tests/test_half_press.py",
+  "decomp/mods/lib/record-rendering/x70-110/tests/test_rendering.py",
+  "decomp/mods/lib/resources/qfn-native/xpp/tests/test_qfn_native.py",
+  "decomp/mods/lib/resources/settings/xpp/tests/test_registry.py",
+  "decomp/mods/lib/resources/tests/test_aarch64_core.py",
+  "decomp/mods/lib/resources/tests/test_bitmaps.py",
+  "decomp/mods/lib/resources/tests/test_fn.py",
+  "decomp/mods/lib/resources/tests/test_fn_action.py",
+  "decomp/mods/lib/resources/tests/test_fn_declaration.py",
+  "decomp/mods/lib/resources/tests/test_fn_frontend.py",
+  "decomp/mods/lib/resources/tests/test_menu_icons.py",
+  "decomp/mods/lib/resources/tests/test_menu_pool.py",
+  "decomp/mods/lib/resources/tests/test_pool.py",
+  "decomp/mods/lib/resources/tests/test_qfn.py",
+  "decomp/mods/lib/resources/tests/test_qfn_native.py",
+  "decomp/mods/lib/resources/tests/test_semantic_artwork.py",
+  "decomp/mods/lib/resources/tests/test_settings_qfn.py",
+  "decomp/mods/lib/resources/tests/test_stock_actions.py",
+  "decomp/mods/lib/resources/tests/test_stock_choice_capacity.py",
+  "decomp/mods/lib/resources/tests/test_stock_choice_persistence.py",
+  "decomp/mods/lib/resources/tests/test_stock_live_reader.py",
+  "decomp/mods/lib/screen-cache/tests/test_cache.py",
+  "decomp/mods/lib/screen-cache/xpp/tests/test_screen_cache_xpp.py",
+  "decomp/mods/lib/sd-boot-v2-store/tests/test_ota_store.py",
+  "decomp/mods/lib/session-io/tests/test_native.py",
+  "decomp/mods/lib/session-ui/tests/test_query_abi.py",
+  "decomp/mods/lib/settings/tests/test_generated.py",
+  "decomp/mods/lib/settings/tests/test_json_uint64.py",
+  "decomp/mods/lib/settings/tests/test_persistence.py",
+  "decomp/mods/lib/settings/tests/test_stock_actions.py",
+  "decomp/mods/lib/shape-state/tests/xpp/conftest.py",
+  "decomp/mods/lib/shape-state/tests/xpp/test_shape_xt20.py",
+  "decomp/mods/lib/spare-memory/tests/test_spare_memory.py",
+  "decomp/mods/lib/tests/card_film_fixture.py",
+  "decomp/mods/lib/tests/modtest.py",
+  "decomp/mods/lib/tests/shared_builds.py",
+  "decomp/mods/lib/tests/test_frame_budget.py",
+  "decomp/mods/lib/tests/test_json_settings_native.py",
+  "decomp/mods/lib/tests/test_shared_builds.py",
+  "decomp/mods/lib/tls-roots/tests/test_tls_roots.py",
+  "decomp/mods/lib/usb-debug-config/tests/test_usb_debug_config.py",
+  "decomp/mods/lib/vectors/tests/test_vectors.py",
+  "decomp/mods/lib/wifi-control/tests/test_host.py",
+  "decomp/mods/lib/xpp-gl-session/tests/test_copy_engine_native.py",
+  "decomp/mods/lib/xpp-hook/tests/test_xpp_hook.py",
+  "decomp/mods/lib/xpp-icons/tests/test_xpp_icons_xt3.py",
+  "decomp/mods/lib/xpp-icons/tests/test_xpp_icons_xt4.py",
+  "decomp/mods/lib/xpp-settings/tests/conftest.py",
+  "decomp/mods/lib/xpp-settings/tests/test_menu_gate.py",
+  "decomp/mods/lib/xpp-still/xp4/tests/xt3_film_effects_boot.py",
+  "decomp/mods/lib/xpp-still/xp4/tests/xt3_still_effect_harness.py",
+  "decomp/mods/lib/yuv-overlay-rgb565/tests/test_native.py",
+  "decomp/mods/light-leaks/tests/test_light_leaks.py",
+  "decomp/mods/light-leaks/xp4/tests/test_xt3_light_leaks_effect.py",
+  "decomp/mods/live-view-speedups/tests/test_speedups.py",
+  "decomp/mods/monochromatic-color/tests/test_monochromatic_color.py",
+  "decomp/mods/movie-film/tests/test_catalog_reload.py",
+  "decomp/mods/movie-film/tests/test_movie_film.py",
+  "decomp/mods/movie-film/xpp/tests/test_xt20_movie.py",
+  "decomp/mods/noise-reduction/tests/test_engine_words.py",
+  "decomp/mods/noise-reduction/tests/xp4/test_xt3_build.py",
+  "decomp/mods/noise-reduction/tests/xpp/conftest.py",
+  "decomp/mods/noise-reduction/tests/xpp/test_nr_graph.py",
+  "decomp/mods/noise-reduction/tests/xpp/test_xpp_build.py",
+  "decomp/mods/ota-update/tests/test_emulator.py",
+  "decomp/mods/ota-update/tests/test_host.py",
+  "decomp/mods/ota-update/tests/test_native.py",
+  "decomp/mods/raw-teleconverter/tests/test_raw_teleconverter.py",
+  "decomp/mods/recipes/tests/test_clarity_recipes.py",
+  "decomp/mods/recipes/tests/test_core.py",
+  "decomp/mods/recipes/tests/test_current.py",
+  "decomp/mods/recipes/tests/test_edit.py",
+  "decomp/mods/recipes/tests/test_halation_recipes.py",
+  "decomp/mods/recipes/tests/test_leaving.py",
+  "decomp/mods/recipes/tests/test_marks.py",
+  "decomp/mods/recipes/tests/test_menu_v3.py",
+  "decomp/mods/recipes/tests/test_page.py",
+  "decomp/mods/recipes/tests/test_pins.py",
+  "decomp/mods/recipes/tests/test_protected.py",
+  "decomp/mods/recipes/tests/test_quick.py",
+  "decomp/mods/recipes/tests/test_setting_control.py",
+  "decomp/mods/recipes/tests/test_stock_choices.py",
+  "decomp/mods/recipes/tests/test_storage.py",
+  "decomp/mods/recipes/tests/test_tones.py",
+  "decomp/mods/recipes/xpp/tests/test_card_film_recall.py",
+  "decomp/mods/recipes/xpp/tests/test_full.py",
+  "decomp/mods/sd-boot-v2-runtime/tests/test_emulator.py",
+  "decomp/mods/sd-boot-v2-runtime/tests/test_start_wake.py",
+  "decomp/mods/sd-volume-name/xp4/tests/test_xt3_build.py",
+  "decomp/mods/sd-volume-name/xpp/tests/conftest.py",
+  "decomp/mods/sd-volume-name/xpp/tests/test_menu_assignment.py",
+  "decomp/mods/sd-volume-name/xpp/tests/test_volume_name.py",
+  "decomp/mods/sd-volume-name/xpp/tests/test_xt2_volume_name.py",
+  "decomp/mods/snap-focus/tests/test_menu.py",
+  "decomp/mods/snap-focus/tests/test_menu_body.py",
+  "decomp/mods/snap-focus/tests/test_settings_body.py",
+  "decomp/mods/snap-focus/tests/test_shared_engine.py",
+  "decomp/mods/software-nd/tests/test_drive_actions.py",
+  "decomp/mods/software-nd/tests/test_indicator.py",
+  "decomp/mods/software-nd/tests/test_warning.py",
+  "decomp/mods/surround-view/tests/xpp/conftest.py",
+  "decomp/mods/surround-view/tests/xpp/test_surround_xt20.py",
+  "decomp/mods/tone-curve/tests/test_screen.py",
+  "decomp/mods/tone-curve/tests/xp4/test_xt3_build.py",
+  "decomp/mods/tone-curve/xpp/tests/test_screen_xt20.py",
+  "decomp/mods/tone-curve/xpp/tests/test_tone_board.py",
+  "decomp/mods/tone-curve/xpp/tests/test_tone_build.py",
+  "decomp/mods/tone-curve/xpp/tests/tone_board.py",
+  "decomp/mods/tone-steps/tests/xp4/test_xt3_build.py",
+  "decomp/mods/usb-debug/tests/test_usb_debug.py",
+  "decomp/mods/usb-debug/xpp/tests/conftest.py",
+  "decomp/mods/usb-debug/xpp/tests/test_debug.py",
+  "decomp/mods/usb-debug/xpp/tests/test_native.py"
+ ],
+ "tests": {
+  "decomp/mods/af/tests/test_af.py": [
+   "AFFoundation::test_defaults_equal_adopted_set_with_unchanged_abi",
+   "AFFoundation::test_missing_af_json_boot_publishes_adopted_defaults",
+   "AFFoundation::test_setup_validation_parser_and_stock_callee_abi"
+  ],
+  "decomp/mods/af/tests/test_donor_recovery.py": [
+   "DonorRecovery::test_b_only_is_measured_and_failed_a_can_fall_back_to_b",
+   "DonorRecovery::test_disabled_and_non_s1_or_later_capture_remain_stock",
+   "DonorRecovery::test_full_group_gates_and_internal_frame_bounds",
+   "DonorRecovery::test_multi_frame_combination_rejected_atomically",
+   "DonorRecovery::test_raw_input_ownership_and_one_drive_then_stock_remeasurement",
+   "DonorRecovery::test_unscoped_helpers_forward_original_stock_abi",
+   "DonorRecovery::test_valid_marginal_stale_identity_and_unmeasured_b_are_inert"
+  ],
+  "decomp/mods/af/tests/test_fallback.py": [
+   "Fallback::test_common_parent_capture_both_children_and_disabled_forwarding",
+   "Fallback::test_hyperfocal_miss_target",
+   "Fallback::test_last_good_only_completed_class_zero_locks_and_failure_history",
+   "Fallback::test_missing_target_reports_failure_and_stock_420b_continuation",
+   "Fallback::test_unprepared_and_invalid_saved_poses_keep_stock_position"
+  ],
+  "decomp/mods/af/tests/test_multiframe.py": [
+   "MultiFrame::test_disabled_success_marginal_and_other_failures_do_not_retry",
+   "MultiFrame::test_late_raw_callback_preserves_pending_request_across_next_press",
+   "MultiFrame::test_no_fresh_frame_timeout_shape_and_overflow_restore_original",
+   "MultiFrame::test_pair_keeps_first_result_when_sum_fails_confidence",
+   "MultiFrame::test_pair_leaves_b_only_requests_stock",
+   "MultiFrame::test_pair_refines_a_without_a_first_frame_b_capture",
+   "MultiFrame::test_pair_uses_full_stock_qualified_sum_and_restores_mode",
+   "MultiFrame::test_rec_first_area_failure_and_caf_callback_scope",
+   "MultiFrame::test_two_three_frames_and_once_per_frame_b_scaling",
+   "MultiFrame::test_usable_extra_group_a_stops_before_group_b",
+   "MultiFrame::test_verified_hook_words"
+  ],
+  "decomp/mods/af/tests/test_pd_estimate.py": [
+   "PdEstimate::test_b_fallback_when_a_does_not_agree",
+   "PdEstimate::test_no_agreement_or_single_line_stays_stock",
+   "PdEstimate::test_unscaled_truncation_and_one_step_with_anchor_enabled",
+   "PdEstimate::test_valid_marginal_later_and_motion_lines_stay_stock",
+   "PdEstimateFocusLimits::test_beyond_each_limit_drives_to_that_limit_and_remeasures",
+   "PdEstimateFocusLimits::test_in_range_and_at_limits_are_unchanged",
+   "PdEstimateFocusLimits::test_limits_apply_in_the_stock_internal_frame",
+   "PdEstimateFocusLimits::test_no_move_or_no_interval_falls_to_stock_contrast",
+   "PdEstimateFocusLimits::test_range_switch_uses_the_published_per_press_limits",
+   "PdEstimateFocusLimits::test_shared_bound_directly",
+   "PdEstimateFocusLimits::test_sixteen_bit_overflow_never_wraps"
+  ],
+  "decomp/mods/af/tests/test_pd_far.py": [
+   "PdFar::test_disabled_and_ineligible_decisions_keep_stock",
+   "PdFar::test_frame_conversion_matches_the_stock_error",
+   "PdFar::test_range_row_clamps_first_plan_and_extends_on_fail",
+   "PdFar::test_range_row_holds_phase_drives_at_the_limit",
+   "PdFar::test_scales_only_the_move_beyond_the_threshold",
+   "PdFar::test_scan_limit_clamps_only_the_near_end",
+   "PdFar::test_target_is_bounded_and_no_op_moves_are_declined"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_capture_geometry.py": [
+   "TestReleaseCaptureGeometry::test_added_aspects_encode_a_centered_crop_of_the_stock_frame",
+   "TestReleaseCaptureGeometry::test_custom_portrait_and_panorama_crop_and_exif",
+   "TestReleaseCaptureGeometry::test_desqueeze_expands_the_cropped_frame",
+   "TestReleaseCaptureGeometry::test_lens_correction_axis_moves_with_the_crop",
+   "TestReleaseCaptureGeometry::test_record_modes_without_added_aspects_encode_stock_3_2",
+   "TestReleaseCaptureGeometry::test_scaled_crops_cover_the_centered_q12_span",
+   "TestReleaseCaptureGeometry::test_scaled_small_crops_pass_the_stock_warp_address_alignment_guard",
+   "TestRuntimeCaptureGeometry::test_added_aspects_encode_a_centered_crop_of_the_stock_frame",
+   "TestRuntimeCaptureGeometry::test_custom_portrait_and_panorama_crop_and_exif",
+   "TestRuntimeCaptureGeometry::test_desqueeze_expands_the_cropped_frame",
+   "TestRuntimeCaptureGeometry::test_lens_correction_axis_moves_with_the_crop",
+   "TestRuntimeCaptureGeometry::test_record_modes_without_added_aspects_encode_stock_3_2",
+   "TestRuntimeCaptureGeometry::test_scaled_crops_cover_the_centered_q12_span",
+   "TestRuntimeCaptureGeometry::test_scaled_small_crops_pass_the_stock_warp_address_alignment_guard"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_custom_aspect_ratios.py": [
+   "CustomAspectRatioTests::test_arbitrary_portrait_and_panorama_dimensions",
+   "CustomAspectRatioTests::test_custom_edit_preserves_disabled_state_and_values_do_not_alias_slots",
+   "CustomAspectRatioTests::test_disabled_selection_and_last_enabled_protection",
+   "CustomAspectRatioTests::test_dynamic_catalog_reads_preserve_prepared_native_fn_captions",
+   "CustomAspectRatioTests::test_editor_checkbox_refreshes_native_rows_before_the_next_fn_picker",
+   "CustomAspectRatioTests::test_editor_initialization_preserves_the_kernel_interface_below_the_boot_stack",
+   "CustomAspectRatioTests::test_generic_action_names_follow_proportions_across_catalog_changes",
+   "CustomAspectRatioTests::test_normalization_duplicates_and_eight_entry_limit",
+   "CustomAspectRatioTests::test_optional_presets_start_disabled_and_opt_in",
+   "CustomAspectRatioTests::test_presets_are_sorted_and_portrait_is_custom",
+   "CustomAspectRatioTests::test_rejected_catalog_changes_leave_snapshot_unchanged",
+   "CustomAspectRatioTests::test_snapshot_labels_cover_presets_and_edited_custom_ratios",
+   "CustomAspectRatioTests::test_snapshot_rebuilds_after_every_catalog_mutation_and_before_fallbacks",
+   "CustomAspectRatioTests::test_strict_decode_normalizes_and_rejects_without_partial_publication"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_image_size_text.py": [
+   "ImageSizeTextTests::test_repeated_formatting_matches_stock_and_fits_the_buffer"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_native_size_artwork.py": [
+   "NativeArtworkTests::test_native_size_queries_resolve_size_only_bitmap_data"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_review.py": [
+   "ReviewTests::test_review_uses_opaque_masks_independently_of_surround"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_shape_aspect.py": [
+   "TestReleaseShapeAspect::test_all_dimensions_fit_sensor_with_aligned_outputs",
+   "TestReleaseShapeAspect::test_aspect_popup_sets_all_ratios_and_saves_native_profile",
+   "TestReleaseShapeAspect::test_native_size_current_and_saved_aspect_round_trip",
+   "TestReleaseShapeAspect::test_native_size_footer_previews_size_without_replacing_aspect",
+   "TestReleaseShapeAspect::test_new_aspects_inherit_stock_record_restrictions",
+   "TestReleaseShapeAspect::test_raf_serialization_adds_ratio_hint_and_preserves_stock_geometry",
+   "TestReleaseShapeAspect::test_settings_round_trip_and_defaults",
+   "TestReleaseShapeAspect::test_size_change_keeps_every_independent_aspect",
+   "TestReleaseShapeAspect::test_size_only_trees_preserve_metadata_and_use_size_badges",
+   "TestRuntimeShapeAspect::test_all_dimensions_fit_sensor_with_aligned_outputs",
+   "TestRuntimeShapeAspect::test_aspect_popup_sets_all_ratios_and_saves_native_profile",
+   "TestRuntimeShapeAspect::test_native_size_current_and_saved_aspect_round_trip",
+   "TestRuntimeShapeAspect::test_native_size_footer_previews_size_without_replacing_aspect",
+   "TestRuntimeShapeAspect::test_new_aspects_inherit_stock_record_restrictions",
+   "TestRuntimeShapeAspect::test_raf_serialization_adds_ratio_hint_and_preserves_stock_geometry",
+   "TestRuntimeShapeAspect::test_settings_round_trip_and_defaults",
+   "TestRuntimeShapeAspect::test_size_change_keeps_every_independent_aspect",
+   "TestRuntimeShapeAspect::test_size_only_trees_preserve_metadata_and_use_size_badges"
+  ],
+  "decomp/mods/aspect-ratio/tests/test_teleconverter_geometry.py": [
+   "TestReleaseTeleconverterGeometry::test_zoomed_source_center_is_preserved",
+   "TestRuntimeTeleconverterGeometry::test_zoomed_source_center_is_preserved"
+  ],
+  "decomp/mods/aspect-ratio/walkthroughs/test_native_image_size.py": [
+   "NativeImageSizeInventoryTests::test_all_three_views_share_real_immutable_choices_and_distinct_surfaces"
+  ],
+  "decomp/mods/bug-report/tests/test_native.py": [
+   "NativeReportTests::test_archive_mutations_are_refused_after_observed_removal",
+   "NativeReportTests::test_completion_at_sleep_boundary_uses_a_short_poll",
+   "NativeReportTests::test_foreground_publishes_retained_content_and_exit_hint_revisions",
+   "NativeReportTests::test_loading_progress_uses_a_small_retained_cache",
+   "NativeReportTests::test_pending_report_caches_keep_an_opaque_full_screen_backdrop",
+   "NativeReportTests::test_presentation_storage_is_packed_not_pixel_arrays",
+   "NativeReportTests::test_qr_success_and_no_card_panel",
+   "NativeReportTests::test_raster_hook_refuses_overflow_and_forwards_stock_text",
+   "NativeReportTests::test_screen_keeps_no_permanent_frame_buffer",
+   "NativeReportTests::test_screen_latch_reads_only_the_selected_output_engine",
+   "NativeReportTests::test_shared_file_service_refuses_busy_and_delete_of_open_file",
+   "NativeReportTests::test_shared_file_worker_refuses_service_mode_before_storage",
+   "NativeReportTests::test_task_creation_abi_matches_stock_loads",
+   "NativeReportTests::test_timestamp_latches_stock_local_calendar_at_request",
+   "NativeReportTests::test_usb_is_temporary_and_kept_for_a_connected_dev_tools_session"
+  ],
+  "decomp/mods/bug-report/tests/test_report.py": [
+   "ReportTests::test_archive_and_failure",
+   "ReportTests::test_generated_code_is_reproducible",
+   "ReportTests::test_zero_defaults_and_inherited_arrays_keep_the_same_json"
+  ],
+  "decomp/mods/bug-report/tests/test_ui_stall.py": [
+   "UiStallTests::test_archive_is_written_without_the_ui_task"
+  ],
+  "decomp/mods/bug-report/xpp/tests/test_xt20_bug_report.py": [
+   "test_build_declares_only_sd_card_archive",
+   "test_native_report_and_no_sd_card"
+  ],
+  "decomp/mods/card-films/tests/test_builtin_films_native.py": [
+   "BuiltinFilms::test_a_full_card_keeps_all_sixteen_numbers",
+   "BuiltinFilms::test_definitions_are_the_shipped_documents",
+   "BuiltinFilms::test_icon_alone_is_not_film_data",
+   "BuiltinFilms::test_identical_old_files_are_ignored_and_changed_ones_override",
+   "BuiltinFilms::test_new_film_numbers_fall_back_to_a_builtin_number",
+   "BuiltinFilms::test_old_card_files_with_other_captions_are_ignored",
+   "BuiltinFilms::test_published_at_boot_with_no_card"
+  ],
+  "decomp/mods/card-films/tests/test_card_films.py": [
+   "CardFilms::test_card_ids_convert_and_are_available",
+   "CardFilms::test_copies_process_exactly_like_their_source",
+   "CardFilms::test_description_wraps_at_words_within_the_panel",
+   "CardFilms::test_file_names_to_ids",
+   "CardFilms::test_full_card_catalog_preserves_native_menu_tables",
+   "CardFilms::test_parse_base_overrides_and_defaults",
+   "CardFilms::test_parse_rejects_bad_values",
+   "CardFilms::test_preview_matrix_is_accepted_and_ignored_without_the_stage",
+   "CardFilms::test_published_films_reach_every_native_picker",
+   "CardFilms::test_text_icons_preserve_case_and_use_custom_fallback",
+   "CardFilms::test_unloaded_card_film_processes_as_provia"
+  ],
+  "decomp/mods/color-chrome/tests/test_acros_tone.py": [
+   "AcrosTone::test_a_toned_shot_encoded_after_an_untoned_development_runs_the_pass"
+  ],
+  "decomp/mods/color-chrome/tests/test_color_chrome.py": [
+   "SettingsTests::test_capitalized_values_are_refused",
+   "SettingsTests::test_every_stored_value_loads",
+   "SettingsTests::test_refusals",
+   "ShotTests::test_a_begin_without_a_start_never_runs_the_pass",
+   "ShotTests::test_a_cpu0_pass_equals_the_law",
+   "ShotTests::test_a_crop_window_and_a_16_byte_offset",
+   "ShotTests::test_a_shot_without_tables_for_its_setting_builds_them",
+   "ShotTests::test_color_runs_before_texture",
+   "ShotTests::test_drive_does_not_skip_a_raw_conversion",
+   "ShotTests::test_off_leaves_the_plane_byte_identical",
+   "ShotTests::test_only_an_armed_primary_plane_gets_the_pass",
+   "ShotTests::test_raw_jpeg_second_encode_leaves_the_plane"
+  ],
+  "decomp/mods/color-chrome/xp4/tests/test_color_chrome_effect.py": [
+   "test_fx_blue_malloc_null_leaves_plane_untouched",
+   "test_fx_blue_off_leaves_plane_byte_identical",
+   "test_fx_blue_skips_thumbnail_request",
+   "test_fx_blue_weak_and_strong_darken_blue_cyan_magenta_keep_gray_and_chroma"
+  ],
+  "decomp/mods/controls/tests/test_action_cost.py": [
+   "ActionCostTests::test_early_miss_can_enroll_and_warm_lookup_does_not_search_names"
+  ],
+  "decomp/mods/controls/tests/test_bindings.py": [
+   "NativeBindingsTests::test_bound_button_consumes_repeats_and_paired_release_across_menu_entry",
+   "NativeBindingsTests::test_bound_picker_reports_only_a_changed_accepted_commit",
+   "NativeBindingsTests::test_change_indicator_uses_native_iso_renderer_and_registered_value_artwork",
+   "NativeBindingsTests::test_choice_order_availability_position_maps_and_button_picker",
+   "NativeBindingsTests::test_computed_function_apply_emits_menu_change_without_native_redraw",
+   "NativeBindingsTests::test_control_picker_uses_assignable_action_ids_in_registry_order",
+   "NativeBindingsTests::test_default_positions_follow_fixed_rules",
+   "NativeBindingsTests::test_enrolled_mod_captions_use_their_text_resources",
+   "NativeBindingsTests::test_fn_transport_and_card_page_activate_their_own_root",
+   "NativeBindingsTests::test_function_list_identity_queries_do_not_read_action_values",
+   "NativeBindingsTests::test_largest_choice_catalog_supports_bounded_value_lookups",
+   "NativeBindingsTests::test_last_action_queries_fit_a_native_menu_event",
+   "NativeBindingsTests::test_manual_virtual_position_and_return_to_physical_position",
+   "NativeBindingsTests::test_native_action_captions_come_from_the_camera_resource",
+   "NativeBindingsTests::test_native_editor_commits_request_save_and_encode_the_selected_control",
+   "NativeBindingsTests::test_native_menu_declarations_initialize",
+   "NativeBindingsTests::test_position_pickers_draw_text_not_artwork",
+   "NativeBindingsTests::test_reassigned_turning_control_consumes_companion_messages_without_another_action",
+   "NativeBindingsTests::test_ring_extra_choice_has_one_persistence_owner_and_survives_bindings_load",
+   "NativeBindingsTests::test_ring_rows_resolve_to_their_saved_action_names",
+   "NativeBindingsTests::test_settings_load_posts_bound_positions_to_the_ui_task",
+   "NativeBindingsTests::test_stock_value_query_keeps_its_result_and_bounded_dispatch_cost",
+   "NativeBindingsTests::test_value_picker_can_hold_every_enrolled_choice_catalog",
+   "NativeBindingsTests::test_virtual_shutter_aperture_and_focus_follow_native_values",
+   "test_ring_sees_snap_actions_registered_after_its_startup_handler"
+  ],
+  "decomp/mods/controls/tests/test_boot_order.py": [
+   "test_binding_settings_start_after_overlays"
+  ],
+  "decomp/mods/controls/tests/test_triggers.py": [
+   "TriggerTests::test_a_choice_action_can_own_tap_hold_and_release",
+   "TriggerTests::test_a_queued_old_hold_cannot_hold_a_new_trigger_without_hold",
+   "TriggerTests::test_an_old_timer_cannot_hold_a_new_press",
+   "TriggerTests::test_hold_runs_once_on_ui_dispatch_then_releases",
+   "TriggerTests::test_menu_entry_cancels_instead_of_snapping_on_release",
+   "TriggerTests::test_menu_input_cancels_without_waiting_for_hold_or_release",
+   "TriggerTests::test_native_fn_assignment_uses_the_same_lifetime",
+   "TriggerTests::test_posted_ui_callback_is_bounded_and_old_tokens_do_not_replay",
+   "TriggerTests::test_release_decides_a_due_hold_before_its_queued_notification",
+   "TriggerTests::test_repeats_and_release_keep_the_original_owner_after_reassignment",
+   "TriggerTests::test_timer_failure_owns_the_paired_release_without_starting_an_action",
+   "TriggerTests::test_unavailable_trigger_owns_release_without_callbacks_or_timer"
+  ],
+  "decomp/mods/controls/tests/test_xpp_stock_actions_native.py": [
+   "test_stock_caption_actions_assign_use_save_and_reload",
+   "test_stock_picker_value_list_draws_its_own_captions"
+  ],
+  "decomp/mods/d-range-priority/tests/test_priority.py": [
+   "Priority::test_transitions_availability_locks_and_persistence"
+  ],
+  "decomp/mods/date-folders/xp4/tests/test_xt3_build.py": [
+   "DateFoldersXt3BuildTests::test_hook_date_source_and_row"
+  ],
+  "decomp/mods/date-folders/xpp/tests/test_date_folders.py": [
+   "test_a_saved_setting_is_loaded_at_the_next_start",
+   "test_build_hook_words",
+   "test_format_does_not_enter_the_still_name_hook",
+   "test_off_matches_stock",
+   "test_off_restores_the_stock_suffix_and_opens_a_stock_folder",
+   "test_on_by_setting_uses_a_dated_folder",
+   "test_plain_folder_with_the_day_number_gets_a_new_dated_folder",
+   "test_plain_newest_folder_gets_a_new_number",
+   "test_setup_row_switches_on_and_stills_use_a_dated_folder",
+   "test_today_folder_continues_after_mount"
+  ],
+  "decomp/mods/date-folders/xpp/tests/test_xt2_date_folders.py": [
+   "test_a_plain_folder_rolls_over_to_a_new_dated_folder",
+   "test_an_empty_card_gets_todays_folder",
+   "test_todays_folder_carries_on_after_a_restart"
+  ],
+  "decomp/mods/date-stamp/tests/test_date_stamp.py": [
+   "NegativeChain::test_a_burst_is_a_positive_with_a_positive_stamp",
+   "NegativeChain::test_the_stamp_on_a_negative_is_exposed_in_negative_colors",
+   "NegativeChain::test_without_negative_the_stamp_keeps_its_colors",
+   "SettingsTests::test_defaults_are_omitted_and_every_value_round_trips",
+   "SettingsTests::test_stored_values_match_exactly_and_capitalized_names_are_refused",
+   "SettingsTests::test_unknown_keys_and_values_are_refused",
+   "ShotTests::test_a_cropped_plane_gets_the_stamp_in_its_own_corner",
+   "ShotTests::test_a_misaligned_plane_is_left_alone",
+   "ShotTests::test_a_native_window_of_the_plane_gets_the_stamp_in_its_own_corner",
+   "ShotTests::test_an_invalid_clock_leaves_the_plane",
+   "ShotTests::test_continuous_drive_is_stamped_too",
+   "ShotTests::test_every_option_draws_what_the_renderer_draws",
+   "ShotTests::test_off_changes_nothing_and_reads_nothing",
+   "ShotTests::test_raw_jpeg_stamps_once_per_capture",
+   "ShotTests::test_the_stamp_is_the_camera_clock",
+   "ShotTests::test_the_teleconverter_keeps_the_stamp_in_the_saved_corner"
+  ],
+  "decomp/mods/date-stamp/xp4/tests/test_xt3_date_stamp_effect.py": [
+   "test_off_leaves_plane_byte_identical",
+   "test_on_draws_the_stubbed_date_in_the_bottom_right_corner"
+  ],
+  "decomp/mods/desqueeze-jpeg/tests/test_playback.py": [
+   "PlaybackWarpTests::test_rounded_output_preserves_source_geometry"
+  ],
+  "decomp/mods/desqueeze/tests/test_desqueeze.py": [
+   "DesqueezeTests::test_every_desqueeze_scale_fits_the_retained_source_limits",
+   "DesqueezeTests::test_existing_resizer_keeps_source_shape_and_rejects_padded_output",
+   "DesqueezeTests::test_jpeg_initializers_copy_resizer_controls_and_preserve_input",
+   "DesqueezeTests::test_jpeg_off_keeps_native_encoder_shape_with_live_desqueeze_enabled",
+   "DesqueezeTests::test_large_playback_surfaces_and_codec_share_half_resolution_but_keep_logical_header",
+   "DesqueezeTests::test_live_view_fits_and_centers_both_outputs_including_unity_axis",
+   "DesqueezeTests::test_playback_accepts_expanded_stills_without_changing_source_or_other_limits",
+   "DesqueezeTests::test_playback_aligns_output_without_expanding_decoded_rows",
+   "DesqueezeTests::test_small_desqueeze_keeps_last_sample_inside_native_source_limit"
+  ],
+  "decomp/mods/digital-focal-length/tests/test_persistence.py": [
+   "PersistenceTests::test_a_card_without_the_section_keeps_the_camera_value",
+   "PersistenceTests::test_a_choice_made_without_a_card_wins_on_the_next_card",
+   "PersistenceTests::test_a_completed_save_does_not_override_the_next_card",
+   "PersistenceTests::test_a_save_lost_with_the_card_is_not_retried_once_writes_are_refused",
+   "PersistenceTests::test_an_invalid_section_never_reaches_another_card",
+   "PersistenceTests::test_an_invalid_section_on_a_reloaded_card_is_kept",
+   "PersistenceTests::test_another_cards_value_is_applied_after_a_swap",
+   "PersistenceTests::test_choice_before_the_read_wins_and_is_saved",
+   "PersistenceTests::test_choice_between_the_read_and_its_application_wins",
+   "PersistenceTests::test_early_35mm_is_reapplied_after_stock_clears_it_during_load",
+   "PersistenceTests::test_early_35mm_replaces_an_invalid_reloaded_section",
+   "PersistenceTests::test_explicit_28mm_and_shooting_reset_still_replace_35mm",
+   "PersistenceTests::test_fresh_defaults_do_not_remember_or_restore_focal_length",
+   "PersistenceTests::test_invalid_section_is_kept_until_the_user_chooses",
+   "PersistenceTests::test_label_survives_the_real_ordered_shooting_menu_bind",
+   "PersistenceTests::test_oversized_invalid_section_does_not_restore_an_invalid_step",
+   "PersistenceTests::test_preferences_round_trip_independently",
+   "PersistenceTests::test_profile_restore_after_apply_is_repaired_without_another_load",
+   "PersistenceTests::test_reconcile_repairs_a_stale_nonzero_step_and_the_on_flag",
+   "PersistenceTests::test_remember_off_ignores_the_saved_step_and_does_not_save_choices",
+   "PersistenceTests::test_stock_write_after_load_never_saves_28mm_over_the_choice",
+   "PersistenceTests::test_unavailable_mode_keeps_choice_without_applying_it"
+  ],
+  "decomp/mods/digital-focal-length/tests/test_scaling.py": [
+   "ScalingTests::test_native_crop_limits_and_smaller_image_sizes",
+   "ScalingTests::test_previews_raw_only_and_unzoomed_paths_keep_stock",
+   "ScalingTests::test_upscale_on_keeps_stock_packet"
+  ],
+  "decomp/mods/f-log/tests/test_movie_mode.py": [
+   "ModeRefresh::test_enqueue_failure_is_reported_without_changing_the_new_mode",
+   "ModeRefresh::test_movie_transition_refreshes_after_publishing_the_new_mode"
+  ],
+  "decomp/mods/film-borders/tests/test_film_effects.py": [
+   "FilmEffects::test_one_shooting_menu_row_opens_the_effects",
+   "FilmEffects::test_settings_from_20261105c_load_unchanged"
+  ],
+  "decomp/mods/film-borders/xp4/tests/test_xt3_film_borders_effect.py": [
+   "test_35mm_negative_draws_orange_rebate_and_holes_at_the_edges",
+   "test_off_leaves_plane_byte_identical"
+  ],
+  "decomp/mods/film-editor/tests/test_catalog.py": [
+   "Catalog::test_discard_closes_when_the_catalog_is_unavailable",
+   "Catalog::test_entry_waits_before_binding_the_catalog",
+   "Catalog::test_failed_listing_stays_unknown_and_is_retried_until_a_full_scan",
+   "Catalog::test_idle_loader_schedules_nothing_after_its_load",
+   "Catalog::test_listing_error_before_any_entry_keeps_catalog_unknown",
+   "Catalog::test_loaded_catalog_is_invalidated_by_removal_and_reloaded",
+   "Catalog::test_missing_folder_is_an_empty_catalog",
+   "Catalog::test_next_request_failure_does_not_publish_a_partial_catalog",
+   "Catalog::test_removal_during_listing_or_read_retries_without_publishing",
+   "Catalog::test_return_to_list_waits_for_catalog_and_retries"
+  ],
+  "decomp/mods/film-editor/tests/test_editor.py": [
+   "Editor::test_group_copy_and_source_detection",
+   "Editor::test_handle_moves_with_its_neighbors",
+   "Editor::test_saturation_and_rotation",
+   "Editor::test_save_then_parse_round_trip",
+   "Editor::test_white_lock_keeps_row_sums"
+  ],
+  "decomp/mods/film-editor/xpp/tests/test_editor_graph.py": [
+   "test_create_preview_save_reload_select_and_cancel"
+  ],
+  "decomp/mods/film-grain/tests/test_film_grain.py": [
+   "MenuPlacementTests::test_grain_effect_follows_film_simulation",
+   "MenuPlacementTests::test_grain_effect_reads_off_on_or_auto",
+   "MenuPlacementTests::test_page_rows_are_graininess_then_size",
+   "MenuPlacementTests::test_shooting_list_shows_the_effect_value_not_a_row_label",
+   "MonochromeAfterAcros::test_monochrome_after_acros_gets_no_acros_grain",
+   "RecipeAndPrebuildTests::test_applying_recipe_values",
+   "RecipeAndPrebuildTests::test_prebuild_waits_for_pending_shots_and_skips_off",
+   "RecipeAndPrebuildTests::test_recipe_values_of_every_setting",
+   "RecipeAndPrebuildTests::test_snapshot_restores_values_without_a_recipe_form",
+   "SettingsFileTests::test_current_names",
+   "SettingsFileTests::test_other_content_is_refused_and_keeps_the_settings",
+   "SettingsFileTests::test_retired_values_are_refused_and_keep_the_settings",
+   "SettingsFileTests::test_saves_use_the_current_names",
+   "ShotTests::test_a_begin_without_a_start_or_with_other_requests_does_nothing",
+   "ShotTests::test_a_fresh_capture_after_a_failed_write_is_grained",
+   "ShotTests::test_a_grain_shot_raises_its_acceptance_bound_and_retry_target",
+   "ShotTests::test_a_grain_shot_reserves_twice_stock_output",
+   "ShotTests::test_a_refused_plane_keeps_the_stock_bound",
+   "ShotTests::test_a_shot_raises_its_flag_while_the_engine_runs",
+   "ShotTests::test_acros_reads_an_out_of_range_noise_reduction_as_nr_0",
+   "ShotTests::test_auto_follows_the_iso_class_at_each_size",
+   "ShotTests::test_auto_follows_the_x_e2s_noise_by_iso_class",
+   "ShotTests::test_continuous_drive_grains_every_frame",
+   "ShotTests::test_early_grain_raises_both_primary_encode_bounds_without_reapplying",
+   "ShotTests::test_every_graininess_and_size_reaches_the_engine_from_the_tables",
+   "ShotTests::test_every_source_rectangle_is_grained",
+   "ShotTests::test_off_runs_stock_only",
+   "ShotTests::test_raw_jpeg_grains_each_capture_once",
+   "ShotTests::test_s_size_aspect_widths_are_grained",
+   "ShotTests::test_strength_follows_the_measured_iso_units"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_combined_still.py": [
+   "test_graph_all_effects_after_menu_with_ultrafine"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_film_effects_build.py": [
+   "test_every_mod_declares_the_menu_modes_and_bank_snapshot_ranges",
+   "test_signed_tone_choices_keep_their_persisted_words",
+   "test_the_arena_and_unlocated_drive_switch",
+   "test_the_card_hooks_the_begin_handler_slot_once",
+   "test_the_six_passes_link_in_order"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_idle_workspaces.py": [
+   "test_graph_idle_workspaces_and_runtime_grain"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_playback_wait.py": [
+   "test_playback_shows_native_clock_mark_during_still_effects"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_raw_conversion_effects.py": [
+   "test_graph_raw_conversion_runs_still_effects"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_secondary_still.py": [
+   "test_graph_still_preview_and_exif_thumbnail"
+  ],
+  "decomp/mods/film-grain/xpp/tests/test_still_arena_capacity.py": [
+   "test_full_effects_set_fits_the_cached_arena"
+  ],
+  "decomp/mods/film-sims/tests/test_film_sims.py": [
+   "FilmTests::test_acros_detail",
+   "FilmTests::test_acros_noise_reduction_one_step_lower",
+   "FilmTests::test_advanced_branches_keep_stock",
+   "FilmTests::test_all_native_picker_nodes_and_text",
+   "FilmTests::test_metadata_distinguishes_approximations",
+   "FilmTests::test_modern_film_scalar_controls_are_unchanged",
+   "FilmTests::test_modern_processing_inputs_and_both_adapters",
+   "FilmTests::test_native_compatibility_resolver_and_weight_records",
+   "FilmTests::test_native_conversion_and_availability",
+   "FilmTests::test_native_selection_reapplication",
+   "FilmTests::test_native_storage_roundtrips",
+   "FilmTests::test_neutral_uses_identity_transforms_and_complete_unity_gain",
+   "FilmTests::test_original_icons_and_profile_descriptions",
+   "FilmTests::test_picker_order_keeps_enums_and_puts_monochrome_last",
+   "FilmTests::test_translators_latch_each_context_and_clear_on_old_selection"
+  ],
+  "decomp/mods/film-sims/walkthroughs/test_guides.py": [
+   "NativeEditorChoices::test_all_declared_card_documents_are_accepted_by_the_actual_film_parser",
+   "NativeEditorChoices::test_builtin_card_film_is_the_last_source",
+   "NativeEditorChoices::test_default_hidden_films_remain_sources",
+   "NativeEditorChoices::test_every_source_is_reachable_in_both_directions_even_when_recipes_alias",
+   "NativeEditorChoices::test_fine_adjustment_invalidates_only_its_source_label",
+   "NativeEditorChoices::test_linked_inventory_enrolls_every_native_occurrence_and_declared_card_slot",
+   "NativeEditorChoices::test_unlinked_bkt2_picker_descriptors_remain_stock"
+  ],
+  "decomp/mods/film-sims/xpp/tests/test_live_view.py": [
+   "test_added_film_reaches_native_live_view",
+   "test_stock_film_programming_matches_unmodified_card"
+  ],
+  "decomp/mods/focalized-ui/tests/test_handoff_return.py": [
+   "HandoffReturnTests::test_a_completed_open_retires_the_ancestor_replay_expectation",
+   "HandoffReturnTests::test_declared_child_returns_despite_queued_scene_change",
+   "HandoffReturnTests::test_gl_wb_shift_redraws_do_not_post_native_handoff_work",
+   "HandoffReturnTests::test_image_display_commit_updates_the_live_rec_view_mode",
+   "HandoffReturnTests::test_live_canvas_keeps_menu_key_ownership_over_idle_rec",
+   "HandoffReturnTests::test_native_action_after_virtual_root_reload_synchronizes_then_keeps_its_target",
+   "HandoffReturnTests::test_nested_handoff_refuses_a_key_that_did_not_enter_its_ancestor",
+   "HandoffReturnTests::test_nested_handoff_waits_for_both_native_queues_before_activating_leaf",
+   "HandoffReturnTests::test_nested_return_waits_for_native_ascent_before_restoring_gl",
+   "HandoffReturnTests::test_only_taken_input_is_published_after_handlers_return",
+   "HandoffReturnTests::test_playback_operation_cancel_returns_to_its_native_choice_table",
+   "HandoffReturnTests::test_playback_operations_keep_menu_ok_on_the_stock_screen",
+   "HandoffReturnTests::test_same_cursor_text_editor_must_close_before_resuming",
+   "HandoffReturnTests::test_stock_page_still_requires_its_original_scene"
+  ],
+  "decomp/mods/focalized-ui/tests/test_menu_hold.py": [
+   "test_menu_hold_locks_and_unlocks_the_controls",
+   "test_menu_opens_when_released"
+  ],
+  "decomp/mods/focalized-ui/tests/test_menu_over_live_view.py": [
+   "test_menu_over_live_view_leaves_stock_on_live_view",
+   "test_the_menus_own_work_restarts_no_auto_power_off"
+  ],
+  "decomp/mods/focalized-ui/tests/test_mod_combination.py": [
+   "ModCombinationTests::test_eighth_shipped_mod_group_is_available",
+   "ModCombinationTests::test_fifth_shipped_mod_group_is_available",
+   "ModCombinationTests::test_first_shipped_mod_group_is_available",
+   "ModCombinationTests::test_fourth_shipped_mod_group_is_available",
+   "ModCombinationTests::test_ninth_shipped_mod_group_is_available",
+   "ModCombinationTests::test_second_shipped_mod_group_is_available",
+   "ModCombinationTests::test_seventh_shipped_mod_group_is_available",
+   "ModCombinationTests::test_shipped_mod_names_are_unique",
+   "ModCombinationTests::test_shipped_mods_have_unique_verified_stock_word_writes",
+   "ModCombinationTests::test_sixth_shipped_mod_group_is_available",
+   "ModCombinationTests::test_third_shipped_mod_group_is_available"
+  ],
+  "decomp/mods/focalized-ui/tests/test_osd_capture.py": [
+   "test_stock_shooting_display_objects_follow_native_display_modes"
+  ],
+  "decomp/mods/focalized-ui/tests/test_playback_input.py": [
+   "test_playback_menu_entry_profile"
+  ],
+  "decomp/mods/focalized-ui/tests/test_quick_edit_adapter.py": [
+   "QuickEditAdapterTests::test_only_bound_q_slot_nodes_are_adapted",
+   "QuickEditAdapterTests::test_rebound_slots_keep_live_choices_current_apply_and_artwork"
+  ],
+  "decomp/mods/focalized-ui/tests/test_shooting_scroll_frames.py": [
+   "test_down_across_shooting_sections_fits_every_frame"
+  ],
+  "decomp/mods/focalized-ui/tests/test_stock_artwork_colors.py": [
+   "test_conversion_indicators_capture_catalog_colors"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xe2s_availability.py": [
+   "test_xe2s_focalized_ui_refuses_only_by_named_library_inputs"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_child_lists_native.py": [
+   "test_xt20_stock_child_lists_follow_native_rows"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_display_fixes_native.py": [
+   "test_bkt2_covers_stock_after_bkt1_handoffs",
+   "test_bkt_film_captions_reach_the_panel_with_glyphs",
+   "test_rec_iso_opens_at_current_value",
+   "test_rec_white_balance_shift_presents_and_applies"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_feature_display_native.py": [
+   "test_xt20_feature_display_applies_and_persists"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_film_choices_native.py": [
+   "test_xt20_full_selection_film_choices"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_fn_selectors_native.py": [
+   "test_fn_iso_auto_list_apply_and_back",
+   "test_fn_wheel_apply_and_back"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_image_size_native.py": [
+   "test_image_size_focal_list_badge_and_dimensions",
+   "test_image_size_stock_picker_runs_in_focal"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_menu_lists_native.py": [
+   "test_fn_iso_auto_description",
+   "test_menu_list_apply_and_back",
+   "test_reset_confirmation_cancel"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_menu_tabs_native.py": [
+   "test_xt20_menu_keeps_stock_tabs_in_focal_layout"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_my_menu_setting_native.py": [
+   "test_a_full_my_menu_lists_sixteen_and_refuses_more",
+   "test_add_a_mod_item_keeps_stock_slots",
+   "test_add_a_stock_item_stores_its_slot",
+   "test_rank_reorders_the_mod_items",
+   "test_remove_drops_a_mod_item"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_page_exits_native.py": [
+   "test_xt20_page_leaves_to_stock_on_shutter_and_play"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_page_native.py": [
+   "test_xt20_focal_page_native"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_setup_handoffs_native.py": [
+   "test_delete_copyright_is_skipped_without_saved_copyright",
+   "test_native_action_refuses_when_stock_marks_it_unavailable",
+   "test_native_handoff",
+   "test_queued_ok_refuses_when_native_reset_cursor_changes",
+   "test_right_hands_off_to_quick_menu_editor"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_setup_reopen_native.py": [
+   "test_xt20_page_reopens_after_setup"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_slider_apply_native.py": [
+   "test_xt20_slider_applies_keep_every_value"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_stock_under_native.py": [
+   "test_xt20_stock_menu_opens_beneath_the_page"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt20_storage_lease_native.py": [
+   "test_xt20_page_retries_after_refused_lease"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_boot_setup.py": [
+   "test_xt3_boot_setup"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_cache_coherence.py": [
+   "test_scanned_out_page_is_the_whole_focal_render"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_gpu_export_native.py": [
+   "test_gpu_export_matches_cpu_paint"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_menu_model.py": [
+   "test_xt3_menu_model_enumerates_stock_menu"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_menu_style.py": [
+   "test_xt3_menu_style"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_mod_rows_image_quality.py": [
+   "test_xt3_mod_rows_image_quality"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_mod_rows_noise_and_setup.py": [
+   "test_xt3_mod_rows_noise_and_setup"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_page_native.py": [
+   "test_xt3_focal_text_page"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_page_rows.py": [
+   "test_xt3_page_rows"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_partial_paint_native.py": [
+   "test_gpu_steps"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_q_dial_latency_native.py": [
+   "test_q_dial_latency",
+   "test_q_dial_tick_frames"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_quick_model.py": [
+   "test_xt3_quick_model_reads_the_default_layout"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_quick_native.py": [
+   "test_xt3_quick_grid"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_root_native.py": [
+   "test_xt3_root_menu"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_select_slot_native.py": [
+   "test_xt3_select_slot_still"
+  ],
+  "decomp/mods/focalized-ui/tests/test_xt3_warm_open_native.py": [
+   "test_warm_up_runs_at_idle_and_first_open_is_warm"
+  ],
+  "decomp/mods/fujimod/tests/test_overlay.py": [
+   "BuildOverlayTests::test_global_draw_and_devtools_action_notifications",
+   "BuildOverlayTests::test_invalid_saved_value_does_not_replace_live_state",
+   "BuildOverlayTests::test_live_painter_keeps_the_wordmark_and_build_number",
+   "BuildOverlayTests::test_menu_footer_takes_the_end_of_the_bar_clear_of_the_hints",
+   "BuildOverlayTests::test_off_and_on_survive_fresh_runtime",
+   "BuildOverlayTests::test_playback_never_presents_the_build_footer",
+   "BuildOverlayTests::test_presentation_modes_persist_and_invalid_modes_leave_state_unchanged",
+   "BuildOverlayTests::test_registration_is_idempotent_and_rejects_null"
+  ],
+  "decomp/mods/halation/tests/test_halation.py": [
+   "RecipeSettingsTests::test_recipe_preview_and_restore_rebuild_the_matching_tables",
+   "SettingsTests::test_capitalized_names_and_the_version_marker_are_refused",
+   "SettingsTests::test_defaults_and_transactional_refusals",
+   "SettingsTests::test_every_current_stored_value_round_trips_and_prepares",
+   "SettingsTests::test_every_size_round_trips_and_prepares",
+   "ShotTests::test_5_4_crop_16_bytes_into_a_line",
+   "ShotTests::test_65_24_crop",
+   "ShotTests::test_a_fast_job_is_joined_with_the_real_wait",
+   "ShotTests::test_a_fresh_capture_after_a_failed_write_gets_halation",
+   "ShotTests::test_a_job_core1_never_takes_runs_on_cpu0",
+   "ShotTests::test_a_raw_jpeg_jpeg_is_a_repeat_however_late",
+   "ShotTests::test_a_raw_only_preview_marks_no_jpeg_only_shot",
+   "ShotTests::test_a_release_by_another_caller_still_resumes_halation",
+   "ShotTests::test_a_request_still_holding_its_slot_runs_the_next_shot_on_cpu0",
+   "ShotTests::test_a_setting_changed_under_quarantine_is_built_when_core1_returns",
+   "ShotTests::test_a_shot_without_tables_for_its_setting_is_skipped",
+   "ShotTests::test_a_wedged_core1_pauses_halation_visibly",
+   "ShotTests::test_a_worker_paused_past_the_bound_and_resumed_changes_no_plane",
+   "ShotTests::test_a_worker_that_read_live_before_the_cancel_finishes_the_job",
+   "ShotTests::test_a_worker_that_reads_live_after_the_cancel_acknowledges_it",
+   "ShotTests::test_an_engine_refusal_finishes_the_core1_job",
+   "ShotTests::test_capture_resize_reads_halation_and_primary_reuses_it",
+   "ShotTests::test_continuous_drive_applies_halation",
+   "ShotTests::test_core1_extracts_and_cpu0_writes_the_plane",
+   "ShotTests::test_core1_never_stores_to_the_plane",
+   "ShotTests::test_fine_raw_plane_16_bytes_into_a_line",
+   "ShotTests::test_m_scaled",
+   "ShotTests::test_native_16_9_window",
+   "ShotTests::test_native_1_1_window",
+   "ShotTests::test_no_free_worker_slot_runs_every_row_on_cpu0",
+   "ShotTests::test_no_lit_cell_skips_compositing",
+   "ShotTests::test_off_runs_stock_only",
+   "ShotTests::test_only_a_jpeg_inside_the_previews_source_is_a_repeat",
+   "ShotTests::test_only_the_primary_first_attempt_gets_halation",
+   "ShotTests::test_per_core_writes_never_share_a_cache_line",
+   "ShotTests::test_raw_jpeg_gets_halation_once_per_capture",
+   "ShotTests::test_s_4_3_width",
+   "ShotTests::test_s_65_24_scaled_crop",
+   "ShotTests::test_s_7_6_width",
+   "ShotTests::test_small_crop",
+   "ShotTests::test_the_chain_is_the_sorted_set_of_linked_passes",
+   "ShotTests::test_the_core1_job_extracts_the_other_rows_and_only_invalidates_the_plane",
+   "ShotTests::test_the_join_is_bounded_in_ticks",
+   "ShotTests::test_the_real_worker_acknowledges_a_cancel"
+  ],
+  "decomp/mods/halation/xpp/tests/test_pass_reference.py": [
+   "test_halation_matches_lib",
+   "test_mist_after_halation_matches_lib",
+   "test_mist_matches_lib"
+  ],
+  "decomp/mods/hardware-divide/tests/test_divide.py": [
+   "UnsignedDivide64::test_32_bit_operands_take_the_hardware_path",
+   "UnsignedDivide64::test_every_result_register_matches_stock",
+   "UnsignedDivide64_x70_110::test_32_bit_operands_take_the_hardware_path",
+   "UnsignedDivide64_x70_110::test_every_result_register_matches_stock"
+  ],
+  "decomp/mods/hdmi-rec/tests/test_targets.py": [
+   "HdmiRecTargetTests::test_compiled_hooks_use_checked_target_abi_and_resume"
+  ],
+  "decomp/mods/hide-films/tests/test_hidden_films.py": [
+   "HiddenFilms::test_card_visibility_survives_reload_and_empty_catalog_fallback",
+   "HiddenFilms::test_full_card_recipe_list_tracks_runtime_visibility",
+   "HiddenFilms::test_hidden_monochrome_maps_to_matching_native_acros_while_enabled",
+   "HiddenFilms::test_invalid_documents_are_atomic_and_missing_cards_retained",
+   "HiddenFilms::test_release_defaults_toggle_every_film_and_last_shown_guard",
+   "HiddenFilms::test_runtime_defaults_toggle_every_film_and_last_shown_guard"
+  ],
+  "decomp/mods/hide-films/xpp/tests/test_xt20_hide_films.py": [
+   "test_hide_films_page_hides_films_and_is_restored"
+  ],
+  "decomp/mods/highlight-meter/tests/test_ui.py": [
+   "UITests::test_actual_exif_writer_branch",
+   "UITests::test_canvas_hook_copies_packet_and_preserves_stock_prologue",
+   "UITests::test_conversion_availability_compatibility_and_sentinel",
+   "UITests::test_debug_enum_names_and_number_sentinel",
+   "UITests::test_integrated_inline_raster_matches_picker_preview",
+   "UITests::test_native_adc_fn_binding",
+   "UITests::test_native_description_matches_stock_role_six",
+   "UITests::test_native_icon_getters",
+   "UITests::test_native_inline_layout_properties_and_clip_match_multi",
+   "UITests::test_native_inline_name_glyph_programs",
+   "UITests::test_native_picker_all_values_all_three_nodes",
+   "UITests::test_playback_decoder_and_display_resources",
+   "UITests::test_stock_rollback_raw_storage_conversion_and_reapplication",
+   "UITests::test_storage_and_shooting_reapplication"
+  ],
+  "decomp/mods/highlight-meter/xpp/tests/selection_graph.py": [
+   "test_native_photometry_fn_rec_commit_cancel_and_sd_reload",
+   "test_native_q_photometry_selector_tile_dial_and_sd_reload"
+  ],
+  "decomp/mods/hud-layout/xpp/tests/test_hud_layout_native.py": [
+   "test_native_hud_layout_placements"
+  ],
+  "decomp/mods/internal-data-backup/tests/test_xpp_device_access.py": [
+   "test_linked_backup_mods_do_not_access_flash_window"
+  ],
+  "decomp/mods/jpeg-max/tests/test_jpeg_max.py": [
+   "JPEGMaxTests::test_actual_capacity_error_keeps_the_stock_retry_instead_of_failing_the_shot",
+   "JPEGMaxTests::test_choosing_an_active_extension_again_keeps_stock_fine_underneath",
+   "JPEGMaxTests::test_fine_normal_and_raw_formats_retain_the_stock_output_bound",
+   "JPEGMaxTests::test_fine_normal_thumbnail_secondary_remote_and_movie_tables_remain_stock",
+   "JPEGMaxTests::test_fn_caption_uses_native_font_template_and_restores_catalog_offer",
+   "JPEGMaxTests::test_foreground_hook_targets_the_main_size_call_not_the_preview_call",
+   "JPEGMaxTests::test_makernote_identity_preserves_stock_qualities_and_rejects_bad_bounds",
+   "JPEGMaxTests::test_max_never_stores_extra_key_in_stock_setting_and_stock_choices_clear_it",
+   "JPEGMaxTests::test_menu_and_q_cancel_restore_the_external_flag_and_accept_keeps_it",
+   "JPEGMaxTests::test_native_tables_retain_every_stock_record",
+   "JPEGMaxTests::test_only_owned_primary_output_receives_ultra_fine_tables",
+   "JPEGMaxTests::test_output_allocation_changes_only_ultra_primary_output_records",
+   "JPEGMaxTests::test_output_bound_rejects_ambiguous_and_out_of_dram_records",
+   "JPEGMaxTests::test_output_bound_tracks_each_owned_burst_allocation_and_preserves_neighbors",
+   "JPEGMaxTests::test_overflow_retries_use_stock_tables_instead_of_repeating_all_ones",
+   "JPEGMaxTests::test_playback_identity_follows_the_file_instead_of_the_shooting_setting",
+   "JPEGMaxTests::test_preview_snapshot_survives_multiple_choices_and_restores_max",
+   "JPEGMaxTests::test_quality_artwork_retains_aperture_f_and_ordinary_fine",
+   "JPEGMaxTests::test_raw_plus_jpeg_remaining_count_replaces_only_its_jpeg_extent",
+   "JPEGMaxTests::test_remaining_count_charges_one_cluster_rounded_raf_for_every_ultra_shot",
+   "JPEGMaxTests::test_settings_writer_never_captures_a_menu_or_q_preview",
+   "JPEGMaxTests::test_stock_aggregate_availability_key_is_not_a_max_choice",
+   "JPEGMaxTests::test_stock_count_estimates_and_raw_branches_are_unchanged",
+   "JPEGMaxTests::test_ultra_fine_raw_applies_stock_fine_raw_and_is_a_distinct_extension_choice",
+   "JPEGMaxTests::test_unclassified_crop_gets_quality_in_the_native_info_value_slot",
+   "JPEGMaxTests::test_wrong_channel_and_disabled_channel_do_not_receive_max_tables"
+  ],
+  "decomp/mods/jpeg-max/tests/xpp/test_jpeg_max_graph.py": [
+   "test_graph_fine_raw_still_control",
+   "test_graph_fine_still_is_stock",
+   "test_graph_ultrafine_raw_changes_only_the_saved_jpeg",
+   "test_graph_ultrafine_still_has_all_ones_tables"
+  ],
+  "decomp/mods/jpeg-max/tests/xpp/test_xpp_build.py": [
+   "test_allocation_hooks_replace_only_the_reviewed_main_size_calls",
+   "test_shared_menu_and_quality_readers_are_inherited_from_their_libraries",
+   "test_the_audit_names_only_the_declared_bank_writer",
+   "test_the_card_hooks_metadata_prepare_tables"
+  ],
+  "decomp/mods/lib/actions/tests/test_assignment_catalog.py": [
+   "test_declared_assignment_admits_saved_name_in_build_headers_and_elf"
+  ],
+  "decomp/mods/lib/allocators/tests/test_allocators.py": [
+   "test_arm_hot_paths"
+  ],
+  "decomp/mods/lib/battery-meter/tests/test_battery_meter.py": [
+   "BatteryMeterTests::test_external_power_and_steady_reading",
+   "BatteryMeterTests::test_falling_reading_gives_rate_and_minutes_to_end",
+   "BatteryMeterTests::test_idle_reading_sag_and_unknown_rate_before_a_minute",
+   "BatteryMeterTests::test_wrapping_clock"
+  ],
+  "decomp/mods/lib/bindings/tests/test_action_presentation.py": [
+   "ActionPresentationTests::test_stock_and_mod_action_values_match_native_popup"
+  ],
+  "decomp/mods/lib/bindings/tests/test_xpp_button.py": [
+   "test_button_lifetime_delivers_phases_and_owns_unavailable_presses"
+  ],
+  "decomp/mods/lib/bindings/tests/test_xpp_drive_modes.py": [
+   "test_registered_drive_mode_boot_lifecycle_and_playback_return"
+  ],
+  "decomp/mods/lib/stock-display/tests/test_stock_display.py": [
+   "StockDisplayTests::test_adapters_compose_without_changing_caller_and_nested_draw_restarts",
+   "StockDisplayTests::test_chain_adds_no_stack"
+  ],
+  "decomp/mods/lib/cardio/tests/test_pace.py": [
+   "BootPacing::test_a_late_loader_restarts_a_done_pump",
+   "BootPacing::test_active_rec_deadline_stops_after_thirty_seconds",
+   "BootPacing::test_blocked_loader_does_not_reschedule_forever",
+   "BootPacing::test_completion_publishing_blocks_steps_until_publication_finishes",
+   "BootPacing::test_completion_stops_when_every_loader_finishes",
+   "BootPacing::test_device_context_dropout_waiting_or_in_flight_is_not_sampled_as_removal",
+   "BootPacing::test_early_events_wait_for_main_phase_scheduler",
+   "BootPacing::test_job_in_flight_waits_for_completion_event_without_polling",
+   "BootPacing::test_mode_event_wakes_work_and_non_rec_mode_does_not_step",
+   "BootPacing::test_mode_pause_freezes_active_budget_then_resumes",
+   "BootPacing::test_no_card_stops_on_next_eligible_work_and_removal",
+   "BootPacing::test_no_sd_card_at_start_stops_at_active_deadline",
+   "BootPacing::test_parse_only_step_gets_one_bounded_follow_up",
+   "BootPacing::test_power_off_stops_and_cancels_pending_work",
+   "BootPacing::test_priority_yields_after_a_tick_that_issues_no_request",
+   "BootPacing::test_rec_transition_waits_for_idle_mode_event",
+   "BootPacing::test_registration_schedules_work_and_completion_event_advances_priority",
+   "BootPacing::test_removal_sample_wakes_a_pump_waiting_outside_rec",
+   "BootPacing::test_stock_file_and_catalog_activity_use_bounded_quiet_poll",
+   "BootPacing::test_stock_quiet_gate_survives_leaving_rec",
+   "BootPacing::test_teardown_stops_the_pump_and_cancels_work",
+   "BootPacing::test_timer_start_failure_stops_the_pump",
+   "BootPacing::test_total_deadline_stops_a_loader_waiting_outside_rec"
+  ],
+  "decomp/mods/lib/cardio/tests/test_port_events.py": [
+   "test_cardio_event_range_in_port_check"
+  ],
+  "decomp/mods/lib/cardio/tests/test_presence_boot.py": [
+   "test_sd_removal_reinsertion_and_read"
+  ],
+  "decomp/mods/lib/cardio/tests/test_requests.py": [
+   "CardJobIdentity::test_abandoned_job_that_never_returns_frees_the_queue_after_the_hold",
+   "CardJobIdentity::test_card_removed_mid_write_then_late_callback",
+   "CardJobIdentity::test_card_swapped_mid_write_late_open_is_not_closed_onto_the_new_card",
+   "CardJobIdentity::test_late_callbacks_of_a_timed_out_job_never_complete_the_next_job",
+   "CardJobIdentity::test_late_completion_after_abandon_is_dropped_and_buffers_stay_owned",
+   "CardJobIdentity::test_never_completing_job_does_not_wedge_later_io",
+   "CardJobIdentity::test_normal_read_completes_and_jobs_get_new_generations",
+   "CardRequests::test_abandon_of_an_old_job_keeps_the_current_owner",
+   "CardRequests::test_claimed_job_blocks_a_second_producer_until_completion_is_published",
+   "CardRequests::test_close_completion_after_removal_cannot_publish_success",
+   "CardRequests::test_delete_payload_survives_until_callback",
+   "CardRequests::test_delete_readiness_failure_preserves_cancellation_and_sends_no_packet",
+   "CardRequests::test_delete_rejects_wildcard_and_directory_names",
+   "CardRequests::test_latched_writes_and_deletes_fail_minus_19_even_while_empty",
+   "CardRequests::test_media_epoch_advances_once_per_observed_removal",
+   "CardRequests::test_range_write_creates_only_a_missing_file_at_offset_zero",
+   "CardRequests::test_range_write_does_not_retry_other_open_errors_in_truncating_mode",
+   "CardRequests::test_range_write_never_appends_past_an_empty_file",
+   "CardRequests::test_range_write_never_creates_a_missing_file_with_a_gap",
+   "CardRequests::test_range_write_rewrites_an_empty_file_in_create_mode",
+   "CardRequests::test_removal_before_missing_file_fallback_refuses_the_create",
+   "CardRequests::test_removal_between_mkdir_and_open_refuses_the_open",
+   "CardRequests::test_removal_between_mkdir_levels_refuses_the_next_mkdir",
+   "CardRequests::test_removal_between_open_and_seek_refuses_without_close",
+   "CardRequests::test_removal_between_open_and_write_refuses_without_close",
+   "CardRequests::test_removal_between_seek_and_write_refuses_without_close",
+   "CardRequests::test_removal_between_write_and_close_refuses_the_close",
+   "CardRequests::test_root_write_seeks_then_writes_and_waits_for_close",
+   "CardRequests::test_seek_failure_closes_without_writing",
+   "CardRequests::test_writes_are_refused_after_a_removal_until_power_on"
+  ],
+  "decomp/mods/lib/cardio/tests/test_xt20_semaphore.py": [
+   "test_native_semaphore_overlap_keeps_timer_available"
+  ],
+  "decomp/mods/lib/clay/tests/test_clay.py": [
+   "ClayTests::test_list_page_commands"
+  ],
+  "decomp/mods/lib/compositor/tests/test_compositor.py": [
+   "CompositorTests::test_bitmap_retirement_checks_both_output_shadows_and_exclusive_ownership",
+   "CompositorTests::test_cancel_open_before_commit_does_not_restore_unowned_state",
+   "CompositorTests::test_close_redraw_waits_for_task_poll",
+   "CompositorTests::test_close_releases_stock_output_hold",
+   "CompositorTests::test_close_restores_graphics_and_preserves_main_video",
+   "CompositorTests::test_close_without_timing_callback_completes_on_task_poll",
+   "CompositorTests::test_failed_timing_registration_cancels_inserted_entry",
+   "CompositorTests::test_four_group1_windows_keep_stock_format",
+   "CompositorTests::test_frame_clock_and_callback_close_and_renderer_waiters",
+   "CompositorTests::test_frame_completion_observer_runs_after_successful_stock_render",
+   "CompositorTests::test_graphics_publication_matches_stock_and_preserves_video_completions",
+   "CompositorTests::test_hdmi_timing_selects_engine_0",
+   "CompositorTests::test_held_native_updates_keep_the_armed_frame_and_close_waits_for_commit",
+   "CompositorTests::test_interrupt_stock_commit_notification_is_deferred_to_owner",
+   "CompositorTests::test_layer_contents_swaps_storage_with_the_same_geometry",
+   "CompositorTests::test_manual_windows_leave_group1_to_the_caller_for_one_session",
+   "CompositorTests::test_negative_screen_and_source_clipping",
+   "CompositorTests::test_output_clock_only_arms_the_native_plane_commit",
+   "CompositorTests::test_resident_timing_survives_display_hides",
+   "CompositorTests::test_retirement_job_runs_once_after_display_close",
+   "CompositorTests::test_right_bottom_source_edges_and_disabled_windows",
+   "CompositorTests::test_scanout_source_reads_published_hardware_not_the_next_stock_index",
+   "CompositorTests::test_stock_frame_reads_displayed_osd_for_live_view_source",
+   "CompositorTests::test_stock_output_hold_releases_at_limit_on_next_publish",
+   "CompositorTests::test_timing_subscription_paces_the_native_commit",
+   "CompositorTests::test_validation_and_slot_reuse",
+   "CompositorTests::test_verified_hooks_and_pass_through"
+  ],
+  "decomp/mods/lib/compositor/tests/test_output_dimensions.py": [
+   "OutputDimensionTests::test_open_has_no_fixed_engine_panel_ceiling",
+   "OutputDimensionTests::test_open_reads_the_active_stock_dimensions_before_accepting_canvas"
+  ],
+  "decomp/mods/lib/compositor/tests/test_passive.py": [
+   "PassiveTests::test_empty_stock_osd_remains_selected_below_a_retained_foreground",
+   "PassiveTests::test_every_stock_publication_restages_retained_windows_on_both_engines",
+   "PassiveTests::test_invalid_requests_and_exclusive_ownership_do_not_mutate_shadows",
+   "PassiveTests::test_stock_window_moves_below_overlays_with_exact_packet_and_video_preserved",
+   "PassiveTests::test_visibility_changes_publish_while_the_video_producer_is_pending"
+  ],
+  "decomp/mods/lib/compositor/tests/test_stock_prepare.py": [
+   "StockPrepareTests::test_commit_subscribers_keep_registration_order_and_cannot_replace_each_other",
+   "StockPrepareTests::test_preparer_is_limited_to_active_normal_stock_commits",
+   "StockPrepareTests::test_single_owner_preparer_runs_between_staging_and_stock_apply"
+  ],
+  "decomp/mods/lib/custom-settings/tests/test_registry.py": [
+   "Registry::test_capture_apply_compare_restore_and_the_control_section"
+  ],
+  "decomp/mods/lib/effect-arena/tests/test_effect_arena.py": [
+   "EffectArenaTests::test_a_failed_reservation_refuses_the_takes_and_logs_once",
+   "EffectArenaTests::test_a_quarantine_without_a_core1_state_is_never_released",
+   "EffectArenaTests::test_a_repeated_quarantine_is_recorded_once",
+   "EffectArenaTests::test_a_slice_outside_the_arena_is_refused",
+   "EffectArenaTests::test_a_take_is_the_slice_cleaned_and_invalidated",
+   "EffectArenaTests::test_an_abandoned_job_refuses_overlapping_slices_until_core1_returns",
+   "EffectArenaTests::test_never_returned_during_a_still_run",
+   "EffectArenaTests::test_never_returned_while_a_stalled_job_may_write_it",
+   "EffectArenaTests::test_owners_release_independently",
+   "EffectArenaTests::test_returned_by_still_run_ends_and_mode_changes_only",
+   "EffectArenaTests::test_returned_when_the_still_run_finishes",
+   "EffectArenaTests::test_the_first_take_reserves_the_whole_arena_once"
+  ],
+  "decomp/mods/lib/event/tests/test_cardio_boot.py": [
+   "CardioBootEvent::test_card_read_emits_one_completion_after_final_job_state"
+  ],
+  "decomp/mods/lib/event/tests/test_work_target.py": [
+   "test_x30_build_keeps_independent_mod_available"
+  ],
+  "decomp/mods/lib/exr2-sd/tests/test_driver.py": [
+   "DriverTests::test_adoption_refuses_a_host_that_never_powered_the_card",
+   "DriverTests::test_adopts_an_identified_card_without_power_up",
+   "DriverTests::test_argument_and_range_checks_do_not_disturb_the_card",
+   "DriverTests::test_cmd8_timeout_preserves_command_and_status",
+   "DriverTests::test_each_initialization_wait_retains_its_last_sample_on_timeout",
+   "DriverTests::test_each_part_is_reported_while_the_next_transfers",
+   "DriverTests::test_fast_transfer_crc_retries_once_at_rom_clock",
+   "DriverTests::test_fatfs_mounts_and_reads_and_writes_files",
+   "DriverTests::test_fatfs_reads_a_contiguous_file_in_one_request",
+   "DriverTests::test_high_speed_cmd6_and_resumed_host",
+   "DriverTests::test_initializes_sdhc_card_and_leaves_reinitializable_state",
+   "DriverTests::test_no_card_is_refused_without_initialized_state",
+   "DriverTests::test_single_and_multiple_block_reads_and_writes",
+   "DriverTests::test_unsupported_high_speed_stays_slow_and_reads"
+  ],
+  "decomp/mods/lib/fatfs/tests/test_fatfs.py": [
+   "FatFsFuzzTests::test_random_operations_match_the_model_and_fsck",
+   "FatFsImageTests::test_fatfs_and_atomic_store_on_fat32_image"
+  ],
+  "decomp/mods/lib/films/test_copy_cost.py": [
+   "CopyCostTests::test_inactive_copy_is_bounded_and_preserves_descriptor_order"
+  ],
+  "decomp/mods/lib/films/test_preview_refresh.py": [
+   "PreviewRefresh::test_pending_refresh_survives_other_films_and_publishes_all_groups",
+   "PreviewRefresh::test_request_made_during_publication_stays_pending",
+   "PreviewRefresh::test_visibility_refresh_matches_effective_scan_identity"
+  ],
+  "decomp/mods/lib/films/xpp/tests/test_card_films_graph.py": [
+   "test_a_matrix_only_card_film_keeps_provias_other_groups",
+   "test_a_refitted_card_film_reaches_the_block",
+   "test_both_card_films_load_and_show_two_rows",
+   "test_provia_restores_the_stock_block"
+  ],
+  "decomp/mods/lib/films/xpp/tests/test_films_graph.py": [
+   "test_a_film_key_reaches_the_live_view_block_over_provia",
+   "test_provia_restores_the_stock_block"
+  ],
+  "decomp/mods/lib/films/xpp/tests/test_films_xpp.py": [
+   "test_card_films_declare_the_film_choice_audit",
+   "test_card_films_link_the_shared_loader_and_the_xt20_publisher",
+   "test_processing_and_one_selector_are_linked",
+   "test_the_audit_declares_bank_writes_and_boot_walk_reads",
+   "test_the_films_are_extra_keys_over_provia"
+  ],
+  "decomp/mods/lib/films/xt20-brackets/tests/test_brackets_graph.py": [
+   "test_bracket_pickers_resolve_each_frame"
+  ],
+  "decomp/mods/lib/films/xt20-raw-conversion/tests/test_raw_conversion_graph.py": [
+   "test_playback_raw_conversion_uses_the_native_film_picker"
+  ],
+  "decomp/mods/lib/films/xt20/tests/test_xt2_processing.py": [
+   "test_selected_recipe_reaches_the_colour_block"
+  ],
+  "decomp/mods/lib/films/xt3/test_processing.py": [
+   "test_a_recipe_with_a_curve_per_channel_fills_each_channel",
+   "test_chroma_decision_follows_each_build",
+   "test_chroma_latched_recipe_replaces_the_base_row",
+   "test_chroma_stays_stock_off_the_film_keyed_normal_path",
+   "test_chroma_stock_without_a_latch",
+   "test_highlight_family",
+   "test_luma_bands",
+   "test_no_film_latched_the_curves_are_stock",
+   "test_only_a_normal_slot_zero_profile_takes_the_recipe",
+   "test_stock_uldivmod_divides",
+   "test_stored_value_two_shares_the_slot_but_clears_the_latch",
+   "test_the_latched_recipe_replaces_all_three_curves",
+   "test_the_matrix_is_the_recipes_with_stock_adjustments"
+  ],
+  "decomp/mods/lib/fixed-memory/tests/test_claim.py": [
+   "test_rec_boot_claims_the_arena"
+  ],
+  "decomp/mods/lib/fixed-memory/tests/test_probe.py": [
+   "test_still_and_burst_leave_the_arena_intact"
+  ],
+  "decomp/mods/lib/focal/display-list/tests/test_display_list.py": [
+   "DisplayListArmTests::test_library_compiles_and_links_with_libc_for_arm"
+  ],
+  "decomp/mods/lib/focal/layer-layout/tests/test_layer_layout.py": [
+   "LayerLayoutArmTests::test_library_compiles_for_arm_needing_only_its_libraries"
+  ],
+  "decomp/mods/lib/focal/layer/tests/test_layer_tree.py": [
+   "LayerTreeArmTests::test_library_compiles_and_links_with_libc_for_arm"
+  ],
+  "decomp/mods/lib/gl-display/tests/test_early_open.py": [
+   "test_gl_display_draws_from_screen_on"
+  ],
+  "decomp/mods/lib/gl/tests/test_present.py": [
+   "PresentTests::test_cached_export_claims_after_gpu_completion_and_cleans_before_publication",
+   "PresentTests::test_copy_irq_cannot_present_an_unfinished_export",
+   "PresentTests::test_export_bands_keep_both_scanout_targets_current",
+   "PresentTests::test_export_preserves_alpha_and_overlapping_color",
+   "PresentTests::test_failed_export_never_presents",
+   "PresentTests::test_hardware_source_is_not_free_before_register_publication",
+   "PresentTests::test_hidden_asset_requests_post_after_the_draw_releases_vglib",
+   "PresentTests::test_hidden_draw_defers_when_both_linear_targets_are_owned",
+   "PresentTests::test_hidden_draw_that_becomes_visible_acquires_a_linear_scanout_target",
+   "PresentTests::test_hide_during_export_does_not_leave_a_visible_flip",
+   "PresentTests::test_idle_copy_catches_up_only_a_free_target_without_publishing",
+   "PresentTests::test_large_opaque_export_uses_the_copy_engine",
+   "PresentTests::test_opaque_export_crosses_tile_columns",
+   "PresentTests::test_opaque_exports_accumulate_disjoint_changes_for_each_target",
+   "PresentTests::test_opaque_tiles_are_copied_before_the_output_publishes_them",
+   "PresentTests::test_overlapping_exports_preserve_the_gap_in_an_l_shaped_union",
+   "PresentTests::test_premultiplied_export_is_straight_before_publication",
+   "PresentTests::test_presentation_predicts_the_next_boundary",
+   "PresentTests::test_registered_private_handles_are_still_destroyed",
+   "PresentTests::test_requests_queue_without_waiting_for_an_output_boundary",
+   "PresentTests::test_resolve_touches_only_repainted_pixels",
+   "PresentTests::test_stock_graphics_reset_does_not_pin_stale_private_handles"
+  ],
+  "decomp/mods/lib/halation/tests/test_halation_arm.py": [
+   "HalationArm::test_compositing_by_row_bands_gives_the_c_bytes",
+   "HalationArm::test_the_arm_build_gives_the_c_bytes",
+   "HalationArm::test_the_half_resolution_kernel_gives_the_c_bytes"
+  ],
+  "decomp/mods/lib/hdmi-events/tests/test_hdmi.py": [
+   "test_hdmi_hotplug_events"
+  ],
+  "decomp/mods/lib/icons/tests/test_icons.py": [
+   "IconAtlasEmulatorTests::test_icons_rasterize_into_shared_atlas_at_requested_sizes"
+  ],
+  "decomp/mods/lib/image-merge/x70-110/tests/test_geometry.py": [
+   "NativeCoreTests::test_complete_native_average_and_copy_packets_use_uncached_images",
+   "NativeCoreTests::test_cpu_aliases_are_normalized_before_overlap_checks",
+   "NativeCoreTests::test_invalid_native_span_and_alignment_issue_no_geometry_request",
+   "NativeCoreTests::test_native_false_completion_becomes_io_failure",
+   "NativeCoreTests::test_outside_target_still_geometry_issues_no_request",
+   "NativeCoreTests::test_unequal_group_blends_keep_normalized_native_coefficients",
+   "NativeCoreTests::test_weighted_tree_adapter_rejects_invalid_pairs_before_native_submission"
+  ],
+  "decomp/mods/lib/image-registration/x70-110/tests/test_preparation.py": [
+   "Preparation::test_original_builder_output_byte_equivalence_across_geometry",
+   "Preparation::test_output_alias_refuses_before_request_write",
+   "Preparation::test_readonly_reference_can_alias_frame_but_reductions_stay_separate",
+   "Preparation::test_real_capture_pyramid_addresses_match_stock_packet",
+   "Preparation::test_shared_rows_match_known_stock_offsets_and_retain_formats",
+   "Preparation::test_short_storage_overlapping_rows_and_mismatched_geometry_refuse_unchanged"
+  ],
+  "decomp/mods/lib/image-registration/x70-110/tests/test_stock_requests.py": [
+   "StockRequests::test_detector_packet_and_original_stock_register_writes",
+   "StockRequests::test_invalid_spans_grid_fields_and_pyramid_leave_packets_untouched",
+   "StockRequests::test_lifecycle_holds_buffers_until_completion_and_owner_release",
+   "StockRequests::test_matching_packet_original_stock_registers_and_size_appropriate_tuning",
+   "StockRequests::test_original_subscription_windows_completion_reset_and_handle_release",
+   "StockRequests::test_prepare_failure_cancel_failure_and_cross_core_completion"
+  ],
+  "decomp/mods/lib/late-hooks/tests/test_aarch64.py": [
+   "test_producer_publishes_to_poc_with_system_completion",
+   "test_receiver_invalidates_its_domain_before_context_sync"
+  ],
+  "decomp/mods/lib/libc/tests/test_string.py": [
+   "Strings::test_comparison_and_strings_use_unsigned_bytes_and_correct_boundaries",
+   "Strings::test_concatenation_and_end_pointer_copy",
+   "Strings::test_copy_and_fill_preserve_canaries_for_unaligned_and_empty_ranges",
+   "Strings::test_move_matches_snapshot_copy_for_both_overlap_directions",
+   "Strings::test_word_comparison_keeps_unsigned_byte_order_and_range_bounds"
+  ],
+  "decomp/mods/lib/lifetime/tests/xpp/test_native.py": [
+   "test_native_heap_lifetime"
+  ],
+  "decomp/mods/lib/log/tests/test_aarch64_build.py": [
+   "test_aarch64_payload_links_and_keeps_its_ring"
+  ],
+  "decomp/mods/lib/log/tests/test_native.py": [
+   "NativeLogTests::test_committed_vocabulary_decodes_native_records",
+   "NativeLogTests::test_context_distinguishes_task_and_interrupt",
+   "NativeLogTests::test_file_write_end_waits_for_close_and_reports_short_write",
+   "NativeLogTests::test_native_bounded_trylock_and_callback_pair",
+   "NativeLogTests::test_snapshot_does_not_wait_for_writer"
+  ],
+  "decomp/mods/lib/menu-dialog/tests/test_dialog.py": [
+   "DialogTests::test_busy_invalid_and_capacity",
+   "DialogTests::test_callback_can_open_next_message",
+   "DialogTests::test_cancel_default_and_exactly_once",
+   "DialogTests::test_closed_menu_rejects_stale_cursor",
+   "DialogTests::test_copied_text_and_scoped_state_restoration",
+   "DialogTests::test_exact_line_capacity_and_one_character_over",
+   "DialogTests::test_inactive_guard_replays_stock_prologue",
+   "DialogTests::test_info_notice_uses_stock_no_icon_band_and_preserves_underlay",
+   "DialogTests::test_legacy_title_and_blank_second_line",
+   "DialogTests::test_live_notice_close_barrier_and_quiet_cancel",
+   "DialogTests::test_live_notice_copied_updated_and_owner_checked",
+   "DialogTests::test_live_notice_draw_uses_stock_message_template_and_restores_state",
+   "DialogTests::test_live_notice_never_dismissed_by_key",
+   "DialogTests::test_live_notice_style_validation_and_replacement",
+   "DialogTests::test_lost_owner_cancels_once",
+   "DialogTests::test_message_dismissal_and_left_cancel",
+   "DialogTests::test_native_button_fifth_argument_with_resource_guard",
+   "DialogTests::test_native_cached_foreground_is_repainted_above_the_reconstructed_paper",
+   "DialogTests::test_native_confirmation_scene_returns_to_exact_opener_after_cancel",
+   "DialogTests::test_native_message_dismissal_and_owner_close_guards",
+   "DialogTests::test_native_redraw_declines_notice_lost_owner_and_close_barrier",
+   "DialogTests::test_native_scene_leaves_stock_cached_handles_owned_by_stock",
+   "DialogTests::test_native_scene_replaces_parent_and_skips_legacy_duplicate",
+   "DialogTests::test_native_warning_uses_opaque_context_and_stable_glyphs",
+   "DialogTests::test_new_optional_line_and_invalid_inputs",
+   "DialogTests::test_ok_release_repeat_and_back",
+   "DialogTests::test_oversized_lines_cut_with_dot_and_are_copied",
+   "DialogTests::test_presented_review_is_bound_to_its_host_page",
+   "DialogTests::test_public_redraw_retains_native_confirmation_then_restores_parent",
+   "DialogTests::test_review_refuses_oversized_or_nonprintable_titles",
+   "DialogTests::test_review_returns_all_queued_reset_packets_to_its_opener",
+   "DialogTests::test_review_scroll_is_independent_of_the_selected_button",
+   "DialogTests::test_review_starts_on_save_and_delivers_each_choice_once",
+   "DialogTests::test_title_two_lines_and_24_character_name",
+   "DialogTests::test_tree_review_follows_its_presenter_without_a_stock_cursor",
+   "DialogTests::test_unchanged_paper_keeps_cached_foreground_handles"
+  ],
+  "decomp/mods/lib/menu-driver/tests/test_readiness.py": [
+   "ReadinessTests::test_awaited_key_waits_for_readiness_then_its_barrier",
+   "ReadinessTests::test_key_is_held_until_stock_is_ready",
+   "ReadinessTests::test_ready_key_goes_out_at_once",
+   "ReadinessTests::test_reset_drops_a_held_key"
+  ],
+  "decomp/mods/lib/menu-driver/tests/test_root_switch.py": [
+   "RootSwitchTests::test_confirm_that_reopens_stock_at_the_root_completes_the_switch",
+   "RootSwitchTests::test_switch_from_a_page_inside_a_root_climbs_to_the_rail",
+   "RootSwitchTests::test_switch_through_the_rail_enters_the_root"
+  ],
+  "decomp/mods/lib/menu-stock-choices/film-xt3/tests/test_menu_tables.py": [
+   "test_card_words_repoint_the_headers_at_the_copies"
+  ],
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_choices.py": [
+   "test_a_list_without_its_binding_fails_to_link",
+   "test_label_words_are_the_firmware_rows_own",
+   "test_restated_rows_match_the_firmware",
+   "test_the_engine_alone_links_no_stock_list_code"
+  ],
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_graph.py": [
+   "test_graph_fn_chooser",
+   "test_graph_iq_popup",
+   "test_graph_quick_list"
+  ],
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_restore_graph.py": [
+   "test_graph_committed_choice_is_saved_to_the_card",
+   "test_graph_saved_choice_is_restored_at_start",
+   "test_graph_unknown_value_is_not_applied"
+  ],
+  "decomp/mods/lib/menu-stock-choices/tests/test_stock_rows_show_graph.py": [
+   "test_graph_showing_a_row_again_restores_its_saved_value",
+   "test_graph_shown_rows_follow_the_count"
+  ],
+  "decomp/mods/lib/menu-stock-choices/tests/test_xt3_restore_graph.py": [
+   "test_saved_choice_is_restored_at_boot"
+  ],
+  "decomp/mods/lib/menu-stock-choices/xt3-511/test_value_readers.py": [
+   "test_the_hook_and_the_reader_list_are_built"
+  ],
+  "decomp/mods/lib/menu-stock-choices/xt4-212/test_value_readers.py": [
+   "test_the_hook_and_the_reader_list_are_built"
+  ],
+  "decomp/mods/lib/menu-text/tests/test_text.py": [
+   "TextTests::test_alignment_uses_advance",
+   "TextTests::test_long_width_chunks_and_draw_limit",
+   "TextTests::test_palette_font_and_halfwords_restored",
+   "TextTests::test_real_encoder_and_returned_metrics",
+   "TextTests::test_replacement_empty_and_invalid_arguments",
+   "TextTests::test_template_coordinates_ignore_and_restore_slide_origin"
+  ],
+  "decomp/mods/lib/menu-tree/tests/test_declared_pages.py": [
+   "test_the_devtools_page_lists_moved_rows",
+   "test_the_fujimod_page_lists_moved_and_hand_written_rows"
+  ],
+  "decomp/mods/lib/menu/tests/conformance/test_compiler_layout.py": [
+   "CompilerLayoutTests::test_retired_setting_changes_page_offset_without_a_reader_constant",
+   "CompilerLayoutTests::test_tampered_report_is_repaired_without_a_build"
+  ],
+  "decomp/mods/lib/menu/tests/conformance/test_fixture.py": [
+   "FixtureTests::test_dynamic_catalog_current_48_entries_and_wrap",
+   "FixtureTests::test_first_slot_resources_and_empty_context",
+   "FixtureTests::test_other_dynamic_lists_do_not_exhaust_text_pool"
+  ],
+  "decomp/mods/lib/menu/tests/conformance/test_scoped_watch_native.py": [
+   "ViolatingFixtureTests::test_native_watch_detects_compiled_mod_stores_reads_and_stock_writer"
+  ],
+  "decomp/mods/lib/menu/tests/test_active_item.py": [
+   "ActiveItemTests::test_stock_and_mod_nodes_have_bounded_active_lookup"
+  ],
+  "decomp/mods/lib/menu/tests/test_canvas.py": [
+   "CanvasTests::test_activate_keeps_held_stock_back_and_posts_no_close_redraw",
+   "CanvasTests::test_card_draw_follows_pane_and_suspends_for_a_popup",
+   "CanvasTests::test_card_rewrite_preserves_repeats_and_release_after_detach",
+   "CanvasTests::test_changed_and_close_do_not_post_during_stock_teardown",
+   "CanvasTests::test_changed_notifications_coalesce_until_a_host_draw",
+   "CanvasTests::test_close_during_a_held_key_leaves_no_draw_or_release_callback",
+   "CanvasTests::test_geometry_validation_preserves_existing_owner",
+   "CanvasTests::test_leave_uses_stock_teardown_queue_and_disables_card_draw",
+   "CanvasTests::test_live_directions_repeat_but_release_and_ok_repeat_do_not_edit",
+   "CanvasTests::test_live_draw_is_bounded_and_restores_palette_pane_and_theme_scope",
+   "CanvasTests::test_live_host_keeps_hide_info_option",
+   "CanvasTests::test_passed_direction_stream_does_not_become_fresh_edits",
+   "CanvasTests::test_real_menu_suspends_live_canvas_and_input",
+   "CanvasTests::test_rect_budget_leaves_stock_bank_capacity_and_balances_scope"
+  ],
+  "decomp/mods/lib/menu/tests/test_canvas_adapter.py": [
+   "AdapterTests::test_budget_is_shared_prefix_flag_and_next_pass_keeps_slots",
+   "AdapterTests::test_close_barrier_changed_is_noop_and_calls_no_body_or_draw",
+   "AdapterTests::test_invalid_body_flags_error_and_unmount_does_not_close_host",
+   "AdapterTests::test_null_slot_input_leaves_existing_overlay_and_stock_routing_unchanged",
+   "AdapterTests::test_omitted_body_finishes_pass_without_resetting_another_slots_budget",
+   "AdapterTests::test_one_mount_selects_each_graph_and_reads_body_each_pass",
+   "AdapterTests::test_palette_bank_pane_and_stale_context_are_preserved",
+   "AdapterTests::test_slot_colors_alpha_clipping_and_consumer_draw_order"
+  ],
+  "decomp/mods/lib/menu/tests/test_canvas_host.py": [
+   "HostTests::test_body_remains_consumer_parameter_and_no_draw_on_close",
+   "HostTests::test_busy_blocks_physical_codes_and_phases_and_retains_stream_on_clear",
+   "HostTests::test_busy_invalidates_held_directions_until_release",
+   "HostTests::test_busy_notice_stock_template_owned_and_explicitly_cleared",
+   "HostTests::test_busy_overflow_keeps_ownership_until_all_streams_drain",
+   "HostTests::test_busy_owns_new_scanner_streams_during_entry_close_barrier",
+   "HostTests::test_busy_passes_stock_operation_notifications_unchanged",
+   "HostTests::test_close_barrier_forbids_notice_and_redraw_and_body_callbacks",
+   "HostTests::test_destination_row_direct_callback_and_legacy_goto",
+   "HostTests::test_dynamic_counts_clamp_notify_only_movement_and_reset_on_mount",
+   "HostTests::test_empty_inline_rows_are_inert_and_clamp_callback_can_close",
+   "HostTests::test_empty_single_and_close_barrier_row_updates",
+   "HostTests::test_entry_key_repeats_release_go_to_stock_rewritten_before_host",
+   "HostTests::test_held_left_and_right_adjust_more_than_once",
+   "HostTests::test_inline_home_commits_each_step_ok_back_plain_navigation",
+   "HostTests::test_notifications_during_busy_save_preserve_notice_and_owned_key_streams",
+   "HostTests::test_notifications_never_drain_overflow_or_closed_host_streams",
+   "HostTests::test_notifications_pass_close_barrier_without_losing_rewritten_entry",
+   "HostTests::test_ok_and_back_once_with_stay_goto_close_actions",
+   "HostTests::test_optional_notice_style_and_default_warning",
+   "HostTests::test_popup_accept_commits_once_and_never_reenters_on_repeat",
+   "HostTests::test_popup_back_discards_original_after_preview_mutates_current",
+   "HostTests::test_popup_entry_waits_until_close_barrier_is_finished",
+   "HostTests::test_raw_close_retains_its_press_repeat_release_ownership",
+   "HostTests::test_raw_owner_can_forward_internal_packets_and_cannot_consume_operation_notifications",
+   "HostTests::test_raw_owner_receives_native_press_before_navigation_and_owns_held_stream",
+   "HostTests::test_saved_row_setter_clamps_notifies_once_and_honors_action",
+   "HostTests::test_screen_transition_close_reopen_preserve_old_direction_ownership",
+   "HostTests::test_unused_shutter_ael_q_playback_pass_unchanged_bypassing_legacy_input",
+   "HostTests::test_wrap_press_and_repeats_and_nonwrapping_edges"
+  ],
+  "decomp/mods/lib/menu/tests/test_canvas_plates.py": [
+   "PlateTests::test_clips_and_rejects_invalid_extents_without_posts",
+   "PlateTests::test_default_accent_is_real_stock_red_not_near_black",
+   "PlateTests::test_overlay_scope_orders_later_raw_fills_and_restores_cache_state",
+   "PlateTests::test_restores_bank_palette_pane_and_is_inert_at_close_barrier",
+   "PlateTests::test_stock_roles_and_half_open_geometry",
+   "PlateTests::test_submission_gates_hidden_menu_close_and_invalid_emitter",
+   "PlateTests::test_submission_preserves_palette_pane_bank_and_callback_result"
+  ],
+  "decomp/mods/lib/menu/tests/test_canvas_text.py": [
+   "CanvasTextTests::test_a_row_value_never_reaches_its_label",
+   "CanvasTextTests::test_help_border_uses_all_hints_and_restores_caller_state",
+   "CanvasTextTests::test_help_keys_use_native_glyphs_without_ascii_or_pill_fills",
+   "CanvasTextTests::test_hidden_close_and_invalid_role_never_call_provider",
+   "CanvasTextTests::test_overwide_help_flags_before_any_object_or_border_submission",
+   "CanvasTextTests::test_proportional_unicode_and_provider_refresh_recycle_the_buffer",
+   "CanvasTextTests::test_repeated_text_and_plates_append_in_one_stock_bank_in_call_order",
+   "CanvasTextTests::test_right_and_center_use_proportional_metrics_and_role_clip",
+   "CanvasTextTests::test_stock_role_metrics_and_caller_state_restored",
+   "CanvasTextTests::test_unavailable_font_width_and_draw_reject_before_font_calls",
+   "CanvasTextTests::test_whole_glyph_truncation_reports_and_fits_each_alignment",
+   "CanvasTextTests::test_width_uses_the_same_font_and_is_independent_of_overlay_visibility"
+  ],
+  "decomp/mods/lib/menu/tests/test_card_redraw.py": [
+   "CardRedrawTests::test_action_and_api_request_stock_selection_without_moving_cursor",
+   "CardRedrawTests::test_card_background_uses_stock_ancestor_and_restores_query_context",
+   "CardRedrawTests::test_native_caption_aligns_text_and_delegates_stock_bitmap_popup",
+   "CardRedrawTests::test_parent_pass_keeps_stock_mode",
+   "CardRedrawTests::test_queries_outside_render_do_not_enter_the_task_dispatcher",
+   "CardRedrawTests::test_selection_panel_has_one_owner_and_ordered_callbacks"
+  ],
+  "decomp/mods/lib/menu/tests/test_card_selection.py": [
+   "CardSelectionTests::test_foreign_node_keeps_its_own_selection",
+   "CardSelectionTests::test_mod_card_selects_stock_command_without_mutating_index",
+   "CardSelectionTests::test_only_new_selection_and_draw_words_no_packet_hooks",
+   "CardSelectionTests::test_popup_uses_its_card_screen_and_real_page_index",
+   "CardSelectionTests::test_root_return_selects_native_shooting_screen",
+   "CardSelectionTests::test_stock_button_dial_selection_and_draw_stay_stock",
+   "CardSelectionTests::test_stock_c1_selection_stays_stock",
+   "CardSelectionTests::test_stock_restored_menu_replays_card_without_rewriting_packet"
+  ],
+  "decomp/mods/lib/menu/tests/test_card_values.py": [
+   "CardValuesTests::test_all_edit_slot_keys_resolve_their_declared_rows",
+   "CardValuesTests::test_cached_opener_rows_remain_mod_owned_after_card_descent",
+   "CardValuesTests::test_native_card_value_uses_automatic_id_context_and_permanent_resource",
+   "CardValuesTests::test_native_choice_value_and_popup_names_keep_word_zero_empty",
+   "CardValuesTests::test_native_value_resource_callback_is_fresh_without_record_rewrite",
+   "CardValuesTests::test_real_middle_edit_slot_stays_mod_owned_after_card_descent",
+   "CardValuesTests::test_real_native_card_value_call_uses_accessor_without_slot_reads",
+   "CardValuesTests::test_real_stock_value_thunk_skips_slot_reads_during_transition",
+   "CardValuesTests::test_unregistered_setting_and_non_rec_mode_pass_through"
+  ],
+  "decomp/mods/lib/menu/tests/test_deferred_redraw.py": [
+   "DeferredChoiceRedrawTests::test_callback_after_returned_owner_row_refuses_different_row",
+   "DeferredChoiceRedrawTests::test_callback_after_returned_owner_snapshot_drains_once_on_ui_queue",
+   "DeferredChoiceRedrawTests::test_request_is_discarded_if_close_does_not_select_its_owner_row",
+   "DeferredChoiceRedrawTests::test_request_waits_for_popup_close_and_drains_once_on_owner_row",
+   "DeferredChoiceRedrawTests::test_stock_parent_rebuilds_its_scene_instead_of_replaying_the_popup"
+  ],
+  "decomp/mods/lib/menu/tests/test_key_filters.py": [
+   "KeyFilterTests::test_observer_sees_final_result_without_changing_consumption_or_pairing",
+   "KeyFilterTests::test_permanent_observer_is_deduplicated_and_sees_consumed_entry_and_release",
+   "KeyFilterTests::test_release_reaches_press_filters_after_newest_filter_consumes_it"
+  ],
+  "decomp/mods/lib/menu/tests/test_lookup_cost.py": [
+   "LookupCostTests::test_indices_are_bounded_for_every_registered_owner_and_stock_node"
+  ],
+  "decomp/mods/lib/menu/tests/test_overlay.py": [
+   "OverlayTests::test_extended_button_is_taken_and_notifications_pass",
+   "OverlayTests::test_menu_wins_while_active",
+   "OverlayTests::test_observer_sees_notifications_and_release_without_consuming",
+   "OverlayTests::test_release_after_close_is_still_swallowed",
+   "OverlayTests::test_routes_draw_and_keys_outside_menus"
+  ],
+  "decomp/mods/lib/menu/tests/test_overlay_info.py": [
+   "OverlayInfoTests::test_exclusive_foreground_suppresses_passive_overlays_until_dismissal",
+   "OverlayInfoTests::test_foreground_flush_disables_an_already_collected_hardware_outline",
+   "OverlayInfoTests::test_foreground_retires_stock_outlines_before_drawing_and_hidden_preserves_them",
+   "OverlayInfoTests::test_invalid_flags_and_missing_draw_leave_state_unchanged",
+   "OverlayInfoTests::test_menu_keeps_its_real_scene_and_report",
+   "OverlayInfoTests::test_option_enters_picker_canvas_and_restores_full_live_scene",
+   "OverlayInfoTests::test_redraw_restores_only_our_picker_scene",
+   "OverlayInfoTests::test_redraw_restores_when_option_is_disabled",
+   "OverlayInfoTests::test_scene_selection_precedes_the_alternate_renderer",
+   "OverlayInfoTests::test_switching_option_off_restores_scene_without_closing",
+   "OverlayInfoTests::test_transient_event_content_remains_stock",
+   "OverlayInfoTests::test_without_option_preserves_scene_report_and_redraw"
+  ],
+  "decomp/mods/lib/menu/tests/test_overlay_picker_routes.py": [
+   "OverlayPickerRoutes::test_held_directions_reach_picker_and_do_not_double_post_redraw",
+   "OverlayPickerRoutes::test_owned_release_stays_swallowed_after_picker_closes",
+   "OverlayPickerRoutes::test_scene_reference_keeps_picker_linked_and_draws_only_clean_active_host",
+   "OverlayPickerRoutes::test_scene_takeover_claim_skips_only_stock_preview"
+  ],
+  "decomp/mods/lib/menu/tests/test_page_root_leases.py": [
+   "test_active_foreign_root_is_skipped",
+   "test_ancestor_leases_and_capacity_refusal",
+   "test_closed_card_cursor_returns_to_its_stock_list",
+   "test_foreign_replacement_is_never_clobbered",
+   "test_inactive_foreign_root_is_never_borrowed",
+   "test_open_or_stock_cursor_is_left_alone",
+   "test_sibling_reuse_preserves_each_logical_cursor",
+   "test_xe2_shape_page_uses_its_reserved_root"
+  ],
+  "decomp/mods/lib/menu/tests/test_pages.py": [
+   "PagesTests::test_action_repeat_release_and_dynamic_value",
+   "PagesTests::test_card_value_boundary_preserves_native_popup_name_lookup",
+   "PagesTests::test_choice_stock_current_marker_apply_and_unmodified_close_key",
+   "PagesTests::test_depth_guard_preserves_stock_history",
+   "PagesTests::test_exhausted_slot_pool_refuses_page",
+   "PagesTests::test_nested_page_and_top_slot_summary",
+   "PagesTests::test_occupied_slot_preserved",
+   "PagesTests::test_page_labels_and_popup_names_are_stock_resources",
+   "PagesTests::test_row_storage_is_exact_and_separate_from_value_tables",
+   "PagesTests::test_stock_up_down_paging_and_parent_position",
+   "PagesTests::test_tree_sorted_slots_actions_and_idempotence",
+   "PopupWindowTests::test_eighth_current_choice_and_stock_window"
+  ],
+  "decomp/mods/lib/menu/tests/test_picker.py": [
+   "PickerTests::test_close_retires_tick_replays_until_rec_render_completes",
+   "PickerTests::test_first_notification_waits_for_real_menu_close_barrier",
+   "PickerTests::test_held_navigation_keeps_callbacks_with_one_pending_redraw",
+   "PickerTests::test_invalid_and_busy_open_preserve_active_list",
+   "PickerTests::test_ok_notifies_once_back_closes_and_old_repeat_is_retired",
+   "PickerTests::test_repeats_notify_highlight_and_wrap_without_apply",
+   "PickerTests::test_shared_mode_read_keeps_picker_scope_and_stock_index",
+   "PickerTests::test_three_records_reach_original_stock_readers_without_cursor_writes",
+   "PickerTests::test_twenty_four_rows_are_visible_and_last_bitmap_is_readable",
+   "PickerTests::test_unused_key_passes_unchanged"
+  ],
+  "decomp/mods/lib/menu/tests/test_picker_extended.py": [
+   "ExtendedPickerTests::test_close_retires_tick_replays_until_rec_render_completes",
+   "ExtendedPickerTests::test_extended_id_is_resolved_by_stock_getters_and_admitted",
+   "ExtendedPickerTests::test_first_notification_waits_for_real_menu_close_barrier",
+   "ExtendedPickerTests::test_held_navigation_keeps_callbacks_with_one_pending_redraw",
+   "ExtendedPickerTests::test_invalid_and_busy_open_preserve_active_list",
+   "ExtendedPickerTests::test_ok_notifies_once_back_closes_and_old_repeat_is_retired",
+   "ExtendedPickerTests::test_repeats_notify_highlight_and_wrap_without_apply",
+   "ExtendedPickerTests::test_shared_mode_read_keeps_picker_scope_and_stock_index",
+   "ExtendedPickerTests::test_three_records_reach_original_stock_readers_without_cursor_writes",
+   "ExtendedPickerTests::test_twenty_four_rows_are_visible_and_last_bitmap_is_readable",
+   "ExtendedPickerTests::test_unresolvable_id_returns_bitmap_status_and_preserves_inactive_host",
+   "ExtendedPickerTests::test_unused_key_passes_unchanged"
+  ],
+  "decomp/mods/lib/menu/tests/test_post.py": [
+   "PostedSchedulingTests::test_each_uilib_continuation_yields_even_when_slots_are_reused",
+   "PostedSchedulingTests::test_early_post_waits_for_menu_input_boot",
+   "PostedSchedulingTests::test_failed_send_and_full_queue_do_not_sleep",
+   "PostedSchedulingTests::test_first_return_splice_preserves_native_registers_and_zero_result",
+   "PostedSchedulingTests::test_install_catches_a_receive_already_inside_the_stock_reader",
+   "PostedSchedulingTests::test_isr_and_other_task_producers_do_not_sleep",
+   "PostedSchedulingTests::test_read_already_blocked_when_overlay_boot_completes",
+   "PostedSchedulingTests::test_second_return_splice_preserves_native_registers_and_error",
+   "PostedSchedulingTests::test_uilib_continuation_sleeps_after_publication_and_consumes_exactly_once",
+   "PostedSchedulingTests::test_uilib_one_shot_does_not_sleep_and_consumes_exactly_once",
+   "PostedSchedulingTests::test_wrapped_receive_and_return_splice_filter_each_packet_once"
+  ],
+  "decomp/mods/lib/menu/tests/test_presentation_scope.py": [
+   "PresentationScopeTests::test_shared_scopes_activate_refresh_and_release_without_native_navigation"
+  ],
+  "decomp/mods/lib/menu/tests/test_resource_text.py": [
+   "ResourceTextTests::test_alignment_uses_native_metrics_and_cache_exhaustion_is_explicit",
+   "ResourceTextTests::test_bitmap_slot_and_joined_icon_use_the_same_fit",
+   "ResourceTextTests::test_callback_bank_resolution_does_not_change_stock_flag_bit_6",
+   "ResourceTextTests::test_joined_row_fits_the_latin_cell_and_keeps_native_icon_advance",
+   "ResourceTextTests::test_long_native_run_reserves_only_its_contiguous_cache_rows",
+   "ResourceTextTests::test_menu_font_and_native_text_keep_palette_pane_clip_and_bank",
+   "ResourceTextTests::test_native_decode_uses_catalog_codepoints_and_rejects_bad_utf8",
+   "ResourceTextTests::test_native_palette_scaling_keeps_font_cells_and_scales_the_bitmap",
+   "ResourceTextTests::test_native_width_uses_menu_font_without_consuming_text_cache",
+   "ResourceTextTests::test_popup_selection_changes_paint_but_not_font_or_text_width",
+   "ResourceTextTests::test_row_bitmap_uses_the_stock_badge_frame",
+   "ResourceTextTests::test_separate_declared_icon_and_label_join_into_one_stock_run",
+   "ResourceTextTests::test_standalone_row_prefix_keeps_the_stock_font_cell",
+   "ResourceTextTests::test_uninitialized_font_refuses_native_calls_without_allocation"
+  ],
+  "decomp/mods/lib/menu/tests/test_rewrite.py": [
+   "RewriteTests::test_activate_opens_overlay_held_key_stays_with_stock",
+   "RewriteTests::test_custom_input_rewrites_repeats_and_release_after_close",
+   "RewriteTests::test_default_and_consumed_returns_keep_mapping",
+   "RewriteTests::test_out_of_range_keys_and_returns_never_rewrite",
+   "RewriteTests::test_parent_default_and_consumed_returns",
+   "RewriteTests::test_rewrite_code_endpoints"
+  ],
+  "decomp/mods/lib/menu/tests/test_shared_pages.py": [
+   "SharedPagesTests::test_card_title_retains_opener_when_back_advances_cursor_during_render",
+   "SharedPagesTests::test_dynamic_catalog_last_entry_wrap_apply_and_context",
+   "SharedPagesTests::test_native_values_have_no_event_or_page_late_painter",
+   "SharedPagesTests::test_seven_openers_share_destination_and_keep_their_row_descriptors",
+   "SharedPagesTests::test_shared_opener_refuses_ancestor_cycle",
+   "SharedPagesTests::test_visibility_on_redraw_preserves_or_clamps_selection"
+  ],
+  "decomp/mods/lib/menu/tests/test_shooting_capacity.py": [
+   "ShootingCapacityTests::test_thirteen_direct_shooting_rows_build"
+  ],
+  "decomp/mods/lib/menu/tests/test_teardown.py": [
+   "TeardownTests::test_card_and_popup_ascend_then_stock_back",
+   "TeardownTests::test_inactive_and_duplicate_requests_are_idempotent",
+   "TeardownTests::test_internal_execution_events_pass_while_closing",
+   "TeardownTests::test_list_action_queues_stock_back_without_redraw",
+   "TeardownTests::test_no_progress_aborts_without_unbounded_back_requests",
+   "TeardownTests::test_parentless_picker_closes_without_changing_its_value",
+   "TeardownTests::test_release_after_custom_closed_still_clears_held_flag",
+   "TeardownTests::test_release_after_stock_right_enters_custom_clears_direction_flag",
+   "TeardownTests::test_trigger_release_cleans_swallowed_bits_while_closing",
+   "TeardownTests::test_unsupported_state_and_queue_failure_return_error"
+  ],
+  "decomp/mods/lib/menu/xp5-tree/tests/test_xh2s_menu_edits.py": [
+   "test_in_place_edit_refuses_an_order_naming_a_missing_key",
+   "test_in_place_edit_refuses_read_only_tables_without_listed_entries",
+   "test_in_place_edit_reorders_and_restores_the_page",
+   "test_shadow_copies_reorder_the_page_and_leave_stock_untouched",
+   "test_shadow_refuses_an_order_naming_a_missing_key",
+   "test_stock_page_baseline"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_assignment_artwork.py": [
+   "test_fn_assignment_labels_and_glyphs",
+   "test_quick_assignment_and_framing_value_glyphs"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_capacity_build.py": [
+   "test_large_linked_menu_capacity"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_caption_reads.py": [
+   "test_native_caption_tables_have_bounded_stock_reads"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_catalog_item.py": [
+   "test_catalog_row_applies_allowed_values"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_film_text.py": [
+   "test_a_three_line_text_draws_one_pitch_apart"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_fn_overview.py": [
+   "test_native_fn_overview_and_quick_editor"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_halfpress.py": [
+   "test_disposable_shutter_exit",
+   "test_dynamic_page_shutter_exit",
+   "test_generated_list_shutter_exit",
+   "test_registered_page_shutter_exit",
+   "test_release_fullpress",
+   "test_release_shutter_exit",
+   "test_release_shutter_smoke",
+   "test_stock_shutter_exit"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_image_size_aspect.py": [
+   "test_cardless_stock_boot_reads_native_image_size",
+   "test_native_jpeg_dimensions_for_each_size_and_ratio",
+   "test_native_size_and_aspect_matrix",
+   "test_quick_size_keeps_its_stock_slot_and_aspect_is_assignable",
+   "test_release_fn_catalog_shows_the_aspect_glyph"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_iq_pages.py": [
+   "test_native_iq_tree_navigation"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_iq_stock_reads.py": [
+   "test_release_iq_page_tables_have_only_declared_stock_reads"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_menu_entries.py": [
+   "test_a_declared_text_is_a_word_that_names_its_text",
+   "test_setup_root_and_save_data_have_distinct_popup_heads",
+   "test_two_mods_share_one_library_and_their_entries_sort_by_name",
+   "test_unknown_library_is_refused"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_menu_items.py": [
+   "test_a_card_without_items_links_the_empty_sections",
+   "test_a_dynamic_catalog_item_is_linked",
+   "test_an_item_can_anchor_its_list_row_after_a_stock_key",
+   "test_an_unsupported_item_fails_the_build",
+   "test_an_x70_item_declaration_is_linked_with_its_fields",
+   "test_features_row_resolves_only_the_selected_optional_parent",
+   "test_the_accepted_shared_fields_are_stored"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_menu_only_assignments.py": [
+   "test_a_mod_assignment_is_persisted_and_cleared",
+   "test_menu_only_rows_are_not_assignable"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_menu_rendering.py": [
+   "test_feature_display_toggles_native_on_off_caption",
+   "test_iq_film_effect_captions_and_legacy_preview_cancel",
+   "test_iq_grain_page_uses_stock_nested_layout",
+   "test_iq_page_popup_draws_all_roughness_labels",
+   "test_photometry_highlight_badge_differs_from_spot",
+   "test_setup_sections_draw_first_label_in_top_row",
+   "test_stock_ui_placement_and_labels",
+   "test_usb_debugging_draws_in_the_native_developer_page"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_my_menu.py": [
+   "test_add_items_cursor_moves_add_nothing",
+   "test_add_items_rail_marks_each_open_group",
+   "test_add_rank_remove_page_rows_and_restart",
+   "test_my_menu_full_capacity",
+   "test_my_menu_tab_draws_stock_and_mod_rows",
+   "test_no_card_stock_my_menu_uses_native_tables_and_keeps_settings"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_nested_build.py": [
+   "test_linked_page_tree_is_checked"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_nested_pages.py": [
+   "test_three_native_pages_restore_parent_cursor_and_reopen"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_refused_menu.py": [
+   "test_refused_menu_keeps_stock_rows_and_fn_labels"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_setup_list.py": [
+   "test_date_folders_row_in_save_data_set_up",
+   "test_save_data_set_up_leaves_the_settings_bank_untouched"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_stock_feel_quick.py": [
+   "test_native_quick_layout_and_assignments"
+  ],
+  "decomp/mods/lib/menu/xpp/tests/test_stock_lists.py": [
+   "test_action_row_on_the_set_up_section_list",
+   "test_item_page_on_the_set_up_section_list",
+   "test_item_row_on_the_image_quality_page",
+   "test_item_row_on_the_set_up_section_list",
+   "test_settings_identity_of_an_item"
+  ],
+  "decomp/mods/lib/net-platform/tests/test_arm32.py": [
+   "Arm32ImageLink::test_full_ota_client_image_links",
+   "Arm32ImageLink::test_shared_network_bindings_are_linked_once"
+  ],
+  "decomp/mods/lib/net-platform/tests/test_native.py": [
+   "NativeTests::test_borrowed_buffers_are_zero_and_go_back_to_the_heap",
+   "NativeTests::test_calendar_read_is_carried_for_a_minute",
+   "NativeTests::test_clock_falls_back_to_the_camera_calendar",
+   "NativeTests::test_dns_servers_are_the_lease_then_fallback",
+   "NativeTests::test_entropy_passes_length_and_estimate",
+   "NativeTests::test_ntp_clock_is_carried_by_elapsed_ticks",
+   "NativeTests::test_nuttx_heap_and_current_task",
+   "NativeTests::test_nuttx_priorities_map_into_the_dispatch_range",
+   "NativeTests::test_nuttx_task_create_inserts_the_task_name",
+   "NativeTests::test_nuttx_task_runs_the_linked_shim_body",
+   "NativeTests::test_time_reads_the_platform_clock",
+   "NativeTests::test_tls_allocation_uses_the_stock_tcpip_heap",
+   "NativeTests::test_worker_task_is_created_with_stock_services"
+  ],
+  "decomp/mods/lib/osd-image/xpp/tests/test_osd_image_graph.py": [
+   "test_a_screen_overlay_image_is_drawn_by_stock"
+  ],
+  "decomp/mods/lib/osd-image/xpp/tests/test_osd_image_xpp.py": [
+   "test_the_aux_pass_is_hooked_once",
+   "test_the_image_code_calls_the_x_t20_twins"
+  ],
+  "decomp/mods/lib/osd-raster/xpp/tests/test_raster_graph.py": [
+   "test_fujimods_rle_word_is_decoded_once_and_drawn"
+  ],
+  "decomp/mods/lib/ota-client/tests/test_host.py": [
+   "OtaClientTests::test_cancellation_keeps_the_partial",
+   "OtaClientTests::test_check_first_install_is_read_only_and_reports_missing",
+   "OtaClientTests::test_check_partial_resume_reports_remaining_bytes_without_writing",
+   "OtaClientTests::test_check_up_to_date_reports_no_missing_files",
+   "OtaClientTests::test_corrupt_store_file_is_rejected",
+   "OtaClientTests::test_first_install",
+   "OtaClientTests::test_interrupted_download_resumes",
+   "OtaClientTests::test_noop_when_versions_match",
+   "OtaClientTests::test_rollback_installs_an_older_version"
+  ],
+  "decomp/mods/lib/plane-bands/tests/test_plane_bands.py": [
+   "PlaneBandsFixture::test_core1_job_in_place_cleans_only_its_rows",
+   "PlaneBandsFixture::test_line_holding_two_rows_copies",
+   "PlaneBandsFixture::test_raw_jpeg_plane_runs_in_place"
+  ],
+  "decomp/mods/lib/quick-start/tests/test_quick_start.py": [
+   "QuickStartTests::test_cap_is_one_hardware_sleep",
+   "QuickStartTests::test_decider_exclusions_power_off",
+   "QuickStartTests::test_every_stock_caller_is_wrapped",
+   "QuickStartTests::test_interval_shooting_keeps_the_stock_value",
+   "QuickStartTests::test_no_card_identity_is_ignored",
+   "QuickStartTests::test_off_keeps_stock_high_performance_windows",
+   "QuickStartTests::test_off_keeps_the_stock_ten_second_case",
+   "QuickStartTests::test_off_reads_other_stock_windows",
+   "QuickStartTests::test_off_without_high_performance_powers_off",
+   "QuickStartTests::test_power_off_records_no_card",
+   "QuickStartTests::test_quick_start_wins_over_high_performance",
+   "QuickStartTests::test_removal_disarms",
+   "QuickStartTests::test_same_card_after_sleep",
+   "QuickStartTests::test_stock_high_performance_sleep_also_records_the_card",
+   "QuickStartTests::test_swapped_card_reports_once",
+   "QuickStartTests::test_ten_minutes",
+   "QuickStartTests::test_twenty_three_minutes"
+  ],
+  "decomp/mods/lib/record-frame-sink/tests/test_sink.py": [
+   "SinkTests::test_async_save_keeps_proxy_and_region_until_terminal_callback_returns",
+   "SinkTests::test_async_terminal_and_writer_status_errors_are_sticky_without_forced_release",
+   "SinkTests::test_consumed_async_storage_completes_original_no_file_callback_phases",
+   "SinkTests::test_consumed_frames_recycle_stage_decisions_and_only_final_frame_saves",
+   "SinkTests::test_consumer_sees_borrowed_input_and_reentrant_end_retains_owner",
+   "SinkTests::test_developed_notification_precedes_derivatives_and_encoding",
+   "SinkTests::test_failed_storage_publication_is_not_a_saved_carrier",
+   "SinkTests::test_failure_drain_still_completes_original_operation_callbacks",
+   "SinkTests::test_failure_is_sticky_and_no_stage_is_written_after_failure",
+   "SinkTests::test_inactive_hooks_preserve_native_arguments_and_results",
+   "SinkTests::test_native_capture_release_retires_discard_without_storage",
+   "SinkTests::test_native_derivative_failure_is_not_reported_as_success",
+   "SinkTests::test_native_release_cannot_retire_async_writer_before_its_terminal_phase",
+   "SinkTests::test_published_carrier_sequence_requires_successful_stock_storage",
+   "SinkTests::test_unobserved_storage_and_additional_file_graph_fail_closed"
+  ],
+  "decomp/mods/lib/record-half-press/x70-110/tests/test_half_press.py": [
+   "HalfPressTests::test_enqueue_refusal_is_preserved_without_claiming_completion",
+   "HalfPressTests::test_failed_binding_leaves_previous_pointer_and_request_behavior_intact",
+   "HalfPressTests::test_only_s1_category_completions_are_observed_and_previous_owner_is_chained",
+   "HalfPressTests::test_original_sender_preserves_packet_and_allocates_only_its_native_token",
+   "HalfPressTests::test_real_lifetime_restores_previous_observer_and_stops_new_observations",
+   "HalfPressTests::test_registry_is_bounded_idempotent_and_broadcasts_without_allocating"
+  ],
+  "decomp/mods/lib/record-rendering/x70-110/tests/test_rendering.py": [
+   "RenderingTests::test_inactive_original_caller_preserves_all_fourteen_arguments",
+   "RenderingTests::test_retained_profile_survives_changed_source_and_resets_for_next_sequence",
+   "RenderingTests::test_stale_owner_cannot_replace_or_release_an_active_sequence"
+  ],
+  "decomp/mods/lib/resources/qfn-native/xpp/tests/test_qfn_native.py": [
+   "test_enrollment_at_late_start",
+   "test_enrollment_installs_no_stock_hook"
+  ],
+  "decomp/mods/lib/resources/settings/xpp/tests/test_registry.py": [
+   "test_registry_answers_for_an_item_and_a_registration",
+   "test_the_registry_installs_no_stock_hook"
+  ],
+  "decomp/mods/lib/resources/tests/test_aarch64_core.py": [
+   "test_a_static_id_names_its_declaration",
+   "test_core_builds_without_the_x70_renderer",
+   "test_invalid_ids_are_refused",
+   "test_pool_ids_are_stable_per_owner_and_index",
+   "test_shared_resource_bounds_match_the_uncached_shared_vma"
+  ],
+  "decomp/mods/lib/resources/tests/test_bitmaps.py": [
+   "BitmapTests::test_declaration_and_stock_getters",
+   "BitmapTests::test_entire_stock_catalog_is_unchanged",
+   "BitmapTests::test_film_sims_catalog_and_custom_id_coexist",
+   "BitmapTests::test_heap_bitmap_data_requires_exact_alias_and_keeps_declaration_shape",
+   "BitmapTests::test_rejects_malformed_declaration_without_bitmap_admission",
+   "BitmapTests::test_stock_grid_admission_reaches_stock_resource_constructor",
+   "BitmapTests::test_text_icon_binding_identity_and_admission"
+  ],
+  "decomp/mods/lib/resources/tests/test_fn.py": [
+   "NativeFnTests::test_assignment_prefix_and_all_button_rows_preserve_stock_data",
+   "NativeFnTests::test_disabled_owner_cannot_be_assigned_or_applied",
+   "NativeFnTests::test_installed_fn_transport_root_points_to_the_linked_view",
+   "NativeFnTests::test_native_assignment_cancel_and_accept_change_only_stable_ram_map",
+   "NativeFnTests::test_native_eligibility_lookup_uses_mod_choice_and_stock_common_policy",
+   "NativeFnTests::test_native_operation_request_aliases_popup_at_its_fn_root",
+   "NativeFnTests::test_native_popup_stages_accepts_once_and_cancel_restores",
+   "NativeFnTests::test_request_is_consumed_once_and_disabled_assignment_uses_stock"
+  ],
+  "decomp/mods/lib/resources/tests/test_fn_action.py": [
+   "DeclaredFnActionTests::test_current_cache_refreshes_same_count_options_and_preserves_fn_words",
+   "DeclaredFnActionTests::test_declared_choice_opens_native_picker_and_commits_option_key",
+   "DeclaredFnActionTests::test_declared_command_is_listed_and_runs_only_on_native_press",
+   "DeclaredFnActionTests::test_declared_q_choice_uses_q_artwork_and_option_keys",
+   "FnActionTests::test_action_does_not_implicitly_select_a_choice",
+   "FnActionTests::test_disabled_after_read_consumes_request_without_action_or_popup",
+   "FnActionTests::test_fn_only_action_is_absent_from_compact_q_catalog",
+   "FnActionTests::test_fn_only_action_needs_no_popup_and_runs_only_at_activation",
+   "FnActionTests::test_fn_placement_preserves_stock_records_keys_and_repeated_binds",
+   "FnActionTests::test_pending_action_is_consumed_once",
+   "FnActionTests::test_q_still_stages_and_commits_normal_choices_for_an_action_binding"
+  ],
+  "decomp/mods/lib/resources/tests/test_fn_declaration.py": [
+   "DeclaredFnTests::test_assignment_prefix_and_all_button_rows_preserve_stock_data",
+   "DeclaredFnTests::test_auto_identity_and_existing_popup_are_frontend_owned",
+   "DeclaredFnTests::test_disabled_owner_cannot_be_assigned_or_applied",
+   "DeclaredFnTests::test_installed_fn_transport_root_points_to_the_linked_view",
+   "DeclaredFnTests::test_native_assignment_cancel_and_accept_change_only_stable_ram_map",
+   "DeclaredFnTests::test_native_eligibility_lookup_uses_mod_choice_and_stock_common_policy",
+   "DeclaredFnTests::test_native_input_acceptance_promotes_callback_effects_but_cancel_does_not",
+   "DeclaredFnTests::test_native_operation_request_aliases_popup_at_its_fn_root",
+   "DeclaredFnTests::test_native_popup_stages_accepts_once_and_cancel_restores",
+   "DeclaredFnTests::test_request_is_consumed_once_and_disabled_assignment_uses_stock"
+  ],
+  "decomp/mods/lib/resources/tests/test_fn_frontend.py": [
+   "FnFrontendTests::test_assignment_prefix_and_all_button_rows_preserve_stock_data",
+   "FnFrontendTests::test_auto_identity_and_existing_popup_are_frontend_owned",
+   "FnFrontendTests::test_caption_columns_reuse_the_existing_popup_resources",
+   "FnFrontendTests::test_caption_reads_current_text_during_its_synchronous_packet_offer",
+   "FnFrontendTests::test_closed_owned_fn_redraw_restores_rec_through_the_existing_gate",
+   "FnFrontendTests::test_closed_owned_fn_returns_the_native_clean_or_portrait_scene",
+   "FnFrontendTests::test_disabled_owner_cannot_be_assigned_or_applied",
+   "FnFrontendTests::test_display_level_change_ends_the_fn_scene_handoff",
+   "FnFrontendTests::test_distinct_column_resource_uses_logical_keys_and_preserves_popup_q_names",
+   "FnFrontendTests::test_fixed_native_icon_scales_as_a_sprite_inside_the_sidebar",
+   "FnFrontendTests::test_fn_restore_survives_redraw_then_native_alias_resolution",
+   "FnFrontendTests::test_installed_fn_transport_root_points_to_the_linked_view",
+   "FnFrontendTests::test_native_assignment_cancel_and_accept_change_only_stable_ram_map",
+   "FnFrontendTests::test_native_caption_offer_survives_the_packet_call_and_later_stack_use",
+   "FnFrontendTests::test_native_eligibility_lookup_uses_mod_choice_and_stock_common_policy",
+   "FnFrontendTests::test_native_input_acceptance_promotes_callback_effects_but_cancel_does_not",
+   "FnFrontendTests::test_native_operation_request_aliases_popup_at_its_fn_root",
+   "FnFrontendTests::test_native_packet_offer_keeps_stock_geometry_and_native_glyphs",
+   "FnFrontendTests::test_native_popup_stages_accepts_once_and_cancel_restores",
+   "FnFrontendTests::test_native_title_packet_uses_each_binding_label_only_during_owned_draw",
+   "FnFrontendTests::test_none_column_keeps_all_glyphs_at_normal_font_proportions",
+   "FnFrontendTests::test_owned_alias_presentation_keeps_native_header_cursor_and_setting",
+   "FnFrontendTests::test_request_is_consumed_once_and_disabled_assignment_uses_stock",
+   "FnFrontendTests::test_sidebar_bounds_long_labels_while_selected_caption_stays_complete",
+   "FnFrontendTests::test_stock_column_packet_is_exact_and_text_column_keeps_full_plate",
+   "FnFrontendTests::test_stock_indices_closed_alias_and_disabled_declaration_pass_through",
+   "FnFrontendTests::test_widest_label_sets_background_selection_and_text_to_one_edge"
+  ],
+  "decomp/mods/lib/resources/tests/test_menu_icons.py": [
+   "MenuIconTests::test_capacity_overflow_fails_check_and_sets_menu_status",
+   "MenuIconTests::test_every_linked_callback_fits_its_declared_storage",
+   "MenuIconTests::test_missing_storage_fails_check_and_keeps_the_row",
+   "MenuIconTests::test_popup_selection_uses_logical_index_after_the_hidden_record",
+   "MenuIconTests::test_real_theme_swatches_keep_all_fixed_rgb_and_stable_ids",
+   "MenuIconTests::test_repeated_row_and_choice_preparation_does_not_append_event_history",
+   "MenuIconTests::test_swatch_overflow_fails_check_and_sets_menu_status"
+  ],
+  "decomp/mods/lib/resources/tests/test_menu_pool.py": [
+   "MenuPoolTests::test_actual_two_48_and_three_16_lists_with_aliases_fit_the_linked_pool",
+   "MenuPoolTests::test_count_exceeding_declared_maximum_is_an_init_error",
+   "MenuPoolTests::test_visible_ids_survive_dynamic_shrink_growth_and_metadata_changes"
+  ],
+  "decomp/mods/lib/resources/tests/test_pool.py": [
+   "PoolTests::test_declared_catalogs_and_full_menu_ceiling",
+   "PoolTests::test_visible_rows_keep_ids_as_text_icons_and_indent_change"
+  ],
+  "decomp/mods/lib/resources/tests/test_qfn.py": [
+   "QFnTests::test_appended_q_availability_uses_declaration_status_from_another_parent",
+   "QFnTests::test_assignment_ram_map_and_registration_failures",
+   "QFnTests::test_cancel_kinds_override_accept_and_unrelated_close",
+   "QFnTests::test_fn_activation_reads_owned_map_and_passes_unowned_reads",
+   "QFnTests::test_fn_choices_preserve_native_operations_and_append_resource",
+   "QFnTests::test_fn_transaction_refuses_q_assignment_editing",
+   "QFnTests::test_invalid_disabled_hidden_and_fn_session",
+   "QFnTests::test_library_owns_stock_controller_notifications",
+   "QFnTests::test_native_only_q_layout_can_enroll_its_first_mod_during_assignment_editing",
+   "QFnTests::test_new_q_assignment_joins_the_existing_cancel_and_accept_transaction",
+   "QFnTests::test_preview_cancel_exact_and_repeat_close_inert",
+   "QFnTests::test_q_assignment_editing_keeps_the_value_preview_and_restores_its_guard",
+   "QFnTests::test_q_catalog_and_codes_preserve_stock_and_fail_atomically",
+   "QFnTests::test_q_records_do_not_repeat_popup_name",
+   "QFnTests::test_q_title_resource_is_independent_of_the_fn_label",
+   "QFnTests::test_registered_setting_exposes_generic_action",
+   "QFnTests::test_saved_identity_resolves_after_runtime_token_changes",
+   "QFnTests::test_second_fn_read_before_native_operation_switch",
+   "QFnTests::test_set_once_and_direct_apply_outside_session",
+   "QFnTests::test_snapshot_restore_and_changed_availability",
+   "QFnTests::test_stock_fn_context_cancel_boundary",
+   "QFnTests::test_stock_fn_exit_without_set_keeps_entry_value",
+   "QFnTests::test_stock_q_exit_without_set_commits_but_cancel_still_restores",
+   "QFnTests::test_stock_q_queries_mod_tile_current_and_resource",
+   "QFnTests::test_stock_rebuild_yields_mod_tile_at_layout_read",
+   "QFnTests::test_volatile_assignment_preserves_saved_projection_and_save_generation"
+  ],
+  "decomp/mods/lib/resources/tests/test_qfn_native.py": [
+   "NativeBackendTests::test_assignment_prefix_and_all_button_rows_preserve_stock_data",
+   "NativeBackendTests::test_auto_identity_and_existing_popup_are_frontend_owned",
+   "NativeBackendTests::test_disabled_owner_cannot_be_assigned_or_applied",
+   "NativeBackendTests::test_editor_reads_assigned_tile_artwork_without_reopening_quick_menu",
+   "NativeBackendTests::test_editor_resolves_declarations_and_replaced_stock_operations",
+   "NativeBackendTests::test_installed_fn_transport_root_points_to_the_linked_view",
+   "NativeBackendTests::test_native_assignment_cancel_and_accept_change_only_stable_ram_map",
+   "NativeBackendTests::test_native_code_and_catalog_prefixes_are_byte_identical",
+   "NativeBackendTests::test_native_eligibility_lookup_uses_mod_choice_and_stock_common_policy",
+   "NativeBackendTests::test_native_input_acceptance_promotes_callback_effects_but_cancel_does_not",
+   "NativeBackendTests::test_native_operation_request_aliases_popup_at_its_fn_root",
+   "NativeBackendTests::test_native_popup_stages_accepts_once_and_cancel_restores",
+   "NativeBackendTests::test_native_q_rebuild_and_unassignment_keep_stock_layout",
+   "NativeBackendTests::test_request_is_consumed_once_and_disabled_assignment_uses_stock"
+  ],
+  "decomp/mods/lib/resources/tests/test_semantic_artwork.py": [
+   "SemanticArtworkTests::test_optional_menu_option_icon_indents_only_its_own_caption",
+   "SemanticArtworkTests::test_q_value_uses_its_own_artwork_and_never_the_menu_option_icon"
+  ],
+  "decomp/mods/lib/resources/tests/test_settings_qfn.py": [
+   "SettingsQFnTests::test_native_fn_apply_previews_and_cancel_leaves_no_popup_stage",
+   "SettingsQFnTests::test_native_q_apply_commits_once_through_receiver"
+  ],
+  "decomp/mods/lib/resources/tests/test_stock_actions.py": [
+   "StockActionsTests::test_catalog_dials_move_real_flags_before_stock_apply",
+   "StockActionsTests::test_choice_count_does_not_rebuild_picker_artwork",
+   "StockActionsTests::test_curated_actions_add_only_missing_assignments_and_keep_complete_artwork",
+   "StockActionsTests::test_drive_capacity_matches_native_values_and_linked_extension",
+   "StockActionsTests::test_drive_saved_profile_codes_follow_the_real_stock_menu_converter",
+   "StockActionsTests::test_feature_provider_preserves_action_keys_and_rejects_duplicate_ownership",
+   "StockActionsTests::test_iso_current_retains_auto_profile_keys_with_real_stock_translation",
+   "StockActionsTests::test_native_renderer_projection_preserves_each_stock_choice_key",
+   "StockActionsTests::test_physical_positions_remain_selectable_when_numeric_editing_is_unavailable",
+   "StockActionsTests::test_physical_walkthrough_observations_match_stock_numeric_routines",
+   "StockActionsTests::test_qfn_name_lookup_reads_one_choice_snapshot",
+   "StockActionsTests::test_stock_absolute_position_request_carries_absolute_execution_mode"
+  ],
+  "decomp/mods/lib/resources/tests/test_stock_choice_capacity.py": [
+   "Capacity::test_all_six_owners_use_actual_native_current_apply_profile_and_lookup_gates",
+   "Capacity::test_full_registry_and_duplicate_id_or_name_cannot_replace_any_owner",
+   "Capacity::test_six_owners_capture_restore_and_invalid_sixth_is_atomic"
+  ],
+  "decomp/mods/lib/resources/tests/test_stock_choice_persistence.py": [
+   "StockChoicePersistenceTests::test_a_legacy_profile_value_adds_the_entry_it_is_compared_with",
+   "StockChoicePersistenceTests::test_card_swap_loads_the_new_card_choices_instead_of_the_first_card_changes",
+   "StockChoicePersistenceTests::test_pending_choice_merges_with_other_boot_values_and_invalid_sections_are_atomic",
+   "StockChoicePersistenceTests::test_recipe_pins_recall_only_stock_scoped_extensions",
+   "StockChoicePersistenceTests::test_remembered_extra_survives_hidden_effective_value_and_fresh_cpu",
+   "StockChoicePersistenceTests::test_stock_custom_copy_round_trips_all_seven_slots_without_global_quality",
+   "StockChoicePersistenceTests::test_ultra_fine_reloads_on_fresh_cpu_and_is_absent_from_recipes"
+  ],
+  "decomp/mods/lib/resources/tests/test_stock_live_reader.py": [
+   "StockLiveReaderTests::test_action_key_lookup_is_linear_and_skips_blank_rows",
+   "StockLiveReaderTests::test_all_30_curated_stock_entries_use_live_tables_or_explicit_data",
+   "StockLiveReaderTests::test_every_setup_and_shooting_popup_has_a_matching_stock_action",
+   "StockLiveReaderTests::test_invalid_capacity_leaves_the_output_untouched"
+  ],
+  "decomp/mods/lib/screen-cache/tests/test_cache.py": [
+   "CacheTests::test_allocation_failure_is_explicit_and_never_presents_a_partial_bitmap",
+   "CacheTests::test_bitmap_banks_use_aligned_graphics_storage_and_matching_release",
+   "CacheTests::test_content_changes_rasterize_once_and_present_only_hardware_windows",
+   "CacheTests::test_copy_enables_the_stock_window_only_for_an_owned_screen",
+   "CacheTests::test_display_configuration_and_window_staging_are_one_interrupt_masked_transaction",
+   "CacheTests::test_modes_reuse_retained_pixels_and_only_copy_blends_the_osd",
+   "CacheTests::test_off_skips_initial_bitmap_allocation_and_native_raster",
+   "CacheTests::test_position_changes_reuse_native_raster_and_bitmap",
+   "CacheTests::test_released_cache_in_the_last_publication_is_never_rasterized",
+   "CacheTests::test_small_bitmap_banks_leave_graphics_storage_available",
+   "CacheTests::test_straight_alpha_source_over_preserves_transparency",
+   "CacheTests::test_warm_ui_handoff_does_not_wait_for_the_render_semaphore",
+   "CacheTests::test_withdrawn_cache_releases_both_banks_and_can_render_again"
+  ],
+  "decomp/mods/lib/screen-cache/xpp/tests/test_screen_cache_xpp.py": [
+   "test_the_api_builds_without_the_compositor",
+   "test_the_rendering_row_is_a_dev_tools_choice"
+  ],
+  "decomp/mods/lib/sd-boot-v2-store/tests/test_ota_store.py": [
+   "OtaStoreTests::test_bounded_buffers_refuse_truncation",
+   "OtaStoreTests::test_interrupted_download_resumes_and_checks_the_hash",
+   "OtaStoreTests::test_interrupted_replace_recovers_before_read",
+   "OtaStoreTests::test_manifest_choice_and_recovery",
+   "OtaStoreTests::test_manifest_commit_rejects_duplicate_paths",
+   "OtaStoreTests::test_manifest_commit_writes_the_older_slot",
+   "OtaStoreTests::test_release_attempts_and_confirmation",
+   "OtaStoreTests::test_replace_failure_keeps_the_target",
+   "OtaStoreTests::test_stage2_chaining_and_promotion",
+   "OtaStoreTests::test_store_names_and_hashes",
+   "OtaStoreTests::test_sweep_stops_on_an_unparseable_manifest",
+   "OtaStoreTests::test_sweep_uses_every_firmware_manifest_and_pending_hashes",
+   "OtaStoreTests::test_sweep_without_a_card_layout_is_a_no_op"
+  ],
+  "decomp/mods/lib/session-io/tests/test_native.py": [
+   "NativeListingTests::test_capacity_and_nonmatching_files",
+   "NativeListingTests::test_cardio_uses_the_same_directory_requests",
+   "NativeListingTests::test_empty_missing_and_root_folders",
+   "NativeListingTests::test_empty_mount_writes_preserve_fat_chains",
+   "NativeListingTests::test_latch_does_not_close_or_seek_an_old_write_handle",
+   "NativeListingTests::test_latch_refuses_mutations_but_allows_reads_and_listing",
+   "NativeListingTests::test_long_directory_uses_shared_packet_packing",
+   "NativeListingTests::test_mount_abi_creates_seeks_reads_and_updates_without_replacing_other_bytes",
+   "NativeListingTests::test_mount_install_fat_survives_loss_of_camera_ram",
+   "NativeListingTests::test_mount_listing_includes_directory_attributes_and_preserves_file_only_api",
+   "NativeListingTests::test_pending_callback_blocks_teardown_then_restore_after_stop",
+   "NativeListingTests::test_pending_list_and_open_stream_are_refused",
+   "NativeListingTests::test_python_client_uses_the_native_protocol",
+   "NativeListingTests::test_python_restore_exact_bytes_and_absence",
+   "NativeListingTests::test_reports_sizes_files_only_drive_substitution_and_paging",
+   "NativeListingTests::test_session_listing_refuses_a_pending_cardio_scan"
+  ],
+  "decomp/mods/lib/session-ui/tests/test_query_abi.py": [
+   "QueryABI::test_accepted_ui_callback_replies_before_ui_executes",
+   "QueryABI::test_busy_file_callback_replies_without_replacing_operation",
+   "QueryABI::test_busy_ui_callback_replies_and_preserves_pending_request",
+   "QueryABI::test_early_ui_callback_is_refused_without_posting",
+   "QueryABI::test_enqueue_error_one_is_shared_status_not_async_usb",
+   "QueryABI::test_existing_ui_hold_defers_execution",
+   "QueryABI::test_invalid_file_callback_replies_with_shared_error"
+  ],
+  "decomp/mods/lib/settings/tests/test_generated.py": [
+   "GeneratedSettingsTests::test_action_objects_refuse_duplicates_and_default_absent_fields",
+   "GeneratedSettingsTests::test_all_codecs_default_and_round_trip",
+   "GeneratedSettingsTests::test_appearance_swatches_and_background",
+   "GeneratedSettingsTests::test_aspect_ratio_values_and_bounded_catalogs",
+   "GeneratedSettingsTests::test_build_overlay_default_and_saved_choices",
+   "GeneratedSettingsTests::test_button_actions_and_position_storage",
+   "GeneratedSettingsTests::test_card_film_position",
+   "GeneratedSettingsTests::test_defaults_are_omitted_recursively",
+   "GeneratedSettingsTests::test_document_workspace_refuses_reentry_and_unlocks",
+   "GeneratedSettingsTests::test_edited_envelope_is_also_pretty_printed",
+   "GeneratedSettingsTests::test_edits_preserve_other_processors",
+   "GeneratedSettingsTests::test_every_physical_binding_round_trips_within_the_shared_document_buffer",
+   "GeneratedSettingsTests::test_film_icons_pack",
+   "GeneratedSettingsTests::test_integer_spellings_are_exact_and_half_steps_are_enforced",
+   "GeneratedSettingsTests::test_menu_quick_start_minutes",
+   "GeneratedSettingsTests::test_menu_styles_and_ignored_properties",
+   "GeneratedSettingsTests::test_named_controls_and_generated_actions",
+   "GeneratedSettingsTests::test_named_stock_choice_snapshots_round_trip_without_numeric_mod_keys",
+   "GeneratedSettingsTests::test_named_variants_are_rejected",
+   "GeneratedSettingsTests::test_override_omission_compares_to_inheritance",
+   "GeneratedSettingsTests::test_pretty_output_capacity_includes_whitespace_and_terminator",
+   "GeneratedSettingsTests::test_pretty_output_matches_standard_indentation",
+   "GeneratedSettingsTests::test_processor_none_leaves_base",
+   "GeneratedSettingsTests::test_recipe_editor_material_and_glass_dials",
+   "GeneratedSettingsTests::test_recursive_processor_before_defaults",
+   "GeneratedSettingsTests::test_reject_invalid_json",
+   "GeneratedSettingsTests::test_removed_and_unknown_action_names_fall_back_without_dropping_valid_bindings",
+   "GeneratedSettingsTests::test_schema_ranges_types_enums_unknowns",
+   "GeneratedSettingsTests::test_serialization_capacity",
+   "GeneratedSettingsTests::test_settings_overlay_preserves_omitted_fields_and_replaces_arrays",
+   "GeneratedSettingsTests::test_settings_overlay_rejects_malformed_or_oversized_documents",
+   "GeneratedSettingsTests::test_shared_action_identity_round_trips_in_function_and_button_settings",
+   "GeneratedSettingsTests::test_shared_catalog_codecs_keep_defaults_escapes_and_domain_boundaries",
+   "GeneratedSettingsTests::test_software_nd_named_strength_and_selection_round_trip",
+   "GeneratedSettingsTests::test_strings_decoded_owned_and_escaped",
+   "GeneratedSettingsTests::test_teleconverter_focal_lengths",
+   "GeneratedSettingsTests::test_twelve_named_choices_fill_current_and_all_custom_storage_slots",
+   "GeneratedSettingsTests::test_updates_server_bounds",
+   "GeneratedSettingsTests::test_welcome_sheet_closed_build",
+   "SettingsGenerationTests::test_default_catalog_generates_action_and_binding_vocabulary"
+  ],
+  "decomp/mods/lib/settings/tests/test_json_uint64.py": [
+   "test_unsigned_64_bit_writer"
+  ],
+  "decomp/mods/lib/settings/tests/test_persistence.py": [
+   "PersistenceTests::test_af_document_is_independent",
+   "PersistenceTests::test_boot_copy_after_screen_on_is_applied_by_a_run_without_a_read",
+   "PersistenceTests::test_boot_copy_decodes_at_registration_and_later_runs_only_save",
+   "PersistenceTests::test_boot_read_retries_are_bounded_and_never_report_loaded",
+   "PersistenceTests::test_both_copies_damaged_load_defaults_and_saves_again",
+   "PersistenceTests::test_busy_shared_parser_retries_without_publishing_defaults_or_losing_the_load",
+   "PersistenceTests::test_card_reinserted_keeps_its_sections_and_drops_the_unwritten_change",
+   "PersistenceTests::test_card_swapped_between_ticks_is_detected_by_the_media_epoch",
+   "PersistenceTests::test_failed_write_stays_dirty_and_retry_can_succeed",
+   "PersistenceTests::test_grouped_section_at_the_cap_is_stored_whole_or_refused",
+   "PersistenceTests::test_idle_polls_and_successful_codecs_do_not_fill_log",
+   "PersistenceTests::test_idle_session_schedules_nothing_after_its_load",
+   "PersistenceTests::test_invalid_section_after_a_swap_uses_defaults_not_the_first_card",
+   "PersistenceTests::test_invalid_section_uses_retained_runtime_value_on_save",
+   "PersistenceTests::test_late_registration_does_not_reapply_existing_sections",
+   "PersistenceTests::test_loaded_clean_document_skips_readiness_until_work_arrives",
+   "PersistenceTests::test_malformed_boot_copy_is_left_to_the_settings_read",
+   "PersistenceTests::test_malformed_document_keeps_complete_sections_and_saves_again",
+   "PersistenceTests::test_missing_file_is_restored_from_a_temp_only_card",
+   "PersistenceTests::test_missing_file_uses_defaults_and_creates_document",
+   "PersistenceTests::test_mods_contribute_three_controls_objects",
+   "PersistenceTests::test_new_request_during_write_is_not_false_completion",
+   "PersistenceTests::test_only_values_that_differ_from_defaults_are_stored",
+   "PersistenceTests::test_overflowing_section_keeps_its_last_text_and_others_save",
+   "PersistenceTests::test_overlapping_and_invalid_section_paths_rejected",
+   "PersistenceTests::test_owners_past_the_32nd_fail_alone",
+   "PersistenceTests::test_power_lost_while_writing_the_copy_keeps_the_old_settings",
+   "PersistenceTests::test_power_lost_while_writing_the_file_keeps_the_new_settings",
+   "PersistenceTests::test_removal_during_a_read_discards_that_card_text",
+   "PersistenceTests::test_removal_during_a_write_fails_it_and_reloads",
+   "PersistenceTests::test_save_data_callback_restores_an_edit_overlapped_by_initial_load",
+   "PersistenceTests::test_save_data_commit_during_initial_load_preserves_other_fields",
+   "PersistenceTests::test_save_data_decode_retries_when_an_edit_overlaps_publication",
+   "PersistenceTests::test_save_data_removal_discards_edits_for_the_previous_sd_card",
+   "PersistenceTests::test_section_events_follow_publication_and_requests",
+   "PersistenceTests::test_shared_output_waits_for_the_completed_document_to_drain",
+   "PersistenceTests::test_stale_tail_after_the_document_is_ignored",
+   "PersistenceTests::test_swapped_card_loads_its_own_document_and_never_receives_the_first",
+   "PersistenceTests::test_swapped_card_without_a_document_uses_defaults",
+   "PersistenceTests::test_torn_file_is_completed_from_the_temporary_copy",
+   "PersistenceTests::test_torn_file_without_a_copy_keeps_its_whole_sections_and_saves_again",
+   "PersistenceTests::test_transient_boot_read_failure_is_retried_and_keeps_changes_made_meanwhile",
+   "PersistenceTests::test_unknown_sections_dropped",
+   "PersistenceTests::test_wrong_parent_type_does_not_publish_defaults"
+  ],
+  "decomp/mods/lib/settings/tests/test_stock_actions.py": [
+   "StockActionCodecTests::test_all_generated_action_and_binding_names_round_trip",
+   "StockActionCodecTests::test_allocated_vocabulary_keeps_saved_names_without_a_provider",
+   "StockActionCodecTests::test_body_curated_actions_round_trip_and_unavailable_names_fall_back",
+   "StockActionCodecTests::test_catalog_rejects_missing_names_duplicate_names_and_invalid_masks",
+   "StockActionCodecTests::test_compiler_catalog_uses_saved_names_and_assignment_mask",
+   "StockActionCodecTests::test_compiler_saved_name_absent_from_seed_and_legacy_definitions_is_admitted",
+   "StockActionCodecTests::test_fn_only_assignment_does_not_enter_binding_vocabulary",
+   "StockActionCodecTests::test_legacy_operations_round_trip_distinct_saved_names",
+   "StockActionCodecTests::test_native_provider_enrollments_remain_admitted_with_seeded_ordinals",
+   "StockActionCodecTests::test_seed_ordinals_stay_stable_and_ghosts_are_sparse",
+   "StockActionCodecTests::test_seeded_ordinals_remain_explicit_in_generated_headers"
+  ],
+  "decomp/mods/lib/shape-state/tests/xpp/test_shape_xt20.py": [
+   "test_framing_for_an_added_ratio",
+   "test_surround_view_row_on_the_image_quality_page",
+   "test_x70_init_ran_once_at_late_start"
+  ],
+  "decomp/mods/lib/spare-memory/tests/test_spare_memory.py": [
+   "SpareMemoryTests::test_alignment_and_slot_limit",
+   "SpareMemoryTests::test_cached_allocations_own_whole_lines_and_reuse_as_uncached",
+   "SpareMemoryTests::test_reservations_do_not_overwrite_the_largest_language_font_load",
+   "SpareMemoryTests::test_skips_this_builds_mod_region",
+   "SpareMemoryTests::test_small_caches_preserve_room_for_a_native_framebuffer",
+   "SpareMemoryTests::test_uses_smallest_gap_and_reuses_released_storage"
+  ],
+  "decomp/mods/lib/tests/test_frame_budget.py": [
+   "test_completed_frame_guest_budget"
+  ],
+  "decomp/mods/lib/tests/test_json_settings_native.py": [
+   "NativeJSONSettings::test_af_json_cross_validation_is_atomic",
+   "NativeJSONSettings::test_body_mapping_matches_stock_key_table",
+   "NativeJSONSettings::test_film_json_defaults_processor_and_editor_roundtrip",
+   "NativeJSONSettings::test_inactive_unknown_recipe_fields_are_not_passed_through",
+   "NativeJSONSettings::test_legacy_formats_rejected_by_every_codec",
+   "NativeJSONSettings::test_named_variants_rejected_by_recipe_and_film",
+   "NativeJSONSettings::test_normal_mod_sections_publish_only_valid_candidates",
+   "NativeJSONSettings::test_real_generated_parser_serializer_round_trip",
+   "NativeJSONSettings::test_recipe_ofr_processor_override_and_metadata",
+   "NativeJSONSettings::test_recipe_save_omits_defaults_but_keeps_explicit_default_override",
+   "NativeJSONSettings::test_unavailable_function_actions_restore_stock_and_stock_clears_override"
+  ],
+  "decomp/mods/lib/tests/test_shared_builds.py": [
+   "test_dropped_mod_fails_build_and_keeps_other_results"
+  ],
+  "decomp/mods/lib/tls-roots/tests/test_tls_roots.py": [
+   "test_pinned_paths_agree",
+   "test_trust_bundle_reader"
+  ],
+  "decomp/mods/lib/usb-debug-config/tests/test_usb_debug_config.py": [
+   "UsbDebugConfigTests::test_xe2_uses_stock_cfgdata_access_and_flushes_only_the_debug_byte"
+  ],
+  "decomp/mods/lib/vectors/tests/test_vectors.py": [
+   "VectorAtlasTests::test_atlas_ignores_and_restores_editor_clip_mask_and_color_transform",
+   "VectorAtlasTests::test_setup_vectors_and_chrome_match_host_raster"
+  ],
+  "decomp/mods/lib/wifi-control/tests/test_host.py": [
+   "HostCheck::test_state_machine_and_saved_networks"
+  ],
+  "decomp/mods/lib/xpp-gl-session/tests/test_copy_engine_native.py": [
+   "test_stock_copy_engine_exports_only_the_selected_bands"
+  ],
+  "decomp/mods/lib/xpp-hook/tests/test_xpp_hook.py": [
+   "test_builder_refuses_linker_branch_stubs",
+   "test_builder_refuses_unsupported_displaced_instruction",
+   "test_hook_word_branches_from_the_stock_entry_to_the_thunk",
+   "test_long_hook_replaces_two_words_with_a_load_of_the_thunk_address",
+   "test_observer_preserves_registers_stack_arguments_and_stock_result"
+  ],
+  "decomp/mods/lib/xpp-icons/tests/test_xpp_icons_xt3.py": [
+   "test_patches_raise_the_bound_and_point_the_getters_at_the_mod_table"
+  ],
+  "decomp/mods/lib/xpp-icons/tests/test_xpp_icons_xt4.py": [
+   "test_patches_raise_the_bound_and_point_the_getters_at_the_mod_table"
+  ],
+  "decomp/mods/lib/xpp-settings/tests/test_menu_gate.py": [
+   "test_a_cancelled_popup_preview_is_never_saved",
+   "test_a_kept_popup_value_is_saved_once_the_menu_closes",
+   "test_a_q_dial_step_is_saved_once_the_q_screen_closes"
+  ],
+  "decomp/mods/lib/yuv-overlay-rgb565/tests/test_native.py": [
+   "OverlayInstructions::test_yuyv_conversion_instruction_count_does_not_rise"
+  ],
+  "decomp/mods/light-leaks/tests/test_light_leaks.py": [
+   "SettingsTests::test_bad_sections_are_refused_and_change_nothing",
+   "SettingsTests::test_roundtrip_and_defaults_omitted",
+   "ShotTests::test_a_leak_is_applied_to_the_whole_plane_with_cache_maintenance",
+   "ShotTests::test_added_aspect_and_scaled_sources",
+   "ShotTests::test_continuous_drive_applies",
+   "ShotTests::test_engine_refusal_is_recorded",
+   "ShotTests::test_every_shot_draws_a_different_seed_and_some_frames_have_no_leak",
+   "ShotTests::test_expired_alone_always_applies",
+   "ShotTests::test_off_skips_the_pass_entirely",
+   "ShotTests::test_raw_jpeg_second_encode_passes_through"
+  ],
+  "decomp/mods/light-leaks/xp4/tests/test_xt3_light_leaks_effect.py": [
+   "test_off_leaves_plane_byte_identical",
+   "test_strong_warm_glows_from_an_edge_and_raises_cr"
+  ],
+  "decomp/mods/live-view-speedups/tests/test_speedups.py": [
+   "LiveViewSpeedups::test_logarithm_matches_stock",
+   "LiveViewSpeedups::test_sort_matches_stock",
+   "LiveViewSpeedups::test_template_copy_matches_stock",
+   "LiveViewSpeedups_x70_110::test_logarithm_matches_stock",
+   "LiveViewSpeedups_x70_110::test_sort_matches_stock",
+   "LiveViewSpeedups_x70_110::test_template_copy_matches_stock"
+  ],
+  "decomp/mods/monochromatic-color/tests/test_monochromatic_color.py": [
+   "test_out_of_range_and_unknown_settings_are_refused",
+   "test_raw_conversion_develops_with_the_shots_values",
+   "test_toned_monochrome_is_sepia_with_its_own_vector",
+   "test_xe2s_build_hooks_the_same_instruction"
+  ],
+  "decomp/mods/movie-film/tests/test_catalog_reload.py": [
+   "CatalogReload::test_movie_reference_uses_the_recipe_reloaded_after_an_editor_save"
+  ],
+  "decomp/mods/movie-film/tests/test_movie_film.py": [
+   "MovieFilm::test_auto_completion_rebuilds_the_recipe_fields_and_preserves_stock",
+   "MovieFilm::test_explicit_movie_recipe_admission_is_latched_per_context",
+   "MovieFilm::test_f_log_blocks_only_the_movie_picker_and_retains_selection",
+   "MovieFilm::test_missing_reference_falls_back_and_survives_encoding",
+   "MovieFilm::test_movie_exit_restores_the_native_input_snapshot",
+   "MovieFilm::test_movie_publication_never_changes_the_stills_preference",
+   "MovieFilm::test_native_film_description_plate_requires_description_content",
+   "MovieFilm::test_shared_identities_round_trip_stock_added_and_neutral",
+   "MovieFilm::test_stock_movie_values_reuse_stock_resources",
+   "MovieFilm::test_strict_movie_codec_default_and_invalid_input"
+  ],
+  "decomp/mods/movie-film/xpp/tests/test_xt20_movie.py": [
+   "test_movie_choices_publish_on_movie_mode_and_keep_stills"
+  ],
+  "decomp/mods/noise-reduction/tests/test_engine_words.py": [
+   "EngineWords::test_color_low_keeps_one_wide_pass_at_its_weakest",
+   "EngineWords::test_every_level_zeroes_the_luma_stages_and_keeps_the_dither",
+   "EngineWords::test_luma_off_keeps_every_color_stage",
+   "EngineWords::test_off_clears_every_color_stage",
+   "EngineWords::test_speckle_keeps_only_the_median"
+  ],
+  "decomp/mods/noise-reduction/tests/xp4/test_xt3_build.py": [
+   "test_develop_block_build_calls_each_builder_once",
+   "test_the_audit_names_only_the_declared_bank_writers",
+   "test_the_card_hooks_both_builders",
+   "test_the_card_repoints_the_noise_reduction_tables"
+  ],
+  "decomp/mods/noise-reduction/tests/xpp/test_nr_graph.py": [
+   "test_graph_extra_level_reaches_the_unit",
+   "test_graph_minus_4_still_is_stock",
+   "test_graph_popup_lists_minus_5_and_minus_6",
+   "test_graph_stock_choice_turns_the_hook_off"
+  ],
+  "decomp/mods/noise-reduction/tests/xpp/test_xpp_build.py": [
+   "test_the_audit_names_only_the_declared_bank_writer",
+   "test_the_card_hooks_nr_unit_write"
+  ],
+  "decomp/mods/ota-update/tests/test_emulator.py": [
+   "OtaEmulatorTests::test_a_second_update_restarts_wifi_and_time",
+   "OtaEmulatorTests::test_interrupted_download_resumes",
+   "OtaEmulatorTests::test_release_updates_and_confirms_after_reboot"
+  ],
+  "decomp/mods/ota-update/tests/test_host.py": [
+   "HostUpdate::test_update_scenarios"
+  ],
+  "decomp/mods/ota-update/tests/test_native.py": [
+   "NativePlatform::test_clock_delay_and_power_hold",
+   "NativePlatform::test_exports_and_libraries"
+  ],
+  "decomp/mods/raw-teleconverter/tests/test_raw_teleconverter.py": [
+   "RawTeleconverterTests::test_preview_makernote_records_the_teleconverter_crop",
+   "RawTeleconverterTests::test_raf_zoom_hints_compose_with_aspect_and_preserve_sensor_data",
+   "RawTeleconverterTests::test_resolver_removes_only_raw_exclusion",
+   "RawTeleconverterTests::test_xe2_quality_resolver_is_not_a_teleconverter_policy_port"
+  ],
+  "decomp/mods/recipes/tests/test_clarity_recipes.py": [
+   "ClarityRecipeTests::test_capture_change_review_and_preview_restore",
+   "ClarityRecipeTests::test_every_strength_round_trips_and_applies",
+   "ClarityRecipeTests::test_old_files_without_the_key_load_as_zero",
+   "ClarityRecipeTests::test_refusals_leave_the_output_unchanged"
+  ],
+  "decomp/mods/recipes/tests/test_core.py": [
+   "ChromeRecipeTests::test_a_chrome_only_change_is_a_change",
+   "ChromeRecipeTests::test_current_settings_that_differ_mark_the_recipe_edited",
+   "ChromeRecipeTests::test_keys_parse_and_format",
+   "CoreTests::test_all_auto_iso_presets",
+   "CoreTests::test_apply_fits_the_ui_task_stack",
+   "CoreTests::test_cached_source_saves_without_reads_and_keeps_metadata",
+   "CoreTests::test_dr400_stock_encoding_and_capture_roundtrip",
+   "CoreTests::test_edited_compares_every_applied_recipe_field_and_undo",
+   "CoreTests::test_edited_fits_the_ui_task_stack",
+   "CoreTests::test_full_apply_capture",
+   "CoreTests::test_legacy_film_without_choice_snapshot_survives_restore",
+   "CoreTests::test_new_recipe_reuses_the_catalog_and_never_reads_a_recipe",
+   "CoreTests::test_xpp_recipe_fields_are_kept_when_edited_on_exr2",
+   "GrainRecipeTests::test_auto_iso_preset",
+   "GrainRecipeTests::test_capture_writes_every_grain_choice",
+   "GrainRecipeTests::test_film_set_and_reapply",
+   "GrainRecipeTests::test_grain_changes_mark_the_recipe_edited",
+   "GrainRecipeTests::test_recipe_grain_loads_into_the_grain_settings",
+   "GrainRecipeTests::test_stock_profile_service_cannot_reach_custom_flash_path",
+   "GrainRecipeTests::test_wb_shift"
+  ],
+  "decomp/mods/recipes/tests/test_current.py": [
+   "CurrentTests::test_auto_update_saves_the_applied_stock_setting",
+   "CurrentTests::test_auto_update_skips_a_protected_current",
+   "CurrentTests::test_current_is_the_persisted_file",
+   "CurrentTests::test_differences_save_changes_and_reset",
+   "CurrentTests::test_edit_value_refuses_a_protected_file",
+   "CurrentTests::test_edit_value_writes_the_file_only",
+   "CurrentTests::test_save_from_current_updates_only_the_selected_fields",
+   "CurrentTests::test_select_applies_the_file_and_persists_current",
+   "CurrentTests::test_unselect_leaves_the_live_settings"
+  ],
+  "decomp/mods/recipes/tests/test_edit.py": [
+   "EditTests::test_choice_counts_match_the_declared_vocabulary",
+   "EditTests::test_edit_value_keeps_other_fields",
+   "EditTests::test_edit_value_refuses_protected_files",
+   "EditTests::test_edit_value_writes_only_the_file",
+   "EditTests::test_failed_write_keeps_the_file_and_live_settings",
+   "EditTests::test_kelvin_choices_follow_white_balance_presets"
+  ],
+  "decomp/mods/recipes/tests/test_halation_recipes.py": [
+   "HalationRecipeTests::test_all_current_keys_round_trip_and_apply",
+   "HalationRecipeTests::test_capitalized_names_are_refused",
+   "HalationRecipeTests::test_capture_change_review_and_preview_restore",
+   "HalationRecipeTests::test_processor_overrides_preserve_other_processors",
+   "HalationRecipeTests::test_refusals_leave_the_output_unchanged",
+   "HalationRecipeTests::test_size_round_trips_and_applies"
+  ],
+  "decomp/mods/recipes/tests/test_leaving.py": [
+   "LeavingTests::test_cancel_keeps_current_and_the_file",
+   "LeavingTests::test_discard_applies_the_destination_without_saving",
+   "LeavingTests::test_save_writes_current_then_applies_the_destination",
+   "LeavingTests::test_selecting_the_same_file_does_nothing",
+   "LeavingTests::test_unchanged_current_switches_without_a_review"
+  ],
+  "decomp/mods/recipes/tests/test_marks.py": [
+   "MarkTests::test_a_rewritten_file_keeps_its_author_and_an_erased_author_leaves_the_groups",
+   "MarkTests::test_author_groups_sort_by_author_with_no_author_last",
+   "MarkTests::test_card_swap_uses_the_new_cards_places",
+   "MarkTests::test_erase_hidden_skips_protected",
+   "MarkTests::test_favorite_and_hidden_places_are_exclusive",
+   "MarkTests::test_film_groups_do_not_duplicate_and_follow_picker_order",
+   "MarkTests::test_hidden_list_over_the_limit_is_refused",
+   "MarkTests::test_hidden_set_persists_and_a_pin_clears_it",
+   "MarkTests::test_library_views_sort_by_name_and_exclude_favorites_and_hidden",
+   "MarkTests::test_my_recipes_lists_everything_but_credited_originals",
+   "MarkTests::test_old_favorites_and_order_are_ignored",
+   "MarkTests::test_one_file_is_in_at_most_one_slot"
+  ],
+  "decomp/mods/recipes/tests/test_menu_v3.py": [
+   "MenuV3Tests::test_active_path_fits_the_four_native_roots",
+   "MenuV3Tests::test_focal_root_includes_setting_control_and_author_pages",
+   "MenuV3Tests::test_qfn_has_eight_choices",
+   "MenuV3Tests::test_root_page_has_the_v3_sections_and_rows",
+   "MenuV3Tests::test_setting_and_value_pages_are_declared"
+  ],
+  "decomp/mods/recipes/tests/test_page.py": [
+   "LinkedPageTests::test_menu_shooting_event_reaches_the_recipes_row",
+   "PageTests::test_complete_field_list_and_stock_icons",
+   "PageTests::test_empty_values_and_buffer_rejection"
+  ],
+  "decomp/mods/recipes/tests/test_pins.py": [
+   "PinTests::test_create_into_a_slot_writes_the_stock_slot",
+   "PinTests::test_favorite_writes_the_stock_slot_and_an_occupied_slot_moves_to_library",
+   "PinTests::test_update_refreshes_a_pinned_slot"
+  ],
+  "decomp/mods/recipes/tests/test_protected.py": [
+   "ProtectedTests::test_a_copy_is_a_remix_by_the_owner",
+   "ProtectedTests::test_a_copy_keeps_the_credits_and_names_its_original",
+   "ProtectedTests::test_a_copy_of_an_uncredited_file_names_no_original",
+   "ProtectedTests::test_a_new_setting_has_the_owner_as_author",
+   "ProtectedTests::test_a_remix_of_a_credited_file_is_not_an_original_without_based_on",
+   "ProtectedTests::test_protect_and_unprotect_keep_the_credits",
+   "ProtectedTests::test_protected_file_cannot_be_erased_with_the_hidden_set",
+   "ProtectedTests::test_protected_file_refuses_changes_but_moves_and_copies",
+   "ProtectedTests::test_save_current_as_new_is_a_remix_by_the_owner",
+   "ProtectedTests::test_save_current_as_new_keeps_the_credits_of_current",
+   "ProtectedTests::test_the_remix_name_fits_and_is_not_repeated",
+   "ProtectedTests::test_unprotect_allows_changes"
+  ],
+  "decomp/mods/recipes/tests/test_quick.py": [
+   "QuickTests::test_commit_c7_applies_the_file_and_makes_it_current",
+   "QuickTests::test_commit_none_unselects_and_keeps_the_entry_settings",
+   "QuickTests::test_empty_favorite_falls_back_to_the_stock_slot",
+   "QuickTests::test_preview_c1_and_c7_then_cancel_restores_entry"
+  ],
+  "decomp/mods/recipes/tests/test_setting_control.py": [
+   "SettingControlTests::test_a_global_setting_is_not_recalled_compared_or_captured",
+   "SettingControlTests::test_a_look_setting_set_global_stays_as_the_menu_left_it",
+   "SettingControlTests::test_a_saved_file_keeps_the_value_of_a_global_setting",
+   "SettingControlTests::test_from_custom_setting_recalls_compares_and_captures",
+   "SettingControlTests::test_rows_start_at_their_defaults"
+  ],
+  "decomp/mods/recipes/tests/test_stock_choices.py": [
+   "RecipeStockChoiceTests::test_a_stale_stock_fallback_never_overrides_the_saved_value",
+   "RecipeStockChoiceTests::test_edited_nr_replaces_a_live_extension_the_recipe_never_named",
+   "RecipeStockChoiceTests::test_edited_nr_replaces_a_stock_fallback",
+   "RecipeStockChoiceTests::test_edited_nr_replaces_the_named_extension_in_the_file_and_the_shot"
+  ],
+  "decomp/mods/recipes/tests/test_storage.py": [
+   "RecipeStorageTests::test_create_in_library_becomes_current",
+   "RecipeStorageTests::test_create_with_a_source_does_not_change_current",
+   "RecipeStorageTests::test_create_writes_to_csetting_and_pins_a_favorite",
+   "RecipeStorageTests::test_current_and_active_survive_power_on",
+   "RecipeStorageTests::test_erase_hidden_skips_protected",
+   "RecipeStorageTests::test_filename_has_room_for_255_files",
+   "RecipeStorageTests::test_late_settings_publish_from_a_removed_card_holds_the_next_cards_saves",
+   "RecipeStorageTests::test_move_to_an_occupied_slot_moves_the_old_file_to_library",
+   "RecipeStorageTests::test_move_to_favorite_hidden_and_library",
+   "RecipeStorageTests::test_protected_refuses_write_rename_and_erase",
+   "RecipeStorageTests::test_request_decodes_a_library_file_into_the_working_entry",
+   "RecipeStorageTests::test_saves_wait_for_a_pending_copy_to_be_recovered",
+   "RecipeStorageTests::test_write_updates_values_and_keeps_authored_metadata"
+  ],
+  "decomp/mods/recipes/tests/test_tones.py": [
+   "RecipeToneTests::test_a_stock_value_replaces_an_extension",
+   "RecipeToneTests::test_every_extension_value_loads_and_saves_as_its_number",
+   "RecipeToneTests::test_files_from_before_the_extension_load_unchanged",
+   "RecipeToneTests::test_load_applies_the_exact_values",
+   "RecipeToneTests::test_out_of_range_and_off_grid_values_are_refused",
+   "RecipeToneTests::test_sharpness_and_nr_below_minus_two_keep_the_number_and_apply_minus_two"
+  ],
+  "decomp/mods/recipes/xpp/tests/test_card_film_recall.py": [
+   "test_native_recipe_card_films_survive_restart",
+   "test_pinned_recipe_recall_restores_added_builtin_film",
+   "test_preloaded_recipe_loads_added_builtin_film"
+  ],
+  "decomp/mods/recipes/xpp/tests/test_full.py": [
+   "test_save_setting_control_native_recall_and_stock_fallback"
+  ],
+  "decomp/mods/sd-boot-v2-runtime/tests/test_emulator.py": [
+   "Confirmation::test_an_incomplete_patch_restarts_without_confirming"
+  ],
+  "decomp/mods/sd-boot-v2-runtime/tests/test_start_wake.py": [
+   "test_confirmation_worker_runs_before_rec"
+  ],
+  "decomp/mods/sd-volume-name/xp4/tests/test_xt3_build.py": [
+   "SdVolumeNameXt3BuildTests::test_hook_date_source_and_row"
+  ],
+  "decomp/mods/sd-volume-name/xpp/tests/test_menu_assignment.py": [
+   "test_format_card_name_from_fn_and_q_lists_keeps_the_stored_settings"
+  ],
+  "decomp/mods/sd-volume-name/xpp/tests/test_volume_name.py": [
+   "test_boot_to_rec_calls_the_hook_and_changes_no_write",
+   "test_entry_hook_replaces_the_page_write_with_a_branch_into_the_region",
+   "test_format_names_the_boot_sectors_and_the_root_directory",
+   "test_formatted_boot_sector_matches_the_stock_format_apart_from_the_label",
+   "test_row_switches_off_and_the_value_is_saved_to_the_card",
+   "test_saved_off_is_loaded_and_the_format_stays_stock"
+  ],
+  "decomp/mods/sd-volume-name/xpp/tests/test_xt2_volume_name.py": [
+   "test_format_labels_the_card_with_the_date_and_matches_the_stock_format",
+   "test_mod_card_boots_to_rec_with_its_long_branches_and_the_save_data_row"
+  ],
+  "decomp/mods/snap-focus/tests/test_menu.py": [
+   "SnapMenuTests::test_native_choice_captions_use_the_distance_labels"
+  ],
+  "decomp/mods/snap-focus/tests/test_menu_body.py": [
+   "test_presets_use_body_conversion_and_refuse_before_any_publication"
+  ],
+  "decomp/mods/snap-focus/tests/test_settings_body.py": [
+   "test_settings_uses_body_calibration_before_publishing"
+  ],
+  "decomp/mods/snap-focus/tests/test_shared_engine.py": [
+   "test_shared_snap_engine"
+  ],
+  "decomp/mods/software-nd/tests/test_drive_actions.py": [
+   "DriveActionTests::test_menu_item_is_registered_in_shooting_menu",
+   "DriveActionTests::test_native_prefix_and_all_named_nd_values",
+   "DriveActionTests::test_remappable_binding_round_trips_all_added_choices"
+  ],
+  "decomp/mods/software-nd/tests/test_indicator.py": [
+   "IndicatorTests::test_drive_and_live_view_use_the_compiled_svg_icon"
+  ],
+  "decomp/mods/software-nd/tests/test_warning.py": [
+   "WarningTests::test_hidden_shutter_and_other_events_remain_hidden",
+   "WarningTests::test_invalid_selected_shutter_uses_native_red",
+   "WarningTests::test_nominal_composite_duration_uses_original_native_conversion_and_formatting",
+   "WarningTests::test_refused_half_press_has_no_restore_generation_and_can_retry",
+   "WarningTests::test_unselected_and_suspended_feature_keep_stock_color",
+   "WarningTests::test_valid_selected_shutter_keeps_every_stock_color"
+  ],
+  "decomp/mods/surround-view/tests/xpp/test_surround_xt20.py": [
+   "test_enrollment_at_late_start",
+   "test_fn_assignment_and_chooser",
+   "test_framing_draws_the_semi_transparent_bands",
+   "test_outside_frame_display_in_screen_set_up"
+  ],
+  "decomp/mods/tone-curve/tests/test_screen.py": [
+   "Publication::test_a_locked_item_cannot_be_chosen_or_changed",
+   "Publication::test_back_held_across_the_acknowledgment_restores_and_publishes",
+   "Publication::test_back_restores_the_input_settings_only",
+   "Publication::test_half_press_during_a_publication_keeps_after_it",
+   "Publication::test_half_press_keeps_and_passes_to_stock",
+   "Publication::test_ok_held_across_the_acknowledgment_keeps_the_values",
+   "Publication::test_ok_while_a_publication_is_queued_runs_after_it",
+   "Publication::test_parent_row_queries_use_render_context_instead_of_child_cursor",
+   "Publication::test_presses_during_a_publication_coalesce",
+   "Publication::test_q_tiles_answer_as_the_stock_rows",
+   "Publication::test_shooting_menu_row_follows_stock_for_both"
+  ],
+  "decomp/mods/tone-curve/tests/xp4/test_xt3_build.py": [
+   "test_start_runs_from_the_late_start_list",
+   "test_the_audit_names_only_the_declared_bank_writes",
+   "test_the_card_links_the_row_rule_and_the_item",
+   "test_the_iq_rows_and_properties_match_the_header"
+  ],
+  "decomp/mods/tone-curve/xpp/tests/test_screen_xt20.py": [
+   "test_disp_back_restores",
+   "test_half_press_keeps",
+   "test_half_step_is_saved_on_the_card",
+   "test_keep_returns_to_focals_row",
+   "test_limits_are_stock_plus_four_and_minus_two",
+   "test_live_view_follows_the_screen"
+  ],
+  "decomp/mods/tone-curve/xpp/tests/test_tone_board.py": [
+   "test_d_range_priority_sets_and_restores",
+   "test_the_card_keeps_the_half_step_and_a_fresh_boot_restores_it",
+   "test_the_menu_layout_and_the_row_summary",
+   "test_the_still_of_an_unused_card_is_the_stock_card_still",
+   "test_the_stock_card_dr_reference",
+   "test_the_three_mods_start_unused",
+   "test_tone_curve_reaches_the_stock_setting",
+   "test_tone_steps_keeps_the_whole_value_and_blends"
+  ],
+  "decomp/mods/tone-curve/xpp/tests/test_tone_build.py": [
+   "test_every_mod_is_on_the_card",
+   "test_only_the_stock_bank_snapshot_ranges_are_declared",
+   "test_the_imaging_hook_is_the_normal_path_merge",
+   "test_the_library_exports_the_mods_use"
+  ],
+  "decomp/mods/tone-steps/tests/xp4/test_xt3_build.py": [
+   "test_the_audit_names_only_the_declared_bank_writers",
+   "test_the_build_calls_the_merge_once_on_its_normal_path",
+   "test_the_card_hooks_the_merge",
+   "test_the_card_repoints_the_tone_tables",
+   "test_the_merge_has_two_callers_and_writes_forty_points"
+  ],
+  "decomp/mods/usb-debug/tests/test_usb_debug.py": [
+   "UsbDebugTests::test_apply_changes_only_flag_and_rejects_invalid_choices",
+   "UsbDebugTests::test_menu_registration_leaves_boot_flag_alone",
+   "UsbDebugTests::test_reads_actual_flag_including_non_boolean_values_without_writes"
+  ],
+  "decomp/mods/usb-debug/xpp/tests/test_debug.py": [
+   "test_build_replaces_only_the_image_size_word_and_keeps_the_boot_map",
+   "test_each_guard_refuses_with_only_private_counters",
+   "test_only_rec_mode_counts_and_acts",
+   "test_repeated_entries_after_enable_refuse_until_restore",
+   "test_restore_requires_the_debug_class_marker",
+   "test_setter_readback_fault_is_terminal",
+   "test_thunk_preserves_registers_and_resumes_the_native_return",
+   "test_write_inventory_is_private_state_and_the_checked_f7_byte"
+  ],
+  "decomp/mods/usb-debug/xpp/tests/test_native.py": [
+   "test_developer_setting_applies_only_confirmed_usb_choices"
+  ]
+ },
+ "version": 2
+}

@@ -1,0 +1,46 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "High End",
+  "author": "Christophe Schmitt",
+  "author_url": "https://instagram.com/christopheschmitt_",
+  "source_url": "https://filmsimrecipes.com/project/high-end/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Eterna",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "strong",
+    "size": "large"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "strong",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 4,
+    "shift_blue": -7
+  },
+  "highlight": -2,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": 0,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 640,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation 0 to +1"
+}

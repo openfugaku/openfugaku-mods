@@ -1,0 +1,17 @@
+{
+  "firmware": "xh2-530",
+  "firmware_sha256": "be47168cb075ef726e67cb4bb08175a896047a3b0de2bcb6e65333b22cfcb203",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xh2-530": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xh2-530/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xh2-530/symbols.generated.tsv"
+      }
+    }
+  }
+}

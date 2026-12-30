@@ -1,0 +1,51 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Cashmere",
+  "author": "Michele Macaluso",
+  "author_url": "https://instagram.com/michelemacaluso__",
+  "source_url": "https://filmsimrecipes.com/project/cashmere/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr100",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 5600,
+    "shift_red": 2,
+    "shift_blue": -3
+  },
+  "highlight": 0.5,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": -1,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "highlight": 1
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF; Smooth Skin Effect unavailable. Typical exposure compensation 0 to +1"
+}

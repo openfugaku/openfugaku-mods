@@ -1,0 +1,7 @@
+{
+  "name": "xpp-heap-disabled-probe",
+  "targets": ["xt20-211"],
+  "sources": ["../probe.c"],
+  "libs": ["xpp-settings", "menu", "glyphs"],
+  "audit": {"modes": ["REC", "SETUP_REC"], "persistent_writes": []}
+}

@@ -1,0 +1,68 @@
+{
+  "contract": {
+    "sources": [
+      "../lens_link.c",
+      "../../event/dispatch.c",
+      "contract_check.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../lens-observation/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "event_sections.h",
+      "-DFM_TEST_CLIENTS=1"
+    ]
+  },
+  "empty": {
+    "sources": [
+      "../lens_link.c",
+      "../../event/dispatch.c",
+      "contract_check.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../lens-observation/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "event_sections.h",
+      "-DFM_TEST_CLIENTS=0"
+    ]
+  },
+  "conflict": {
+    "sources": [
+      "../lens_link.c",
+      "../../event/dispatch.c",
+      "contract_check.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../lens-observation/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "event_sections.h",
+      "-DFM_TEST_CLIENTS=2"
+    ]
+  }
+}

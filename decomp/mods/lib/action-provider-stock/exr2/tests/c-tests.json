@@ -1,0 +1,318 @@
+{
+  "stock_effects": {
+    "sources": [
+      "../effects.c",
+      "../../../stock-settings/exr2/effects.c",
+      "effects_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../resources/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../../repos/utest.h",
+      "../../../stock-resources/include",
+      "../../../stock-settings/exr2/include",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "lcd_levels": {
+    "sources": [
+      "../../../stock-settings/stock_settings.c",
+      "../../../stock-settings/exr2/settings.c",
+      "../body.c",
+      "../../../stock-settings/exr2/actions.c",
+      "../../../stock-settings/exr2/lcd_levels.c",
+      "lcd_levels_check.c",
+      "host/other_settings.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../resources/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../../repos/utest.h",
+      "../../../stock-settings/exr2/include",
+      "../../../stock-settings/exr2",
+      "../../../work/include",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-DFM_STOCK_LEVEL_BRIGHTNESS_SETTING=0x35",
+      "-DFM_STOCK_LEVEL_COLOR_SETTING=0x38",
+      "-DFM_STOCK_SETTINGS_TASK_TEST",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "live_preview": {
+    "sources": [
+      "../body.c",
+      "../../../stock-settings/exr2/actions.c",
+      "../live_preview.c",
+      "../live_request.c",
+      "../../../stock-settings/exr2/live_preview.c",
+      "live_preview_check.c",
+      "host/other_settings.c"
+    ],
+    "includes": [
+      "../../../critical-sections/include",
+      "host",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../resources/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../../repos/utest.h",
+      "../../../stock-settings/exr2/include",
+      "../../../work/include",
+      "../../../stock-settings/tests",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC",
+      "-DFM_STOCK_SETTINGS_TEST"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "quality_preview": {
+    "sources": [
+      "../../../stock-settings/stock_settings.c",
+      "../../../stock-settings/exr2/settings.c",
+      "../body.c",
+      "../../../stock-settings/exr2/actions.c",
+      "../../../stock-settings/exr2/quality_preview.c",
+      "quality_preview_check.c",
+      "host/other_settings.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../resources/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../../repos/utest.h",
+      "../../../stock-settings/exr2/include",
+      "../../../stock-settings/exr2",
+      "../../../work/include",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-DFM_STOCK_QUALITY_NAME_COUNT=5",
+      "-DFM_STOCK_QUALITY_CAPTION_FIRST=821",
+      "-DFM_STOCK_SETTINGS_TASK_TEST",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "q_choice_artwork": {
+    "sources": [
+      "../choice_artwork.c",
+      "q_choice_artwork_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../resources/include",
+      "../../../stock-resources/include",
+      "../../../../../../repos/utest.h",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "fn_assignment": {
+    "sources": [
+      "../body.c",
+      "../../../stock-settings/exr2/actions.c",
+      "../fn_assignment.c",
+      "../../../stock-settings/exr2/fn_assignment.c",
+      "fn_assignment_check.c",
+      "host/other_settings.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../actions/include",
+      "../../../menu-tree/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../../include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../app",
+      "../../../stock-resources/include",
+      "../../../../../../repos/utest.h",
+      "../../../resources/include",
+      "../../../stock-settings/exr2/include",
+      "../../../work/include",
+      "../../../stock-settings/tests",
+      "../../../stock-settings/include",
+      "../../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

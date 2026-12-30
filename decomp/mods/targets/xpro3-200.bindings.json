@@ -1,0 +1,268 @@
+{
+  "schema": "mod-source-bindings.v1",
+  "firmware": "xpro3-200",
+  "reviewed_facts_sha256": "b7531c00864009e168c116fcfbdb4f0ccaa8fd8f281ed2fb308f2df2e4ab44c0",
+  "bindings": [
+    {
+      "name": "codec_resource_lookup",
+      "kind": "function",
+      "address": 62928028,
+      "size": 124,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "5db9e8b349baf94daf2731292fd98560c3f51016eb3d30da3cf2d51f7960479d",
+      "prototype": "unsigned int codec_resource_lookup(unsigned int width, unsigned int height, unsigned int request_kind);",
+      "abi": "aapcs32-le",
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_resource_id8_dimensions",
+      "kind": "data-word",
+      "address": 62932136,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "615274b023d98685132487dbb0bcd9e6c5cab439a73192173a25ab02a291a139",
+      "expected": 230168672,
+      "evidence": "reviewed"
+    },
+    {
+      "name": "fit_aspect",
+      "kind": "function",
+      "address": 18299224,
+      "size": 276,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "f2b35c221c1d70071640c0695acb7d2436d8deea14a5135f929470694a95aec8",
+      "prototype": "void fit_aspect(unsigned int width, unsigned int height, unsigned int aspect, unsigned int out[6]);",
+      "abi": "aapcs32-le",
+      "evidence": "reviewed",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-fit-aspect-source-facts-v1.json",
+        "sha256": "f7c7b60918b365d42a9680b9f9ed713ac758c70ba7af497ceb911b954dfb2d1a"
+      }
+    },
+    {
+      "name": "export_aspect_ratio",
+      "kind": "function",
+      "address": 18309688,
+      "size": 156,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "141134f40573f2676b32550d7cd717feec96c6c7e811dfa264c89793e038561b",
+      "prototype": "void export_aspect_ratio(unsigned short out[2], unsigned int aspect);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-ratio-export-classify-source-contract-v1.json",
+        "sha256": "14f376aac2e34c89985c4020bcc7373d2c16497d3fb152e8ef2bcee7951f658b"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "classify_ratio",
+      "kind": "function",
+      "address": 18321984,
+      "size": 140,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "3c74915d151b996a9b44bc92b04671f5520485e8eec40823fffb4145f817e7ba",
+      "prototype": "unsigned int classify_ratio(const unsigned short ratio[2]);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-ratio-export-classify-source-contract-v1.json",
+        "sha256": "14f376aac2e34c89985c4020bcc7373d2c16497d3fb152e8ef2bcee7951f658b"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "dimensions_for_ratio",
+      "kind": "function",
+      "address": 33641936,
+      "size": 412,
+      "source_span_id": "main:stream-00580274",
+      "sha256": "6e2eedd4cf0b9cfda18c69692cba9d778ee6bf82c3efe9af740b81cc46ffe9b9",
+      "prototype": "unsigned int dimensions_for_ratio(unsigned int out_height_width[2], unsigned int size_class, const unsigned short ratio[2]);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-scoped-dimension-route-source-contract-v1.json",
+        "sha256": "00a7fcba1ecf43239ca443cf25d706255f280a68304f9bb5830e259002954b10"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "remap_size_class",
+      "kind": "function",
+      "address": 18322124,
+      "size": 96,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "b816794dd044687edfe03d0599450173215ed17453627bfe0db541a6dabd267c",
+      "prototype": "unsigned int remap_size_class(unsigned int size_class, unsigned int aspect);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-scoped-dimension-route-source-contract-v1.json",
+        "sha256": "00a7fcba1ecf43239ca443cf25d706255f280a68304f9bb5830e259002954b10"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "width_for_row_aspect",
+      "kind": "function",
+      "address": 18303200,
+      "size": 88,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "19e6335ab8abe2b47475727435fd2512d8cdaaf976742048442c9e06534da597",
+      "prototype": "unsigned int width_for_row_aspect(unsigned int row, unsigned int aspect);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-scoped-dimension-route-source-contract-v1.json",
+        "sha256": "00a7fcba1ecf43239ca443cf25d706255f280a68304f9bb5830e259002954b10"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "height_for_row_aspect",
+      "kind": "function",
+      "address": 18303400,
+      "size": 88,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "056ed02ce6ead00daf805a82a84df9523fabb53aece00e3418d4176d5dd6d368",
+      "prototype": "unsigned int height_for_row_aspect(unsigned int row, unsigned int aspect);",
+      "abi": "aapcs32-le",
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-scoped-dimension-route-source-contract-v1.json",
+        "sha256": "00a7fcba1ecf43239ca443cf25d706255f280a68304f9bb5830e259002954b10"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "jpeg_duplicate_id15_row62",
+      "kind": "data-word",
+      "address": 62933124,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "972b8373b897c65c4f631c6bdf2443d0d817a88f224b54d8e593fdcf32488d60",
+      "expected": 15,
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-jpeg-resources-prototype-contract-v1.json",
+        "sha256": "ebf8c57128febc65404aacc546c5e254d292fe1fd583b3f0a784690c02521fde"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "jpeg_duplicate_id15_row63",
+      "kind": "data-word",
+      "address": 62933136,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "972b8373b897c65c4f631c6bdf2443d0d817a88f224b54d8e593fdcf32488d60",
+      "expected": 15,
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-jpeg-resources-prototype-contract-v1.json",
+        "sha256": "ebf8c57128febc65404aacc546c5e254d292fe1fd583b3f0a784690c02521fde"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "jpeg_duplicate_id15_row68",
+      "kind": "data-word",
+      "address": 62933196,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "972b8373b897c65c4f631c6bdf2443d0d817a88f224b54d8e593fdcf32488d60",
+      "expected": 15,
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-jpeg-resources-prototype-contract-v1.json",
+        "sha256": "ebf8c57128febc65404aacc546c5e254d292fe1fd583b3f0a784690c02521fde"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "jpeg_duplicate_id15_row69",
+      "kind": "data-word",
+      "address": 62933208,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "972b8373b897c65c4f631c6bdf2443d0d817a88f224b54d8e593fdcf32488d60",
+      "expected": 15,
+      "source_facts": {
+        "file": "work/integration-map/crop-continuity-preparation/xpan-jpeg-resources-prototype-contract-v1.json",
+        "sha256": "ebf8c57128febc65404aacc546c5e254d292fe1fd583b3f0a784690c02521fde"
+      },
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_capture_configure",
+      "kind": "function",
+      "address": 33700100,
+      "size": 1316,
+      "source_span_id": "main:stream-00580274",
+      "sha256": "29e59865d4fa4a4c223ab02bca45ba4d18cdfaf46dbed90c6231c26722efcf64",
+      "prototype": "unsigned int codec_capture_configure(unsigned int context_address, unsigned char *options, unsigned int packet_address, unsigned int mode, unsigned char *output, unsigned int *frame);",
+      "abi": "aapcs32-le",
+      "code_ranges": [
+        [
+          33700100,
+          33701416
+        ]
+      ],
+      "call_constraints": [
+        {
+          "callee": "codec_resource_select",
+          "expected_count": 1
+        }
+      ],
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_resource_select",
+      "kind": "function",
+      "address": 62929036,
+      "size": 468,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "e324db33532901efe715eee86fe224c41acae0af68d0ce56586ea31ada6ff4af",
+      "prototype": "unsigned int codec_resource_select(unsigned int family, unsigned int width, unsigned int height, unsigned int kind, unsigned int quality_raw, unsigned int option_raw, unsigned int **out_first, unsigned int **out_second, const unsigned char **out_tail);",
+      "abi": "aapcs32-le",
+      "code_ranges": [
+        [
+          62929036,
+          62929504
+        ]
+      ],
+      "call_constraints": [
+        {
+          "callee": "codec_resource_initialize",
+          "expected_count": 1
+        }
+      ],
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_resource_initialize",
+      "kind": "function",
+      "address": 62928152,
+      "size": 884,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "0cfeae8dba32f08befd472225797552f524fc3d92a274a59d349478ca9ae75cb",
+      "prototype": "void codec_resource_initialize(void);",
+      "abi": "aapcs32-le",
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_config_byte",
+      "kind": "function",
+      "address": 18063824,
+      "size": 32,
+      "source_span_id": "main:stream-00260274",
+      "sha256": "0c51dff20cb126e1381078d37a76dbb9851b7f515715f452e573f96c2e8f758c",
+      "prototype": "unsigned int codec_config_byte(unsigned int key);",
+      "abi": "aapcs32-le",
+      "evidence": "reviewed"
+    },
+    {
+      "name": "codec_resource_tail",
+      "kind": "data-word",
+      "address": 62932108,
+      "size": 4,
+      "source_span_id": "codec-bank2-dat-window",
+      "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450",
+      "expected": 1,
+      "address_only": true,
+      "evidence": "reviewed"
+    }
+  ]
+}

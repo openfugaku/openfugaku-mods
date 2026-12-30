@@ -1,0 +1,35 @@
+manual_page = 'focus-exposure-lock'
+
+[[feature]]
+id = 'menu_order'
+name = 'MENU ORDER'
+group = 'system'
+order = 22
+icon = 'menu-order'
+path = ['SYSTEM CHANGES']
+summary = 'Put the SHOOTING MENU rows in the X100VI order.'
+
+[[hide]]
+menu = 'ae_af_lock_item'
+targets = ['x70-110']
+
+[[manual_row]]
+path = ['SYSTEM CHANGES', 'MENU ORDER']
+page = 'menu-style'
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'AE/AF-LOCK MODE']
+targets = ['x70-110', 'xe2s-111']
+page = 'focus-exposure-lock'
+summary = "Choose whether the lock is held while the button is pressed or toggled with each press."
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'AE/AF-LOCK BUTTON']
+targets = ['x70-110']
+page = 'focus-exposure-lock'
+summary = "Choose whether the button locks focus, exposure, or both."
+
+[[row]]
+menu = 'ae_af_scene.scene_position'
+targets = ['x70-110']
+summary = "Shows the current exposure mode or scene for the position of the mode dial."

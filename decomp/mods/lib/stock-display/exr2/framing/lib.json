@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the saved picture's frame and guides over live view, in stock canvas packets.",
+  "prefix": "FM_Exr2Framing",
+  "stock_package": "target"
+}

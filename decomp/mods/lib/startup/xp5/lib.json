@@ -1,0 +1,14 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 image-mode boot events and post-flashloader late hooks",
+  "prefix": "FM_StartupXp5",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "startup_settings_call_site",
+    "startup_settings_callee",
+    "startup_flashloader_call_site",
+    "startup_flashloader_callee"
+  ]
+}

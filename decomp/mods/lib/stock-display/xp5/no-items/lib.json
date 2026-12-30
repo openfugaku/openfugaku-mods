@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: stock's shooting display is not read as items on this body.",
+  "flags": "-Os -mgeneral-regs-only"
+}

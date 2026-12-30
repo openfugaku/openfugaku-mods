@@ -1,0 +1,1 @@
+/* microtar includes stdlib but uses no declarations from it. */

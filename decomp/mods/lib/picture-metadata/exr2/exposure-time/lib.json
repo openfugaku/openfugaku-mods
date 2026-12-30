@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X70 1.10: a feature's exposure time and Tv in the common metadata stock builds for a picture.",
+  "prefix": "FM_PictureExposure",
+  "stock_package": "target"
+}

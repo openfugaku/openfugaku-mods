@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "firmware_id": "xt10-131",
+  "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+  "facts": {
+    "runtime_memory_uncached_alias": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_low": {
+      "value": 33554432,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_high": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_pool_base": {
+      "value": 1125412864,
+      "kind": "stock-heap"
+    },
+    "runtime_memory_pool_bytes": {
+      "value": 5242880,
+      "kind": "stock-heap"
+    }
+  }
+}

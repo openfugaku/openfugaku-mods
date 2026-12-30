@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "firmware_id": "xt10-131",
+ "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+ "mode": {
+  "movie_setting": "UI_SETP_MOVIE",
+  "movie_key": 16,
+  "stills_key": 0
+ },
+ "text_overrides": {},
+ "physical_controls": [
+  "focus_mode_selector"
+ ],
+ "physical_presentations": [
+  {
+   "control": "focus_mode_selector",
+   "body_control": "focus_mode_selector",
+   "id": "focus_mode",
+   "label": "Focus mode selector",
+   "format": "identity",
+   "order": "manual"
+  }
+ ],
+ "binding_controls": [
+  "auto_mode_selector_lever",
+  "focus_mode_selector",
+  "ae_lock_button",
+  "af_lock_button",
+  "quick_menu_button",
+  "command_dial",
+  "command_dial_press"
+ ],
+ "position_directions": {
+  "auto_mode_selector_lever": -1,
+  "focus_mode_selector": 1
+ },
+ "position_labels": {
+  "auto_mode_selector_lever": [
+   "AUTO",
+   "MANUAL"
+  ],
+  "focus_mode_selector": [
+   "S",
+   "C",
+   "M"
+  ]
+ },
+ "position_source": {
+  "kind": "body-facts"
+ },
+ "literal_limit": 33554432,
+ "proofs": {
+  "movie_mode_selection": {
+   "address": "0xfe0ef0",
+   "size": 180,
+   "sha256": "5bf32b4df3d74579b4d6e2f69cb8b2c93c11e810b5e65952a6a9a31bd6e0eb2f"
+  },
+  "fn_key_slot_mapper": {
+   "address": "0x8b6efc",
+   "size": 116,
+   "sha256": "4bd92949d00a5cb86d79325926e523e468fb8e5e1dd3fe13b13c39d93e80fb6a"
+  },
+  "fn_key_slot_table": {
+   "address": "0xac6e18",
+   "size": 72,
+   "sha256": "68b56930d84d1e03a6d0968f913f189cbb968a6d409fcc9ab2ddbee30a460e66"
+  },
+  "fn_slot_settings": {
+   "address": "0x1062aa0",
+   "size": 124,
+   "sha256": "beb2f7aed4d88bce0ac38599a07b8becc60aea2d1786a926a20c5bf36478f9ef"
+  },
+  "fn_profile_dispatch": {
+   "address": "0x10953b0",
+   "size": 308,
+   "sha256": "a436438dd3af38e8b0ab942a2ca73d20a50c2378e41aabe0bfb041c2c9ed6ed4"
+  },
+  "fn_profile_request": {
+   "address": "0x1093bf0",
+   "size": 44,
+   "sha256": "d4ea4b759c93faaae42c0a50c3ff5ed77352b54b46c319d9c6a84259a5f27009"
+  }
+ },
+ "native_fn_fields": [
+  "fn1",
+  "fn2",
+  "selector_up",
+  "selector_left",
+  "selector_right",
+  "selector_down",
+  "fn7"
+ ],
+ "native_fn_queries": {
+  "ov48_query_kind4_code_9a": 154
+ },
+ "fn_dispatchers": [
+  {
+   "dispatcher": "ui_apply_selected_record_color_effect",
+   "request": "ui_request_execution1f_kind1_value",
+   "may_return": false
+  },
+  {
+   "dispatcher": {
+    "proof": "fn_profile_dispatch",
+    "ranges": [
+     [
+      17388464,
+      17388488
+     ],
+     [
+      17388660,
+      17388772
+     ]
+    ]
+   },
+   "request": {
+    "proof": "fn_profile_request",
+    "ranges": [
+     [
+      17382384,
+      17382428
+     ]
+    ]
+   },
+   "may_return": true
+  }
+ ]
+}

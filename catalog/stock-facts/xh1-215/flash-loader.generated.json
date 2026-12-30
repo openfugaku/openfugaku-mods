@@ -1,0 +1,72 @@
+{
+ "format_version": 1,
+ "firmware_id": "xh1-215",
+ "source_sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+ "controller": 4294000640,
+ "clock": 4293963776,
+ "window": 4026531840,
+ "stage2_offset": 131072,
+ "reset_entry": 256,
+ "training_offset": 2576,
+ "training_size": 400,
+ "polls": 4096,
+ "layout": {
+  "file_body": 256,
+  "reader": 229376,
+  "stack_low": 212992,
+  "result": 208896,
+  "result_size": 48,
+  "sector_size": 512
+ },
+ "gpio_writes": [
+  {
+   "selector": 6,
+   "address": 4293968024,
+   "value": 272
+  },
+  {
+   "selector": 3,
+   "address": 4293968012,
+   "value": 4294923333
+  },
+  {
+   "selector": 4,
+   "address": 4293968016,
+   "value": 4294901761
+  },
+  {
+   "selector": 2,
+   "address": 4293968008,
+   "value": 4294902271
+  },
+  {
+   "selector": 0,
+   "address": 4293968000,
+   "value": 4294901760
+  },
+  {
+   "selector": 1,
+   "address": 4293968004,
+   "value": 4294901771
+  },
+  {
+   "selector": 7,
+   "address": 4293968028,
+   "value": 261803
+  }
+ ],
+ "compiler": {
+  "version": "Arm GNU Toolchain 13.2.Rel1 (Darwin ARM64)",
+  "archive_sha256": "39c44f8af42695b7b871df42e346c09fee670ea8dfc11f17083e296ea2b0d279",
+  "files": {
+   "bin/arm-none-eabi-gcc": "fc7c83a32a7c8be08822941f411fe9fe0104508d2982fa9c5a8775c6d33e73d6",
+   "bin/arm-none-eabi-as": "d290638ecd5ded506dbb91268d05f5413a1480fcc7b4a7658661ff62c7bfbd71",
+   "bin/arm-none-eabi-ld": "e94db116ad3809df6217a2b88ed9830362855950040ba800dd1e555c80396b46",
+   "bin/arm-none-eabi-nm": "024ac03954f70c6106acd2796e1944c538a9288e4cf65d94270c918f4ad5f71b",
+   "bin/arm-none-eabi-objcopy": "83482aada074877bc229509db3e1267b4a7f7ef78c9f38dd740e9617516e4883",
+   "libexec/gcc/arm-none-eabi/13.2.1/cc1": "d39013b237873720edfd51b9a7e7b0ade4522411cc24d86ab1d5c5bd53159e30",
+   "arm-none-eabi/bin/as": "e8616d81feadc89560fbcaf47ee0958bdc036a6566c1afe5e6b6b2743bbb7a26"
+  }
+ },
+ "accepted_reference": null
+}

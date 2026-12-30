@@ -1,0 +1,7 @@
+{
+  "crop-focal-length-label": {
+    "sources": ["label_check.c", "../label.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

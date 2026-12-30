@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 picture outputs: the rear LCD and the EVF, which one the display route selects, and exclusive output sessions.",
+  "stock_package": "target",
+  "target_fields": ["display_route_word"],
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_f_log",
+  "x-output-basename": "f_log.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {"recording": {"type": "boolean", "default": false}},
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

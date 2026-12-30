@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "How dark to take a background so that its harshest highlights keep their color.",
+  "prefix": "FM_BrightAreas",
+  "flags": "-std=gnu99 -Os"
+}

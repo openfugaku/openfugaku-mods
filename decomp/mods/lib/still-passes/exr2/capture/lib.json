@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "Runs the passes at the frame sink, before stock's resize, and follows the changed plane through every encode of the shot",
+  "flags": "-Os -std=gnu99",
+  "stock_package": "target",
+  "target_fields": [
+    "still_ccd_raw_offset",
+    "still_plane_max_width",
+    "still_plane_max_height",
+    "still_plane_max_pitch",
+    "uncached_alias"
+  ]
+}

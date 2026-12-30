@@ -1,0 +1,5 @@
+{
+  "name": "vectors-probe",
+  "description": "Open a minimal GL view and read back a stock GVFF atlas",
+  "libs": ["vectors", "gl"]
+}

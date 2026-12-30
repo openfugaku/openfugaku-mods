@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: drive A is the USB mass-storage disk, with USB device mode held off, a GPT start sector, USB 3 link recovery, an xHCI interrupter that does not lose events, a 5 Gbps link, a soft retry of transaction errors and the SD card as drive A while no disk is attached (NOTES.md).",
+  "prefix": "FM_RecordingDriveXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "recording_drive_xhci"
+  ]
+}

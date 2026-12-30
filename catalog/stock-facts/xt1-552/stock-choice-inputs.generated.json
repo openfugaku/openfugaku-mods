@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "firmware_id": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "mode": {
+  "movie_setting": "UI_SETP_MOVIE",
+  "movie_key": 16,
+  "stills_key": 0
+ },
+ "literal_limit": 33554432,
+ "physical_controls": [],
+ "binding_controls": [
+  "ae_lock_button",
+  "af_lock_button",
+  "fn1_button",
+  "quick_menu_button",
+  "command_dial"
+ ],
+ "physical_presentations": [],
+ "position_source": {
+  "kind": "body-facts"
+ },
+ "proofs": {
+  "fn_record_dispatch": {
+   "address": "0x10616cc",
+   "size": 460,
+   "sha256": "35ef616407d55ff689ff08a291952b9e6fb4868c388cf80e41d5e96b6aaa5eda"
+  },
+  "fn_profile_dispatch": {
+   "address": "0x1061968",
+   "size": 40,
+   "sha256": "32ab37dfe54b391bf9007792ce2e61c4f905d808fbfee3adc6fd237df7275417"
+  },
+  "fn_profile_request": {
+   "address": "0x105f9e4",
+   "size": 44,
+   "sha256": "4a5af16169b2d384ba564e1eb4ea9a95c5eee86c7950e74ee4f30c97601d2daf"
+  }
+ },
+ "native_fn_fields": [
+  {
+   "key": 5,
+   "field": "fn1",
+   "label": "Fn_FNBT_FN1"
+  },
+  {
+   "key": 0,
+   "field": "fn2",
+   "label": "Fn_FNBT_FN2"
+  },
+  {
+   "key": 1,
+   "field": "fn3",
+   "label": "Fn_FNBT_FN3"
+  },
+  {
+   "key": 6,
+   "field": "fn4",
+   "label": "Fn_FNBT_FN4"
+  },
+  {
+   "key": 7,
+   "field": "fn5",
+   "label": "Fn_FNBT_FN5"
+  },
+  {
+   "key": 2,
+   "field": "fn6",
+   "label": "Fn_FNBT_FN6"
+  },
+  {
+   "key": 4,
+   "field": "fn7",
+   "label": "Fn_FNBT_FN7"
+  }
+ ],
+ "native_fn_queries": {},
+ "native_fn_panel": false,
+ "fn_dispatchers": [
+  {
+   "dispatcher": {
+    "proof": "fn_record_dispatch",
+    "ranges": [
+     [
+      17176268,
+      17176304
+     ],
+     [
+      17176480,
+      17176728
+     ]
+    ]
+   },
+   "request": "ui_request_execution1f_kind1_value",
+   "may_return": false
+  },
+  {
+   "dispatcher": {
+    "proof": "fn_profile_dispatch",
+    "ranges": [
+     [
+      17176936,
+      17176976
+     ]
+    ]
+   },
+   "request": {
+    "proof": "fn_profile_request",
+    "ranges": [
+     [
+      17168868,
+      17168912
+     ]
+    ]
+   },
+   "may_return": true
+  }
+ ]
+}

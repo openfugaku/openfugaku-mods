@@ -1,0 +1,108 @@
+{
+  "layer": "interface",
+  "description": "Save and load each owner's section of a JSON document on the SD card, keeping text no owner claims.",
+  "generated_source_directory": "generated",
+  "sources": [
+    "settings.c",
+    "json.c",
+    "stack_budget.c",
+    "playback_buttons.c",
+    "recipe_exif.c",
+    "generated/playback_buttons.generated.c",
+    "generated/hide_films.generated.c",
+    "generated/stock_choices.generated.c",
+    "generated/af.c",
+    "generated/film.c",
+    "generated/hdmi.c",
+    "generated/f_log.generated.c",
+    "generated/movie.generated.c",
+    "generated/menu.generated.c",
+    "generated/my_menu.generated.c",
+    "generated/opacity.generated.c",
+    "generated/animations.generated.c",
+    "generated/recipe_editor.generated.c",
+    "generated/teleconverter.generated.c",
+    "generated/grain.generated.c",
+    "generated/recipe.c",
+    "generated/image_variant.c",
+    "generated/recipe_image.c",
+    "generated/recipes.c",
+    "generated/custom_settings_bkt.generated.c",
+    "generated/owner.generated.c",
+    "generated/recipe_exif.generated.c",
+    "generated/card_activity_lamp.generated.c",
+    "generated/film_icons.generated.c",
+    "generated/save_data.c",
+    "generated/screen.c",
+    "awb_priority.c",
+    "clip_length.c",
+    "dev_tools_section.c",
+    "eye_sensor_delay.c",
+    "hdmi_section.c",
+    "video_bitrate.c",
+    "sunset_flash.c",
+    "generated/awb_priority.generated.c",
+    "generated/subject_zoom.generated.c",
+    "generated/snap_focus.c",
+    "generated/ui.c",
+    "generated/controls_function.c",
+    "generated/controls_dial.c",
+    "generated/controls_quick_menu.c",
+    "generated/dev_tools.c",
+    "generated/bug_report.c",
+    "generated/software_nd.generated.c",
+    "generated/updates.generated.c",
+    "generated/selphy.generated.c",
+    "generated/appearance.generated.c",
+    "generated/video_bitrate.generated.c",
+    "generated/video_bitrate_4k.generated.c",
+    "generated/sunset_flash.generated.c",
+    "generated/clip_length.generated.c",
+    "generated/eye_sensor_delay.generated.c",
+    "generated/fast_processing.generated.c",
+    "generated/supersampling.generated.c",
+    "generated/wb_shift_slots.generated.c"
+  ],
+  "libs": [
+    "json",
+    "libc",
+    "event",
+    "critical-sections",
+    "safe-files",
+    "stack-budget"
+  ],
+  "soc_libs": {
+    "exr2": [
+      "settings/camera",
+      "settings/exr2"
+    ],
+    "xpp": [
+      "settings/camera",
+      "settings/camera/timer",
+      "settings/xpp",
+      "settings/xpp/workspace-static"
+    ],
+    "xp4": [
+      "settings/camera",
+      "settings/camera/timer",
+      "settings/xpp"
+    ],
+    "xp5": [
+      "settings/xp5"
+    ]
+  },
+  "flags": "-std=gnu99 -Os -fno-inline",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=soft",
+    "aarch64": "-DSETTINGS_BORROWED_MEMORY"
+  },
+  "events": [
+    "FM_SettingsChanged",
+    "FM_SettingsSaved",
+    "FM_SettingsRead"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

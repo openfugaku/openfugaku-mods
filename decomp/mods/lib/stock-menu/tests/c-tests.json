@@ -1,0 +1,7 @@
+{
+  "stock_menu_conformance": {
+    "sources": ["fake.c", "conformance.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "X-T20 2.11 extension memory: the linker-reserved extension region.",
+  "targets": [
+    "xt20-211"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

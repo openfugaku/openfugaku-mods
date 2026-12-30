@@ -1,0 +1,7 @@
+{
+  "xlut-selection": {
+    "sources": ["selection.c", "../slots.c", "../../xlut.c"],
+    "includes": ["../include", "../../include", "../../../lifetime/include", "../../../cardio/include", "../../../event/include"],
+    "flags": ["-std=c11", "-DA7_CARD_TARGET", "-Wall", "-Wextra", "-Werror"]
+  }
+}

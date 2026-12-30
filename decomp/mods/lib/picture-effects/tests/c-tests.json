@@ -1,0 +1,1 @@
+{"picture_effects": {"sources": ["effects.c", "../picture_effects.c", "../../event/dispatch.c"], "includes": [".", "../include", "../../event/include"], "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "sections.h"]}}

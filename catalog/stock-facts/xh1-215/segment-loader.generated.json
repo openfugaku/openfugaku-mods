@@ -1,0 +1,45 @@
+{
+ "format_version": 1,
+ "firmware_id": "xh1-215",
+ "source_sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+ "stage2": {
+  "dat_offset": 131700,
+  "size": 131072,
+  "sha256": "5dcbcf412b48a5c07dcb297e4e37793a4bc4d01503ddce777b9abfca172322f4",
+  "kernel_jump": {
+   "address": 380,
+   "word": 3785420803
+  },
+  "boot_source_flag": {
+   "address": 69332,
+   "value": 1
+  }
+ },
+ "ffsys": {
+  "dat_offset": 1156,
+  "size": 2048,
+  "sha256": "d9fc088f618e529dc8a69417762a9a35b6df3f3d844ef26e3ee01a10287eb693"
+ },
+ "payload": {
+  "address": 144960,
+  "end": 262144
+ },
+ "early_units": [
+  0,
+  3,
+  4,
+  5
+ ],
+ "hooks": {
+  "unit6_loaded": {
+   "unit": 6,
+   "address": 13782028,
+   "word": 3904735728
+  },
+  "unit7_map": {
+   "unit": 7,
+   "address": 13892860,
+   "call": 13871376
+  }
+ }
+}

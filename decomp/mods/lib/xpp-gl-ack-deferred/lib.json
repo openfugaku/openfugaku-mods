@@ -1,0 +1,6 @@
+{
+  "description": "XPP GL display acknowledgment policy (deferred) for xt3-511, xt4-212, xt30-201 and xs10-311",
+  "targets": ["xt3-511", "xt4-212", "xt30-201", "xs10-311"],
+  "architectures": ["arm32"],
+  "flags": "-O2 -std=gnu99"
+}

@@ -1,0 +1,64 @@
+manual_page = 'menu-style'
+
+[[feature]]
+id = 'focalized_ui'
+hidden = true
+name = 'Focalized UI'
+group = 'system'
+order = 21
+icon = 'theme'
+summary = 'A new menu and Q menu renderer with grouped setting pages, touch and drag.'
+
+[[feature]]
+id = 'menu_theme'
+menu = 'menu_style_item'
+targets = ['xe2-411', 'xe2s-111']
+group = 'system'
+order = 20
+summary = 'Choose the menu renderer.'
+
+[[card]]
+menu = 'menu_style_item'
+targets = ['xe2-411', 'xe2s-111']
+summary = 'Choose the menu renderer.'
+[card.choices]
+'STOCK' = 'The original camera menus.'
+
+[[choice]]
+menu = 'menu_style_item'
+label = 'FUJIMOD'
+targets = ['xe2-411', 'xe2s-111']
+summary = 'Familiar layout with all-new high performance rendering, and multi-touch input. Customize it further in SET-UP > FUJIMOD SET-UP > APPEARANCE.'
+
+[[manual_row]]
+path = ['SET-UP', 'SCREEN SET-UP', 'HIDE FEATURES']
+page = 'hide-features'
+summary = "Choose which Fujimod features appear in the menus."
+
+[[manual_row]]
+path = ['SET-UP', 'SCREEN SET-UP']
+page = 'hide-features'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'APPEARANCE']
+page = 'menu-style'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'APPEARANCE', 'REC COLOR']
+page = 'menu-style'
+summary = "Choose the accent color for shooting menus."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'APPEARANCE', 'SET-UP COLOR']
+page = 'menu-style'
+summary = "Choose the accent color for setup menus."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'APPEARANCE', 'PLAY COLOR']
+page = 'menu-style'
+summary = "Choose the accent color for playback menus."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'APPEARANCE', 'BACKGROUND COLOR']
+page = 'menu-style'
+summary = "Choose the background color for the menus."

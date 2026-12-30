@@ -1,0 +1,8 @@
+{
+  "description": "Seven-segment LCD/LED lettering (digits, space, apostrophe, colon, period) as anti-aliased coverage with an optional halo; header only (include/fm_seven_segment.h)",
+  "layer": "pure",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

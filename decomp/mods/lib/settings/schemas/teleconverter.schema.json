@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_teleconverter",
+  "x-output-basename": "teleconverter.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "focal_length": {
+      "type": "string",
+      "enum": [
+        "28mm",
+        "35mm",
+        "50mm"
+      ],
+      "default": "28mm"
+    },
+    "remember_zoom": {
+      "type": "boolean",
+      "default": false
+    },
+    "upscale_jpeg": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

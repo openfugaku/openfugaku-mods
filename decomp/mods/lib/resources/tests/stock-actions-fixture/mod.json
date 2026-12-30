@@ -1,0 +1,5 @@
+{
+  "name": "resource-stock-actions-fixture",
+  "description": "Stock actions as parentless declaration-owned Q/Fn choices",
+  "libs": ["event", "resources/qfn-stock-menu", "actions"]
+}

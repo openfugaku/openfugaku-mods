@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "SD card command sequences, replies and block transfer limits over a supplied transport."
+}

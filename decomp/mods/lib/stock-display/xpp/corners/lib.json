@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the standard LCD shooting display's battery, film simulation and digital focal length, moved to its free corners. The target header's XPP_STOCK_DISPLAY_CORNERS holds the body's places.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

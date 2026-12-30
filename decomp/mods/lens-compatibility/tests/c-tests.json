@@ -1,0 +1,13 @@
+{
+  "lens-compatibility": {
+    "sources": ["feature_check.c", "../lens_compatibility.c", "../../lib/lens-profile/profile.c"],
+    "includes": [
+      "include",
+      "../../lib/lens-link/include",
+      "../../lib/lens-observation/include",
+      "../../lib/lens-profile/include",
+      "../../lib/exposure/include"
+    ],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

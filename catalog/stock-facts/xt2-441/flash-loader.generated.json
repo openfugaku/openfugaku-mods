@@ -1,0 +1,72 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt2-441",
+ "source_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+ "controller": 4294000640,
+ "clock": 4293963776,
+ "window": 4026531840,
+ "stage2_offset": 131072,
+ "reset_entry": 256,
+ "training_offset": 2576,
+ "training_size": 400,
+ "polls": 4096,
+ "layout": {
+  "file_body": 256,
+  "reader": 229376,
+  "stack_low": 212992,
+  "result": 208896,
+  "result_size": 48,
+  "sector_size": 512
+ },
+ "gpio_writes": [
+  {
+   "selector": 6,
+   "address": 4293968024,
+   "value": 272
+  },
+  {
+   "selector": 3,
+   "address": 4293968012,
+   "value": 4294923333
+  },
+  {
+   "selector": 4,
+   "address": 4293968016,
+   "value": 4294901761
+  },
+  {
+   "selector": 2,
+   "address": 4293968008,
+   "value": 4294902271
+  },
+  {
+   "selector": 0,
+   "address": 4293968000,
+   "value": 4294901760
+  },
+  {
+   "selector": 1,
+   "address": 4293968004,
+   "value": 4294901771
+  },
+  {
+   "selector": 7,
+   "address": 4293968028,
+   "value": 261803
+  }
+ ],
+ "compiler": {
+  "version": "Arm GNU Toolchain 13.2.Rel1 (Linux x86-64)",
+  "archive_sha256": "6cd1bbc1d9ae57312bcd169ae283153a9572bd6a8e4eeae2fedfbc33b115fdbb",
+  "files": {
+   "bin/arm-none-eabi-gcc": "725420a3769300df85578fe0ca78de9cdc842be6fe6e31f53b5b2a4b68a9b4d9",
+   "bin/arm-none-eabi-as": "76553f475da23cfe45cf2f886ff1b359573b4d744b929aee41a95b1a500bd110",
+   "bin/arm-none-eabi-ld": "77b68ab871434abaa4846f7e9e1f4a608dbba55f89d1db9eccb3b3dcd635d0de",
+   "bin/arm-none-eabi-nm": "bdd5bca64f898749157b82a4ce096f28f8eb26c08b277f4b194091c72f39776e",
+   "bin/arm-none-eabi-objcopy": "689ba74d8d2969e68fb61e06fae8f56de9435729c91fcb1ac0d55af76128c84c",
+   "libexec/gcc/arm-none-eabi/13.2.1/cc1": "905339a6e4e185940475179228c882962375bf14c61b738a8f5bd0dbd2af36ca",
+   "arm-none-eabi/bin/as": "76553f475da23cfe45cf2f886ff1b359573b4d744b929aee41a95b1a500bd110"
+  }
+ },
+ "accepted_reference": null
+}

@@ -1,0 +1,18 @@
+{
+  "description": "X-T3 5.11 xpp-gl-session: the private ES context renders into a native pixmap surface whose storage is a block of the graphics pool; stock's own GPU surface copy exports it to the display pixmap",
+  "sources": ["pixmap_surface.c", "copy.c"],
+  "libs": ["xpp-gl-session/api", "xpp-gles", "libc", "lifetime"],
+  "symbols": [
+    "xpp_texture_tiled_4x4_lookup",
+    "egl_copy_buffers",
+    "graphics_native_create_record",
+    "graphics_native_destroy_record",
+    "graphics_set_allocation_override",
+    "graphics_allocation_override",
+    "graphics_wait_render_buffer_adapter",
+    "vglib_egl_display"
+  ],
+  "targets": ["xe4-201", "xt3-511", "xt4-212", "xt30-201", "xs10-311"],
+  "architectures": ["arm32"],
+  "flags": "-O2 -std=gnu99"
+}

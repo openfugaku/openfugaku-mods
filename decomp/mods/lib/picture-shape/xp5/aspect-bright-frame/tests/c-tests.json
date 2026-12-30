@@ -1,0 +1,7 @@
+{
+  "xp5_aspect_bright_frame_geometry": {
+    "sources": ["geometry.c"],
+    "includes": [".."],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

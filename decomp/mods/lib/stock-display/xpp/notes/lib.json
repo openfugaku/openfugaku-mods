@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: a feature's counter and notice over the shooting display, in stock's text on dark plates.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

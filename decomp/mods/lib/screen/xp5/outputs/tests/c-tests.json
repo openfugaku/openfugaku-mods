@@ -1,0 +1,7 @@
+{
+  "screen_xp5_outputs": {
+    "sources": ["../outputs.c", "check.c"],
+    "includes": ["stub", "../../../include", "../../../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

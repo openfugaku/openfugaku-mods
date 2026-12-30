@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_still_align.py"],
+  "description": "Aligns full-size packed stills on the CPU: a small brightness image, one similarity fit, and row-wise resampling",
+  "flags": "-O3 -std=gnu99"
+}

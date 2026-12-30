@@ -1,0 +1,26 @@
+manual_page = 'tone'
+
+[[feature]]
+id = 'tone_steps'
+name = 'Tone Steps'
+group = 'recipes'
+order = 63
+icon = 'tone-steps'
+summary = 'Choose half steps for HIGHLIGHT TONE and SHADOW TONE up to +4, and COLOR beyond ±2.'
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3
+choices = ['+4', '+3', '+2', '+1', '0', '-1', '-2', '-3', '-4']
+stock = ['+2', '+1', '0', '-1', '-2']
+
+[[card]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3
+manual = 'menu_shooting/color'
+changes = 'Adds +3, +4, -3 and -4.'
+summary = 'HIGHLIGHT TONE and SHADOW TONE also take -1.5, -0.5, +0.5, +1.5 and +2.5 to +4. The extra values appear in SHOOTING MENU, the Q menu, TONE CURVE, custom settings and recipes, and RAW CONVERSION offers them too.'
+[card.choices]
+'+4' = 'Color density at its highest, beyond the stock +2.'
+'+3' = 'More color density than the stock +2.'
+'-3' = 'Less color density than the stock -2.'
+'-4' = 'Color density at its lowest, beyond the stock -2.'

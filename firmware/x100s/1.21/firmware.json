@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "x100s-121",
+  "model": "X100S",
+  "model_slug": "x100s",
+  "version": "1.21",
+  "boot_reference": "xm1-150",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb not assessed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x100s/1.21/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 27362792,
+    "sha256": "bd0530be00e22d9e807f295acb51693c1ede47e5ee6d276169a67c7beb7cf08d",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x100sobpOEzqs/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x100s/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2015-08-27",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x4825c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xd7a0",
+        "entry_point": "0x40020",
+        "sha256": "cba3a8dc5ffa4f11f2b42b454234a46a2421df0a5c55558b38469deef17e6c2c"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0x5825c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xd760",
+        "entry_point": "0xd0020",
+        "sha256": "157e570148b2d682bf3d7b3c6292a856f04be7ed35e8a5695002a5bc6fe9ef9c"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-000ec25c",
+        "dat_offset": "0xec25c",
+        "packed_size": 1292664,
+        "decoded_size": 2529600,
+        "sha256": "777bbe8ff18218d48986d14da0ea5ca341ee475224c8d0c0fea5f861b4fd74d6",
+        "header_word_bits": 32,
+        "base": "0x61c400",
+        "initialized_size": "0x269968",
+        "executable": true
+      },
+      {
+        "name": "stream-0022825c",
+        "dat_offset": "0x22825c",
+        "packed_size": 2765806,
+        "decoded_size": 4942368,
+        "sha256": "76039dd6af152f3993db5187277652af065f87d67c993c786f42445a000bf0e6",
+        "header_word_bits": 32,
+        "base": "0xeeba40",
+        "initialized_size": "0x4b6a20",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0xe825c",
+      "base": "0x61c000",
+      "size": "0x400",
+      "sha256": "b22111ab5d6e98b6f7d927262c6ec72bf1071484c08278997991f66f3af0fea0",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay42",
+          "logical_id": 0,
+          "semaphore": "0x42",
+          "address": "0x13c0000",
+          "size": "0xa6240",
+          "dat_offset": "0x4cc25c",
+          "sha256": "3ed51f5edd15a1f42e92b61c5758ddb0ad29053c756e1033063809c95630062f"
+        },
+        {
+          "name": "overlay44",
+          "logical_id": 2,
+          "semaphore": "0x44",
+          "address": "0x1480000",
+          "size": "0x1c8e0",
+          "dat_offset": "0x58c25c",
+          "sha256": "e8530c424f6d1df8876baa73871596784fb007a6a65c5cd50c332cc31a9f4532"
+        },
+        {
+          "name": "overlay45",
+          "logical_id": 3,
+          "semaphore": "0x45",
+          "address": "0x14a0000",
+          "size": "0xdcb60",
+          "dat_offset": "0x5ac25c",
+          "sha256": "0d49b7240d908a286ea8b64e0fe16ed916b1cbbdbbbd143c937518d05a27edc0"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x100s-121"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "x100s-121",
+    "private_overlays": [
+      "x100s-121-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "x100s-121"
+}

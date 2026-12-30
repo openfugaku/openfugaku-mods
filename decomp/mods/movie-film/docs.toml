@@ -1,0 +1,17 @@
+manual_page = 'movie-recording'
+
+[[feature]]
+id = 'movie_film'
+menu = 'movie_film_item'
+group = 'videography'
+order = 11
+icon = 'movie'
+summary = 'Choose a film simulation for movies independently of photos.'
+[[card]]
+menu = 'movie_film_item'
+summary = 'Choose the movie look. F-Log takes precedence while enabled.'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'MOVIE SET-UP']
+page = 'movie-recording'
+summary = "Adjust settings for movie recording."

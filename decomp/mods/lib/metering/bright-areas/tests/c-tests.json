@@ -1,0 +1,7 @@
+{
+  "bright-areas": {
+    "sources": ["bright_areas_check.c", "../bright_areas.c"],
+    "includes": ["../include", "../../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

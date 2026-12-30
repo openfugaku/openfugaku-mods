@@ -1,0 +1,7 @@
+{
+  "name": "custom-setting-extras-fixture",
+  "description": "Test fixture: one FM_CUSTOM_EXTRA value and a command mailbox that runs the stock custom-setting operations",
+  "targets": [
+    "xt3-511"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "lut_convert_transaction": {
+    "sources": [
+      "transaction_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../include",
+      "../../../../cardio/include",
+      "../../../../event/include",
+      "../../../../extension/include",
+      "../../../../tasks/include",
+      "../../../../lifetime/tasks/include",
+      "../../../../lifetime/include",
+      "../../../../stack-budget/include",
+      "../../../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET=1",
+      "-DLUTS_XPP_CONVERT_STORAGE_WRITE_FULL_STATUS=3"
+    ]
+  }
+}

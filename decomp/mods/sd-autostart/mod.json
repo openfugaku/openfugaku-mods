@@ -1,0 +1,212 @@
+{
+  "name": "sd-autostart",
+  "description": "Install or remove the SD autostart patch of internal flash block 0 on the GFX100S 2.13, X-T20 2.11, X-T2 4.41, X-T3 5.11, X-T30 2.01, X-T4 2.12, X-Pro3 2.00, X-E4 2.01 and X-S10 3.11: a normal power-on loads a flash-loader SD card's ffboot.bin when present and valid, else boots stock. Chosen in FUJIMOD/SETTINGS.JSN (sd_autostart), result in FUJIMOD/AUTOSTRT.TXT",
+  "targets": [
+    "gfx100s-213",
+    "xt20-211",
+    "xt2-441",
+    "xt3-511",
+    "xt30-201",
+    "xt4-212",
+    "xpro3-200-xp4",
+    "xe4-201",
+    "xs10-311"
+  ],
+  "sources": [
+    "sd_autostart.c",
+    "sd_autostart_flash.c",
+    "sd_autostart_card.c",
+    "sd_autostart_message.c",
+    "backup_none.c",
+    "battery_none.c",
+    "redraw_none.c"
+  ],
+  "libs": [
+    "event",
+    "lifetime",
+    "settings",
+    "xpp-settings",
+    "cardio",
+    "checksum",
+    "osd-image",
+    "menu/screen-overlays"
+  ],
+  "target_requires_mods": {
+    "xt20-211": ["internal-data-backup"],
+    "xt2-441": ["internal-data-backup"],
+    "gfx100s-213": ["internal-data-backup"],
+    "xs10-311": ["internal-data-backup"],
+    "xt4-212": ["internal-data-backup"]
+  },
+  "configurable": {
+    "FM_SD_AUTOSTART_RECOVERY_ONLY": {"values": [0, 1], "default": 0}
+  },
+  "xpp": {
+    "sources": ["setup_xpp.c", "sd_autostart_flash.c"],
+    "asset_generators": true,
+    "libs": ["fujimod-setup", "fujimod-page", "menu-setup", "camera-state", "lifetime", "cardio", "checksum"]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["setup_xpp.c"]
+    }
+  },
+  "xp4_targets": {
+    "gfx100s-213": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "sd_autostart_backup.c",
+        "battery_none.c",
+        "gfx100s/redraw.c",
+        "xt4/boot_setup.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays",
+        "menu",
+        "menu-setup"
+      ]
+    },
+    "xt3-511": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "backup_none.c",
+        "battery_none.c",
+        "redraw_none.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays"
+      ]
+    },
+    "xt30-201": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "backup_none.c",
+        "battery_none.c",
+        "redraw_none.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays"
+      ]
+    },
+    "xt4-212": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "sd_autostart_backup.c",
+        "sd_autostart_battery.c",
+        "redraw_none.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays",
+        "menu"
+      ]
+    },
+    "xe4-201": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "backup_none.c",
+        "battery_none.c",
+        "redraw_none.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays",
+        "menu"
+      ]
+    },
+    "xs10-311": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "sd_autostart_backup.c",
+        "sd_autostart_battery.c",
+        "redraw_present.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays",
+        "menu"
+      ]
+    },
+    "xpro3-200-xp4": {
+      "sources": [
+        "sd_autostart.c",
+        "sd_autostart_flash.c",
+        "sd_autostart_card.c",
+        "sd_autostart_message.c",
+        "backup_none.c",
+        "battery_none.c",
+        "redraw_present.c",
+        "xt4/boot_setup.c"
+      ],
+      "libs": [
+        "event",
+        "lifetime",
+        "settings",
+        "xpp-settings",
+        "cardio",
+        "checksum",
+        "osd-image",
+        "menu/screen-overlays",
+        "menu",
+        "menu-setup"
+      ]
+    }
+  }
+}

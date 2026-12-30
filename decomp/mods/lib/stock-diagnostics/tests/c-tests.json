@@ -1,0 +1,7 @@
+{
+  "stock_diagnostics_scan": {
+    "sources": ["scan_check.c", "../scan.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

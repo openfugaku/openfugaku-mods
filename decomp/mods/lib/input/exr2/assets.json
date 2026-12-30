@@ -1,0 +1,16 @@
+{
+  "prefix": "input_positions",
+  "generate": [{
+    "script": "gen_positions.py",
+    "target": true,
+    "generated_inputs": {
+      "--native-state": {
+        "owner": "lib-resources/native-state",
+        "file": "native_state_target.h"
+      }
+    }
+  }, {
+    "script": "gen_key_states.py",
+    "target": true
+  }]
+}

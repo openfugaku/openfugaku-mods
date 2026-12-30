@@ -1,0 +1,16 @@
+{
+  "description": "Opt-in Q/Fn enrollment from context-independent native menu declarations, resolved by declaration name.",
+  "sources": [
+    "../qfn_menu.c",
+    "../qfn_frontend.c"
+  ],
+  "libs": [
+    "menu",
+    "resources/qfn",
+    "resources/fn-scenes",
+    "menu/card-pages",
+    "stock-display",
+    "resources/native-state",
+    "spare-memory"
+  ]
+}

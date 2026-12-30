@@ -1,0 +1,79 @@
+{
+  "name": "recipe-qr-import",
+  "description": "Scan recipe share URLs in the X70 shooting mode; X-T20 backend with no UI (qr_scan_xpp.h)",
+  "targets": ["x70-110", "xt20-211"],
+  "requires_mods": ["recipes", "sd-boot-v2-runtime", "focalized-ui"],
+  "sources": ["capture.c", "drive.c", "live_view.c", "review.c", "settings_qr.c"],
+  "libs": [
+    "qr-action",
+    "recipe-files",
+    "libc",
+    "tasks",
+    "lifetime/tasks",
+    "actions",
+    "drive-modes",
+    "extension",
+    "work",
+    "lifetime/work",
+    "camera-state",
+    "menu",
+    "menu-driver",
+    "menu-shooting",
+    "menu-tree",
+    "focal-host",
+    "focal/components",
+    "settings-patch",
+    "shape-state",
+    "custom-settings",
+    "wifi"
+  ],
+  "symbols": [
+    "record_primary_halfword_source",
+    "s53c_display_buffers",
+    "overlay_initialize_resource_item",
+    "overlay_prepare_event_view",
+    "ui_current_operation_status",
+    "ui_input_settings",
+    "s54_s1_outcome",
+    "s54hx_configure_result_geometry",
+    "tu_0131fbe0_s53c_prepare_primary_display_buffer",
+    "sha256_vector"
+  ],
+  "flags": "-std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16",
+  "xpp": {
+    "requires_mods": ["recipes", "focalized-ui"]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["xpp/qr_scan_xpp.c"],
+      "sources": ["xpp/qr_scan_xpp.c"],
+      "libs": [
+        "libc",
+        "lifetime",
+        "memory/xpp/native-heap",
+        "lifetime/tasks",
+        "tasks",
+        "extension",
+        "live-view-handoff",
+        "event",
+        "stack-budget"
+      ],
+      "audit": {"modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"], "persistent_writes": []}
+    }
+  },
+  "extension": {
+    "name": "recipe-qr-import",
+    "sources": ["quirc_runtime.c", "scan.c", "payload.c"],
+    "flags": "-std=gnu99",
+    "libs": [
+      "libc",
+      "lifetime",
+      "quirc",
+      "heatshrink",
+      "base64url",
+      "recipe-share",
+      "tasks",
+      "stack-budget"
+    ]
+  }
+}

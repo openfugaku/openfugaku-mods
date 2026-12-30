@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "id": "xa3-222",
+  "model": "X-A3",
+  "model_slug": "x-a3",
+  "version": "2.22",
+  "generation": {
+    "sensor": "APS-C CMOS",
+    "processor": "Milbeaut EV9XES",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv5TEJ (ARM926EJ-S) ARM state; static instruction and section-table identification",
+    "ghidra_language": "ARM:LE:32:v5t",
+    "uncached_alias": "0xc0000000"
+  },
+  "source": {
+    "path": "firmware/x-a3/2.22/original/FWUP0011.DAT.zst",
+    "filename": "FWUP0011.DAT.zst",
+    "size": 10086949,
+    "sha256": "4e29ceebd09d9e54667ab39d9fd6e8b1d5af3a773c1daa18b2a70bd9ed5e27b3",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0011.DAT",
+      "size": 20633088,
+      "sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-a3-222-fh4cka27/FWUP0011.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-a3/",
+    "downloaded_at": "2026-10-25",
+    "release_date": "2023-04-27",
+    "container": "LEN"
+  },
+  "unpack": {
+    "method": "len-sections",
+    "sections": [
+      {
+        "header_offset": 0,
+        "dat_offset": 256,
+        "size": 6721536,
+        "sha256": "6198be3681861362603aadb903a5374c71f5930778ca4e2e252bfa68c40ec333",
+        "header_sha256": "489345085376ae2f618d7c9c785873b7578a16a132e1448f58e3e7a9055ec47a",
+        "fields": {
+          "LENGTH": "6721536",
+          "VER": "C5931-v98",
+          "DVR": "2.22",
+          "SUM": "826359019"
+        }
+      },
+      {
+        "header_offset": 6721792,
+        "dat_offset": 6722048,
+        "size": 13751296,
+        "sha256": "3a2a63ef22a508b32bccd3f5625943101d8a588cd8a175db6eeab110401fad9c",
+        "header_sha256": "b355b920b8cba0cd93fe31ef3e2cad4cf7dc015dea77b4863aa0e6e07ad6bb13",
+        "fields": {
+          "LENGTH": "13751296",
+          "VER": "C5931-v98",
+          "DVR": "2.22",
+          "SUM": "1047697821",
+          "OFFSET": "19922944"
+        }
+      },
+      {
+        "header_offset": 20473344,
+        "dat_offset": 20473600,
+        "size": 131072,
+        "sha256": "9f86883620c543c8cdd99bffeeecfc9d7b495f262f89da67f20605b4b3899193",
+        "header_sha256": "d32adadf1632f76dd0a9dff2ec18506626b5021ebc03ac7add5830e02b733593",
+        "fields": {
+          "LENGTH": "131072",
+          "VER": "C5931-v98",
+          "DVR": "2.22",
+          "SUM": "3718610"
+        }
+      },
+      {
+        "header_offset": 20604672,
+        "dat_offset": 20604928,
+        "size": 4096,
+        "sha256": "45f75086b06dd922c8bde453b844849e92a9a9ad6a64b5f131f8c2a3009454fc",
+        "header_sha256": "d3c6114d77c01bbf56f179760fcfb4ecef8e5ea5c813a3b1bbbc92e4f3ca8e14",
+        "fields": {
+          "LENGTH": "4096",
+          "VER": "C5931-v98",
+          "SUM": "2523"
+        }
+      },
+      {
+        "header_offset": 20609024,
+        "dat_offset": 20609280,
+        "size": 23808,
+        "sha256": "9017cb4cc3290c93453de2c537704fdc3b5fcb7877d620111d6eef19e89f7c23",
+        "header_sha256": "c620026df2df6a4e2b0b76d8d6dbd6ab878d17921be8987ec96dec87adbb4d9a",
+        "fields": {
+          "LENGTH": "23808",
+          "VER": "C5931-v98",
+          "SUM": "2371904"
+        }
+      }
+    ],
+    "executable_mapping": {
+      "method": "ghs-secinfo-lzss",
+      "section_index": 0,
+      "secinfo_offset": "0x1000",
+      "secinfo_size": "0x700",
+      "rom_base": "0x10000000",
+      "entry_point": "0x2000",
+      "sections": [
+        {
+          "name": "vector",
+          "section_offset": "0x0",
+          "packed_size": 68,
+          "packed_sha256": "b8e4a5b47f5403ec723d19b8339f652a0326f646ff7750173ea4c0de26ab7bdb",
+          "base": "0x0",
+          "size": 68,
+          "sha256": "b8e4a5b47f5403ec723d19b8339f652a0326f646ff7750173ea4c0de26ab7bdb",
+          "executable": true,
+          "compression": "raw section bytes"
+        },
+        {
+          "name": "itcm",
+          "section_offset": "0x80",
+          "packed_size": 236,
+          "packed_sha256": "9552d983896bf25b6f9a9074a2e43d20af720976fb84ba20ae9a8d606ced2619",
+          "base": "0x80",
+          "size": 236,
+          "sha256": "9552d983896bf25b6f9a9074a2e43d20af720976fb84ba20ae9a8d606ced2619",
+          "executable": true,
+          "compression": "raw section bytes"
+        },
+        {
+          "name": "secinfo",
+          "section_offset": "0x1000",
+          "packed_size": 1792,
+          "packed_sha256": "b38bc9dd2d7ce37a80cff3dd909dbde2f633c340f3a3f02a2debfce6605cfd1d",
+          "base": "0x1000",
+          "size": 1792,
+          "sha256": "b38bc9dd2d7ce37a80cff3dd909dbde2f633c340f3a3f02a2debfce6605cfd1d",
+          "executable": false,
+          "compression": "raw section bytes"
+        },
+        {
+          "name": "syscall",
+          "section_offset": "0x1800",
+          "packed_size": 12,
+          "packed_sha256": "f5ecea818fd68dc7af46d56a7d304ccf5db09630579a782fe22234c10731f9c1",
+          "base": "0x1800",
+          "size": 12,
+          "sha256": "f5ecea818fd68dc7af46d56a7d304ccf5db09630579a782fe22234c10731f9c1",
+          "executable": true,
+          "compression": "raw section bytes"
+        },
+        {
+          "name": "text",
+          "section_offset": "0x2000",
+          "packed_size": 3633347,
+          "packed_sha256": "d66f4844099f49f2a30d9ef784e427f30fd16a5c372278f3dd4ebf9eb145e81c",
+          "base": "0x2000",
+          "size": 5334680,
+          "sha256": "296a56b32cebbfaacd1cc53e967e1dd9c748a9402ef7f5cea200427fa0938ad9",
+          "executable": true,
+          "compression": "ghs-lzss"
+        },
+        {
+          "name": "rodata",
+          "section_offset": "0x379800",
+          "packed_size": 2954699,
+          "packed_sha256": "f688c7192b911f98976fa030375b11899ad9399608112f359df0f3357bd7f0df",
+          "base": "0x518800",
+          "size": 8872684,
+          "sha256": "23b494641285463b4b6d34659df29a555b7e461543db24f38e43b0b544354693",
+          "executable": false,
+          "compression": "ghs-lzss"
+        },
+        {
+          "name": "data",
+          "section_offset": "0x64b000",
+          "packed_size": 121891,
+          "packed_sha256": "ba438cd73e7e641f303718288deb608edc803ce43778fe97e002c42ebfc812a7",
+          "base": "0xc0d8f000",
+          "size": 291688,
+          "sha256": "c40f4863c5754f342fcf8d9071a88ce4125420c3a0de535b981b3ccec7c3f4db",
+          "executable": false,
+          "compression": "ghs-lzss"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xa3-222"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "configuration_id": "xa3-222",
+  "walkthrough": {
+    "path": "firmware/x-a3/2.22/walkthrough.json",
+    "sha256": "eccfb41a682b4fe45cbbb9bb33cc4a4cd22de8e367f9f5a80b2e04e91b533285"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "A feature that reshapes the saved still: the geometry it selects, and the body's still pipeline that takes it.",
+  "prefix": "FM_StillShape"
+}

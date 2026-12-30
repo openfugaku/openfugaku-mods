@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "firmware": "xt3-511",
+ "base_symbol": "ui_input_settings",
+ "symbol": "input_settings",
+ "fields": {
+  "photometry": {
+   "offset": "0x58",
+   "bytes": 1,
+   "settings": [
+    "UI_SETP_PHOTOMETRYMODE"
+   ],
+   "setter": "0xffd6c4"
+  },
+  "iso": {
+   "offset": "0x72",
+   "bytes": 1,
+   "settings": [
+    "UI_SETP_ISO"
+   ],
+   "setter": "0xffed54"
+  },
+  "exposure": {
+   "offset": "0x76",
+   "bytes": 1,
+   "signed": true,
+   "settings": [
+    "UI_SETP_EXPOSURE"
+   ],
+   "setter": "0xfff50c"
+  },
+  "shutter_speed": {
+   "offset": "0x7c",
+   "bytes": 1,
+   "settings": [
+    "UI_SETP_SHUTTER_SPEED"
+   ],
+   "setter": "0xfffa50"
+  }
+ }
+}

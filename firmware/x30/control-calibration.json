@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "nand_configuration": {
+    "x30-103": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "d0d98559777ffc0934695138a471e0796ccf4080e4439e3cc28d98c11eb02d81"
+    }
+  },
+  "basis": "No camera capture holds this body's configuration words. The stock firmware loads its configuration from NAND byte 0xe0000 of the NAND base the graph presents (the registry DAT at byte 0xe025c, inverted). A 2026-11-05 strict emulator boot to REC held configuration RAM (pointer 0xc1d18c -> 0x42068000) equal to these 0x4000 bytes except runtime-written offsets 0xd8, 0x204, 0x205 and 0x237. Generated host observations verify every used ADC window word against the running firmware before pressing a contact. These are update-image values, not a measured unit calibration."
+}

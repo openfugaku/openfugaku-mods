@@ -1,0 +1,7 @@
+{
+  "shutter-range": {
+    "sources": ["shutter_range_check.c", "../shutter_range.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

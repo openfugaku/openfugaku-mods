@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "x70-110",
+ "registration": {
+  "address": "0x9c94d4",
+  "size": 44,
+  "sha256": "abec102e10129c07c86da3818b40686ca20f2d81d0e47726f423f26911bca801"
+ },
+ "producer": {
+  "address": "0x9c8fe0",
+  "size": 264,
+  "sha256": "e9d6dbab3458e6c67265073b4e0a3af9189c01bdfda2c275bc3398f8db53bf93"
+ },
+ "wrapper": {
+  "address": "0x9c9468",
+  "size": 28,
+  "sha256": "4a358759731df02e53d91611f5ef1744cbc7dfc7a1a6931dc4fac9d2efe983af"
+ }
+}

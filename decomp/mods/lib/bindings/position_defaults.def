@@ -1,0 +1,14 @@
+/* Default position values for settings whose base or zero is not evident
+ * from their native numbers (controls/DESIGN.md, UI). Values are native
+ * value names from the stock action catalog.
+ *   POSITION_BASE(ACTION, "name")  first value upward from the low end
+ *   POSITION_ZERO(ACTION, "name")  middle-notch value of a signed setting
+ *   POSITION_AUTO(ACTION, "name")  the Auto lever's AUTO value
+ *   POSITION_LEVER_PAIR(ACTION, "auto", "manual")  named values for both stops */
+POSITION_BASE(ISO, "8")
+POSITION_AUTO(ISO, "28")
+POSITION_ZERO(NR, "2")
+POSITION_AUTO(WHITE_BALANCE, "0")
+POSITION_AUTO(DRANGE, "0")
+/* UI_SETP_FLASH option keys: FORCED FLASH and SUPPRESSED FLASH. */
+POSITION_LEVER_PAIR(FLASH, "1", "2")

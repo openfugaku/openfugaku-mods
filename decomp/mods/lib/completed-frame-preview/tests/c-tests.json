@@ -1,0 +1,17 @@
+{
+  "policy": {
+    "sources": ["policy_check.c", "../policy.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stop_word": {
+    "sources": ["stop_word_check.c"],
+    "includes": ["../xp5"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-pthread"]
+  },
+  "pool_fit": {
+    "sources": ["pool_fit_check.c", "../xp5/pool_fit.c"],
+    "includes": ["../xp5"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

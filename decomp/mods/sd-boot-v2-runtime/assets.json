@@ -1,0 +1,4 @@
+{
+  "prefix": "sd_boot_v2_runtime",
+  "generate": [{"script": "gen_release_identity.py", "target": true}]
+}

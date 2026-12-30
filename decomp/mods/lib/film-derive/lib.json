@@ -1,0 +1,12 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_film_derive.py"],
+  "description": "A film's table over the RGB cube computed from its channel curves, COLOR's level and a stored post-COLOR table (include/film_derive.h). No camera maps, allocation or device access.",
+  "long_computations": ["film_derive_before", "film_derive_nodes", "film_derive_then"],
+  "flags": "-O2",
+  "aliases": {},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

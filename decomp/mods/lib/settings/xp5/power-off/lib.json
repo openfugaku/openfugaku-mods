@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: finishes a pending save before stock unmounts the SD card at power off.",
+  "stock_package": "target"
+}

@@ -1,0 +1,28 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: HIGHLIGHT and RAW HIGHLIGHT in stock's PHOTOMETRY setting, its names, rows, icons and Exif.",
+  "prefix": "FM_Exposure",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target",
+  "stock_fallbacks": [
+    {
+      "tables": ["ui_photometry_conversion"],
+      "values": [3],
+      "stock": "MULTI",
+      "targets": {
+        "x70-110": "Executed: decomp/mods/highlight-meter/rollback.md.",
+        "xe2-411": "Executed: decomp/mods/highlight-meter/rollback.md, X-E2 4.11.",
+        "xe2s-111": "Static: decomp/mods/highlight-meter/rollback.md, other bodies.",
+        "xt10-131": "Static: decomp/mods/highlight-meter/rollback.md, other bodies."
+      }
+    },
+    {
+      "tables": ["ui_photometry_conversion"],
+      "values": [4],
+      "stock": "MULTI",
+      "targets": {
+        "x70-110": "Static: decomp/mods/highlight-meter/rollback.md, RAW HIGHLIGHT."
+      }
+    }
+  ]
+}

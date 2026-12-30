@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "xt3-511",
+  "model": "X-T3",
+  "model_slug": "xt3",
+  "version": "5.11",
+  "boot_reference": "x100v-301",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/xt3/5.11/original/FWUP0019.DAT",
+    "filename": "FWUP0019.DAT",
+    "size": 50136252,
+    "sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t3-511-t3j28rmw/FWUP0019.DAT",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "flash_dat_bias": "0x274",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "sha256": "7cd5f9f8cce57fc3d9100bf303ac01ae74735e5daa7392138ef73759a343d673",
+        "header_word_bits": 32,
+        "base": "0xf21000",
+        "initialized_size": "0x5e8000",
+        "executable": true
+      },
+      {
+        "name": "stream-00540274",
+        "dat_offset": "0x540274",
+        "sha256": "caa261813993aa407a9a7de5c6ebaa3f187c3926834fcb63a2b309681a50740a",
+        "header_word_bits": 32,
+        "base": "0x1b4e000",
+        "initialized_size": "0x7d8000",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x140274",
+        "base": "0xd20000",
+        "size": "0x400",
+        "sha256": "1e1b417d2ae61e74b860e2ce899041d61e45aca2528b45532cd802b808145bec",
+        "executable": false,
+        "basis": "Section table roots at DAT0x140274 point to RAM0xd20040/0xd201ec; 9-word rows independently agree with kernel and both resident streams."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x160274",
+        "base": "0xd20400",
+        "size": "0x2acc0",
+        "sha256": "4c92151d95163748e3bf1d21dd4e2c4b3cb66315d8ba6d5fda19ca5b2e8e2a23",
+        "executable": true,
+        "basis": "Section-table row3 at DAT0x140344 gives load0xd20400,size0x2acc0,flash0x160000. Common DAT bias0x274; application 0x11316d4/0x1131774 selects this function table."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1e0274",
+        "base": "0xe20400",
+        "size": "0x2acc0",
+        "sha256": "e70a3991014bc2e2a970f910a5d49dd43f1c5669636d93eadd82ec2a91745304",
+        "executable": true,
+        "basis": "Section-table row4 at DAT0x140368 gives load0xe20400,size0x2acc0,flash0x1e0000; same application selects this function table."
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x1800274",
+        "base": "0x1e0000",
+        "size": "0x57e238",
+        "sha256": "a7db8fd4ccbba79a7b47efd86accd5ed8bf42a220e23632c4216ee6e1c3ef0a7",
+        "executable": false,
+        "basis": "Section-table row1 at DAT0x1402d8 gives load0x1e0000,size0x57e238,flash0x1800000,uncompressed."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x1dc0274",
+        "base": "0x7e0000",
+        "size": "0xa3ebd",
+        "sha256": "748de5756e3114a56ce6baeb86fd321e3ff2a036dd882a654d53c96534f8f844",
+        "executable": false,
+        "basis": "Section-table row2 at DAT0x1402fc gives load0x7e0000,size0xa3ebd,flash0x1dc0000,uncompressed. Payload starts FDL Font."
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1b280",
+        "entry_point": "0x578a8",
+        "sha256": "7357d741111e8367643795a5cf34666812fe09f91d3265e093dbff29bac5e71f",
+        "executable": true,
+        "diagnostic_entry_labels": {
+          "0x41f6c": "ThreadX kernel enter",
+          "0x441ac": "ThreadX thread create",
+          "0x400c8": "ThreadX scheduler",
+          "0x1147a4c": "initial application thread"
+        },
+        "diagnostic_words": {
+          "ThreadX created count": "0x5b704"
+        }
+      },
+      {
+        "name": "overlay-arena",
+        "method": "extent",
+        "dat_offset": "0x9c0274",
+        "base": "0x33b1000",
+        "initialized_size": "0x90e000",
+        "entry_point": "0x33b1008",
+        "sha256": "72178b9fff8a9931cc352d6400a578dad9483dedff317eb31b96b50f5cf9208a",
+        "executable": true,
+        "basis": "stock load map"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt3-511",
+    "menu_tree_capture": "firmware/xt3/5.11/menu-tree-capture.txt",
+    "menu_tree": "firmware/xt3/5.11/menu-tree.generated.json",
+    "menu_parity": "firmware/xt3/5.11/menu-parity.json",
+    "menu_parity_allowlist": "firmware/xt3/5.11/menu-parity-allowlist.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "configuration_id": "xt3-511",
+  "walkthrough": {
+    "path": "firmware/xt3/5.11/walkthrough.json",
+    "sha256": "0b1e2f79396e9d218c4855e49084c50a43417b4165ba9a5f774016e49a8ddb7b"
+  }
+}

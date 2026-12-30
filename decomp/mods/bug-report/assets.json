@@ -1,0 +1,1 @@
+{"prefix":"bug_report","generate":[{"script":"build_identity.py","ninja_plan":"build_identity_inputs.py"},{"script":"input_contract.py","target":true}]}

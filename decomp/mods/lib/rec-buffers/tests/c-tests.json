@@ -1,0 +1,8 @@
+{
+  "leases": {
+    "sources": ["../buffers.c", "check.c"],
+    "includes": ["../include", "../../fixed-memory/include", "../../record-memory/include", "../../camera-state/include",
+                 "../../event/include", "../../cardio/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "description": "FUJIMOD SET-UP's Wi-Fi, update check and download jobs and the clock they date by; ota-update links them and provides include/fm_setup_update_platform.h.",
+  "sources": [
+    "clock.c",
+    "wifi.c",
+    "update.c"
+  ],
+  "libs": [
+    "fujimod-setup",
+    "event",
+    "lifetime",
+    "net-platform",
+    "net-worker",
+    "wifi-control",
+    "restart",
+    "corehttp",
+    "nuttx-net",
+    "ota-client",
+    "sd-boot-v2-store",
+    "text-entry",
+    "stack-budget"
+  ],
+  "soc_libs": {
+    "exr2": [],
+    "xpp": ["sd-boot-v2-restart/xpp"]
+  },
+  "xpp": {
+    "libs": [
+      "fujimod-setup",
+      "event",
+      "lifetime",
+      "net-platform",
+      "net-worker",
+      "wifi-control",
+      "restart",
+      "corehttp",
+      "nuttx-net",
+      "ota-client",
+      "sd-boot-v2-store",
+      "text-entry",
+      "sd-boot-v2-restart/xpp"
+    ]
+  },
+  "architectures": [
+    "arm32"
+  ],
+  "architecture_flags": {
+    "arm32": "-Imodinc/../lib/nuttx-net/private/arm"
+  }
+}

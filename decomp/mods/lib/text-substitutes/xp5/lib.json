@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock text lookup, hooked at its entry (NOTES.md).",
+  "prefix": "FM_StockTextXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "events": [
+    "FM_StockTextAsked"
+  ]
+}

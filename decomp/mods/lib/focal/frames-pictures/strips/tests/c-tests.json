@@ -1,0 +1,7 @@
+{
+  "focal-picture-strips": {
+    "sources": ["strips_check.c", "../strips.c"],
+    "includes": ["../include", "../../../../rect/include", "../../../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

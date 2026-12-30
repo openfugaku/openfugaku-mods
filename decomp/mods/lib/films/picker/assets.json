@@ -1,0 +1,4 @@
+{
+  "prefix": "film",
+  "generate": [{"script": "generate.py", "target": true}]
+}

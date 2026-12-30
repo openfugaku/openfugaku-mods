@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "The proportion ASPECT RATIO selects: what it offers, what the camera takes, and where the choice is kept.",
+  "prefix": "FM_AspectChoice"
+}

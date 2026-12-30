@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Packed GVFF artwork: large line drawings stored in about a third of the bytes and expanded a few paths at a time",
+  "flags": "-std=gnu99",
+  "tests": ["tests/test_packed.py"]
+}

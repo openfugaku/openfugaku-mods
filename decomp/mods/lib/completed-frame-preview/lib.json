@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "A completed-frame Movie preview on the rear LCD: each new live picture is rendered by the feature's function into a private frame on worker threads, and the LCD is handed the newest finished frame while F-Log2 Movie is on the rear LCD. The start, show and drain decisions (policy.c) are shared; the body's implementation leases the memory, runs the threads and fills the decisions' view.",
+  "prefix": "FM_FramePreview"
+}

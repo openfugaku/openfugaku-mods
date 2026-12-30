@@ -1,0 +1,376 @@
+{
+  "schema": 3,
+  "flows": [
+    {
+      "name": "Shooting tools reel",
+      "reel": "shooting",
+      "guides": [
+        "aspect-ratio/reel/shooting"
+      ],
+      "coverage": {
+        "aspect-ratio/reel/shooting": {
+          "settings": [],
+          "scenarios": [
+            "reel-wide-playback"
+          ],
+          "parts": [
+            "aspect-ratio/reel/highlight",
+            "aspect-ratio/reel/raw_teleconverter"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Image looks and recipes reel",
+      "reel": "looks",
+      "guides": [
+        "recipes/reel/looks"
+      ],
+      "coverage": {
+        "recipes/reel/looks": {
+          "settings": [],
+          "scenarios": [
+            "reel-recipe-halation-playback"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Controls and system reel",
+      "reel": "controls",
+      "guides": [
+        "controls/reel/controls"
+      ],
+      "coverage": {
+        "controls/reel/controls": {
+          "settings": [],
+          "scenarios": [
+            "reel-aspect-on-ev-dial"
+          ],
+          "parts": [
+            "controls/reel/updates"
+          ]
+        }
+      }
+    },
+    {
+      "name": "OTA update",
+      "guides": [
+        "lib-fujimod-setup-page/setup/wifi_updates"
+      ],
+      "coverage": {
+        "lib-fujimod-setup-page/setup/wifi_updates": {
+          "settings": [],
+          "scenarios": [
+            "wifi-joins-and-update-downloads",
+            "update-staged-for-restart"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recipes",
+      "guides": [
+        "recipes/root/save_current_as_new",
+        "recipes/setting/select_current"
+      ],
+      "coverage": {
+        "recipes/root/save_current_as_new": {
+          "settings": [],
+          "scenarios": [
+            "saved-recipe-is-current"
+          ]
+        },
+        "recipes/setting/select_current": {
+          "settings": [],
+          "scenarios": [
+            "selected-recipe-is-current-and-applied"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Aspect ratio",
+      "guides": [
+        "aspect-ratio/live_preview/aspect_ratio"
+      ],
+      "coverage": {
+        "aspect-ratio/live_preview/aspect_ratio": {
+          "settings": [
+            {
+              "item": "aspect-ratio/shape_aspect_item",
+              "options": "native-offered"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "Film simulations",
+      "guides": [
+        "film-sims/hero/film_simulation"
+      ],
+      "coverage": {
+        "film-sims/hero/film_simulation": {
+          "settings": [
+            {
+              "menu": "ui_shooting_menu_node",
+              "key": 22,
+              "anchor": "shooting_film_simulation",
+              "options": "native-offered"
+            }
+          ],
+          "scenarios": [],
+          "parts": [
+            "film-sims/hero/stock_color_films",
+            "film-sims/hero/stock_monochrome_films",
+            "film-sims/hero/neutral_acros_and_card_films"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Film Borders",
+      "guides": [
+        "film-borders/negative/negative_enabled"
+      ],
+      "coverage": {
+        "film-borders/negative/negative_enabled": {
+          "settings": [
+            {
+              "item": "film-borders/negative_item"
+            }
+          ],
+          "scenarios": [],
+          "parts": [
+            "film-borders/negative/negative_disabled"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Framing guideline",
+      "guides": [
+        "framing-guideline/framing_guideline/framing_guidelines"
+      ],
+      "coverage": {
+        "framing-guideline/framing_guideline/framing_guidelines": {
+          "parts": [
+            "framing-guideline/framing_guideline/proportion_guidelines",
+            "framing-guideline/framing_guideline/spiral_guidelines"
+          ],
+          "settings": [
+            {
+              "item": "framing-guideline/shape_guideline_item"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "Surround view",
+      "guides": [
+        "surround-view/live_preview/surround_view"
+      ],
+      "coverage": {
+        "surround-view/live_preview/surround_view": {
+          "settings": [
+            {
+              "item": "surround-view/shape_surround_item"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "Unlocked controls",
+      "guides": [
+        "controls/hero/ev_dial"
+      ],
+      "coverage": {
+        "controls/hero/ev_dial": {
+          "settings": [
+            {
+              "item": "controls/bindings_action_row"
+            }
+          ],
+          "scenarios": [
+            "ev-dial-assignments-persist"
+          ],
+          "parts": [
+            "controls/hero/ev_assignment_af_mode",
+            "controls/hero/ev_assignment_aperture",
+            "controls/hero/ev_assignment_drange",
+            "controls/hero/ev_assignment_drive",
+            "controls/hero/ev_assignment_exposure_compensation",
+            "controls/hero/ev_assignment_facedetect",
+            "controls/hero/ev_assignment_film_simulation",
+            "controls/hero/ev_assignment_flash",
+            "controls/hero/ev_assignment_flash_com",
+            "controls/hero/ev_assignment_focus_mode",
+            "controls/hero/ev_assignment_highlight",
+            "controls/hero/ev_assignment_iso",
+            "controls/hero/ev_assignment_mf_assist_and_peaking",
+            "controls/hero/ev_assignment_nr",
+            "controls/hero/ev_assignment_photometrymode",
+            "controls/hero/ev_assignment_pixel",
+            "controls/hero/ev_assignment_quality",
+            "controls/hero/ev_assignment_rec_adv_mode_filter",
+            "controls/hero/ev_assignment_selftimer",
+            "controls/hero/ev_assignment_shadow",
+            "controls/hero/ev_assignment_sharpness",
+            "controls/hero/ev_assignment_shutter_speed",
+            "controls/hero/ev_assignment_shutter_type",
+            "controls/hero/ev_assignment_stillcolor",
+            "controls/hero/ev_assignment_teleconverter",
+            "controls/hero/ev_assignment_wb_kelvin",
+            "controls/hero/ev_assignment_wb_tuning_b",
+            "controls/hero/ev_assignment_wb_tuning_r",
+            "controls/hero/ev_assignment_white_balance",
+            "controls/hero/ev_assignment_aspect_ratio",
+            "controls/hero/ev_assignment_digital_focal_length",
+            "controls/hero/ev_assignment_next_framing_guideline",
+            "controls/hero/ev_assignment_next_photometry",
+            "controls/hero/ev_assignment_raw_view",
+            "controls/hero/ev_assignment_select_recipe",
+            "controls/hero/ev_assignment_set_hyperfocal",
+            "controls/hero/ev_assignment_snap_focus",
+            "controls/hero/ev_assignment_snap_focus_distance",
+            "controls/hero/ev_assignment_software_nd",
+            "controls/hero/ev_assignment_surround_view",
+            "controls/hero/ev_assignment_stock"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Focalized UI",
+      "guides": [
+        "focalized-ui/hero/focalized_ui_shooting"
+      ],
+      "coverage": {
+        "focalized-ui/hero/focalized_ui_shooting": {
+          "settings": [],
+          "scenarios": ["focalized-list-and-popup", "focalized-tabs-and-editor"],
+          "parts": ["focalized-ui/hero/focalized_ui_setup"]
+        }
+      }
+    },
+    {
+      "name": "Film editor",
+      "guides": [
+        "film-editor/hero/film_editor"
+      ],
+      "coverage": {
+        "film-editor/hero/film_editor": {
+          "settings": [
+            {
+              "item": "film-editor/film_chroma_source",
+              "options": "editor-sources"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "Snap focus",
+      "guides": [
+        "snap-focus/hero/snap_focus"
+      ],
+      "coverage": {
+        "snap-focus/hero/snap_focus": {
+          "parts": [
+            "snap-focus/distance/off",
+            "snap-focus/distance/point_three_metres",
+            "snap-focus/distance/one_metre",
+            "snap-focus/distance/one_point_five_metres",
+            "snap-focus/distance/two_metres",
+            "snap-focus/distance/two_point_five_metres",
+            "snap-focus/distance/three_point_five_metres",
+            "snap-focus/distance/five_metres",
+            "snap-focus/distance/infinity",
+            "snap-focus/distance/hyperfocal"
+          ],
+          "settings": [
+            {
+              "item": "snap-focus/snap_focus_distance_item"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "ULTRAFINE",
+      "guides": [
+        "jpeg-max/hero/jpeg_sizes"
+      ],
+      "coverage": {
+        "jpeg-max/hero/jpeg_sizes": {
+          "settings": [
+            {
+              "menu": "ui_shooting_menu_node",
+              "key": 61
+            }
+          ],
+          "scenarios": [],
+          "parts": [
+            "jpeg-max/hero/quality_normal",
+            "jpeg-max/hero/quality_fine_raw",
+            "jpeg-max/hero/quality_normal_raw",
+            "jpeg-max/hero/quality_raw",
+            "jpeg-max/hero/quality_ultrafine_raw"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bug report",
+      "guides": [
+        "bug-report/hero/bug_report"
+      ],
+      "coverage": {
+        "bug-report/hero/bug_report": {
+          "settings": [{"item": "bug-report/bug_report_shortcut_item"}],
+          "scenarios": ["enabled-shortcut-opens-report"]
+        }
+      }
+    },
+    {
+      "name": "SD card name",
+      "guides": [
+        "sd-volume-name/card_name/card_name"
+      ],
+      "coverage": {
+        "sd-volume-name/card_name/card_name": {
+          "settings": [
+            {
+              "item": "sd-volume-name/sd_volume_name_item"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    },
+    {
+      "name": "Date folders",
+      "guides": [
+        "date-folders/date_folders/daily_folders"
+      ],
+      "coverage": {
+        "date-folders/date_folders/daily_folders": {
+          "settings": [
+            {
+              "item": "date-folders/date_folders_item"
+            }
+          ],
+          "scenarios": []
+        }
+      }
+    }
+  ]
+}

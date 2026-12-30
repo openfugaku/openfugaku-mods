@@ -1,0 +1,1 @@
+{"row_crew": {"sources": ["crews.c"], "includes": ["../include"], "flags": ["-std=gnu99", "-O2", "-Wall", "-Wextra", "-Werror"]}}

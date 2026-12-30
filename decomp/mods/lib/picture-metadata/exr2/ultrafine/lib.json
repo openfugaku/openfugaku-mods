@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: ULTRAFINE as the MakerNote quality name of a still, and its reader in playback.",
+  "prefix": "FM_PictureMetadata",
+  "stock_package": "target"
+}

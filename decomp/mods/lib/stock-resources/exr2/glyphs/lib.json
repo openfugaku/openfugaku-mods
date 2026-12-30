@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Drive the stock font engine on its UI task, restoring font settings and caller-owned scratch.",
+  "flags": "-O2",
+  "stock_package": "target"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "focus-stacking",
+  "layer": "feature",
+  "description": "FOCUS STACKING: after a FOCUS BKT series, with FOCUS BKT SETTING > FOCUS STACKING ON, the nearer shots are enlarged to match the farthest and their sharper parts mixed into one photo, saved at full size. In playback, RESIZE on any shot of a series stacks it again. A failed stack saves nothing; other photos are resized as stock does.",
+  "requires_mods": [
+    "focus-bkt",
+    "focalized-ui"
+  ],
+  "flags": "-Os -std=gnu99"
+}

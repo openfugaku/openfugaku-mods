@@ -1,0 +1,9 @@
+{
+  "prefix": "focal_latin_font",
+  "generate": [
+    {
+      "script": "bake_font.py",
+      "ninja_plan": "font_inputs.py"
+    }
+  ]
+}

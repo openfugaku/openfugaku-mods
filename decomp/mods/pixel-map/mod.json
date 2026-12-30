@@ -1,0 +1,7 @@
+{
+  "name": "pixel-map",
+  "layer": "feature",
+  "description": "PIXEL MAPPING: repairs the hot and stuck pixels listed in FUJIMOD/HOTPIX.TXT in every still (RAW and JPEG) with a second pass of the camera defect unit, with an OFF/ON row on the FUJIMOD page.",
+  "flags": "-std=gnu99 -Os",
+  "feature": {"key": 235}
+}

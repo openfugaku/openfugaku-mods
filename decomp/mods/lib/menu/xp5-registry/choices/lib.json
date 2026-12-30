@@ -1,0 +1,57 @@
+{
+  "description": "Stock binding for the shared XP5 choice editor on the X-E5 1.12 menu layout (X-E5, X-S20).",
+  "architectures": [
+    "aarch64"
+  ],
+  "sources": [
+    "choices.c",
+    "validity.S"
+  ],
+  "libs": [
+    "menu/xp5-registry",
+    "patching",
+    "lifetime"
+  ],
+  "target_fields": [
+    "menu_choice_template",
+    "menu_setting_1",
+    "menu_setting_2",
+    "menu_setting_3",
+    "menu_setting_4",
+    "menu_setting_5",
+    "menu_setting_6",
+    "menu_setting_7",
+    "menu_setting_8",
+    "menu_setting_9",
+    "menu_setting_10",
+    "menu_cursor_row_offset",
+    "menu_choice_draw",
+    "menu_list_draw",
+    "menu_choice_draw_first_site",
+    "menu_choice_draw_site_stride",
+    "menu_choice_draw_site_count",
+    "menu_choice_draw_row",
+    "menu_choice_title",
+    "menu_choice_empty_help_site",
+    "menu_choice_empty_help_word",
+    "menu_select_publish_fn2_call",
+    "menu_setting_validity_frame"
+  ],
+  "firmware_target_fields": {
+    "xe5-112": [
+      "menu_choice_help_rows",
+      "menu_setting_apply",
+      "menu_setting_apply_first_site",
+      "menu_setting_apply_second_site"
+    ]
+  },
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  },
+  "weak_calls": {
+    "FM_PlaybackButtons_prepare": "Provided by the playback buttons feature when installed.",
+    "FM_PlaybackButtons_enabled": "Provided by the playback buttons feature when installed.",
+    "FM_PlaybackButtons_assignment": "Provided by the playback buttons feature when installed.",
+    "FM_PlaybackButtons_setAssignment": "Provided by the playback buttons feature when installed."
+  }
+}

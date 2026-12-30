@@ -1,0 +1,35 @@
+manual_page = 'movie-recording'
+
+[[feature]]
+id = 'video_bitrate'
+menu = 'video_bitrate_fhd_item'
+group = 'videography'
+order = 12
+icon = 'movie'
+summary = "Choose the movie encoder's bitrate for FHD and 4K recordings."
+[[feature.controls]]
+menu = 'video_bitrate_fhd_item'
+primary = true
+targets = ['x30-103', 'x70-110']
+choices = ['STANDARD', '12Mbps', '16Mbps', '24Mbps']
+[[feature.controls]]
+menu = 'video_bitrate_fhd_item'
+primary = true
+targets = ['xs10-311', 'xt20-211']
+choices = ['STANDARD', '12Mbps', '16Mbps', '24Mbps', '50Mbps', '72Mbps', '100Mbps']
+[[feature.controls]]
+menu = 'video_bitrate_4k_item'
+targets = ['xs10-311', 'xt20-211']
+choices = ['STANDARD', '130Mbps', '160Mbps', '200Mbps']
+[[card]]
+menu = 'video_bitrate_fhd_item'
+targets = ['x30-103', 'x70-110']
+summary = 'Choose the FHD movie bitrate. Takes effect at the next recording.'
+[[card]]
+menu = 'video_bitrate_fhd_item'
+targets = ['xs10-311', 'xt20-211']
+summary = 'Choose the FHD movie bitrate. Takes effect at the next recording.'
+[[card]]
+menu = 'video_bitrate_4k_item'
+targets = ['xs10-311', 'xt20-211']
+summary = 'Choose the 4K movie bitrate. Takes effect at the next recording.'

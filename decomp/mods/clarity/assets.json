@@ -1,0 +1,17 @@
+{
+  "prefix": "clarity",
+  "backends": [
+    "arm32"
+  ],
+  "generate": [
+    {
+      "script": "icon.py",
+      "ninja_plan": "icon_inputs.py"
+    }
+  ],
+  "actions": {
+    "clarity.menu.icon": {
+      "resource": "clarity_icon"
+    }
+  }
+}

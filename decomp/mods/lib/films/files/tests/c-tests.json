@@ -1,0 +1,53 @@
+{
+  "sd-card-films": {
+    "sources": [
+      "files_check.c",
+      "../files.c",
+      "../numbers.c",
+      "../../../film-storage/document.c",
+      "../../../film-storage/file_name.c",
+      "../../../film-storage/records.c",
+      "../../../film-storage/tool_source.c",
+      "../../picker/film_user_table.c",
+      "../../picker/xpp/film_sources.generated.c",
+      "../../../cardio/fm_cardio_media.c",
+      "../../../cardio/fm_cardio_queue.c",
+      "../../../cardio/fm_cardio_files.c",
+      "../../../cardio/host/host.c",
+      "../../../event/dispatch.c",
+      "../../../json/json.c",
+      "../../../settings/json.c",
+      "../../../settings/generated/film.c"
+    ],
+    "includes": [
+      "../../../settings/tests/no-actions",
+      "../../../film-look-xpp/include", "../../live-policy/include",
+      "../include",
+      "../../include",
+      "../../xt20/include",
+      "../../picker/include",
+      "../../../film-storage/include",
+      "../../../film-engine/include",
+      "../../../cardio/include",
+      "../../../cardio/host/include",
+      "../../../cardio-job-engine/include",
+      "../../../event/include",
+      "../../../work/include",
+      "../../../json/include",
+      "../../../settings/include",
+      "../../../../include"
+    ],
+    "flags": ["-include", "fm_event_host.h", 
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-DFM_FILM_FILES_SD_CARD=1",
+      "-DFM_CARDIO_HOST_FILES=24",
+      "-DFM_CARDIO_HOST_BYTES=4096",
+      "-DX70_SETTINGS_PROCESSOR=\"xprocessor-pro\""
+    ]
+  }
+}

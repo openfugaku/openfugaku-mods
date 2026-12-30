@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Synchronous decode, horizontal resize and encode of independent JPEG strips.",
+  "prefix": "FM_JpegStrips"
+}

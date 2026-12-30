@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "The kinds of menu row, shared by the menu tree and stock's menu records. include/fm_menu_kind.h."
+}

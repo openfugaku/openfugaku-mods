@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "Source Sans 3's printable ASCII baked at the Focal theme's text sizes as filled pages of lib/glyphs' cache, for a body whose stock font no part reads",
+  "prefix": "Focal_LatinFont",
+  "tests": ["tests/test_font.py"],
+  "flags": "-O2 -std=gnu99"
+}

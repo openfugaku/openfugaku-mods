@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 completed-frame preview, retreat variant for a body without lib/lifetime: the hold is granted and holds nothing; the loader stops the preview through FM_FramePreview_stop_requested.",
+  "prefix": "FM_FramePreview",
+  "stock_package": "target"
+}

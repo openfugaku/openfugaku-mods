@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The shadow-copy filter of the XP5 film pickers: the stock list of each film setting occurrence and the copy's storage.",
+  "prefix": "FM_StockSettingsXp5FilmPicker",
+  "target_fields": ["film_lists", "film_list_q"]
+}

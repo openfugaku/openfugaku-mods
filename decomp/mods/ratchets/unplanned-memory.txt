@@ -1,0 +1,17 @@
+# Sources that still borrow spare memory without a plan record, and how many borrowing calls each has
+# (decomp/tools/mod_memory_plan.py). Counts only shrink: convert a call to FM_MEMORY_PLAN and FM_PLAN_RESERVE,
+# then lower the count or remove the line.
+bug-report/xpp/report_task.c 1
+bug-report/xpp/storage.c 1
+clarity-isp-probe/probe.c 5
+false-color/preview.c 1
+false-color/xpp/false_color.c 1
+focus-peaking/peaking.c 3
+lib/extension/loader.c 2
+lib/extension/x70-110/jpeg_memory.c 1
+lib/extension/xt10-131/extension_memory.c 1
+lib/nor-backup/nor_backup.c 1
+lib/picture-shape/xpp/still-crop/previews/packed.c 1
+raw-halation/xt3-511/raw_halation_xt3.c 1
+resizer-probe/probe.c 2
+touch-recorder/recorder.c 7

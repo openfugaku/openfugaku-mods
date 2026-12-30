@@ -1,0 +1,96 @@
+{
+  "description": "Checked stock font rasterization into the shared Focal glyph atlas",
+  "xp4_targets": {
+    "xe4-201": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xs10-311": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt3-511": {
+      "compile_flags": [
+        "-mlong-calls",
+        "-DFM_GLYPH_BUFFERS_IN_POOL"
+      ]
+    },
+    "xt4-212": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt30-201": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    }
+  },
+  "libs": [
+    "glyphs",
+    "libc"
+  ],
+  "target_libs": {
+    "xe4-201": [],
+    "xs10-311": [],
+    "xt3-511": [
+      "bulk-zero",
+      "memory"
+    ],
+    "xt20-211": [],
+    "xt2-441": [],
+    "xt4-212": [
+      "bulk-zero"
+    ],
+    "xt30-201": [
+      "bulk-zero"
+    ],
+    "xe3-132": []
+  },
+  "targets": [
+    "xe4-201",
+    "xs10-311",
+    "xt20-211",
+    "xt2-441",
+    "xt3-511",
+    "xt4-212",
+    "xt30-201",
+    "xe3-132"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "target_fields": [
+    "glyph_callback_task"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "xpp_targets": {
+    "xt20-211": {
+      "arm_fast_path": true,
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "FM_XppGlyphConfiguration",
+            "reader": "ov48b_mode_zero_configuration_reads"
+          },
+          {
+            "data": "FM_XppGlyphSavedConfiguration",
+            "reader": "ov48b_mode_zero_configuration_reads"
+          },
+          {
+            "data": "FM_XppGlyphSavedConfiguration",
+            "reader": "ov48b_play_configuration_reads"
+          }
+        ]
+      }
+    },
+    "xt2-441": {
+      "arm_fast_path": true
+    },
+    "xe3-132": {
+      "arm_fast_path": true
+    }
+  }
+}

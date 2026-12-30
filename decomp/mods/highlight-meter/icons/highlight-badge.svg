@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 42">
+  <title>HIGHLIGHT metering, XPP menu badge: drawn brackets around a six-arm asterisk, left in the record cell</title>
+  <path id="plate" fill="white" d="M0 0 L150 0 L150 42 L0 42 Z"/>
+  <path id="subject" fill="black" d="M10 2 L1 2 L1 40 L10 40 L10 36 L5 36 L5 6 L10 6 Z M49 2 L40 2 L40 6 L45 6 L45 36 L40 36 L40 40 L49 40 Z M27 24.47 L30.93 26.73 L32.93 23.27 L29 21 L32.93 18.73 L30.93 15.27 L27 17.53 L27 13 L23 13 L23 17.53 L19.07 15.27 L17.07 18.73 L21 21 L17.07 23.27 L19.07 26.73 L23 24.47 L23 29 L27 29 Z"/>
+</svg>

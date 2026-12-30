@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "The Focal runtime's frames provider on a display that keeps pictures: layout over baked glyphs, the batch, and the laid-out tree's damage painted as stock display pictures",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

@@ -1,0 +1,7 @@
+{
+  "evf-exposure-ladder": {
+    "sources": ["ladder_check.c", "../../lib/ladder-gauge/ladder_gauge.c"],
+    "includes": ["stub", "../../lib/ladder-gauge/include", "../../lib/stock-display/include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

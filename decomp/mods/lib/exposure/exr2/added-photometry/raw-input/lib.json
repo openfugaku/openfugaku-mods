@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the DYNAMIC RANGE and ISO RAW HIGHLIGHT exposes with, its saved value where stock's field is too narrow, and its RAW clipping point.",
+  "prefix": "FM_Exposure",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

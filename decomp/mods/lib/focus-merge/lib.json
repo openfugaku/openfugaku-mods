@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Focus stacking: compares pictures focused at different distances block by block and writes the mask that mixes each into the stack.",
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16"
+}

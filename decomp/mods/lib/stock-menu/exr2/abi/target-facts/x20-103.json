@@ -1,0 +1,15 @@
+{
+  "firmware_id": "x20-103",
+  "facts": {
+    "menu_event_codes": {
+      "value": {
+        "identity_through": 11,
+        "ranges": [
+          {"first": 16, "last": 31, "shift": -2},
+          {"first": 72, "last": 75, "shift": -3}
+        ]
+      },
+      "symbol": "menu_cursor_dispatch_event"
+    }
+  }
+}

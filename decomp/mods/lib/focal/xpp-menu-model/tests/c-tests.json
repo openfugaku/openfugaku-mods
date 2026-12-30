@@ -1,0 +1,201 @@
+{
+  "xpp_menu_model_live_picker": {
+    "sources": [
+      "live_check.c",
+      "../live.c"
+    ],
+    "includes": [
+      "../include",
+      "../../components/include",
+      "../../ui/include",
+      "../../motion/include",
+      "../../layer-layout/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../focal-host/include",
+      "../../gl-renderer/include",
+      "../../geometry/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../icons/include",
+      "../../../clay/include",
+      "../../../../../../repos/clay",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "xpp_menu_model_q_artwork": {
+    "sources": [
+      "q_artwork_check.c",
+      "../xpp/q_artwork.c"
+    ],
+    "includes": [
+      "../xpp",
+      "../../../menu/xpp/include",
+      "../include",
+      "../../components/include",
+      "../../ui/include",
+      "../../motion/include",
+      "../../layer-layout/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../../focal-host/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../gl-renderer/include",
+      "../../geometry/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../icons/include",
+      "../../../clay/include",
+      "../../../../../../repos/clay",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "xpp_menu_model_rows": {
+    "sources": [
+      "../placeholder.c",
+      "model_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../components/include",
+      "../../../menu/xpp/include",
+      "../../../../include",
+      "../../../clay/include",
+      "../../ui/include",
+      "../../../focal-host/include",
+      "../../layer/include",
+      "../../motion/include",
+      "../../../rect/include",
+      "../../layer-layout/include",
+      "../../display-list/include",
+      "../../gl-renderer/include",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../icons",
+      "../../../icons/include",
+      "../../../resources/include",
+      "../../../bindings/include",
+      "../../../gl/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../osd-capture/include",
+      "../../../log/include",
+      "../../../spare-memory/include",
+      "../../../lifetime/include",
+      "../../../critical-sections/include",
+      "../../../menu-driver/include",
+      "../../../../../app"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter"
+    ],
+    "libraries": []
+  },
+  "xt3_stock_string": {
+    "sources": [
+      "../placeholder.c",
+      "../stock_string.c",
+      "xt3_stock_string_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../components/include",
+      "../../../menu/xpp/include",
+      "../../../../include",
+      "../../../clay/include",
+      "../../ui/include",
+      "../../../focal-host/include",
+      "../../layer/include",
+      "../../motion/include",
+      "../../../rect/include",
+      "../../layer-layout/include",
+      "../../display-list/include",
+      "../../gl-renderer/include",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../icons",
+      "../../../icons/include",
+      "../../../resources/include",
+      "../../../bindings/include",
+      "../../../gl/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../osd-capture/include",
+      "../../../log/include",
+      "../../../spare-memory/include",
+      "../../../lifetime/include",
+      "../../../critical-sections/include",
+      "../../../menu-driver/include",
+      "../../../../../app"
+    ],
+    "flags": [
+      "-include",
+      "../../../../targets/xt3-511.h",
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter"
+    ],
+    "libraries": []
+  },
+  "xt4-apply": {
+    "sources": [
+      "xt4_apply_check.c",
+      "../choices.c",
+      "../choices_apply_setparam.c"
+    ],
+    "includes": [
+      "xt4-host",
+      "../../../menu-provider-stock/xp4/tests/host",
+      "../include",
+      "../../../lifetime/include",
+      "../../../menu/xpp/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET=1",
+      "-DXP4_TARGET=1",
+      "-DFOCAL_XPP_MENU_MODEL_SETP_MENU_OPEN_BIT=0x2"
+    ]
+  }
+}

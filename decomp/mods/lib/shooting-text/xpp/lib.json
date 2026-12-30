@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro shooting text: a plate and a stock text object per line, queued in the overlay pass",
+  "prefix": "FM_ShootingText",
+  "stock_package": "target",
+  "flags": "-std=gnu99"
+}

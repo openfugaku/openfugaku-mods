@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_save_data",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "date_folders": {
+      "type": "boolean",
+      "default": false
+    },
+    "date_card_name": {
+      "type": "boolean",
+      "default": true
+    },
+    "rec_auto_send": {
+      "type": "boolean",
+      "default": true
+    },
+    "raw_crop_file": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

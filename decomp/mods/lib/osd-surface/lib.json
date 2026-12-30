@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Clipped pixel writes into a finished OSD frame: rectangles and rows of 1-bit cells, with no buffer of their own.",
+  "prefix": "FM_OsdSurface",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

@@ -1,0 +1,64 @@
+{
+  "pool": {
+    "sources": [
+      "pool_check.c",
+      "../../../../arena/arena.c"
+    ],
+    "includes": [
+      "..",
+      "../../../include",
+      "../../../../arena/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_POOL_RESERVATION=0x300000u",
+      "-DFM_POOL_BASE=0x0555d000u",
+      "-DFM_POOL_SEMAPHORE=0x6cu"
+    ]
+  },
+  "lock": {
+    "sources": [
+      "lock_check.c",
+      "../../../../arena/arena.c"
+    ],
+    "includes": [
+      "..",
+      "../../../../arena/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pthread"
+    ]
+  },
+  "pool-xt30": {
+    "sources": [
+      "pool_check.c",
+      "../../../../arena/arena.c"
+    ],
+    "includes": [
+      "..",
+      "../../../include",
+      "../../../../arena/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_POOL_RESERVATION=0x300000u",
+      "-DFM_POOL_BASE=0x0585d000u",
+      "-DFM_POOL_SEMAPHORE=0x73u",
+      "-DEXPECT_POOL_BASE=0x0585d000u",
+      "-DEXPECT_POOL_SEMAPHORE=0x73u"
+    ]
+  }
+}

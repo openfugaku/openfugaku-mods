@@ -1,0 +1,4 @@
+{
+  "description": "Battery drain from stock's raw battery ADC: smoothed reading, sag under load, fall rate and minutes to END",
+  "flags": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+}

@@ -1,0 +1,7 @@
+#ifndef FM_STOCK_CHECK_BOX_FACTS_H
+#define FM_STOCK_CHECK_BOX_FACTS_H
+
+#define FM_STOCK_CHECK_BOX_ON 0u
+#define FM_STOCK_CHECK_BOX_OFF 0u
+
+#endif

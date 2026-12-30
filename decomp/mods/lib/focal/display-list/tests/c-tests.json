@@ -1,0 +1,20 @@
+{
+  "display-list": {
+    "sources": [
+      "display_list_check.c",
+      "../display_list.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": []
+  }
+}

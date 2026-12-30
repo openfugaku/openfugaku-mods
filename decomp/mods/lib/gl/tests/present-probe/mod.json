@@ -1,0 +1,7 @@
+{
+  "name": "gl-present-test",
+  "description": "GL presentation ownership at explicit EGL and timing boundaries",
+  "libs": ["gl", "screen", "spare-memory", "lifetime", "work", "lifetime/work", "menu", "tasks"],
+  "flags": "-Imodinc/../lib/gl/include -Imodinc/../lib/gl-display/include -Imodinc/../lib/gpu/include -Imodinc/../lib/screen/include -O2 -mfloat-abi=softfp -mfpu=vfpv3-d16",
+  "allow_raw": true
+}

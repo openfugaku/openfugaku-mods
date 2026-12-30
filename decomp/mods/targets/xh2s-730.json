@@ -1,0 +1,87 @@
+{
+  "name": "xh2s-730",
+  "firmware": "xh2s-730",
+  "firmware_sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b",
+  "arch": "aarch64",
+  "library_wiring": "xp5-threadx-timer",
+  "log_ring_capacity": 256,
+  "abi": "aapcs64-lp64-le",
+  "restart_sender": "0x0304fff4",
+  "restart_power_off": "0x031a05d8",
+  "restart_power_off_parameters": "0x03e6ebe0",
+  "hook_record_version": 2,
+  "region": {
+    "name": "low-ram-probe",
+    "address": "0x200000",
+    "size": "0x10000"
+  },
+  "runtime_region": {
+    "address": "0x200000",
+    "size": "0x10000"
+  },
+  "resident_region": {
+    "name": "sd-boot-v2-resident",
+    "address": "0x1260000",
+    "size": "0x24000"
+  },
+  "graphics_pool_lock": "0x76",
+  "graphics_pool_bytes": "0xa00000",
+  "island": {
+    "address": "0x3fc000",
+    "size": "0x4000"
+  },
+  "stock_overlays": [
+    "stream-00f20274"
+  ],
+  "startup_settings_call_site": "0x0181faa4",
+  "startup_settings_callee": "0x0181e878",
+  "startup_flashloader_call_site": "0x01801180",
+  "startup_flashloader_callee": "0x017bb9ec",
+  "movie_preview_lcd_selector": "0x31d0",
+  "movie_preview_translation_root_cell": "0xa4580",
+  "movie_preview_ui_task_slot": "0x98af0",
+  "movie_preview_menu_active": "0x274c410",
+  "movie_preview_record_state": "0x3e6ea8c",
+  "movie_preview_movie_guard": "0x29d410c",
+  "movie_preview_source_stride": "0x3a9800",
+  "movie_preview_width": 900,
+  "movie_preview_height": 506,
+  "movie_preview_pitch": 3200,
+  "movie_preview_selector_bytes": 4,
+  "settings_processor": "xprocessor5",
+  "raf_tag_count": "13",
+  "settings_idle_statuses": [
+    4,
+    5,
+    23
+  ],
+  "settings_worker_at_start": 0,
+  "sd_drive_index": "1",
+  "storage_missing_status": "6",
+  "jpeg_fine_slot": 0,
+  "osd_linear_abgr": 1,
+  "menu_fujimod_tab_key": 282,
+  "menu_page_key": "0x290",
+  "menu_identity_key": "0x291",
+  "menu_page_template": 157,
+  "menu_cancel_submit_call": 3,
+  "menu_cursor_store_saved": "0xf9046440",
+  "menu_cursor_store_parent": "0xf9046402",
+  "menu_cursor_store_child": "0xf9046444",
+  "menu_position_blocks": [
+    "0x0274a8c8",
+    "0x02a8e7b0",
+    "0x028f3da8",
+    "0x028f0148"
+  ],
+  "menu_position_depth_offset": "0x1a9c",
+  "menu_position_open_offset": "0x1b48",
+  "camera_mode_publish_site": "0x016278e4",
+  "camera_mode_publish_word": "0xb917b260",
+  "shared_session_bytes": 16384,
+  "zebra_context_shadow_offset": "0x8e8",
+  "zebra_mode_offset": "0x3e8",
+  "zebra_context_low": "0x7e2",
+  "zebra_image_register": 20,
+  "zebra_publish": "0x3280"
+}

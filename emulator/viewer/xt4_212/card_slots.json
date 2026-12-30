@@ -1,0 +1,41 @@
+{
+  "hosts": [
+    0,
+    1
+  ],
+  "kinds": [
+    "sd",
+    "sd"
+  ],
+  "selection": {
+    "setting": {
+      "address": 28092549,
+      "width": 1,
+      "sequential": 0,
+      "backup": 1,
+      "raw_jpeg": 2
+    },
+    "select": {
+      "address": 28091960,
+      "width": 1,
+      "values": [
+        0,
+        1
+      ]
+    },
+    "route": {
+      "rail": [
+        260,
+        261,
+        262,
+        263,
+        270,
+        269
+      ],
+      "tab": 270,
+      "section": 103,
+      "item": 298
+    }
+  },
+  "basis": "reviewed"
+}

@@ -1,0 +1,13 @@
+{
+  "layer": "interface",
+  "description": "Files on the SD card while stock owns it: list, read, write and delete, one job at a time, and whether the SD card may have been swapped",
+  "prefix": "FM_Cardio",
+  "flags": "-Os",
+  "events": [
+    "FM_CardJobStarted",
+    "FM_CardJobCompleted",
+    "FM_CardChanged",
+    "FM_SdCardClosing",
+    "FM_CardioPacerAdded"
+  ]
+}

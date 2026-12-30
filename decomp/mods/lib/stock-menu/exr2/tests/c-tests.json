@@ -1,0 +1,10 @@
+{
+  "stock_menu_exr2": {
+    "sources": ["../provider.c", "../anchors.c", "../modes.c", "conformance.c"],
+    "includes": ["host", "../include", "../../include"],
+    "flags": [
+      "-std=c99", "-O1", "-Wall", "-Wextra", "-Werror",
+      "-Wno-missing-braces", "-Wno-missing-field-initializers"
+    ]
+  }
+}

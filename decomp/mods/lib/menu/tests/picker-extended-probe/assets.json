@@ -1,0 +1,6 @@
+{
+  "prefix": "picker_extended",
+  "generate": [
+    {"script": "generate.py", "ninja_plan": "asset_inputs.py"}
+  ]
+}

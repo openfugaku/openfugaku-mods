@@ -1,0 +1,6 @@
+{
+  "description": "X-T1 menu-tree builders for ordinary options and transactional root clones.",
+  "sources": ["option_node.c", "menu_table.c", "root_build.c"],
+  "libs": ["resources/settings-rows-xt1", "memory-range"],
+  "architectures": ["arm32"]
+}

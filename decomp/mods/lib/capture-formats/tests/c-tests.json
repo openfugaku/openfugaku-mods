@@ -1,0 +1,21 @@
+{
+  "$inputs": {"settings": "../../settings/host_inputs.py"},
+  "aspect_presets": {
+    "sources": ["presets.c", "../formats.c"],
+    "includes": ["../include", "../../capture-crop/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "custom_aspect_storage": {
+    "sources": [
+      "storage.c", "../custom/storage.c", "../formats.c", "../../json/json.c", "../../event/dispatch.c",
+      "../../settings/json.c", "../../shape-state/catalog.c", "../../shape-state/aspect_ratio.c",
+      "../../shape-state/geometry.c", "../../shape-state/settings.c", "$settings/actions.c", "$settings/bindings.c", "$settings/screen.c"
+    ],
+    "includes": [
+      "$settings", "../include", "../../capture-crop/include", "../../settings/include", "../../shape-state/include",
+      "../../json/include", "../../event/include", "../../features/include", "../../menu-tree/include",
+      "../../actions/include", "../../picture-shape/include", "../../stock-settings/include", "../../screen/include", "stub", "../../../include"
+    ],
+    "flags": ["-std=gnu11", "-DX70_SETTINGS_HOST", "-include", "fm_event_host.h", "-O1", "-Wall", "-Wextra", "-Wno-misleading-indentation"]
+  }
+}

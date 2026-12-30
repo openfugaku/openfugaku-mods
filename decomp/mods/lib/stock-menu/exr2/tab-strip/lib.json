@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Tab strip of stock's menu for a menu with more pages than tabs: mods add rows to the shooting menu, whose strip has five fixed tabs. The pages past the last tab belong to it. Wired on the bodies whose firmware locates it (X70 1.10, X-E2 4.11, X-E2S 1.11).",
+  "prefix": "FM_StockTabStrip_",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

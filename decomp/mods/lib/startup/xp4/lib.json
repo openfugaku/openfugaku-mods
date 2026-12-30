@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 guarded late startup",
+  "prefix": "FM_Startup",
+  "weak_calls": {
+    "xp4_overlay_loaded": "a target symbol, the application's flag for this body (decomp/mods/targets/*.json symbols); a target without it delivers FM_BootBackground at once, as before the gate.",
+    "xp4_table_preloaded": "a target symbol, the application's flag for this body (decomp/mods/targets/*.json symbols); a target without it delivers FM_BootBackground at once, as before the gate."
+  }
+}

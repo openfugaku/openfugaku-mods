@@ -1,0 +1,28 @@
+{
+ "firmware": "x70-110",
+ "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+ "verified": [
+  {
+   "name": "located-0",
+   "address": "0x390000",
+   "size": "0x270000"
+  },
+  {
+   "name": "located-1",
+   "address": "0x1988000",
+   "size": "0x18000"
+  },
+  {
+   "name": "cache-pre-text",
+   "address": "0x2488000",
+   "size": "0xe0000"
+  }
+ ],
+ "allowed_unverified": [
+  {
+   "name": "cache-high",
+   "address": "0x1f40000",
+   "size": "0xc0000"
+  }
+ ]
+}

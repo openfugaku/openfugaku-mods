@@ -1,0 +1,10 @@
+{
+  "prefix": "film_raw_conversion",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true,
+      "selection": ["film-sims", "card-films"]
+    }
+  ]
+}

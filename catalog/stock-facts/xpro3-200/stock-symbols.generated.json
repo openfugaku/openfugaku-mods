@@ -1,0 +1,9 @@
+{
+  "$schema": "https://fujimod.com/schemas/stock-symbols.generated.schema.json",
+  "schema": 1,
+  "id": "xpro3-200-stock-symbols",
+  "firmware_id": "xpro3-200",
+  "firmware_sha256": "30ca22af2e1341c65d8f0637cc5e3ec675628cee8f517de0f1275bb5725c9f39",
+  "units": {
+  }
+}

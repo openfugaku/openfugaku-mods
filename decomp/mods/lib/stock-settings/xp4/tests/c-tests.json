@@ -1,0 +1,7 @@
+{
+  "stock_settings_xp4_apply": {
+    "sources": ["../apply.c", "check.c"],
+    "includes": ["../../include", "../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

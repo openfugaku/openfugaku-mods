@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X100F: the digital teleconverter's step through stock's own setting.",
+  "stock_package": "target"
+}

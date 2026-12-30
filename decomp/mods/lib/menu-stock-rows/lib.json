@@ -1,0 +1,60 @@
+{
+  "description": "Stock option lists of lib/menu's engine without choice enrollment: the rows layout, hidden rows (xpp_menu_stock_filter, XPP_MENU_STOCK_FILTER_ONLY) and the stock readers of a body. lib/menu-stock-choices adds enrollment and its FUJIMOD/SETTINGS.JSN persistence on top (and replaces the no-choice stand-ins here). stock_rows.c, shared with that library.",
+  "targets": [
+    "xe3-132",
+    "xt20-211",
+    "xt2-441",
+    "xpro2-511"
+  ],
+  "sources": [
+    "../menu-stock-choices/stock_rows.c",
+    "no_choices.c"
+  ],
+  "libs": [
+    "event",
+    "menu"
+  ],
+  "events": ["FM_StockChoiceApplied", "FM_StockMenuReset"],
+  "xpp": {
+    "sources": [
+      "../menu-stock-choices/stock_rows.c",
+      "no_choices.c",
+      "xpp/value_readers.c"
+    ],
+    "include": "../menu-stock-choices/include"
+  },
+  "xp4": {
+    "target_sources": {
+      "xt3-511": [
+        "../menu-stock-choices/xt3-511/value_readers.c"
+      ],
+      "xt4-212": [
+        "../menu-stock-choices/xt4-212/value_readers.c"
+      ],
+      "xs10-311": [
+        "../menu-stock-choices/xs10-311/value_readers.c",
+        "../menu-stock-choices/xpp/menu_reset.c"
+      ],
+      "xt30ii-204": [
+        "../menu-stock-choices/xt30ii-204/value_readers.c"
+      ],
+      "xe4-201": [
+        "../menu-stock-choices/xe4-201/value_readers.c"
+      ],
+      "xpro3-200-xp4": [
+        "../menu-stock-choices/xpro3-200-xp4/value_readers.c"
+      ]
+    },
+    "include": "../menu-stock-choices/include"
+  },
+  "xp4_targets": {
+    "xs10-311": {
+      "libs": ["event", "lifetime", "menu", "settings"]
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["../menu-stock-choices/stock_rows.c"]
+    }
+  }
+}

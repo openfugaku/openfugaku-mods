@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "firmware_id": "xt1-552",
+  "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+  "facts": {
+    "camera_mode_offset": {
+      "value": 48492,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "camera_previous_mode_offset": {
+      "value": 48496,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "camera_record_transition_offset": {
+      "value": 52,
+      "kind": "stock-layout",
+      "symbol": "record_transition_state"
+    }
+  }
+}

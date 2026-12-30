@@ -1,0 +1,7 @@
+{
+  "stock_tab_strip": {
+    "sources": ["../pages.c", "pages_check.c"],
+    "includes": [".."],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

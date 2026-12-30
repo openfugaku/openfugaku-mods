@@ -1,0 +1,6 @@
+{
+  "name": "core1-job-fixture",
+  "description": "Harness entry points for lib/core1-job; no hooks, init or device calls.",
+  "flags": "-O2",
+  "symbols": ["cpu_submit_async"]
+}

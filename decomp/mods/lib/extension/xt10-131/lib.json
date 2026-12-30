@@ -1,0 +1,16 @@
+{
+  "description": "X-T10 1.31 extension memory: spare memory while an extension is loaded.",
+  "targets": [
+    "xt10-131",
+    "x100t-111"
+  ],
+  "sources": [
+    "extension_memory.c"
+  ],
+  "libs": [
+    "spare-memory"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

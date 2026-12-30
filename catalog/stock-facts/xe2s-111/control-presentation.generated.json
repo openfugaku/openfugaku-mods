@@ -1,0 +1,284 @@
+{
+ "schema": 1,
+ "firmware_id": "xe2s-111",
+ "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "controls": [
+  {
+   "id": "exposure_compensation",
+   "label": "Exposure compensation",
+   "positions": [
+    {
+     "id": "-9",
+     "label": "-3.00 EV",
+     "records": [
+      "0xb84dfc"
+     ]
+    },
+    {
+     "id": "-8",
+     "label": "-2.67 EV",
+     "records": [
+      "0xb84e18"
+     ]
+    },
+    {
+     "id": "-7",
+     "label": "-2.33 EV",
+     "records": [
+      "0xb84e34"
+     ]
+    },
+    {
+     "id": "-6",
+     "label": "-2.00 EV",
+     "records": [
+      "0xb84e50"
+     ]
+    },
+    {
+     "id": "-5",
+     "label": "-1.67 EV",
+     "records": [
+      "0xb84e6c"
+     ]
+    },
+    {
+     "id": "-4",
+     "label": "-1.33 EV",
+     "records": [
+      "0xb84e88"
+     ]
+    },
+    {
+     "id": "-3",
+     "label": "-1.00 EV",
+     "records": [
+      "0xb84ea4"
+     ]
+    },
+    {
+     "id": "-2",
+     "label": "-0.67 EV",
+     "records": [
+      "0xb84ec0"
+     ]
+    },
+    {
+     "id": "-1",
+     "label": "-0.33 EV",
+     "records": [
+      "0xb84edc"
+     ]
+    },
+    {
+     "id": "0",
+     "label": "+0.00 EV",
+     "records": [
+      "0xb84ef8"
+     ]
+    },
+    {
+     "id": "1",
+     "label": "+0.33 EV",
+     "records": [
+      "0xb84f14"
+     ]
+    },
+    {
+     "id": "2",
+     "label": "+0.67 EV",
+     "records": [
+      "0xb84f30"
+     ]
+    },
+    {
+     "id": "3",
+     "label": "+1.00 EV",
+     "records": [
+      "0xb84f4c"
+     ]
+    },
+    {
+     "id": "4",
+     "label": "+1.33 EV",
+     "records": [
+      "0xb84f68"
+     ]
+    },
+    {
+     "id": "5",
+     "label": "+1.67 EV",
+     "records": [
+      "0xb84f84"
+     ]
+    },
+    {
+     "id": "6",
+     "label": "+2.00 EV",
+     "records": [
+      "0xb84fa0"
+     ]
+    },
+    {
+     "id": "7",
+     "label": "+2.33 EV",
+     "records": [
+      "0xb84fbc"
+     ]
+    },
+    {
+     "id": "8",
+     "label": "+2.67 EV",
+     "records": [
+      "0xb84fd8"
+     ]
+    },
+    {
+     "id": "9",
+     "label": "+3.00 EV",
+     "records": [
+      "0xb84ff4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shutter_speed",
+   "label": "Shutter speed",
+   "positions": [
+    {
+     "id": "B",
+     "label": "B",
+     "records": [
+      "0xb84c58"
+     ]
+    },
+    {
+     "id": "T",
+     "label": "T",
+     "records": [
+      "0xb84c74"
+     ]
+    },
+    {
+     "id": "1/4",
+     "label": "1/4",
+     "records": [
+      "0xb84c90"
+     ]
+    },
+    {
+     "id": "1/8",
+     "label": "1/8",
+     "records": [
+      "0xb84cac"
+     ]
+    },
+    {
+     "id": "1/15",
+     "label": "1/15",
+     "records": [
+      "0xb84cc8"
+     ]
+    },
+    {
+     "id": "1/30",
+     "label": "1/30",
+     "records": [
+      "0xb84ce4"
+     ]
+    },
+    {
+     "id": "1/60",
+     "label": "1/60",
+     "records": [
+      "0xb84d00"
+     ]
+    },
+    {
+     "id": "1/125",
+     "label": "1/125",
+     "records": [
+      "0xb84d1c"
+     ]
+    },
+    {
+     "id": "1/180",
+     "label": "1/180",
+     "records": [
+      "0xb84d38"
+     ]
+    },
+    {
+     "id": "1/250",
+     "label": "1/250",
+     "records": [
+      "0xb84d54"
+     ]
+    },
+    {
+     "id": "1/500",
+     "label": "1/500",
+     "records": [
+      "0xb84d70"
+     ]
+    },
+    {
+     "id": "1/1000",
+     "label": "1/1000",
+     "records": [
+      "0xb84d8c"
+     ]
+    },
+    {
+     "id": "1/2000",
+     "label": "1/2000",
+     "records": [
+      "0xb84da8"
+     ]
+    },
+    {
+     "id": "1/4000",
+     "label": "1/4000",
+     "records": [
+      "0xb84dc4"
+     ]
+    },
+    {
+     "id": "A",
+     "label": "A",
+     "records": [
+      "0xb84de0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "focus_mode",
+   "label": "Focus mode selector",
+   "positions": [
+    {
+     "id": "S",
+     "label": "Single AF (S)",
+     "records": [
+      "0xb84ab4"
+     ]
+    },
+    {
+     "id": "C",
+     "label": "Continuous AF (C)",
+     "records": [
+      "0xb84ad0"
+     ]
+    },
+    {
+     "id": "M",
+     "label": "Manual focus (M)",
+     "records": [
+      "0xb84a98"
+     ]
+    }
+   ]
+  }
+ ]
+}

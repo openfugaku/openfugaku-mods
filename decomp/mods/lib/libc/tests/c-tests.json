@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "sources": ["string_test.c", "../string.c"],
+    "includes": ["../include"],
+    "flags": [
+      "-std=c99", "-Wall", "-Wextra", "-Werror", "-fno-builtin",
+      "-Dmemcpy=test_memcpy", "-Dmemmove=test_memmove", "-Dmemset=test_memset",
+      "-Dmemcmp=test_memcmp", "-Dstrlen=test_strlen", "-Dstrcmp=test_strcmp",
+      "-Dstrncmp=test_strncmp", "-Dstrcpy=test_strcpy", "-Dstrchr=test_strchr",
+      "-Dstrcat=test_strcat", "-Dstpcpy=test_stpcpy", "-Dstrstr=test_strstr"
+    ]
+  }
+}

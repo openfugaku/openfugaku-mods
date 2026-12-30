@@ -1,0 +1,7 @@
+{
+  "filter-order": {
+    "sources": ["filters_check.c", "../filters.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "Bounded per-frame phase timestamps with caller-supplied clock and output boundaries",
+  "debug_sources": ["frame_telemetry.c"],
+  "flags": "-O2 -std=gnu99",
+  "architectures": ["arm32", "aarch64"]
+}

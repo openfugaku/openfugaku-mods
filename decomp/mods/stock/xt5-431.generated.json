@@ -1,0 +1,17 @@
+{
+  "firmware": "xt5-431",
+  "firmware_sha256": "790d6deecf26766188b0e506e40645e6b816addfeba39a52334349405421724e",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xt5-431": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xt5-431/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xt5-431/symbols.generated.tsv"
+      }
+    }
+  }
+}

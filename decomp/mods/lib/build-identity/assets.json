@@ -1,0 +1,9 @@
+{
+  "prefix": "fm_build_identity",
+  "generate": [
+    {
+      "script": "build_identity.py",
+      "ninja_plan": "build_identity_inputs.py"
+    }
+  ]
+}

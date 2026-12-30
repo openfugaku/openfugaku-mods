@@ -1,0 +1,27 @@
+{
+  "description": "Select the native USB-debug menu frontend for the checked target.",
+  "architectures": ["arm32", "aarch64"],
+  "sources": [],
+  "target_sources": {"xe5-112": ["frontends/status.c"], "xs20-330": ["frontends/choice.c"]},
+  "target_libs": {
+    "xe5-112": ["fujimod-page", "usb-debug-setting"],
+    "xs20-330": ["fujimod-page", "usb-debug-setting", "actions", "menu-tree", "menu-projection/xp5", "json"],
+    "x70-110": ["usb-debug-menu-x70"],
+    "x30-103": ["usb-debug-menu-x70"],
+    "xe2-411": ["usb-debug-menu-x70"],
+    "xe2s-111": ["usb-debug-menu-x70"],
+    "xt10-131": ["usb-debug-menu-x70"],
+    "xt1-552": ["usb-debug-menu-xt1"],
+    "xt3-511": ["usb-debug-menu-x70"],
+    "x100t-111": ["usb-debug-menu-x70"]
+  },
+  "xp4": {
+    "libs": ["usb-debug-menu-x70"],
+    "target_libs": {
+      "gfx100s-213": [],
+      "xt3-511": [],
+      "xt30-201": [],
+      "xs10-311": []
+    }
+  }
+}

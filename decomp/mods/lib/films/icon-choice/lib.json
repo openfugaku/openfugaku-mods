@@ -1,0 +1,36 @@
+{
+  "description": "FILM ICONS row of film-sims on bodies with film icon packs (target_libs); other bodies have no row.",
+  "target_libs": {
+    "x100f-212": [
+      "films/icon-choice/x100f-212"
+    ],
+    "x100s-121": [],
+    "x100t-111": [],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": [],
+    "x70-110": [
+      "films/icon-choice/x70-110"
+    ],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xe2-411": [],
+    "xe2s-111": [],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xt1-552": [],
+    "xt1-552-usb-select": [],
+    "xt10-131": [],
+    "xt20-211": [],
+    "xt3-511": [
+      "films/icon-choice/xt3-511"
+    ],
+    "xt4-212": [],
+    "xs10-311": [],
+    "xe4-201": [],
+    "xt30ii-204": [],
+    "xpro3-200-xp4": []
+  }
+}

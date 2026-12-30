@@ -1,0 +1,8 @@
+{
+  "session": {
+    "sources": ["session_check.c", "../session.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

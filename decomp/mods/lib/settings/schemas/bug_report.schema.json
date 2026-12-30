@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_bug_report",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "shortcut": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

@@ -1,0 +1,1634 @@
+{
+  "af/af_miss.choice.HOLD": {
+    "message": "保持"
+  },
+  "af/af_miss.choice.HYPERFOCAL": {
+    "message": "超焦距"
+  },
+  "af/af_miss.label": {
+    "message": "AF失败时"
+  },
+  "af/af_range.choice.FULL": {
+    "message": "全范围"
+  },
+  "af/af_range.label": {
+    "message": "AF范围"
+  },
+  "aspect-ratio/aspect_ratio_add.label": {
+    "message": "添加比例"
+  },
+  "aspect-ratio/aspect_ratio_delete.label": {
+    "message": "删除"
+  },
+  "aspect-ratio/aspect_ratio_edit.label": {
+    "message": "编辑比例"
+  },
+  "aspect-ratio/aspect_ratio_editor.label": {
+    "message": "编辑长宽比"
+  },
+  "aspect-ratio/aspect_ratio_toggle.label": {
+    "message": "长宽比"
+  },
+  "aspect-ratio/shape_aspect.label": {
+    "message": "长宽比"
+  },
+  "aspect-ratio/shape_aspect.short_label": {
+    "message": "比例"
+  },
+  "bug-report/bug_report_shortcut.choice.OFF": {
+    "message": "关"
+  },
+  "bug-report/bug_report_shortcut.choice.ON": {
+    "message": "开"
+  },
+  "bug-report/bug_report_shortcut.label": {
+    "message": "错误报告快捷键"
+  },
+  "clarity/clarity.label": {
+    "message": "清晰度"
+  },
+  "clarity/clarity_raw.label": {
+    "message": "清晰度"
+  },
+  "color-chrome/color_chrome.label": {
+    "message": "色彩效果"
+  },
+  "color-chrome/color_chrome_blue.choice.OFF": {
+    "message": "关"
+  },
+  "color-chrome/color_chrome_blue.choice.STRONG": {
+    "message": "强"
+  },
+  "color-chrome/color_chrome_blue.choice.WEAK": {
+    "message": "弱"
+  },
+  "color-chrome/color_chrome_blue.label": {
+    "message": "彩色FX蓝色"
+  },
+  "color-chrome/color_chrome_effect.choice.OFF": {
+    "message": "关"
+  },
+  "color-chrome/color_chrome_effect.choice.STRONG": {
+    "message": "强"
+  },
+  "color-chrome/color_chrome_effect.choice.WEAK": {
+    "message": "弱"
+  },
+  "color-chrome/color_chrome_effect.label": {
+    "message": "色彩效果"
+  },
+  "controls/bindings_function.label": {
+    "message": "功能"
+  },
+  "controls/bindings_position.label": {
+    "message": "位置"
+  },
+  "controls/controls.label": {
+    "message": "解锁的操作"
+  },
+  "controls/next_photometry.label": {
+    "message": "下一测光模式"
+  },
+  "custom-settings-bkt/custom_settings_bkt.label": {
+    "message": "自定义设置包围"
+  },
+  "custom-settings-bkt/custom_settings_bkt_select.label": {
+    "message": "选择包围设置"
+  },
+  "custom-settings-bkt/custom_settings_bkt_slot.label": {
+    "message": "自定义"
+  },
+  "custom-settings-bkt/text.CUSTOM 1": {
+    "message": "自定义 1"
+  },
+  "custom-settings-bkt/text.CUSTOM 2": {
+    "message": "自定义 2"
+  },
+  "custom-settings-bkt/text.CUSTOM 3": {
+    "message": "自定义 3"
+  },
+  "d-range-priority/d_range_priority.label": {
+    "message": "动态范围优先"
+  },
+  "date-folders/date_folders.choice.OFF": {
+    "message": "关"
+  },
+  "date-folders/date_folders.choice.ON": {
+    "message": "开"
+  },
+  "date-folders/date_folders.label": {
+    "message": "按日期建文件夹"
+  },
+  "date-stamp/date_stamp.label": {
+    "message": "日期印记"
+  },
+  "date-stamp/date_stamp_corner.choice.BOTTOM LEFT": {
+    "message": "左下"
+  },
+  "date-stamp/date_stamp_corner.choice.BOTTOM RIGHT": {
+    "message": "右下"
+  },
+  "date-stamp/date_stamp_corner.label": {
+    "message": "位置"
+  },
+  "date-stamp/date_stamp_format.choice.TIME": {
+    "message": "时间"
+  },
+  "date-stamp/date_stamp_format.label": {
+    "message": "格式"
+  },
+  "date-stamp/date_stamp_on.choice.OFF": {
+    "message": "关"
+  },
+  "date-stamp/date_stamp_on.choice.ON": {
+    "message": "开"
+  },
+  "date-stamp/date_stamp_on.label": {
+    "message": "印记"
+  },
+  "date-stamp/date_stamp_style.choice.ORANGE LED": {
+    "message": "橙色LED"
+  },
+  "date-stamp/date_stamp_style.choice.WHITE": {
+    "message": "白色"
+  },
+  "date-stamp/date_stamp_style.choice.YELLOW": {
+    "message": "黄色"
+  },
+  "date-stamp/date_stamp_style.label": {
+    "message": "样式"
+  },
+  "desqueeze-jpeg/shape_jpeg.choice.off": {
+    "message": "关"
+  },
+  "desqueeze-jpeg/shape_jpeg.choice.on": {
+    "message": "开"
+  },
+  "desqueeze-jpeg/shape_jpeg.label": {
+    "message": "JPEG变形还原"
+  },
+  "desqueeze/shape_desqueeze.choice.off": {
+    "message": "关"
+  },
+  "desqueeze/shape_desqueeze.label": {
+    "message": "变形还原"
+  },
+  "digital-focal-length/digital_focal_length.label": {
+    "message": "数码焦距"
+  },
+  "digital-focal-length/text.DIGITAL FOCAL LENGTH": {
+    "message": "数码焦距"
+  },
+  "disposable/disposable.label": {
+    "message": "一次性相机"
+  },
+  "disposable/disposable_recipe.label": {
+    "message": "配方"
+  },
+  "disposable/disposable_roll.choice.OFF": {
+    "message": "关"
+  },
+  "disposable/disposable_roll.label": {
+    "message": "胶卷"
+  },
+  "disposable/disposable_start.label": {
+    "message": "开始新胶卷"
+  },
+  "f-log/f_log_recording.choice.OFF": {
+    "message": "关"
+  },
+  "f-log/f_log_recording.choice.ON": {
+    "message": "开"
+  },
+  "f-log/f_log_recording.label": {
+    "message": "F-Log记录"
+  },
+  "film-borders/borders.label": {
+    "message": "胶片边框"
+  },
+  "film-borders/borders_enabled.choice.OFF": {
+    "message": "关"
+  },
+  "film-borders/borders_enabled.choice.ON": {
+    "message": "开"
+  },
+  "film-borders/borders_enabled.label": {
+    "message": "边框"
+  },
+  "film-borders/borders_style.choice.35MM NEGATIVE": {
+    "message": "35MM负片"
+  },
+  "film-borders/borders_style.choice.35MM SLIDE": {
+    "message": "35MM反转片"
+  },
+  "film-borders/borders_style.choice.INSTANT": {
+    "message": "拍立得"
+  },
+  "film-borders/borders_style.choice.THIN BLACK": {
+    "message": "细黑边"
+  },
+  "film-borders/borders_style.label": {
+    "message": "样式"
+  },
+  "film-borders/negative.choice.OFF": {
+    "message": "关"
+  },
+  "film-borders/negative.choice.ON": {
+    "message": "开"
+  },
+  "film-borders/negative.label": {
+    "message": "负片"
+  },
+  "film-editor/film_editor.label": {
+    "message": "胶片编辑器"
+  },
+  "film-grain/film_grain_effect.label": {
+    "message": "颗粒效果"
+  },
+  "film-grain/film_grain_graininess.choice.AUTO": {
+    "message": "自动"
+  },
+  "film-grain/film_grain_graininess.choice.OFF": {
+    "message": "关"
+  },
+  "film-grain/film_grain_graininess.choice.STRONG": {
+    "message": "强"
+  },
+  "film-grain/film_grain_graininess.choice.WEAK": {
+    "message": "弱"
+  },
+  "film-grain/film_grain_graininess.label": {
+    "message": "强度"
+  },
+  "film-grain/film_grain_raw.choice.AUTO LARGE": {
+    "message": "自动 大"
+  },
+  "film-grain/film_grain_raw.choice.AUTO SMALL": {
+    "message": "自动 小"
+  },
+  "film-grain/film_grain_raw.choice.OFF": {
+    "message": "关"
+  },
+  "film-grain/film_grain_raw.choice.STRONG LARGE": {
+    "message": "强 大"
+  },
+  "film-grain/film_grain_raw.choice.STRONG SMALL": {
+    "message": "强 小"
+  },
+  "film-grain/film_grain_raw.choice.WEAK LARGE": {
+    "message": "弱 大"
+  },
+  "film-grain/film_grain_raw.choice.WEAK SMALL": {
+    "message": "弱 小"
+  },
+  "film-grain/film_grain_raw.label": {
+    "message": "颗粒效果"
+  },
+  "film-grain/film_grain_size.choice.LARGE": {
+    "message": "大"
+  },
+  "film-grain/film_grain_size.choice.SMALL": {
+    "message": "小"
+  },
+  "film-grain/film_grain_size.label": {
+    "message": "大小"
+  },
+  "focalized-ui/focal_my_menu_add.label": {
+    "message": "添加项目"
+  },
+  "focalized-ui/focal_my_menu_editor.label": {
+    "message": "编辑我的菜单"
+  },
+  "focalized-ui/focal_my_menu_icon.label": {
+    "message": "配置图标"
+  },
+  "focalized-ui/focal_my_menu_open_to.label": {
+    "message": "菜单打开位置"
+  },
+  "focalized-ui/focal_my_menu_pin_button.label": {
+    "message": "固定按钮"
+  },
+  "focalized-ui/focal_my_menu_profile.label": {
+    "message": "编辑配置"
+  },
+  "focalized-ui/focal_my_menu_profiles.label": {
+    "message": "我的菜单配置"
+  },
+  "focalized-ui/focal_my_menu_settings.label": {
+    "message": "我的菜单设置"
+  },
+  "focalized-ui/focal_my_menu_switch.label": {
+    "message": "我的菜单配置"
+  },
+  "focalized-ui/focalized_ae_bkt_setting.label": {
+    "message": "AE包围设置"
+  },
+  "focalized-ui/focalized_ae_bracket_step.label": {
+    "message": "级数"
+  },
+  "focalized-ui/focalized_af_mode.label": {
+    "message": "AF模式"
+  },
+  "focalized-ui/focalized_assigned_fn.label": {
+    "message": "功能"
+  },
+  "focalized-ui/focalized_button_dial_extras.label": {
+    "message": "按钮/拨盘设置"
+  },
+  "focalized-ui/focalized_drive_mode.label": {
+    "message": "驱动"
+  },
+  "focalized-ui/focalized_flash_mode.label": {
+    "message": "闪光模式"
+  },
+  "focalized-ui/focalized_focus_area.label": {
+    "message": "对焦区域"
+  },
+  "focalized-ui/focalized_native_fn.label": {
+    "message": "功能"
+  },
+  "focalized-ui/focalized_save_data_extras.label": {
+    "message": "保存数据设置"
+  },
+  "focalized-ui/focalized_screen_extras.label": {
+    "message": "屏幕设置"
+  },
+  "focalized-ui/focalized_selftimer.label": {
+    "message": "自拍定时"
+  },
+  "focalized-ui/focalized_shooting.af_mf.label": {
+    "message": "AF/MF设置"
+  },
+  "focalized-ui/focalized_shooting.drive_ae.label": {
+    "message": "AE包围"
+  },
+  "focalized-ui/focalized_shooting.drive_custom.label": {
+    "message": "自定义设置包围"
+  },
+  "focalized-ui/focalized_shooting.drive_film.label": {
+    "message": "胶片模拟包围"
+  },
+  "focalized-ui/focalized_shooting.drive_focus.label": {
+    "message": "对焦包围"
+  },
+  "focalized-ui/focalized_shooting.exposure.label": {
+    "message": "曝光"
+  },
+  "focalized-ui/focalized_shooting.flash.label": {
+    "message": "闪光灯设置"
+  },
+  "focalized-ui/focalized_shooting.image_effects.label": {
+    "message": "图像效果"
+  },
+  "focalized-ui/focalized_shooting.image_processing.label": {
+    "message": "图像处理"
+  },
+  "focalized-ui/focalized_shooting.image_processing.link_film_editor.label": {
+    "message": "编辑/保存胶片模拟"
+  },
+  "focalized-ui/focalized_shooting.image_processing.link_hide_films.label": {
+    "message": "隐藏胶片模拟"
+  },
+  "focalized-ui/focalized_shooting.image_quality.label": {
+    "message": "图像质量"
+  },
+  "focalized-ui/focalized_shooting.label": {
+    "message": "拍摄菜单"
+  },
+  "focalized-ui/focalized_shooting.lens.label": {
+    "message": "镜头设置"
+  },
+  "focalized-ui/focalized_shooting.movie.label": {
+    "message": "视频设置"
+  },
+  "focalized-ui/focalized_shooting.shooting.label": {
+    "message": "拍摄设置"
+  },
+  "focalized-ui/focalized_shooting.shooting.link_disposable.label": {
+    "message": "一次性相机模式"
+  },
+  "focalized-ui/playback_display_aspect.label": {
+    "message": "显示长宽比"
+  },
+  "focalized-ui/text.+ ADD SECTION": {
+    "message": "+ 添加分组"
+  },
+  "focalized-ui/text.+ NEW PROFILE...": {
+    "message": "+ 新建配置..."
+  },
+  "focalized-ui/text.ACTIVE": {
+    "message": "使用中"
+  },
+  "focalized-ui/text.ADD ITEMS": {
+    "message": "添加项目"
+  },
+  "focalized-ui/text.ADD/REMOVE": {
+    "message": "添加/移除"
+  },
+  "focalized-ui/text.CANCEL": {
+    "message": "取消"
+  },
+  "focalized-ui/text.CANNOT DELETE LAST PROFILE": {
+    "message": "无法删除最后一个配置"
+  },
+  "focalized-ui/text.COULD NOT SAVE MY MENU": {
+    "message": "无法保存我的菜单"
+  },
+  "focalized-ui/text.COULD NOT UPDATE MY MENU": {
+    "message": "无法更新我的菜单"
+  },
+  "focalized-ui/text.COULD NOT UPDATE PROFILE": {
+    "message": "无法更新配置"
+  },
+  "focalized-ui/text.DELETE": {
+    "message": "删除"
+  },
+  "focalized-ui/text.DELETE PROFILE": {
+    "message": "删除配置"
+  },
+  "focalized-ui/text.DONE": {
+    "message": "完成"
+  },
+  "focalized-ui/text.DROP": {
+    "message": "放下"
+  },
+  "focalized-ui/text.EDIT MY MENU": {
+    "message": "编辑我的菜单"
+  },
+  "focalized-ui/text.EDIT PROFILE": {
+    "message": "编辑配置"
+  },
+  "focalized-ui/text.FAVORITE": {
+    "message": "收藏"
+  },
+  "focalized-ui/text.GROUP": {
+    "message": "人群"
+  },
+  "focalized-ui/text.ICON": {
+    "message": "图标"
+  },
+  "focalized-ui/text.LANDSCAPE": {
+    "message": "风景"
+  },
+  "focalized-ui/text.LAST POSITION": {
+    "message": "上次位置"
+  },
+  "focalized-ui/text.MACRO": {
+    "message": "微距"
+  },
+  "focalized-ui/text.MOVE": {
+    "message": "移动"
+  },
+  "focalized-ui/text.MOVIE": {
+    "message": "动画"
+  },
+  "focalized-ui/text.MY MENU": {
+    "message": "我的菜单"
+  },
+  "focalized-ui/text.MY MENU IS FULL": {
+    "message": "我的菜单已满"
+  },
+  "focalized-ui/text.MY MENU IS READ ONLY": {
+    "message": "我的菜单为只读"
+  },
+  "focalized-ui/text.NATURE": {
+    "message": "自然"
+  },
+  "focalized-ui/text.NEW PROFILE": {
+    "message": "新建配置"
+  },
+  "focalized-ui/text.NEW SECTION": {
+    "message": "新建分组"
+  },
+  "focalized-ui/text.NIGHT": {
+    "message": "夜景"
+  },
+  "focalized-ui/text.NONE": {
+    "message": "无"
+  },
+  "focalized-ui/text.NONE (MY ONLY)": {
+    "message": "无 (仅MY)"
+  },
+  "focalized-ui/text.OFF": {
+    "message": "关"
+  },
+  "focalized-ui/text.ON": {
+    "message": "开"
+  },
+  "focalized-ui/text.OPEN MENU TO": {
+    "message": "菜单打开位置"
+  },
+  "focalized-ui/text.PAGE": {
+    "message": "页面"
+  },
+  "focalized-ui/text.PET": {
+    "message": "宠物"
+  },
+  "focalized-ui/text.PIN BUTTON": {
+    "message": "固定按钮"
+  },
+  "focalized-ui/text.PIN WHOLE PAGE": {
+    "message": "固定整个页面"
+  },
+  "focalized-ui/text.PINNED TO": {
+    "message": "已固定到"
+  },
+  "focalized-ui/text.PORTRAIT": {
+    "message": "肖像"
+  },
+  "focalized-ui/text.PROFILES": {
+    "message": "配置"
+  },
+  "focalized-ui/text.REMOVED FROM": {
+    "message": "已移出"
+  },
+  "focalized-ui/text.RENAME": {
+    "message": "重命名"
+  },
+  "focalized-ui/text.RENAME >": {
+    "message": "重命名 >"
+  },
+  "focalized-ui/text.RENAME PROFILE": {
+    "message": "重命名配置"
+  },
+  "focalized-ui/text.RENAME SECTION": {
+    "message": "重命名分组"
+  },
+  "focalized-ui/text.REORDER": {
+    "message": "排序"
+  },
+  "focalized-ui/text.SHORTCUT": {
+    "message": "快捷方式"
+  },
+  "focalized-ui/text.SHOW PIN DOTS": {
+    "message": "显示固定标记"
+  },
+  "focalized-ui/text.SPORT": {
+    "message": "运动"
+  },
+  "focalized-ui/text.STAR": {
+    "message": "星标"
+  },
+  "focalized-ui/text.STREET": {
+    "message": "街拍"
+  },
+  "focalized-ui/text.TAB": {
+    "message": "标签页"
+  },
+  "focalized-ui/text.THIS ITEM CANNOT BE PINNED": {
+    "message": "此项目无法固定"
+  },
+  "focalized-ui/text.TRAVEL": {
+    "message": "旅行"
+  },
+  "framing-guideline/next_framing_guideline.label": {
+    "message": "下一取景框"
+  },
+  "framing-guideline/shape_guideline.choice.dynamic_symmetry": {
+    "message": "动态对称"
+  },
+  "framing-guideline/shape_guideline.choice.golden_ratio": {
+    "message": "黄金比例"
+  },
+  "framing-guideline/shape_guideline.choice.golden_spiral_bottom_left": {
+    "message": "黄金螺旋 - 左下"
+  },
+  "framing-guideline/shape_guideline.choice.golden_spiral_bottom_right": {
+    "message": "黄金螺旋 - 右下"
+  },
+  "framing-guideline/shape_guideline.choice.golden_spiral_top_left": {
+    "message": "黄金螺旋 - 左上"
+  },
+  "framing-guideline/shape_guideline.choice.golden_spiral_top_right": {
+    "message": "黄金螺旋 - 右上"
+  },
+  "framing-guideline/shape_guideline.choice.grid_24": {
+    "message": "显示24格"
+  },
+  "framing-guideline/shape_guideline.choice.grid_9": {
+    "message": "显示9格"
+  },
+  "framing-guideline/shape_guideline.choice.hd_framing": {
+    "message": "HD 构图"
+  },
+  "framing-guideline/shape_guideline.choice.none": {
+    "message": "无"
+  },
+  "framing-guideline/shape_guideline.label": {
+    "message": "取景框"
+  },
+  "framing-guideline/shape_guideline.short_label": {
+    "message": "取景框"
+  },
+  "fujimod/build_overlay.choice.OFF": {
+    "message": "关"
+  },
+  "fujimod/build_overlay.choice.ON": {
+    "message": "开"
+  },
+  "fujimod/build_overlay.label": {
+    "message": "构建信息叠加"
+  },
+  "halation/halation.label": {
+    "message": "光晕"
+  },
+  "halation/halation_color.choice.NEUTRAL": {
+    "message": "中性"
+  },
+  "halation/halation_color.choice.RED": {
+    "message": "红色"
+  },
+  "halation/halation_color.choice.WARM": {
+    "message": "暖色"
+  },
+  "halation/halation_color.label": {
+    "message": "颜色"
+  },
+  "halation/halation_size.choice.LARGE": {
+    "message": "大"
+  },
+  "halation/halation_size.choice.MEDIUM": {
+    "message": "中"
+  },
+  "halation/halation_size.choice.REALISTIC": {
+    "message": "写实"
+  },
+  "halation/halation_size.label": {
+    "message": "大小"
+  },
+  "halation/halation_strength.choice.MEDIUM": {
+    "message": "中"
+  },
+  "halation/halation_strength.choice.OFF": {
+    "message": "关"
+  },
+  "halation/halation_strength.choice.STRONG": {
+    "message": "强"
+  },
+  "halation/halation_strength.choice.ULTRA": {
+    "message": "极强"
+  },
+  "halation/halation_strength.choice.WEAK": {
+    "message": "弱"
+  },
+  "halation/halation_strength.label": {
+    "message": "强度"
+  },
+  "halation/text.PAUSED": {
+    "message": "已暂停"
+  },
+  "hdmi-rec/hdmi_rec_behavior.choice.LIVE VIEW": {
+    "message": "实时取景"
+  },
+  "hdmi-rec/hdmi_rec_behavior.choice.PLAYBACK ONLY": {
+    "message": "仅播放"
+  },
+  "hdmi-rec/hdmi_rec_behavior.label": {
+    "message": "HDMI输出"
+  },
+  "hide-films/hide_films.label": {
+    "message": "隐藏胶片"
+  },
+  "hide-films/hide_films_film.label": {
+    "message": "胶片"
+  },
+  "hud-layout/hud_layout.choice.PHONE": {
+    "message": "手机式"
+  },
+  "hud-layout/hud_layout.choice.STOCK": {
+    "message": "原厂"
+  },
+  "hud-layout/hud_layout.label": {
+    "message": "信息显示布局"
+  },
+  "lib-dev-tools/dev_tools.label": {
+    "message": "开发者工具"
+  },
+  "lib-film-effects/film_effects.label": {
+    "message": "胶片效果"
+  },
+  "lib-films/description.acros": {
+    "message": "使用丰富细节和\n高锐度进行\n黑白拍摄。"
+  },
+  "lib-films/description.acros-g": {
+    "message": "在人像拍摄中\n获得满意的\n皮肤色调。"
+  },
+  "lib-films/description.acros-r": {
+    "message": "强化对比度\n并大幅度\n暗化天空。"
+  },
+  "lib-films/description.acros-ye": {
+    "message": "稍微增强\n对比度和\n暗化天空。"
+  },
+  "lib-films/description.bleach-bypass": {
+    "message": "低饱和度高对比度的\n独特颜色。适用于\n静态图像和视频。"
+  },
+  "lib-films/description.classic-neg": {
+    "message": "使用硬色调增强的\n色彩来增加\n图像深度。"
+  },
+  "lib-films/description.eterna": {
+    "message": "适用于影片外观视频\n的柔和颜色和\n丰富阴影色调。"
+  },
+  "lib-films/description.neutral": {
+    "message": "平实色彩、无胶片\n风格，适合作为\n后期编辑的基础。"
+  },
+  "lib-films/description.nostalgic-neg": {
+    "message": "琥珀色高光和丰富的\n阴影色调可用于\n打印照片。"
+  },
+  "lib-films/description.reala-ace": {
+    "message": "忠实的色彩再现、\n硬色调适合\n多种场景。"
+  },
+  "lib-fujimod-setup-page/background_color.choice.BLACK": {
+    "message": "黑色"
+  },
+  "lib-fujimod-setup-page/background_color.choice.GRAY": {
+    "message": "灰色"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 1": {
+    "message": "色相 1"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 10": {
+    "message": "色相 10"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 11": {
+    "message": "色相 11"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 12": {
+    "message": "色相 12"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 13": {
+    "message": "色相 13"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 14": {
+    "message": "色相 14"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 15": {
+    "message": "色相 15"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 16": {
+    "message": "色相 16"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 17": {
+    "message": "色相 17"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 18": {
+    "message": "色相 18"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 19": {
+    "message": "色相 19"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 2": {
+    "message": "色相 2"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 20": {
+    "message": "色相 20"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 21": {
+    "message": "色相 21"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 22": {
+    "message": "色相 22"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 23": {
+    "message": "色相 23"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 24": {
+    "message": "色相 24"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 3": {
+    "message": "色相 3"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 4": {
+    "message": "色相 4"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 5": {
+    "message": "色相 5"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 6": {
+    "message": "色相 6"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 7": {
+    "message": "色相 7"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 8": {
+    "message": "色相 8"
+  },
+  "lib-fujimod-setup-page/background_color.choice.HUE 9": {
+    "message": "色相 9"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 1": {
+    "message": "柔和色相 1"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 10": {
+    "message": "柔和色相 10"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 11": {
+    "message": "柔和色相 11"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 12": {
+    "message": "柔和色相 12"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 13": {
+    "message": "柔和色相 13"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 14": {
+    "message": "柔和色相 14"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 15": {
+    "message": "柔和色相 15"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 16": {
+    "message": "柔和色相 16"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 17": {
+    "message": "柔和色相 17"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 18": {
+    "message": "柔和色相 18"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 19": {
+    "message": "柔和色相 19"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 2": {
+    "message": "柔和色相 2"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 20": {
+    "message": "柔和色相 20"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 21": {
+    "message": "柔和色相 21"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 22": {
+    "message": "柔和色相 22"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 23": {
+    "message": "柔和色相 23"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 24": {
+    "message": "柔和色相 24"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 3": {
+    "message": "柔和色相 3"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 4": {
+    "message": "柔和色相 4"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 5": {
+    "message": "柔和色相 5"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 6": {
+    "message": "柔和色相 6"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 7": {
+    "message": "柔和色相 7"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 8": {
+    "message": "柔和色相 8"
+  },
+  "lib-fujimod-setup-page/background_color.choice.MUTED HUE 9": {
+    "message": "柔和色相 9"
+  },
+  "lib-fujimod-setup-page/background_color.label": {
+    "message": "背景颜色"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.appearance.label": {
+    "message": "外观"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.backup.label": {
+    "message": "备份内部数据"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.boot.boot_setup.label": {
+    "message": "启动设置"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.boot.change.label": {
+    "message": "更改"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.built.label": {
+    "message": "构建时间"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.commit.label": {
+    "message": "提交"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.firmware.label": {
+    "message": "固件"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.mods.label": {
+    "message": "MOD"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.updates.label": {
+    "message": "检查更新"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.build.updates.wifi.label": {
+    "message": "连接Wi-Fi"
+  },
+  "lib-fujimod-setup-page/fujimod_setup.label": {
+    "message": "FUJIMOD设置"
+  },
+  "lib-fujimod-setup-page/play_color.choice.BLUE": {
+    "message": "蓝色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.BROWN": {
+    "message": "棕色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.GRAY": {
+    "message": "灰色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.GREEN": {
+    "message": "绿色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.INDIGO": {
+    "message": "靛蓝"
+  },
+  "lib-fujimod-setup-page/play_color.choice.ORANGE": {
+    "message": "橙色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.PINK": {
+    "message": "粉色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.PURPLE": {
+    "message": "紫色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.RED": {
+    "message": "红色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.TEAL": {
+    "message": "青色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.WHITE": {
+    "message": "白色"
+  },
+  "lib-fujimod-setup-page/play_color.choice.YELLOW": {
+    "message": "黄色"
+  },
+  "lib-fujimod-setup-page/play_color.label": {
+    "message": "播放颜色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.BLUE": {
+    "message": "蓝色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.BROWN": {
+    "message": "棕色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.GRAY": {
+    "message": "灰色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.GREEN": {
+    "message": "绿色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.INDIGO": {
+    "message": "靛蓝"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.ORANGE": {
+    "message": "橙色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.PINK": {
+    "message": "粉色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.PURPLE": {
+    "message": "紫色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.RED": {
+    "message": "红色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.TEAL": {
+    "message": "青色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.WHITE": {
+    "message": "白色"
+  },
+  "lib-fujimod-setup-page/rec_color.choice.YELLOW": {
+    "message": "黄色"
+  },
+  "lib-fujimod-setup-page/rec_color.label": {
+    "message": "拍摄颜色"
+  },
+  "lib-fujimod-setup-page/setup_boot_automatic.label": {
+    "message": "自动"
+  },
+  "lib-fujimod-setup-page/setup_boot_manual.label": {
+    "message": "手动"
+  },
+  "lib-fujimod-setup-page/setup_check_again.label": {
+    "message": "再次检查"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.BLUE": {
+    "message": "蓝色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.BROWN": {
+    "message": "棕色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.GRAY": {
+    "message": "灰色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.GREEN": {
+    "message": "绿色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.INDIGO": {
+    "message": "靛蓝"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.ORANGE": {
+    "message": "橙色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.PINK": {
+    "message": "粉色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.PURPLE": {
+    "message": "紫色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.RED": {
+    "message": "红色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.TEAL": {
+    "message": "青色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.WHITE": {
+    "message": "白色"
+  },
+  "lib-fujimod-setup-page/setup_color.choice.YELLOW": {
+    "message": "黄色"
+  },
+  "lib-fujimod-setup-page/setup_color.label": {
+    "message": "设置颜色"
+  },
+  "lib-fujimod-setup-page/setup_download.label": {
+    "message": "下载"
+  },
+  "lib-fujimod-setup-page/setup_join.label": {
+    "message": "加入"
+  },
+  "lib-fujimod-setup-page/setup_restart.label": {
+    "message": "重启以更新"
+  },
+  "lib-fujimod-setup-page/setup_search_again.label": {
+    "message": "重新搜索"
+  },
+  "lib-fujimod-setup-page/setup_start_backup.label": {
+    "message": "备份"
+  },
+  "lib-fujimod-setup-page/text.AUTOMATIC": {
+    "message": "自动"
+  },
+  "lib-fujimod-setup-page/text.CONNECTED": {
+    "message": "已连接"
+  },
+  "lib-fujimod-setup-page/text.MANUAL": {
+    "message": "手动"
+  },
+  "lib-my-menu/my_menu.customize.label": {
+    "message": "自定义"
+  },
+  "lib-my-menu/my_menu.label": {
+    "message": "我的菜单"
+  },
+  "lib-my-menu/my_menu_next_profile.label": {
+    "message": "下一配置"
+  },
+  "lib-my-menu/my_menu_open_add_items.label": {
+    "message": "添加项目"
+  },
+  "lib-my-menu/my_menu_open_editor.label": {
+    "message": "编辑我的菜单"
+  },
+  "lib-my-menu/my_menu_open_profiles.label": {
+    "message": "我的菜单配置"
+  },
+  "lib-my-menu/my_menu_open_settings.label": {
+    "message": "我的菜单设置"
+  },
+  "lib-my-menu/my_menu_pin_toggle.label": {
+    "message": "固定/取消固定"
+  },
+  "lib-quick-start/quick_start.choice.10 MIN": {
+    "message": "10分钟"
+  },
+  "lib-quick-start/quick_start.choice.23 MIN": {
+    "message": "23分钟"
+  },
+  "lib-quick-start/quick_start.choice.OFF": {
+    "message": "关"
+  },
+  "lib-quick-start/quick_start.label": {
+    "message": "快速启动"
+  },
+  "lib-screen-cache/screen_overlay_rendering.choice.COMPOSITOR": {
+    "message": "合成器"
+  },
+  "lib-screen-cache/screen_overlay_rendering.choice.COPY": {
+    "message": "复制"
+  },
+  "lib-screen-cache/screen_overlay_rendering.choice.OFF": {
+    "message": "关"
+  },
+  "lib-screen-cache/screen_overlay_rendering.label": {
+    "message": "叠加层渲染"
+  },
+  "lib-screen-cache/text.COMP.": {
+    "message": "合成器"
+  },
+  "lib-shape-state/shape.label": {
+    "message": "画面形状与比例"
+  },
+  "lib-usb-debug-menu-x70/usb_debug.choice.OFF": {
+    "message": "关"
+  },
+  "lib-usb-debug-menu-x70/usb_debug.choice.ON": {
+    "message": "开"
+  },
+  "lib-usb-debug-menu-x70/usb_debug.label": {
+    "message": "USB调试"
+  },
+  "light-leaks/light_leaks.label": {
+    "message": "漏光"
+  },
+  "light-leaks/light_leaks_color.choice.RAINBOW": {
+    "message": "彩虹"
+  },
+  "light-leaks/light_leaks_color.choice.RED": {
+    "message": "红色"
+  },
+  "light-leaks/light_leaks_color.choice.WARM": {
+    "message": "暖色"
+  },
+  "light-leaks/light_leaks_color.label": {
+    "message": "颜色"
+  },
+  "light-leaks/light_leaks_expired.choice.OFF": {
+    "message": "关"
+  },
+  "light-leaks/light_leaks_expired.choice.ON": {
+    "message": "开"
+  },
+  "light-leaks/light_leaks_expired.label": {
+    "message": "过期胶片"
+  },
+  "light-leaks/light_leaks_level.choice.OFF": {
+    "message": "关"
+  },
+  "light-leaks/light_leaks_level.choice.STRONG": {
+    "message": "强"
+  },
+  "light-leaks/light_leaks_level.choice.SUBTLE": {
+    "message": "轻微"
+  },
+  "light-leaks/light_leaks_level.label": {
+    "message": "漏光"
+  },
+  "light-leaks/text.EXPIRED": {
+    "message": "过期胶片"
+  },
+  "matte/matte.label": {
+    "message": "画框"
+  },
+  "matte/matte_border.label": {
+    "message": "边框大小"
+  },
+  "matte/matte_color.choice.50% GRAY": {
+    "message": "50%灰"
+  },
+  "matte/matte_color.choice.BLACK": {
+    "message": "黑色"
+  },
+  "matte/matte_color.choice.WHITE": {
+    "message": "白色"
+  },
+  "matte/matte_color.label": {
+    "message": "画框颜色"
+  },
+  "matte/matte_enabled.choice.OFF": {
+    "message": "关"
+  },
+  "matte/matte_enabled.choice.ON": {
+    "message": "开"
+  },
+  "matte/matte_enabled.label": {
+    "message": "画框"
+  },
+  "matte/matte_ratio.label": {
+    "message": "画框长宽比"
+  },
+  "matte/matte_shrink.choice.OFF": {
+    "message": "关"
+  },
+  "matte/matte_shrink.choice.ON": {
+    "message": "开"
+  },
+  "matte/matte_shrink.label": {
+    "message": "缩小以适应"
+  },
+  "menu-animations/menu_animations.choice.off": {
+    "message": "关"
+  },
+  "menu-animations/menu_animations.choice.on": {
+    "message": "开"
+  },
+  "menu-animations/menu_animations.label": {
+    "message": "菜单动画"
+  },
+  "menu-order/ae_af_lock_button.label": {
+    "message": "AE/AF锁定按钮"
+  },
+  "menu-order/ae_af_lock_mode.label": {
+    "message": "AE/AF锁定模式"
+  },
+  "menu-order/ae_af_scene.label": {
+    "message": "AE/AF与场景"
+  },
+  "menu-order/scene_position.label": {
+    "message": "场景位置"
+  },
+  "monochromatic-color/monochromatic_color.label": {
+    "message": "单色彩色"
+  },
+  "monochromatic-color/monochromatic_magenta_green.label": {
+    "message": "洋红-绿"
+  },
+  "monochromatic-color/monochromatic_raw_magenta_green.label": {
+    "message": "单色 洋红-绿"
+  },
+  "monochromatic-color/monochromatic_raw_warm_cool.label": {
+    "message": "单色 暖-冷"
+  },
+  "monochromatic-color/monochromatic_warm_cool.label": {
+    "message": "暖-冷"
+  },
+  "movie-film/movie_film.label": {
+    "message": "胶片模拟"
+  },
+  "movie-film/text.SAME AS STILLS": {
+    "message": "与静态图像相同"
+  },
+  "pixel-map/pixel_map.choice.OFF": {
+    "message": "关"
+  },
+  "pixel-map/pixel_map.choice.ON": {
+    "message": "开"
+  },
+  "pixel-map/pixel_map.label": {
+    "message": "像素映射"
+  },
+  "raw-view/raw_view.label": {
+    "message": "RAW查看"
+  },
+  "rec-delivery/companion_setup.count.label": {
+    "message": "排队图像"
+  },
+  "rec-delivery/companion_setup.label": {
+    "message": "配套App设置"
+  },
+  "rec-delivery/companion_setup.phone.label": {
+    "message": "已配对手机"
+  },
+  "rec-delivery/companion_setup.status.label": {
+    "message": "传输状态"
+  },
+  "rec-delivery/rec_auto_send.choice.off": {
+    "message": "关"
+  },
+  "rec-delivery/rec_auto_send.choice.on": {
+    "message": "开"
+  },
+  "rec-delivery/rec_auto_send.label": {
+    "message": "自动传输图像"
+  },
+  "rec-delivery/rec_cancel.label": {
+    "message": "取消排队项目"
+  },
+  "rec-delivery/rec_connect.label": {
+    "message": "立即连接"
+  },
+  "rec-delivery/rec_forget.label": {
+    "message": "忘记手机"
+  },
+  "rec-delivery/rec_scan.label": {
+    "message": "扫描二维码"
+  },
+  "recipe-exif/recipe_exif.choice.OFF": {
+    "message": "关"
+  },
+  "recipe-exif/recipe_exif.choice.ON": {
+    "message": "开"
+  },
+  "recipe-exif/recipe_exif.label": {
+    "message": "EXIF中写入配方"
+  },
+  "recipes/recipes.control.label": {
+    "message": "设置控制"
+  },
+  "recipes/recipes.current.label": {
+    "message": "当前"
+  },
+  "recipes/recipes.favorites.label": {
+    "message": "收藏"
+  },
+  "recipes/recipes.label": {
+    "message": "编辑/保存自定义设置"
+  },
+  "recipes/recipes.library.any_color.label": {
+    "message": "全部彩色"
+  },
+  "recipes/recipes.library.any_mono.label": {
+    "message": "全部黑白"
+  },
+  "recipes/recipes.library.by_author.label": {
+    "message": "按作者"
+  },
+  "recipes/recipes.library.by_film.label": {
+    "message": "按胶片模拟"
+  },
+  "recipes/recipes.library.by_name.label": {
+    "message": "按名称"
+  },
+  "recipes/recipes.library.hidden.label": {
+    "message": "已隐藏"
+  },
+  "recipes/recipes.library.label": {
+    "message": "配方库"
+  },
+  "recipes/recipes.library.mine.label": {
+    "message": "我的配方"
+  },
+  "recipes/recipes.library.uses_custom.label": {
+    "message": "使用自定义胶片"
+  },
+  "recipes/recipes.owner.label": {
+    "message": "输入作者信息"
+  },
+  "recipes/recipes_author_name.label": {
+    "message": "名称"
+  },
+  "recipes/recipes_author_url.label": {
+    "message": "网址"
+  },
+  "recipes/recipes_auto_update.choice.OFF": {
+    "message": "关"
+  },
+  "recipes/recipes_auto_update.choice.ON": {
+    "message": "开"
+  },
+  "recipes/recipes_auto_update.label": {
+    "message": "自动更新当前"
+  },
+  "recipes/recipes_choose.label": {
+    "message": "选择"
+  },
+  "recipes/recipes_control_clarity.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_clarity.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_clarity.label": {
+    "message": "清晰度"
+  },
+  "recipes/recipes_control_color_chrome.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_color_chrome.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_color_chrome.label": {
+    "message": "色彩效果"
+  },
+  "recipes/recipes_control_d_range_priority.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_d_range_priority.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_d_range_priority.label": {
+    "message": "动态范围优先"
+  },
+  "recipes/recipes_control_date_stamp.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_date_stamp.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_date_stamp.label": {
+    "message": "日期印记"
+  },
+  "recipes/recipes_control_film_borders.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_film_borders.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_film_borders.label": {
+    "message": "胶片边框"
+  },
+  "recipes/recipes_control_grain_effect.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_grain_effect.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_grain_effect.label": {
+    "message": "颗粒效果"
+  },
+  "recipes/recipes_control_halation.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_halation.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_halation.label": {
+    "message": "光晕"
+  },
+  "recipes/recipes_control_light_leaks.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_light_leaks.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_light_leaks.label": {
+    "message": "漏光"
+  },
+  "recipes/recipes_control_matte.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_matte.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_matte.label": {
+    "message": "画框"
+  },
+  "recipes/recipes_control_negative.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_negative.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_negative.label": {
+    "message": "负片"
+  },
+  "recipes/recipes_control_smooth_skin.choice.FROM CUSTOM SETTING": {
+    "message": "跟随自定义设置"
+  },
+  "recipes/recipes_control_smooth_skin.choice.GLOBAL": {
+    "message": "全局"
+  },
+  "recipes/recipes_control_smooth_skin.label": {
+    "message": "平滑皮肤效果"
+  },
+  "recipes/recipes_copy.label": {
+    "message": "复制"
+  },
+  "recipes/recipes_create.label": {
+    "message": "新建"
+  },
+  "recipes/recipes_edit_value.label": {
+    "message": "编辑/检查"
+  },
+  "recipes/recipes_erase.label": {
+    "message": "删除"
+  },
+  "recipes/recipes_erase_hidden.label": {
+    "message": "删除已隐藏"
+  },
+  "recipes/recipes_move.label": {
+    "message": "移至配方库"
+  },
+  "recipes/recipes_move_favorite.label": {
+    "message": "移至收藏"
+  },
+  "recipes/recipes_page_action.label": {
+    "message": "操作"
+  },
+  "recipes/recipes_protect.label": {
+    "message": "保护"
+  },
+  "recipes/recipes_rename.label": {
+    "message": "编辑自定义名称"
+  },
+  "recipes/recipes_reset_changes.label": {
+    "message": "重置更改"
+  },
+  "recipes/recipes_save_all.label": {
+    "message": "全部保存"
+  },
+  "recipes/recipes_save_changes.label": {
+    "message": "保存更改"
+  },
+  "recipes/recipes_save_new.label": {
+    "message": "另存为新设置"
+  },
+  "recipes/recipes_save_value.label": {
+    "message": "保存"
+  },
+  "recipes/recipes_select.label": {
+    "message": "设为当前"
+  },
+  "recipes/recipes_unselect.label": {
+    "message": "取消选择"
+  },
+  "recipes/select_recipe.label": {
+    "message": "自定义设置"
+  },
+  "sd-volume-name/sd_volume_name.choice.OFF": {
+    "message": "关"
+  },
+  "sd-volume-name/sd_volume_name.choice.ON": {
+    "message": "开"
+  },
+  "sd-volume-name/sd_volume_name.label": {
+    "message": "格式化时设卡名"
+  },
+  "smooth-skin/smooth_skin.choice.OFF": {
+    "message": "关"
+  },
+  "smooth-skin/smooth_skin.choice.STRONG": {
+    "message": "强"
+  },
+  "smooth-skin/smooth_skin.choice.WEAK": {
+    "message": "弱"
+  },
+  "smooth-skin/smooth_skin.label": {
+    "message": "平滑皮肤效果"
+  },
+  "smooth-skin/smooth_skin_raw.choice.OFF": {
+    "message": "关"
+  },
+  "smooth-skin/smooth_skin_raw.choice.STRONG": {
+    "message": "强"
+  },
+  "smooth-skin/smooth_skin_raw.choice.WEAK": {
+    "message": "弱"
+  },
+  "smooth-skin/smooth_skin_raw.label": {
+    "message": "平滑皮肤效果"
+  },
+  "snap-focus/snap_focus_distance.label": {
+    "message": "MF快照对焦"
+  },
+  "software-nd/software_nd.label": {
+    "message": "软件ND"
+  },
+  "surround-view/shape_surround.choice.black": {
+    "message": "黑色"
+  },
+  "surround-view/shape_surround.choice.line": {
+    "message": "线条"
+  },
+  "surround-view/shape_surround.choice.semi_transparent": {
+    "message": "半透明"
+  },
+  "surround-view/shape_surround.label": {
+    "message": "取景框外显示"
+  },
+  "surround-view/shape_surround.short_label": {
+    "message": "框外"
+  },
+  "tone-curve/tone_curve.label": {
+    "message": "色调曲线"
+  },
+  "tone-curve/tone_curve_shadow.label": {
+    "message": "阴影色调"
+  },
+  "video-bitrate/video_bitrate_fhd.choice.stock": {
+    "message": "标准"
+  },
+  "video-bitrate/video_bitrate_fhd.label": {
+    "message": "FHD 比特率"
+  },
+  "zone-focus/set_hyperfocal.label": {
+    "message": "设为超焦距"
+  },
+  "zone-focus/zone_coc.choice.STANDARD 0.020": {
+    "message": "标准 0.020"
+  },
+  "zone-focus/zone_coc.choice.STRICT 0.015": {
+    "message": "严格 0.015"
+  },
+  "zone-focus/zone_coc.label": {
+    "message": "弥散圆"
+  },
+  "zone-focus/zone_focus.label": {
+    "message": "区域对焦"
+  },
+  "zone-focus/zone_in_af.choice.OFF": {
+    "message": "关"
+  },
+  "zone-focus/zone_in_af.choice.ON": {
+    "message": "开"
+  },
+  "zone-focus/zone_in_af.label": {
+    "message": "在AF中显示"
+  },
+  "zone-focus/zone_readout.choice.OFF": {
+    "message": "关"
+  },
+  "zone-focus/zone_readout.choice.ON": {
+    "message": "开"
+  },
+  "zone-focus/zone_readout.label": {
+    "message": "区域读数"
+  },
+  "zone-focus/zone_units.choice.FEET": {
+    "message": "英尺"
+  },
+  "zone-focus/zone_units.choice.METERS": {
+    "message": "米"
+  },
+  "zone-focus/zone_units.label": {
+    "message": "单位"
+  }
+}

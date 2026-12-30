@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "xpp": {"arm_fast_path": true},
+  "description": "Display lists: the retained content of compositor layers",
+  "flags": "-O3 -std=gnu99",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"},
+  "architectures": ["arm32", "aarch64"]
+}

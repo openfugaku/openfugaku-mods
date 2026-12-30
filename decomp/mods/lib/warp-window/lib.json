@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "The image warp's reads of its source: a crop's centered window (aspect crops) and every source pixel a destination window samples, through lens correction's radial map",
+  "flags": "-Os -std=gnu99"
+}

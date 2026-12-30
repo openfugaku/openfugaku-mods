@@ -1,0 +1,5 @@
+{
+  "description": "X70 1.10 native mode-7 averaging and image-descriptor adapter",
+  "symbols": ["record_current_process_geometry"],
+  "allow_raw": true
+}

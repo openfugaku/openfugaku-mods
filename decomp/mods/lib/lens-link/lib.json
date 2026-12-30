@@ -1,0 +1,9 @@
+{
+  "layer": "interface",
+  "description": "Observe the mounted lens exchange and request supported changes at stock decision points.",
+  "prefix": "FM_LensLink",
+  "events": [
+    "FM_LensLinkPolicy"
+  ],
+  "flags": "-std=gnu99"
+}

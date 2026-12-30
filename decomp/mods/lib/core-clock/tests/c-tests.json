@@ -1,0 +1,18 @@
+{
+  "xp5": {
+    "sources": [
+      "../xp5/clock.c",
+      "clock_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

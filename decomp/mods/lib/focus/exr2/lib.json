@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "EXR II focus position and the stock manual-focus ring request",
+  "prefix": "FM_Focus",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding",
+  "target_fields": [
+    "lens_no_scale_key"
+  ],
+  "weak_calls": {
+    "FM_Focus_turned": "a feature that wants each focus ring turn defines it; without one the hook only stores the position"
+  }
+}

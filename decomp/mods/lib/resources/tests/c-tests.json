@@ -1,0 +1,48 @@
+{
+  "$inputs": {
+    "settings": "../../../lib/settings/host_inputs.py"
+  },
+  "stock-captions": {
+    "sources": ["stock_captions_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "catalog": {
+    "sources": [
+      "../../actions/tests/host/registered_actions.c",
+      "../../actions/actions.c",
+      "../qfn_catalog.c",
+      "catalog_check.c"
+    ],
+    "includes": [
+      "$settings",
+      "../include",
+      "../../actions/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

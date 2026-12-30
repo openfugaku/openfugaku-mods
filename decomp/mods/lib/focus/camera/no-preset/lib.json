@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "No focus presets on a body whose lens model or MF request is not known."
+}

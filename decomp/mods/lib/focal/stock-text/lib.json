@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "Bounded stock UTF-16 resource text conversion with explicit private-use glyph mapping.",
+  "flags": "-Os -std=gnu99",
+  "tests": [
+    "tests/test_stock_text.py"
+  ]
+}

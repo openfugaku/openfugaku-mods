@@ -1,0 +1,11 @@
+{
+  "description": "X70 1.10 SCREEN SET-UP > FILM ICONS: the pack choice row, its option samples and its SETTINGS.JSN section.",
+  "libs": [
+    "event",
+    "films/picker",
+    "films/icon-packs",
+    "menu-screen",
+    "settings",
+    "word-access"
+  ]
+}

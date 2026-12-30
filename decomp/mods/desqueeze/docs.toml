@@ -1,0 +1,16 @@
+manual_page = 'shape-aspect'
+
+[[feature]]
+id = 'desqueeze'
+name = 'Anamorphic Lenses'
+group = 'videography'
+order = 20
+summary = 'Display and record pictures taken through an anamorphic adapter at their corrected width.'
+where = 'shape_item'
+[[feature.controls]]
+menu = 'shape_desqueeze_item'
+choices = ['1.25X', '1.33X', '1.50X', '1.60X', '1.80X', '2.00X']
+
+[[card]]
+menu = 'shape_desqueeze_item'
+summary = 'Choose the squeeze factor of your anamorphic adapter.'

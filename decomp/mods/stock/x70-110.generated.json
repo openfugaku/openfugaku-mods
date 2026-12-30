@@ -1,0 +1,19 @@
+{
+  "firmware": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "x70-110": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/x70-110/mod-layout.generated.json"
+      },
+      "symbols": {
+        "matching_table": "catalog/stock-facts/x70-110/stock-symbols.generated.json"
+      }
+    }
+  }
+}

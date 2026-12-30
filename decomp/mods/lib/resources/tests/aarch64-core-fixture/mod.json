@@ -1,0 +1,6 @@
+{
+  "name": "resources-aarch64-core-fixture",
+  "description": "Mod text resource ids and pools on an AArch64 body.",
+  "architectures": ["aarch64"],
+  "entrypoints": ["fixture_declared", "fixture_pool", "fixture_rejects"]
+}

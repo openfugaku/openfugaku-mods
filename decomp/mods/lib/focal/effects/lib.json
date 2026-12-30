@@ -1,0 +1,10 @@
+{
+  "description": "Backdrop glass, refraction, blur, composited corners, edge fades, and meshes",
+  "flags": "-O3 -std=gnu99 -Wno-missing-braces -fno-math-errno",
+  "libs": ["focal/gl-renderer", "focal/layer-layout"],
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"},
+  "weak_calls": {
+    "Focal_FluidLive_revision": "The experimental live picture provider can supply a revision to reuse its upload.",
+    "Focal_FluidLive_sample": "The experimental live picture provider can supply RGB565 pixels for the backdrop."
+  }
+}

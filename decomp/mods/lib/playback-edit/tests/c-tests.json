@@ -1,0 +1,7 @@
+{
+  "playback_edit_forward": {
+    "sources": ["forward.c", "../playback_edit.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

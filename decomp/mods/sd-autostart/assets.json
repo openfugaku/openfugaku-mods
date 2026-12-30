@@ -1,0 +1,6 @@
+{
+  "prefix": "sd_autostart",
+  "generate": [
+    {"script": "gen_image.py", "target": true}
+  ]
+}

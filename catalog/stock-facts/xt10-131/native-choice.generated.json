@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "firmware_id": "xt10-131",
+ "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+ "analysis_snapshot_sha256": "763902e32ab0367ede0ab326a20b02494aca867fbbaced1f8a787ce5adeb63f7",
+ "functions": {
+  "menu_cursor_dispatch_event": {
+   "entry": 16261716,
+   "ranges": [
+    [
+     16261716,
+     16261760
+    ],
+    [
+     16262060,
+     16263232
+    ]
+   ]
+  },
+  "menu_cursor_change_level": {
+   "entry": 16264100,
+   "ranges": [
+    [
+     16264100,
+     16264488
+    ]
+   ]
+  },
+  "ui_menu_update_input_state": {
+   "entry": 17460992,
+   "ranges": [
+    [
+     17460992,
+     17461020
+    ],
+    [
+     17461096,
+     17461600
+    ],
+    [
+     17461872,
+     17462100
+    ]
+   ]
+  },
+  "ui_input_swap_state": {
+   "entry": 9442700,
+   "ranges": [
+    [
+     9442700,
+     9442760
+    ]
+   ]
+  }
+ },
+ "calls": {
+  "menu_cursor_dispatch_event": [
+   16262224,
+   16262328
+  ],
+  "menu_cursor_change_level": [
+   16264452
+  ],
+  "ui_menu_update_input_state": [
+   17461100,
+   17461124,
+   17461288,
+   17461312,
+   17461348,
+   17461372,
+   17461384,
+   17461408,
+   17461576,
+   17461884,
+   17461908,
+   17461936,
+   17461960,
+   17461984,
+   17462008,
+   17462032,
+   17462068,
+   17462092
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Counts the SD card writes that stock reports as done although the SD card refused every attempt",
+  "flags": "-Os",
+  "stock_package": "target"
+}

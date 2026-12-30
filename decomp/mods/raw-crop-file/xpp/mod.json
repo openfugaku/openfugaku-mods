@@ -1,0 +1,107 @@
+{
+  "name": "raw-crop-file-xpp",
+  "description": "X-Processor Pro and X-Processor 4 port of raw-crop-file: RAW CROP FILE, an XMP sidecar beside each cropped RAF so Lightroom opens the RAW with the in-camera aspect crop",
+  "targets": [
+    "x100f-212",
+    "xt20-211",
+    "xs10-311"
+  ],
+  "include": [
+    "..",
+    "../../lib/shape-state/include"
+  ],
+  "sources": [
+    "../xmp.c",
+    "raw_crop_file.c"
+  ],
+  "libs": [
+    "cardio",
+    "lifetime",
+    "menu",
+    "save-data",
+    "menu-save-data",
+    "shape-state",
+    "xpp-settings",
+    "capture-crop"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": [
+        "../path.c"
+      ],
+      "sources": [
+        "../path.c",
+        "aspect_sidecar.c"
+      ],
+      "include": [
+        "..",
+        "../../lib/capture-crop/include"
+      ],
+      "libs": [
+        "cardio",
+        "lifetime",
+        "menu",
+        "menu-save-data",
+        "save-data",
+        "shape-state",
+        "xpp-settings",
+        "xmp-sidecar"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  },
+  "xp4_targets": {
+    "xs10-311": {
+      "sources": [
+        "../path.c",
+        "aspect_sidecar.c"
+      ],
+      "include": [
+        "..",
+        "../../lib/capture-crop/include",
+        "../../lib/shape-state/include"
+      ],
+      "libs": [
+        "cardio",
+        "lifetime",
+        "menu",
+        "menu-save-data",
+        "save-data",
+        "xpp-settings",
+        "xmp-sidecar"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  },
+  "target_requires_mods": {
+    "xs10-311": [
+      "aspect-ratio"
+    ]
+  }
+}

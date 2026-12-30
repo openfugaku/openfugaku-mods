@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Decode one granule of an ARMv7-A short-descriptor mapping from the walk's registers and table words.",
+  "prefix": "FM_ShortDescriptor"
+}

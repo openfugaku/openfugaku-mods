@@ -1,0 +1,34 @@
+{
+  "screen-picture": {
+    "sources": [
+      "check.c",
+      "../picture.c",
+      "../picture_events.c"
+    ],
+    "includes": [
+      "stubs",
+      "../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "stock-present": {
+    "sources": [
+      "stock_present_check.c"
+    ],
+    "includes": [
+      "..",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

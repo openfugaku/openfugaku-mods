@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "XPP scene-report call-site owner: runs lib/metering/xpp's policy adapter or stock's adjustment, then emits FM_MeteringSceneReport to the mods that change the completed report",
+  "events": [
+    "FM_MeteringSceneReport",
+    "FM_MeteringSceneAdjust"
+  ],
+  "stock_package": "target"
+}

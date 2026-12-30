@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "xt20-211",
+  "model": "X-T20",
+  "model_slug": "xt20",
+  "version": "2.11",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7-A (Cortex-A7, AArch32)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/xt20/2.11/original/FWUP0013.DAT",
+    "filename": "FWUP0013.DAT",
+    "size": 53543984,
+    "sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t20-211-c11o28bm/FWUP0013.DAT",
+    "outer_type": 4,
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-t20/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2024-11-28"
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0023025c",
+        "dat_offset": "0x23025c",
+        "sha256": "ea4bbc47aadcddb95c8b80c731f40a90d77c4cce23aaaf3320dc8de952041b6c",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x436000",
+        "executable": true
+      },
+      {
+        "name": "stream-0043025c",
+        "dat_offset": "0x43025c",
+        "sha256": "b5b6afef630662bb9314ac50762571f7e33e7c3b1667f37ca657cd2b6a2a0026",
+        "header_word_bits": 32,
+        "base": "0x1384000",
+        "initialized_size": "0x6b1000",
+        "executable": true
+      }
+    ],
+    "flash_dat_bias": "0x25c",
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x6025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1bb00",
+        "entry_point": "0x57980",
+        "sha256": "9dccf886ee4d544776826b725c04d619f4c15c790c6632036cf24dbf3fb978ef",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x12025c",
+        "base": "0x950000",
+        "size": "0x400",
+        "sha256": "86f8da3f3474ddbdefb88269bbdcb84b3c6bafe9e54e65f1ce47ce07389bc9c7",
+        "executable": false,
+        "basis": "Section table at flash 0x120000, RAM 0x950000: 9-word rows, then the extended-region table that places section 7."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x13025c",
+        "base": "0x950400",
+        "size": "0x39a40",
+        "sha256": "5f1e59db3b1a78aa11cecfad2a6598ea4be3d11a7d8ce5a738d76193d866270e",
+        "executable": true,
+        "basis": "Section-table row 3: load 0x950400, size 0x39a40, flash 0x130000. Camera RAM capture identical."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1b025c",
+        "base": "0xa50400",
+        "size": "0x39a40",
+        "sha256": "de7fd790224611299bc9a8ddf6d0cacf2401d3b3360450a123d85ef3e539514e",
+        "executable": true,
+        "basis": "Section-table row 4: load 0xa50400, size 0x39a40, flash 0x1b0000; row 3 linked 0x100000 higher. Camera RAM capture identical."
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x127025c",
+        "base": "0x1e0000",
+        "size": "0x42dc68",
+        "sha256": "6ffe3cc6b088588000aba973c8765927611dd1524a7a8e3f8559b869a6a2fe48",
+        "executable": false,
+        "basis": "Section-table row 1: load 0x1e0000, size 0x42dc68, flash 0x1270000, uncompressed."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x183025c",
+        "base": "0x6f0000",
+        "size": "0x90330",
+        "sha256": "1767b5a2896fb32b294c1252b99ac302cb886d71a4c8ae4951114ec45d0af294",
+        "executable": false,
+        "basis": "Section-table row 2: load 0x6f0000, size 0x90330, flash 0x1830000, uncompressed. Payload starts FDL Font."
+      },
+      {
+        "name": "section-7-region-0",
+        "method": "extent",
+        "dat_offset": "0x80025c",
+        "base": "0x23b4000",
+        "size": "0x574000",
+        "sha256": "417914a2fc397917862eccc988c13a9501b59652281c4c94aa3e55ea2cdfd0ee",
+        "executable": true,
+        "basis": "Section-table row 7 (flash 0x800000, uncompressed) placed by the extended-region table: entry 0 (tag 0x50) at RAM 0x23b4000, size 0x574000, at flash 0x800000 + (ram - 0x23b4000). UI/OSD and Wi-Fi code. Camera RAM capture differs in one word (0x269d244, runtime data); the MMU maps 0x2400000-0x2afffff executable."
+      },
+      {
+        "name": "section-7-region-2",
+        "method": "extent",
+        "dat_offset": "0xd7425c",
+        "base": "0x2928000",
+        "size": "0x7000",
+        "sha256": "dacd85a9c96bad3907f8208a5edf75e30d8cf117706a65174f00c52ceb7f0960",
+        "executable": true,
+        "basis": "Extended-region entry 2 (tag 0x52): RAM 0x2928000, size 0x7000, flash 0xd74000. Camera RAM capture identical."
+      },
+      {
+        "name": "section-7-region-3",
+        "method": "extent",
+        "dat_offset": "0xd7b25c",
+        "base": "0x292f000",
+        "size": "0x231000",
+        "sha256": "152193ac7cfd90da6dda7c5d89dd08c25268121bdd510c604334918228849028",
+        "executable": true,
+        "basis": "Extended-region entry 3 (tag 0x53): RAM 0x292f000, size 0x231000, flash 0xd7b000; holds a second PTP responder. Camera RAM capture identical."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt20-211"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "configuration_id": "xt20-211",
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+    }
+  },
+  "walkthrough": {
+    "path": "firmware/xt20/2.11/walkthrough.generated.json",
+    "sha256": "9f158f293c1af4b8c0e4d0eb6f0a30fac16e2c62113770e095e4af21266e0bd2"
+  }
+}

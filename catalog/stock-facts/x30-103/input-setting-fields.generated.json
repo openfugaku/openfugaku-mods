@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "firmware": "x30-103",
+ "base_symbol": "ui_input_settings",
+ "fields": {
+  "cont_mode": {
+   "offset": "0x0c",
+   "settings": [],
+   "setter": "0x8feb14"
+  },
+  "focus_mode": {
+   "offset": "0x50",
+   "settings": [
+    "UI_SETP_FOCUS"
+   ],
+   "setter": "0x8fefe4"
+  },
+  "ea_pixel": {
+   "offset": "0x54",
+   "settings": [
+    "UI_SETP_PIXEL"
+   ],
+   "setter": "0x8ff214"
+  },
+  "quality": {
+   "offset": "0x5c",
+   "settings": [
+    "UI_SETP_QUALITY"
+   ],
+   "setter": "0x8ff444"
+  },
+  "movie_fps": {
+   "offset": "0x60",
+   "settings": [
+    "UI_SETP_MOVIE_FPS"
+   ],
+   "setter": "0x8ff4b4"
+  },
+  "aspect": {
+   "offset": "0x64",
+   "settings": [
+    "UI_SETP_ASPECT"
+   ],
+   "setter": "0x8ff524"
+  },
+  "ccd_raw": {
+   "offset": "0x68",
+   "settings": [
+    "UI_SETP_CCDRAW"
+   ],
+   "setter": "0x8ff604"
+  },
+  "sharpness": {
+   "offset": "0x6c",
+   "settings": [
+    "UI_SETP_SHARPNESS"
+   ],
+   "setter": "0x8ff6e4"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The frames provider a page brings, on generations without a renderer of the host's own",
+  "prefix": "FM_FocalFrames",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

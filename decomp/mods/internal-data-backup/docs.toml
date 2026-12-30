@@ -1,0 +1,30 @@
+manual_page = 'back-up-your-camera'
+
+[[feature]]
+id = 'internal_data_backup'
+name = 'Internal Data Backup'
+group = 'system'
+order = 31
+icon = 'backup'
+where = ['fujimod_setup_item', 'fujimod_setup', 'FM_internal_backup_page']  # the page, by menu layout
+summary = "Copy the camera's internal flash to the SD card."
+
+[[row]]
+menu = 'fujimod_setup.backup'
+feature = 'internal_data_backup'
+summary = 'Saves a copy of internal storage to /BACKUP on the SD card. Includes camera settings, custom settings, and unique factory calibration data.'
+
+[[row]]
+menu = 'FM_internal_backup_start'
+feature = 'internal_data_backup'
+targets = ['xs10-311', 'xt4-212']
+summary = 'Saves a copy of internal storage to /BACKUP on the SD card. The camera cannot read the last 64 KB of the 64 MB, so the copy has filler there. The text file saved with the backup notes this.'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'BACK UP INTERNAL DATA', 'BACK UP']
+page = 'back-up-your-camera'
+summary = "Copy internal data to the BACKUP folder on the SD card."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHANGE', 'BACK UP INTERNAL DATA']
+alias_for = ['SET-UP', 'FUJIMOD SET-UP', 'BACK UP INTERNAL DATA']

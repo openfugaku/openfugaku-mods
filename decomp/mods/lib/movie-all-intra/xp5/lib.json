@@ -1,0 +1,17 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 ALL-I codec rows, 720 / 360 Mbps and the recording screen's ALL-Intra mark (NOTES.md).",
+  "prefix": "FM_MovieAllIntraXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "events": [
+    "FM_MovieAllIntraTile",
+    "FM_MovieAllIntraMark"
+  ],
+  "target_fields": [
+    "movie_all_intra_tile_720",
+    "movie_all_intra_tile_360"
+  ]
+}

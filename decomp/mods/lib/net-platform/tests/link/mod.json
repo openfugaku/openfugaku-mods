@@ -1,0 +1,6 @@
+{
+  "name": "net-platform-ota-link",
+  "description": "Full ARM32 image link of the OTA update engine with the X70 network platform bindings.",
+  "libs": ["event", "net-platform", "net-worker", "ota-client"],
+  "flags": "-idirafter modinc/../lib/nuttx-net/private -idirafter modinc/../lib/nuttx-net/private/arm -idirafter modinc/../lib/nuttx-net/upstream/libs/libc -idirafter modinc/../lib/nuttx-net/upstream/apps/include -idirafter modinc/../lib/nuttx-net/upstream/apps/netutils/ntpclient -include modinc/../lib/nuttx-net/private/fm_nuttx_fast_types.h"
+}

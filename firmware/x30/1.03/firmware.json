@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "x30-103",
+  "model": "X30",
+  "model_slug": "x30",
+  "version": "1.03",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-2-3-inch",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7; exact state usage not assessed",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "boot_reference": "x70-110",
+  "source": {
+    "path": "firmware/x30/1.03/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 53085452,
+    "sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x300PY6Wbzp/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x30/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2015-12-17",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1805296,
+        "decoded_size": 3648416,
+        "sha256": "19bd9d935f4493fd998f5812d9c5bca234584c854f5b479a998eb40e726238f3",
+        "header_word_bits": 32,
+        "base": "0x8a0400",
+        "initialized_size": "0x37abc8",
+        "executable": true
+      },
+      {
+        "name": "stream-0032025c",
+        "dat_offset": "0x32025c",
+        "packed_size": 3285179,
+        "decoded_size": 6039776,
+        "sha256": "bbc09fef435fb963e669408d38c599be6640de21fffadd164a0ed262b88fdd1c",
+        "header_word_bits": 32,
+        "base": "0xf8f6c0",
+        "initialized_size": "0x5c28e0",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x8a0000",
+      "size": "0x400",
+      "sha256": "281cacae8874510bcf4e6a28075b047a1a62c81004384e6b8bbeaf05710f62ff",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay47",
+          "logical_id": 0,
+          "semaphore": "0x47",
+          "address": "0x19c0000",
+          "size": "0x2fe840",
+          "dat_offset": "0x66025c",
+          "sha256": "ee477e8a51fdb8fba9429ab6b96f38a020454995d9ae70bf20a22765d02ba336"
+        },
+        {
+          "name": "overlay49",
+          "logical_id": 2,
+          "semaphore": "0x49",
+          "address": "0x1cc0000",
+          "size": "0x1d340",
+          "dat_offset": "0x96025c",
+          "sha256": "58528c70e59a45ae8cd88e8046b86ca54c160796e17151618e4a327bf6ce7098"
+        },
+        {
+          "name": "overlay4a",
+          "logical_id": 3,
+          "semaphore": "0x4a",
+          "address": "0x1ce0000",
+          "size": "0x27a100",
+          "dat_offset": "0x98025c",
+          "sha256": "a8bcfae5ff60ab1137b2122b524debee650fbee291f52b2023b35818567a2561"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x30-103"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "configuration_id": "x30-103"
+}

@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "A vertical ladder gauge as boxes: evenly spaced ticks and one marker for a value, inside a box of a given size."
+}

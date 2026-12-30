@@ -1,0 +1,199 @@
+{
+ "schema": 1,
+ "firmware_id": "x70-110",
+ "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+ "physical_presentations": [
+  {
+   "control": "exposure_compensation_dial",
+   "body_control": "exposure_compensation_dial",
+   "id": "exposure_compensation",
+   "label": "Exposure compensation",
+   "format": "signed_ev",
+   "order": "numeric_ascending"
+  },
+  {
+   "control": "shutter_speed_dial",
+   "body_control": "shutter_speed_dial",
+   "id": "shutter_speed",
+   "label": "Shutter speed",
+   "format": "shutter_seconds",
+   "order": "manual_reverse"
+  },
+  {
+   "control": "aperture_ring",
+   "body_control": "aperture_ring",
+   "id": "aperture",
+   "label": "Aperture ring",
+   "format": "aperture",
+   "order": "auto_first_numeric_descending"
+  },
+  {
+   "control": "focus_mode_selector",
+   "body_control": "focus_mode_selector",
+   "id": "focus_mode",
+   "label": "Focus mode selector",
+   "format": "identity",
+   "order": "manual"
+  }
+ ],
+ "mode": {
+  "movie_setting": "UI_SETP_MOVIE",
+  "movie_key": 16,
+  "stills_key": 0
+ },
+ "drive_variants": [
+  "UI_SETP_ADV_MODE"
+ ],
+ "text_overrides": {
+  "UI_SETP_SUPER_RESOLUTION_ZOOM_STEP": {
+   "0": "OFF",
+   "1": "35mm",
+   "2": "50mm"
+  }
+ },
+ "artwork_overrides": {
+  "UI_SETP_ISO": {
+   "0": {
+    "primary": 4278191528,
+    "secondary": 0
+   }
+  }
+ },
+ "physical_controls": [
+  "exposure_compensation_dial",
+  "shutter_speed_dial",
+  "aperture_ring",
+  "focus_mode_selector"
+ ],
+ "binding_controls": [
+  "exposure_compensation_dial",
+  "command_control",
+  "control_ring",
+  "auto_mode_selector_lever",
+  "shutter_speed_dial",
+  "aperture_ring",
+  "focus_mode_selector",
+  "af_ae_lock_button",
+  "drive_button",
+  "quick_menu_button",
+  "command_control_press"
+ ],
+ "position_directions": {
+  "exposure_compensation_dial": -1,
+  "auto_mode_selector_lever": -1,
+  "shutter_speed_dial": -1,
+  "aperture_ring": -1,
+  "focus_mode_selector": 1
+ },
+ "position_labels": {
+  "aperture_ring": [
+   "A",
+   "F16",
+   "F14",
+   "F13",
+   "F11",
+   "F10",
+   "F9",
+   "F8",
+   "F7.1",
+   "F6.4",
+   "F5.6",
+   "F5.0",
+   "F4.5",
+   "F4.0",
+   "F3.6",
+   "F3.2",
+   "F2.8"
+  ],
+  "auto_mode_selector_lever": [
+   "AUTO",
+   "MANUAL"
+  ],
+  "exposure_compensation_dial": [
+   "+3",
+   "+2 2/3",
+   "+2 1/3",
+   "+2",
+   "+1 2/3",
+   "+1 1/3",
+   "+1",
+   "+2/3",
+   "+1/3",
+   "0",
+   "-1/3",
+   "-2/3",
+   "-1",
+   "-1 1/3",
+   "-1 2/3",
+   "-2",
+   "-2 1/3",
+   "-2 2/3",
+   "-3"
+  ],
+  "focus_mode_selector": [
+   "S",
+   "C",
+   "M"
+  ],
+  "shutter_speed_dial": [
+   "A",
+   "1/4000",
+   "1/2000",
+   "1/1000",
+   "1/500",
+   "1/250",
+   "1/125",
+   "1/60",
+   "1/30",
+   "1/15",
+   "1/8",
+   "1/4",
+   "1/2",
+   "1s",
+   "T",
+   "B"
+  ]
+ },
+ "literal_limit": 33554432,
+ "native_fn_fields": [
+  "fn1",
+  "selector_up",
+  "selector_left",
+  "selector_right",
+  "selector_down",
+  "fn6",
+  "fn7",
+  "fn8"
+ ],
+ "native_fn_queries": {
+  "ov48_query_kind4_code_a6": 166,
+  "ov48_query_kind4_code_9a": 154
+ },
+ "position_source": {
+  "kind": "body-facts"
+ },
+ "fn_dispatchers": [
+  {
+   "dispatcher": "ui_apply_selected_record_color_effect",
+   "request": "ui_request_execution1f_kind1_value",
+   "may_return": false
+  },
+  {
+   "dispatcher": "ui_submit_record_profile_selection",
+   "request": "ui_request_execution_21_with_value",
+   "may_return": true
+  }
+ ],
+ "legacy_binding_names": {
+  "exposure_dial": "exposure_compensation_dial",
+  "shutter_dial": "shutter_speed_dial",
+  "auto_lever": "auto_mode_selector_lever",
+  "ae_af_lock": "af_ae_lock_button",
+  "q_button": "quick_menu_button",
+  "menu_ok": "menu_ok_button",
+  "disp_back": "disp_back_button",
+  "lcd_position": "lcd_tilt_switch",
+  "command_dial": "command_control",
+  "command_press": "command_control_press"
+ }
+}

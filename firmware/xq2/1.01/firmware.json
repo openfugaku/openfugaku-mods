@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "xq2-101",
+  "model": "XQ2",
+  "model_slug": "xq2",
+  "version": "1.01",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-2-3-inch",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb not assessed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/xq2/1.01/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 41551104,
+    "sha256": "8ad0442f411e4a76930325bc24996e365e06a13e56def1665b6e65e1ad242860",
+    "url": "https://dl.fujifilm-x.com/support/firmware/xq2Z3L9wXp8/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/xq2/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2015-08-27",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "cbeaeb43038cc7f51b776f95047b4080dd2eac286eac1f7828e338b4333a880c"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "5d10b09cd32873789af82d33ded8b55fcd0a627382eb75adc8daeb6f9a780955"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1512131,
+        "decoded_size": 2800672,
+        "sha256": "0b6ca6d9b4ca82645f9ce3b1281f5c8c767368517a68f160fc1ef2e7656925ec",
+        "header_word_bits": 32,
+        "base": "0x680400",
+        "initialized_size": "0x2abc48",
+        "executable": true
+      },
+      {
+        "name": "stream-002e025c",
+        "dat_offset": "0x2e025c",
+        "packed_size": 3031714,
+        "decoded_size": 5501280,
+        "sha256": "91e2aafb1115952d1708fe794d679b246733ae2f7783bf26af73e65677d86713",
+        "header_word_bits": 32,
+        "base": "0xc878c0",
+        "initialized_size": "0x53f160",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x680000",
+      "size": "0x400",
+      "sha256": "8882078ec8d0c74937d4c83ef8acdb950ea4db92aea9951196ef3c6196a17a82",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay44",
+          "logical_id": 0,
+          "semaphore": "0x44",
+          "address": "0x11e0000",
+          "size": "0xb6500",
+          "dat_offset": "0x5e025c",
+          "sha256": "91b25bbec1163f1c8e9a9f437e39aec1f768088003898d3f0a6fea26642f3b36"
+        },
+        {
+          "name": "overlay46",
+          "logical_id": 2,
+          "semaphore": "0x46",
+          "address": "0x12a0000",
+          "size": "0x1cd80",
+          "dat_offset": "0x6a025c",
+          "sha256": "0a7d9e0732d4e8a24560b9cbf189da43e021baa8fef342496835f44553c85ec4"
+        },
+        {
+          "name": "overlay47",
+          "logical_id": 3,
+          "semaphore": "0x47",
+          "address": "0x12c0000",
+          "size": "0x26e940",
+          "dat_offset": "0x6c025c",
+          "sha256": "be326d681a9812b68c38fdf9fe5bf1ee2d02aefdf2862f497d115219a259ee9b"
+        }
+      ]
+    }
+  },
+  "boot_reference": "x70-110",
+  "paths": {
+    "mapped": ".tools/firmware/xq2-101"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "xq2-101",
+    "private_overlays": [
+      "xq2-101-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "xq2-101"
+}

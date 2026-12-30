@@ -1,0 +1,6 @@
+{
+  "name": "effect-arena-fixture",
+  "description": "Harness entry points for lib/effect-arena; no hooks, init or device calls.",
+  "libs": ["effect-arena"],
+  "flags": "-O2"
+}

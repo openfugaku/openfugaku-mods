@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Observe still capture milestones without changing the request or result.",
+  "prefix": "FM_Capture"
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the overlay_draw_canvas_packet entry hook and item places.",
+  "prefix": "FM_StockDisplay",
+  "flags": "-Os",
+  "stock_package": "target"
+}

@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "In-place three-shear rotation of a packed 4:2:2 plane (Y0 Y1 Cb Cr pairs) with one row/column scratch buffer",
+  "flags": "-std=gnu99 -O2 -fno-tree-loop-distribute-patterns",
+  "data_text_sources": [
+    "plane_rotate.c"
+  ]
+}

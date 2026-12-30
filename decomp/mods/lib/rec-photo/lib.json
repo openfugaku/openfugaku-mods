@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Validate a newly named still and obtain its original capture time for transfer receipts.",
+  "prefix": "FM_RecPhoto"
+}

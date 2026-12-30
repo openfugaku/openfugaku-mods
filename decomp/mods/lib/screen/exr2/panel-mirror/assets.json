@@ -1,0 +1,1270 @@
+{
+  "abi_function_pins": {
+    "display_configure_mode_candidate": {
+      "x70-110": {
+        "entry": 9860960,
+        "ranges": [
+          [
+            9860960,
+            9862444
+          ]
+        ],
+        "sha256": "bc44de0c021605c00a02a1a4fdb9effb5ec599e8083689b359baa55a0ce31557"
+      },
+      "xe2-411": {
+        "entry": 9916396,
+        "ranges": [
+          [
+            9916396,
+            9917864
+          ]
+        ],
+        "sha256": "d975980e5fa99a3385fd0fb1028f4ce762f0f01a9a1ff60e592bb8cd354cff18"
+      },
+      "xe2s-111": {
+        "entry": 9916396,
+        "ranges": [
+          [
+            9916396,
+            9917864
+          ]
+        ],
+        "sha256": "ede26aec53cd089c26951b0e4a80dd40ad96cc3fe6cdd37785efe01855c1c591"
+      },
+      "x100t-111": {
+        "entry": 9872488,
+        "ranges": [
+          [
+            9872488,
+            9873956
+          ]
+        ],
+        "sha256": "1006c3faab07fd22be2fd85cddf2ce17bacd85b4104a90265c1786db17067949"
+      }
+    },
+    "display_engine1_configuration_word": {
+      "x70-110": {
+        "entry": 9835024,
+        "ranges": [
+          [
+            9835024,
+            9835056
+          ]
+        ],
+        "sha256": "f9b790803d29069553ea59c0be26926f3a9f52712d795114158fd4c4e19f2a6f"
+      },
+      "xe2-411": {
+        "entry": 9884628,
+        "ranges": [
+          [
+            9884628,
+            9884660
+          ]
+        ],
+        "sha256": "c35261f99051144cc81661b29c7bf6c4bbd180f655dc631f1517595ba6ba6f0c"
+      },
+      "xe2s-111": {
+        "entry": 9884628,
+        "ranges": [
+          [
+            9884628,
+            9884660
+          ]
+        ],
+        "sha256": "33969c0b67da097ce9f0d2bcc9b6951f9f5cab43a75da58153ed224bd6df28f6"
+      },
+      "x100t-111": {
+        "entry": 9843048,
+        "ranges": [
+          [
+            9843048,
+            9843080
+          ]
+        ],
+        "sha256": "a566c78abf89c5771740c6363e91c347f399aadafe364d6b6252f1ebf434cda6"
+      }
+    },
+    "display_engine_initialize": {
+      "x70-110": {
+        "entry": 9834564,
+        "ranges": [
+          [
+            9834564,
+            9834644
+          ]
+        ],
+        "sha256": "22a5018ac325fd13e139d44d6928a3b64e541d63a00f8d2e58ab5807885d671f"
+      },
+      "xe2-411": {
+        "entry": 9884168,
+        "ranges": [
+          [
+            9884168,
+            9884248
+          ]
+        ],
+        "sha256": "3b03f983536ff81d946c050f09c43265c06c8aa9d9d9f45858ba11863abbb88f"
+      },
+      "xe2s-111": {
+        "entry": 9884168,
+        "ranges": [
+          [
+            9884168,
+            9884248
+          ]
+        ],
+        "sha256": "17640e57bb54981ea80c45a2d408d0d4f569bfb79d47f14bbcc3918204feb35d"
+      },
+      "x100t-111": {
+        "entry": 9842588,
+        "ranges": [
+          [
+            9842588,
+            9842668
+          ]
+        ],
+        "sha256": "fbdea8b6b9e25c89aa107c72bdfb5392bde15f356f234491e007b2d5d433a570"
+      }
+    },
+    "display_engine_load_configuration": {
+      "x70-110": {
+        "entry": 9832484,
+        "ranges": [
+          [
+            9832484,
+            9834564
+          ]
+        ],
+        "sha256": "53cbdabcc8d72ea7ea511f5e5b0ccd06a783284a83563d964f57c5b1bf74d41d"
+      },
+      "xe2-411": {
+        "entry": 9882088,
+        "ranges": [
+          [
+            9882088,
+            9884168
+          ]
+        ],
+        "sha256": "ec85c0c5fdec23975731f1c944448b006d391d4ebd0623cc8d2eccad2b5e112f"
+      },
+      "xe2s-111": {
+        "entry": 9882088,
+        "ranges": [
+          [
+            9882088,
+            9884168
+          ]
+        ],
+        "sha256": "a43e10c062cf13d1f02c7554add968bb060105d506d11b22973e3d2928d30f79"
+      },
+      "x100t-111": {
+        "entry": 9840508,
+        "ranges": [
+          [
+            9840508,
+            9842588
+          ]
+        ],
+        "sha256": "904c8ca216cf90e17b75925e1d9d7f8cc0edc5087aa3a2ae1ae10b90024e55f2"
+      }
+    },
+    "display_queue_completion": {
+      "x70-110": {
+        "entry": 9836768,
+        "ranges": [
+          [
+            9836768,
+            9836884
+          ]
+        ],
+        "sha256": "ba26e5cc7a308cf142152147983a274c84e04c21c5a6e9b8689775dd23ad44f2"
+      },
+      "xe2-411": {
+        "entry": 9886372,
+        "ranges": [
+          [
+            9886372,
+            9886488
+          ]
+        ],
+        "sha256": "9e46b6e532b9111255cd4e41155737b307e985d5e36b1540e524cf3d98c5aef2"
+      },
+      "xe2s-111": {
+        "entry": 9886372,
+        "ranges": [
+          [
+            9886372,
+            9886488
+          ]
+        ],
+        "sha256": "d5205956f7db97aa41d58fb78ffd3ef5406372508f1e51bc2f70b926a6dda69a"
+      },
+      "x100t-111": {
+        "entry": 9844792,
+        "ranges": [
+          [
+            9844792,
+            9844908
+          ]
+        ],
+        "sha256": "1e164f4851799a4d757cd1efccb5a86c7bd76e08deb4e4d60a56e0faa103899d"
+      }
+    },
+    "display_read_selection": {
+      "x70-110": {
+        "entry": 9862916,
+        "ranges": [
+          [
+            9862916,
+            9863004
+          ]
+        ],
+        "sha256": "e4d799b45f7203c2b66dcf5f9361702896db28bb9428e258d8f20f86ae210793"
+      },
+      "xe2-411": {
+        "entry": 9918336,
+        "ranges": [
+          [
+            9918336,
+            9918424
+          ]
+        ],
+        "sha256": "65f497eb30ce98428fbdfa2593582f282aa65457331f8cca4b8b598cb610bd2f"
+      },
+      "xe2s-111": {
+        "entry": 9918336,
+        "ranges": [
+          [
+            9918336,
+            9918424
+          ]
+        ],
+        "sha256": "c82c3670ce6fee8cd90f3e971329005601f46971f8368d0c12801c93e9a2edb5"
+      },
+      "x100t-111": {
+        "entry": 9874468,
+        "ranges": [
+          [
+            9874468,
+            9874556
+          ]
+        ],
+        "sha256": "36d55c6153bec6915b74e07792d376f6523142b5516852130949f370312f04c8"
+      }
+    },
+    "display_release_runtime": {
+      "x70-110": {
+        "entry": 9836596,
+        "ranges": [
+          [
+            9836596,
+            9836688
+          ]
+        ],
+        "sha256": "1ce0c9ccf28a2cdfa55bc33e0cc13dc98e2fb6a901b88e71c270c2a7af29b34b"
+      },
+      "xe2-411": {
+        "entry": 9886200,
+        "ranges": [
+          [
+            9886200,
+            9886292
+          ]
+        ],
+        "sha256": "0d7827c019b1dbb5bb697df6efbbdfab1c5c47f998d51cf678dc7c5f2889fe06"
+      },
+      "xe2s-111": {
+        "entry": 9886200,
+        "ranges": [
+          [
+            9886200,
+            9886292
+          ]
+        ],
+        "sha256": "2c0e655954c48019505e8a45e854dd66454c0a8f74cf912af068e1f5afc9bf73"
+      },
+      "x100t-111": {
+        "entry": 9844620,
+        "ranges": [
+          [
+            9844620,
+            9844712
+          ]
+        ],
+        "sha256": "c3214155d12038057f23399022fbbeb72ed70bdb7b53eda4b2761c2a2424539d"
+      }
+    },
+    "display_request_update": {
+      "x70-110": {
+        "entry": 9849468,
+        "ranges": [
+          [
+            9849468,
+            9849528
+          ]
+        ],
+        "sha256": "192ced441c62bd0f90a7d95f0e5cac44a09c999a27e9d153e05ddf7c14db7917"
+      },
+      "xe2-411": {
+        "entry": 9899184,
+        "ranges": [
+          [
+            9899184,
+            9899244
+          ]
+        ],
+        "sha256": "4e9c5ce82e7ecccdbd7fea140808a0873248ad88e1396fba99579e8759de6ee5"
+      },
+      "xe2s-111": {
+        "entry": 9899184,
+        "ranges": [
+          [
+            9899184,
+            9899244
+          ]
+        ],
+        "sha256": "7cdd53926a08c2efd72fe6715f267fd5bf9d68c78981cee1af9f49521adaf7b8"
+      },
+      "x100t-111": {
+        "entry": 9857604,
+        "ranges": [
+          [
+            9857604,
+            9857664
+          ]
+        ],
+        "sha256": "71cff14a6ea26c18c0e4c799c2bc4c73dbf590e5d94aff3dab822bf2365cb5cb"
+      }
+    },
+    "display_save_context": {
+      "x70-110": {
+        "entry": 9837588,
+        "ranges": [
+          [
+            9837588,
+            9839296
+          ]
+        ],
+        "sha256": "b87339ebad2a807ea77e5b62b9d69f8270ba72c80b1fe67207ffe7b12a8e08bb"
+      },
+      "xe2-411": {
+        "entry": 9887192,
+        "ranges": [
+          [
+            9887192,
+            9888900
+          ]
+        ],
+        "sha256": "261b8522ed9df85fc79fce840a48571fa9e90a5f05452146a6947e264035ef51"
+      },
+      "xe2s-111": {
+        "entry": 9887192,
+        "ranges": [
+          [
+            9887192,
+            9888900
+          ]
+        ],
+        "sha256": "3122d5fe4783408dc09240585631058bf21dc6975c4b96eee9e0e8521367f255"
+      },
+      "x100t-111": {
+        "entry": 9845612,
+        "ranges": [
+          [
+            9845612,
+            9847320
+          ]
+        ],
+        "sha256": "2e662848c92f0c781d94dbbb259cc853130fcd7cf24a90b6bfaa577cb5a18218"
+      }
+    },
+    "display_select_source": {
+      "x70-110": {
+        "entry": 9858252,
+        "ranges": [
+          [
+            9858252,
+            9858284
+          ]
+        ],
+        "sha256": "d96e5f27c923c6760268eb69b10b67c10ad3be1268bd243b02c2dfa5d164b0f6"
+      },
+      "xe2-411": {
+        "entry": 9913632,
+        "ranges": [
+          [
+            9913632,
+            9913664
+          ]
+        ],
+        "sha256": "d96e5f27c923c6760268eb69b10b67c10ad3be1268bd243b02c2dfa5d164b0f6"
+      },
+      "xe2s-111": {
+        "entry": 9913632,
+        "ranges": [
+          [
+            9913632,
+            9913664
+          ]
+        ],
+        "sha256": "d96e5f27c923c6760268eb69b10b67c10ad3be1268bd243b02c2dfa5d164b0f6"
+      },
+      "x100t-111": {
+        "entry": 9869756,
+        "ranges": [
+          [
+            9869756,
+            9869788
+          ]
+        ],
+        "sha256": "d96e5f27c923c6760268eb69b10b67c10ad3be1268bd243b02c2dfa5d164b0f6"
+      }
+    },
+    "display_set_primary_registration": {
+      "x70-110": {
+        "entry": 9859364,
+        "ranges": [
+          [
+            9859364,
+            9859468
+          ]
+        ],
+        "sha256": "6f123d8e68ec8d38301a40abbca80f3a0eb4a41e97a86a3e5e48c3fabf3fec6a"
+      },
+      "xe2-411": {
+        "entry": 9914800,
+        "ranges": [
+          [
+            9914800,
+            9914904
+          ]
+        ],
+        "sha256": "26d72697c29cab259964bf26cfaf237d7f14d3cb74e095676bf6b28c2f76d44c"
+      },
+      "xe2s-111": {
+        "entry": 9914800,
+        "ranges": [
+          [
+            9914800,
+            9914904
+          ]
+        ],
+        "sha256": "b531b517fc10fc4238e5707e0242327f0d2538fbbbbf8908c473a315618e4b31"
+      },
+      "x100t-111": {
+        "entry": 9870892,
+        "ranges": [
+          [
+            9870892,
+            9870996
+          ]
+        ],
+        "sha256": "ed3c1f93abf08f7a3a6bbbc9bd8a71d5d2fe851130112c637196764dcb1ceb9c"
+      }
+    },
+    "display_store_configuration": {
+      "x70-110": {
+        "entry": 9858284,
+        "ranges": [
+          [
+            9858284,
+            9858400
+          ]
+        ],
+        "sha256": "8bff208130b36f4ed3ee86f1760090c160a1877941d2a8708d79be3cf55aab15"
+      },
+      "xe2-411": {
+        "entry": 9913664,
+        "ranges": [
+          [
+            9913664,
+            9913780
+          ]
+        ],
+        "sha256": "8bff208130b36f4ed3ee86f1760090c160a1877941d2a8708d79be3cf55aab15"
+      },
+      "xe2s-111": {
+        "entry": 9913664,
+        "ranges": [
+          [
+            9913664,
+            9913780
+          ]
+        ],
+        "sha256": "8bff208130b36f4ed3ee86f1760090c160a1877941d2a8708d79be3cf55aab15"
+      },
+      "x100t-111": {
+        "entry": 9869788,
+        "ranges": [
+          [
+            9869788,
+            9869904
+          ]
+        ],
+        "sha256": "8bff208130b36f4ed3ee86f1760090c160a1877941d2a8708d79be3cf55aab15"
+      }
+    },
+    "display_update_context_config": {
+      "x70-110": {
+        "entry": 9872360,
+        "ranges": [
+          [
+            9872360,
+            9872452
+          ]
+        ],
+        "sha256": "942a4ad8796e3f314767e91c46856e960a8c95eb9ba2f1f074daff9c7c8e2970"
+      },
+      "xe2-411": {
+        "entry": 9927252,
+        "ranges": [
+          [
+            9927252,
+            9927344
+          ]
+        ],
+        "sha256": "9a801d71fd05122a35eaaa93b1561510b5ca6fd376dea0bb31f12885096d8f10"
+      },
+      "xe2s-111": {
+        "entry": 9927252,
+        "ranges": [
+          [
+            9927252,
+            9927344
+          ]
+        ],
+        "sha256": "65fe8a92e80092e758a4f4b74cb85d892f8cb8606fc0d0ab34740deaff6f940c"
+      },
+      "x100t-111": {
+        "entry": 9883684,
+        "ranges": [
+          [
+            9883684,
+            9883776
+          ]
+        ],
+        "sha256": "944294f442d7c2b73736de0da440b784f782817d0c5effcfa49db0a598906757"
+      }
+    },
+    "hdmi_enter_active_state": {
+      "x70-110": {
+        "entry": 9901124,
+        "ranges": [
+          [
+            9901124,
+            9901184
+          ]
+        ],
+        "sha256": "b73904a77032ac449cd191ae2e1681a415eb1533fd65a5984302ad288b4e0b52"
+      },
+      "xe2-411": {
+        "entry": 9958092,
+        "ranges": [
+          [
+            9958092,
+            9958152
+          ]
+        ],
+        "sha256": "a2f1cacf18eadb65ec6f52e439b62b04b0f2cf6cbcdb0e4f94ace8ef00fc274b"
+      },
+      "xe2s-111": {
+        "entry": 9958092,
+        "ranges": [
+          [
+            9958092,
+            9958152
+          ]
+        ],
+        "sha256": "e65f2bda3c7605081391a53f0a934919b6cea1989dfd9db61561e26d90077a4e"
+      },
+      "x100t-111": {
+        "entry": 9915636,
+        "ranges": [
+          [
+            9915636,
+            9915696
+          ]
+        ],
+        "sha256": "57a3a17ccb36a0715b4ed8f334a09f7aecce6123dbd3a0a97b8d78122da705b6"
+      }
+    },
+    "hdmi_update_feature": {
+      "x70-110": {
+        "entry": 9906276,
+        "ranges": [
+          [
+            9906276,
+            9906312
+          ]
+        ],
+        "sha256": "2de4bc8b15c8707cbe37798aff1c7577de46d43bafe3755226e681a8c37ebe5f"
+      },
+      "xe2-411": {
+        "entry": 9963120,
+        "ranges": [
+          [
+            9963120,
+            9963156
+          ]
+        ],
+        "sha256": "ef469b6bfd061df5f0bdac4d0e211eb95097a17eadc3e646cb525173a874209c"
+      },
+      "xe2s-111": {
+        "entry": 9963120,
+        "ranges": [
+          [
+            9963120,
+            9963156
+          ]
+        ],
+        "sha256": "02772097b26c89e72868a8bd85828ceb8ce131ff0ed5899aaff1f7ef8f485ea8"
+      },
+      "x100t-111": {
+        "entry": 9920788,
+        "ranges": [
+          [
+            9920788,
+            9920824
+          ]
+        ],
+        "sha256": "3ba083b9f6e26a5a07925e907bbbd395b73af6b8c98c8a4247dc4ceca48b1daf"
+      }
+    }
+  },
+  "builder_table_bases": {
+    "x70-110": [
+      11524604,
+      11524408,
+      11524232,
+      11524884,
+      11524468
+    ],
+    "xe2-411": [
+      11669524,
+      11669328,
+      11669152,
+      11669804,
+      11669388
+    ],
+    "xe2s-111": [
+      11670196,
+      11670000,
+      11669824,
+      11670476,
+      11670060
+    ],
+    "x100t-111": [
+      11534900,
+      11534704,
+      11534528,
+      11535180,
+      11534764
+    ]
+  },
+  "c_abi": {
+    "DisplayConfigurationSelection": {
+      "bridge_mode": 44,
+      "hardware_configuration": 100,
+      "primary_registration": 92,
+      "size_prefix_copy": 64
+    },
+    "DisplayEngineContext": {
+      "configuration_word": 0,
+      "second_engine_stride": 88,
+      "size": 88
+    },
+    "DisplayHardwarePacket": {
+      "graphic": 56,
+      "size": 80,
+      "transition": 76
+    },
+    "DisplayRuntimeContext": {
+      "initialized": 84,
+      "pending": 16,
+      "processing": 12,
+      "stride": 88
+    },
+    "DisplaySelectionInput": {
+      "size": 28,
+      "words": 7
+    },
+    "GraphicModeConfiguration": {
+      "size": 20,
+      "words": 5
+    },
+    "GraphicSelectionState": {
+      "cache_size": 28,
+      "configuration": 12,
+      "initialized": 40,
+      "option": 32,
+      "selected_mode": 36
+    },
+    "HdmiRuntimeState": {
+      "state": 20
+    },
+    "frame_policy": {
+      "current_setting_word": 0,
+      "sub_8": 8
+    },
+    "operation_preview_state": {
+      "x70-110": {
+        "display_reconfigured": 144,
+        "panel": 296,
+        "state": 28,
+        "tv_type": 292
+      },
+      "xe2-411": {
+        "display_reconfigured": 144,
+        "panel": 296,
+        "state": 28,
+        "tv_type": 292
+      },
+      "xe2s-111": {
+        "display_reconfigured": 144,
+        "panel": 296,
+        "state": 28,
+        "tv_type": 292
+      },
+      "x100t-111": {
+        "display_reconfigured": 144,
+        "panel": 288,
+        "state": 28,
+        "tv_type": 284
+      }
+    }
+  },
+  "firmware_sha256": {
+    "x70-110": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+    "xe2-411": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+    "xe2s-111": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+    "x100t-111": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d"
+  },
+  "follow_request": [
+    0,
+    2,
+    0,
+    1,
+    2,
+    2,
+    0
+  ],
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ],
+  "hook_function_pins": {
+    "display_build_hardware_configuration": {
+      "x70-110": {
+        "entry": 9858632,
+        "ranges": [
+          [
+            9858632,
+            9859212
+          ]
+        ],
+        "sha256": "4ebf5548e6f4f28d836c1a298c7c22284e96a30d6c1f7391f82ee06665c37693"
+      },
+      "xe2-411": {
+        "entry": 9914044,
+        "ranges": [
+          [
+            9914044,
+            9914648
+          ]
+        ],
+        "sha256": "338bd0784443084e1838eef369ba5da680b1e035fe663da5e6600479f193413d"
+      },
+      "xe2s-111": {
+        "entry": 9914044,
+        "ranges": [
+          [
+            9914044,
+            9914648
+          ]
+        ],
+        "sha256": "17cce0cad07e6b5a0478fbb3c04c6b285cd32b97007e076e7864db8c80d4b038"
+      },
+      "x100t-111": {
+        "entry": 9870136,
+        "ranges": [
+          [
+            9870136,
+            9870740
+          ]
+        ],
+        "sha256": "aeb4aaaed02422bc943f27347422bc0ec7ad152f2eeb1e8e91c90ffe270f199a"
+      }
+    },
+    "operation_start_extended_stage_4004": {
+      "x70-110": {
+        "entry": 20083356,
+        "ranges": [
+          [
+            20083356,
+            20084000
+          ]
+        ],
+        "sha256": "80718cad7216d46d207b21d1a1e4c90bc9084f8cd3d109bbdf07a04cbd005a7c"
+      },
+      "xe2-411": {
+        "entry": 20221420,
+        "ranges": [
+          [
+            20221420,
+            20222064
+          ]
+        ],
+        "sha256": "ae02ce975c8834cafc806749b80d71cc46d52c8300a4fe9390afc7b85cda2e70"
+      },
+      "xe2s-111": {
+        "entry": 20282312,
+        "ranges": [
+          [
+            20282312,
+            20282956
+          ]
+        ],
+        "sha256": "cf5a8ee16452588196aafb3f3c820cf9e388c977447183984f0f5c0a229f1c77"
+      },
+      "x100t-111": {
+        "entry": 20021744,
+        "ranges": [
+          [
+            20021744,
+            20022272
+          ]
+        ],
+        "sha256": "f76e60911b70a10c1abd6d8050aefd2e220f067209c1c1d0644f677ae5467a12"
+      }
+    },
+    "operation_start_preview_stage_4003": {
+      "x70-110": {
+        "entry": 20080824,
+        "ranges": [
+          [
+            20080824,
+            20081568
+          ]
+        ],
+        "sha256": "ce09ba6aac1b3e1169f18321c60171d015fcdef7f313b5fe4cb7bb3ce6050b0d"
+      },
+      "xe2-411": {
+        "entry": 20218888,
+        "ranges": [
+          [
+            20218888,
+            20219632
+          ]
+        ],
+        "sha256": "0d63bda0a8ce3510909f8d58325def2c8462df9cb21ddf13f137b934baf848e8"
+      },
+      "xe2s-111": {
+        "entry": 20279780,
+        "ranges": [
+          [
+            20279780,
+            20280524
+          ]
+        ],
+        "sha256": "977aaab393111379eb4a3c739bacc183b25f952ac4131b6049329f267da153bb"
+      },
+      "x100t-111": {
+        "entry": 20019412,
+        "ranges": [
+          [
+            20019412,
+            20020008
+          ]
+        ],
+        "sha256": "d24e938fde412924e57f3ca47b28df791868bc17d7e61bc053176e5cf29c7e16"
+      }
+    },
+    "operation_start_through_4002": {
+      "x70-110": {
+        "entry": 20078256,
+        "ranges": [
+          [
+            20078256,
+            20079120
+          ]
+        ],
+        "sha256": "d13f4ea51b380a150f37458ca9ab856b40fcad957fc1fa6deb08e202fc31f009"
+      },
+      "xe2-411": {
+        "entry": 20216324,
+        "ranges": [
+          [
+            20216324,
+            20217184
+          ]
+        ],
+        "sha256": "50077746d6b6c7dec0ce0e52e8b20aef29e3434754b12d1968e29cb35758c593"
+      },
+      "xe2s-111": {
+        "entry": 20277216,
+        "ranges": [
+          [
+            20277216,
+            20278076
+          ]
+        ],
+        "sha256": "564c85f71b2fbb117a55bf90d376f38b58ec9bd1d17a14565683aa54620c626e"
+      },
+      "x100t-111": {
+        "entry": 20016928,
+        "ranges": [
+          [
+            20016928,
+            20017708
+          ]
+        ],
+        "sha256": "4689d33c9e087d819c899cee6f47af36b27219a220bbbfb0a043395810f5f347"
+      }
+    },
+    "record_build_display_config": {
+      "x70-110": {
+        "entry": 18049748,
+        "ranges": [
+          [
+            18049748,
+            18050048
+          ],
+          [
+            18050080,
+            18050200
+          ]
+        ],
+        "sha256": "f41baa49c69792164cf3912aa76f89d82f4b8231ace178cf1f60d302334f7651"
+      },
+      "xe2-411": {
+        "entry": 18158408,
+        "ranges": [
+          [
+            18158408,
+            18158708
+          ],
+          [
+            18158740,
+            18158860
+          ]
+        ],
+        "sha256": "0c0cc03ae5ce14f4f8ecb1a87367cb27d4b41a112ef8aeafe341ed8f46d3c8f0"
+      },
+      "xe2s-111": {
+        "entry": 18218916,
+        "ranges": [
+          [
+            18218916,
+            18219216
+          ],
+          [
+            18219248,
+            18219368
+          ]
+        ],
+        "sha256": "acadc215cb3af2674c981ce0f344ec5352fd22e2aacead280decbf9304c22c12"
+      },
+      "x100t-111": {
+        "entry": 18034708,
+        "ranges": [
+          [
+            18034708,
+            18035008
+          ],
+          [
+            18035040,
+            18035160
+          ]
+        ],
+        "sha256": "b81e8125333918f5635d9cca48318a1e511d67de1e13e3a54f81844200f0b8af"
+      }
+    },
+    "s54_configure_auxiliary_profile_mode": {
+      "x70-110": {
+        "entry": 19274776,
+        "ranges": [
+          [
+            19274776,
+            19276612
+          ]
+        ],
+        "sha256": "b710fcd6e6c6e630b6b31551a479dc57140309b44c67f5e76a0f27d5318a04dc"
+      },
+      "xe2-411": {
+        "entry": 19393012,
+        "ranges": [
+          [
+            19393012,
+            19394848
+          ]
+        ],
+        "sha256": "d137b9795b453eeed685f84f0100aeb7b7218f6ec291eb732e0f810e10fb5577"
+      },
+      "xe2s-111": {
+        "entry": 19453904,
+        "ranges": [
+          [
+            19453904,
+            19455740
+          ]
+        ],
+        "sha256": "70c32f8d89279170e0bd22627e5df0b9400504d9abf942e5bf24a75d4386161f"
+      },
+      "x100t-111": {
+        "entry": 19233200,
+        "ranges": [
+          [
+            19233200,
+            19235156
+          ]
+        ],
+        "sha256": "26a321737816cee5b702fd64a928af35127a3de2fb75775fac80f9bf20178275"
+      }
+    },
+    "ui_hdmi_allowed_in_current_mode": {
+      "x70-110": {
+        "entry": 9411820,
+        "ranges": [
+          [
+            9411820,
+            9411892
+          ]
+        ],
+        "sha256": "e31c829e3eff82c859addc88df4e20d9a044e368583f9349e38a8c0fcc9ade26"
+      },
+      "xe2-411": {
+        "entry": 9408552,
+        "ranges": [
+          [
+            9408552,
+            9408624
+          ]
+        ],
+        "sha256": "ee85cc4fb4e7c01732e0597d49150d562c84986f39e10a296135d733bbc070dd"
+      },
+      "xe2s-111": {
+        "entry": 9408768,
+        "ranges": [
+          [
+            9408768,
+            9408840
+          ]
+        ],
+        "sha256": "921515e080f45a5e1f732562b682f0e1d417d6719dc05f7c8a1861464a5d88cd"
+      },
+      "x100t-111": {
+        "entry": 9431472,
+        "ranges": [
+          [
+            9431472,
+            9431544
+          ]
+        ],
+        "sha256": "df036b106b377c72fa5dc6baa5f3f353e1d4bf32cff639a09c14f85e64769918"
+      }
+    }
+  },
+  "hooks": {
+    "operation_start_extended_stage_4004": {
+      "resume": 544,
+      "site": 540
+    },
+    "operation_start_preview_stage_4003": {
+      "resume": 452,
+      "site": 448
+    },
+    "operation_start_through_4002": {
+      "x70-110": {
+        "resume": 652,
+        "site": 648
+      },
+      "xe2-411": {
+        "resume": 648,
+        "site": 644
+      },
+      "xe2s-111": {
+        "resume": 648,
+        "site": 644
+      },
+      "x100t-111": {
+        "resume": 568,
+        "site": 564
+      }
+    },
+    "record_build_display_config": {
+      "resume_default": 388,
+      "resume_mapped": 408,
+      "site": 296
+    },
+    "s54_configure_auxiliary_profile_mode": {
+      "resume": 296,
+      "site": 292
+    }
+  },
+  "limitations": "Checked selected-firmware bodies, field accesses, maps, and selected mapping rows; no HDMI transmission, scheduling, or camera execution claim. The fixed task/channel 99 allocation has a separate indexed-corpus audit for XE2 and XE2S; opaque runtime references and task lifetime remain outside that census.",
+  "mode_macro": "FUJIMOD_NATIVE_MODE_ADDRESS",
+  "policy_offsets": {
+    "x70-110": {
+      "inhibit": 53792,
+      "ui_mode": 52744
+    },
+    "xe2-411": {
+      "inhibit": 49488,
+      "ui_mode": 48444
+    },
+    "xe2s-111": {
+      "inhibit": 49488,
+      "ui_mode": 48444
+    },
+    "x100t-111": {
+      "inhibit": 49488,
+      "ui_mode": 48444
+    }
+  },
+  "prefix": "hdmi_rec_abi",
+  "root_pins": {
+    "x70-110": {
+      "display_configuration_selection": 12993292,
+      "display_engine_bank": 13201004,
+      "display_runtime_bank": 13417120,
+      "frame_policy": 13305304,
+      "graphic_selection": 12753900,
+      "hdmi_runtime": 13419988,
+      "operation_preview_state": 23224128
+    },
+    "xe2-411": {
+      "display_configuration_selection": 13086960,
+      "display_engine_bank": 13308732,
+      "display_runtime_bank": 13510232,
+      "frame_policy": 13404576,
+      "graphic_selection": 12846804,
+      "hdmi_runtime": 13513240,
+      "operation_preview_state": 23354044
+    },
+    "xe2s-111": {
+      "display_configuration_selection": 13109072,
+      "display_engine_bank": 13335516,
+      "display_runtime_bank": 13549644,
+      "frame_policy": 13440672,
+      "graphic_selection": 12868916,
+      "hdmi_runtime": 13552652,
+      "operation_preview_state": 23433628
+    },
+    "x100t-111": {
+      "display_configuration_selection": 12977328,
+      "display_engine_bank": 13183728,
+      "display_runtime_bank": 13393952,
+      "frame_policy": 13287608,
+      "graphic_selection": 12740724,
+      "hdmi_runtime": 13396916,
+      "operation_preview_state": 23254664
+    }
+  },
+  "route_one_transition": {
+    "formats_producing_three": [
+      3,
+      4
+    ],
+    "source_value": 2,
+    "target_rule": "if unsigned(output_format - 3) <= 1 then 3 else 2"
+  },
+  "schema": 1,
+  "source_firmware": "x70-110",
+  "tables": [
+    {
+      "hex": "02000000020000000200000002000000000000000200000002000000",
+      "index": 2,
+      "name": "source",
+      "sha256": "b7a092ec29d7d55cbeff3a3aae2e43d8c4a8f637edd0a5eabb170773196fa420",
+      "stride": 28,
+      "words": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "hex": "0200000002000000020000000200000002000000",
+      "index": 2,
+      "name": "route",
+      "sha256": "cf9f4a4c8e8fa27f5b64870518c85d88d98fb016d6aa49af672d0e295735d728",
+      "stride": 20,
+      "words": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "hex": "02000000020000000200000002000000",
+      "index": 2,
+      "name": "timing",
+      "sha256": "141253dc2e6542a74c1a4c854a9f711f8b1711068aee2be41671fcfc99cf4d98",
+      "stride": 16,
+      "words": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "hex": "00000000000000000000000000000000",
+      "index": 0,
+      "name": "hardware",
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "stride": 16,
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "hex": "0200000007000000",
+      "index": 2,
+      "name": "transition",
+      "sha256": "2d67ef783431a8116dcaef3e3975503030a5b7496f7b1d21a951e0f17d115221",
+      "stride": 8,
+      "words": [
+        2,
+        7
+      ]
+    }
+  ],
+  "preview_state_offsets": {
+    "x70-110": {
+      "flag_writer_request": 456,
+      "frame_panel": -136,
+      "frame_tv": -140,
+      "request_literal": 23248692
+    },
+    "xe2-411": {
+      "flag_writer_request": 456,
+      "frame_panel": -140,
+      "frame_tv": -144,
+      "request_literal": 23378612
+    },
+    "xe2s-111": {
+      "flag_writer_request": 456,
+      "frame_panel": -140,
+      "frame_tv": -144,
+      "request_literal": 23458196
+    },
+    "x100t-111": {
+      "flag_writer_request": 448,
+      "frame_panel": -136,
+      "frame_tv": -140,
+      "request_literal": 23279068
+    }
+  }
+}

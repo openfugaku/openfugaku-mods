@@ -1,0 +1,9 @@
+{
+  "name": "resource-fn-fixture",
+  "description": "Native Fn aliases an existing popup; assignment receiver stages through the committed settings layer.",
+  "libs": [
+    "event",
+    "resources/qfn"
+  ],
+  "allow_raw": true
+}

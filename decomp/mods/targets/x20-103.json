@@ -1,0 +1,94 @@
+{
+  "custom_slot_live_profile": "2",
+  "custom_slot_current_selector": "4",
+  "name": "x20-103",
+  "library_wiring": "x20-103",
+  "firmware": "x20-103",
+  "firmware_sha256": "7e3dd41696b6ffbd02a8d4b6555eba766a4850b18cbc0f69939f6487d8e0914b",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "settings_processor": "exr2",
+  "stock_units": [
+    "main",
+    "overlay42",
+    "overlay44",
+    "overlay45",
+    "kernel0",
+    "kernel1"
+  ],
+  "symbol_map": "firmware/x20/1.03/facts.json",
+  "layout_map": "firmware/x20/1.03/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x368000",
+      "size": "0x34000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x434000",
+      "size": "0x28000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-2",
+      "address": "0x53c000",
+      "size": "0x80000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-3",
+      "address": "0x13cc000",
+      "size": "0x14000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "bss_clears": [
+    {
+      "start": "0x8b69a0",
+      "end": "0xb18220"
+    },
+    {
+      "start": "0x15c0000",
+      "end": "0x17f31e0"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x027ac000",
+  "memory_spare_end_0": "0x02830000",
+  "memory_spare_start_1": "0x1ff00000",
+  "memory_spare_end_1": "0x20000000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "kernel_tick_word_address": "0x40052e04",
+  "ui_timer_oneshot_id": "0x10f",
+  "ui_timer_late_release_table": "0x0",
+  "rec_idle_state": "7",
+  "boot_patch_stream_block": "0x4000",
+  "camera_mode_offset": "0xbb38",
+  "camera_previous_mode_offset": "0xbb3c",
+  "camera_mode_store_coverage": 0,
+  "camera_record_transition_offset": "0x0",
+  "camera_rec_mode": 2,
+  "camera_record_transition": 0,
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "matte_completion_handles": "0x0166cba8",
+  "matte_completion_notify": "0x011749b0",
+  "matte_canvas_max_bytes": "0x08000000",
+  "still_plane_max_width": 4000,
+  "still_plane_max_height": 3000,
+  "still_plane_max_pitch": 8064,
+  "still_raf_preview_width": 2048,
+  "still_timer_reload": 30000,
+  "still_encode_semaphore": 0,
+  "still_cont_mode_offset": 12,
+  "still_ccd_raw_offset": 280,
+  "raf_tag_count": "10",
+  "generated_by": "tools.bringup.mod_target"
+}

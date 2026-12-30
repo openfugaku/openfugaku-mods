@@ -1,0 +1,19 @@
+{
+  "firmware": "xa3-222",
+  "firmware_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xa3-222": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xa3-222/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xa3-222/facts.generated.json"
+      }
+    }
+  }
+}

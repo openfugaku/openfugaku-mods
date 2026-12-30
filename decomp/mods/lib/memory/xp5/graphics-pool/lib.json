@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 graphics pool leases: memory from stock's graphics pool 0 for one job",
+  "prefix": "FM_Xp5GraphicsPool",
+  "stock_package": "target",
+  "target_fields": [
+    "graphics_pool_lock",
+    "graphics_pool_bytes"
+  ]
+}

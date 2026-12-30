@@ -1,0 +1,21 @@
+{
+  "aarch64-screen-cache": {
+    "sources": [
+      "aarch64_check.c",
+      "../no_retention.c",
+      "../aarch64/screen_cache_aarch64.c"
+    ],
+    "includes": [
+      "../include",
+      "../../caches/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

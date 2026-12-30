@@ -1,0 +1,5 @@
+{
+  "description": "A MY MENU profile for each custom setting, for the cameras that list this library.",
+  "layer": "feature",
+  "flags": "-Os -std=gnu99"
+}

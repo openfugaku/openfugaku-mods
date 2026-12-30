@@ -1,0 +1,599 @@
+{
+ "schema": 1,
+ "firmware": "xe2s-111",
+ "reference": "x70-110",
+ "base_symbol": "ui_input_settings",
+ "dispatchers": {
+  "x70-110": "0x1082800",
+  "xe2s-111": "0x10a657c"
+ },
+ "fields": {
+  "cont_mode": {
+   "x70_offset": "0x10",
+   "offset": "0x10",
+   "settings": [
+    "UI_SETP_BRACKET2",
+    "UI_SETP_CONTINUOUS2",
+    "UI_SETP_CONTINUOUS_FPS",
+    "UI_SETP_DRANGE_BKT2",
+    "UI_SETP_FRONT_END_CONTINUOUS",
+    "UI_SETP_FSIM_BKT2",
+    "UI_SETP_IMAGE_QUALITY_BKT",
+    "UI_SETP_ISO_BKT2",
+    "UI_SETP_ONESHOT",
+    "UI_SETP_WB_BKT2"
+   ]
+  },
+  "camera_flash_mode": {
+   "x70_offset": "0x18",
+   "offset": "0x18",
+   "settings": [
+    "UI_SETP_FLASH"
+   ]
+  },
+  "hot_shoe_flash_ttl": {
+   "x70_offset": "0x1c",
+   "offset": "0x1c",
+   "settings": [
+    "UI_SETP_MANNER_MODE"
+   ]
+  },
+  "camera_flash_compensation": {
+   "x70_offset": "0x28",
+   "offset": "0x28",
+   "settings": [
+    "UI_SETP_FLASH_COM"
+   ]
+  },
+  "photometry": {
+   "x70_offset": "0x2c",
+   "offset": "0x2c",
+   "settings": [
+    "UI_SETP_PHOTOMETRYMODE"
+   ]
+  },
+  "white_balance": {
+   "x70_offset": "0x34",
+   "offset": "0x34",
+   "settings": [
+    "UI_SETP_WB"
+   ]
+  },
+  "color_temperature": {
+   "x70_offset": "0x38",
+   "offset": "0x38",
+   "settings": [
+    "UI_SETP_WB_KELVIN"
+   ]
+  },
+  "focus_mode": {
+   "x70_offset": "0x54",
+   "offset": "0x54",
+   "settings": [
+    "UI_SETP_FOCUS"
+   ]
+  },
+  "ea_pixel": {
+   "x70_offset": "0x58",
+   "offset": "0x58",
+   "settings": [
+    "UI_SETP_PIXEL",
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "ea_pixel_movie": {
+   "x70_offset": "0x5c",
+   "offset": "0x5c",
+   "settings": [
+    "UI_SETP_MOVIE_PIXEL_MODE"
+   ]
+  },
+  "quality": {
+   "x70_offset": "0x60",
+   "offset": "0x60",
+   "settings": [
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "movie_fps": {
+   "x70_offset": "0x64",
+   "offset": "0x64",
+   "settings": [
+    "UI_SETP_MOVIE_PIXEL_MODE"
+   ]
+  },
+  "aspect": {
+   "x70_offset": "0x68",
+   "offset": "0x68",
+   "settings": [
+    "UI_SETP_PIXEL",
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "ccd_raw": {
+   "x70_offset": "0x6c",
+   "offset": "0x6c",
+   "settings": [
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "sharpness": {
+   "x70_offset": "0x70",
+   "offset": "0x70",
+   "settings": [
+    "UI_SETP_SHARPNESS"
+   ]
+  },
+  "saturation": {
+   "x70_offset": "0x80",
+   "offset": "0x80",
+   "settings": [
+    "UI_SETP_SATURATION"
+   ]
+  },
+  "contrast": {
+   "x70_offset": "0x84",
+   "offset": "0x84",
+   "settings": [
+    "UI_SETP_CONTRAST"
+   ]
+  },
+  "iso": {
+   "x70_offset": "0x88",
+   "offset": "0x88",
+   "settings": [
+    "UI_SETP_ISOAUTO_SET_MAX"
+   ]
+  },
+  "fsim": {
+   "x70_offset": "0x8c",
+   "offset": "0x8c",
+   "settings": [
+    "UI_SETP_FILM_SIM"
+   ]
+  },
+  "drange": {
+   "x70_offset": "0x90",
+   "offset": "0x90",
+   "settings": [
+    "UI_SETP_DRANGE"
+   ]
+  },
+  "color": {
+   "x70_offset": "0x94",
+   "offset": "0x94",
+   "settings": [
+    "UI_SETP_STILLCOLOR"
+   ]
+  },
+  "exposure": {
+   "x70_offset": "0x98",
+   "offset": "0x98",
+   "settings": [
+    "UI_SETP_EXPOSURE"
+   ]
+  },
+  "multi_exposure_mode": {
+   "x70_offset": "0xa8",
+   "offset": "0xa8",
+   "settings": [
+    "UI_SETP_MULTI_EXPO"
+   ]
+  },
+  "field_00b0": {
+   "x70_offset": "0xb0",
+   "offset": "0xb0",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP",
+    "UI_SETP_SHUTTER_SPEED",
+    "UI_SETP_SHUTTER_STEP"
+   ]
+  },
+  "slow_shutter_speed_limit": {
+   "x70_offset": "0xb4",
+   "offset": "0xb4",
+   "settings": [
+    "UI_SETP_ISOAUTO_SET_LOWSPD_SHUT"
+   ]
+  },
+  "shutter_type": {
+   "x70_offset": "0xbc",
+   "offset": "0xbc",
+   "settings": [
+    "UI_SETP_SHUTTER_TYPE"
+   ]
+  },
+  "field_00c0": {
+   "x70_offset": "0xc0",
+   "offset": "0xc0",
+   "settings": [
+    "UI_SETP_SHUTTER_SPEED"
+   ]
+  },
+  "field_00c1": {
+   "x70_offset": "0xc1",
+   "offset": "0xc1",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00c2": {
+   "x70_offset": "0xc2",
+   "offset": "0xc2",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00c3": {
+   "x70_offset": "0xc3",
+   "offset": "0xc3",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00c4": {
+   "x70_offset": "0xc4",
+   "offset": "0xc4",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00c5": {
+   "x70_offset": "0xc5",
+   "offset": "0xc5",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00c6": {
+   "x70_offset": "0xc6",
+   "offset": "0xc6",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "field_00cd": {
+   "x70_offset": "0xcd",
+   "offset": "0xcd",
+   "settings": [
+    "UI_SETP_APERTURE_STEP",
+    "UI_SETP_FNUMBER_STEP"
+   ]
+  },
+  "pre_afmode": {
+   "x70_offset": "0xdc",
+   "offset": "0xdc",
+   "settings": [
+    "UI_SETP_PRE_AF"
+   ]
+  },
+  "disp_mode": {
+   "x70_offset": "0xf0",
+   "offset": "0xf0",
+   "settings": [
+    "UI_SETP_CHD_B",
+    "UI_SETP_CHD_COLOR",
+    "UI_SETP_CHD_R",
+    "UI_SETP_REC_LCDDISP_OVF",
+    "UI_SETP_VIGNT"
+   ]
+  },
+  "ae_af_lock_status": {
+   "x70_offset": "0x120",
+   "offset": "0x120",
+   "settings": [
+    "UI_SETP_CUSTOM_SET_CALL",
+    "UI_SETP_FNUMBER_STEP",
+    "UI_SETP_FOCUS",
+    "UI_SETP_PHOTOMETRYMODE",
+    "UI_SETP_REC_ADV_MODE_FILTER2",
+    "UI_SETP_SELFTIMER",
+    "UI_SETP_SHUTTER_SPEED"
+   ]
+  },
+  "shutter_volume_mode": {
+   "x70_offset": "0x134",
+   "offset": "0x134",
+   "settings": [
+    "UI_SETP_MANNER_MODE"
+   ]
+  },
+  "af_assist_led_mode": {
+   "x70_offset": "0x13c",
+   "offset": "0x13c",
+   "settings": [
+    "UI_SETP_AF_LED",
+    "UI_SETP_MANNER_MODE"
+   ]
+  },
+  "blurring_correct": {
+   "x70_offset": "0x150",
+   "offset": "0x150",
+   "settings": [
+    "UI_SETP_BLURRING_CORRECT_MODE"
+   ]
+  },
+  "move_detect": {
+   "x70_offset": "0x154",
+   "offset": "0x154",
+   "settings": [
+    "UI_SETP_BLURRING_CORRECT_MODE",
+    "UI_SETP_MOVE_DETECT"
+   ]
+  },
+  "self_timer": {
+   "x70_offset": "0x164",
+   "offset": "0x164",
+   "settings": [
+    "UI_SETP_SELFTIMER"
+   ]
+  },
+  "lcd_brightness": {
+   "x70_offset": "0x168",
+   "offset": "0x168",
+   "settings": [
+    "UI_SETP_REC_LCDBRIGHT"
+   ]
+  },
+  "film_simulation_reflection": {
+   "x70_offset": "0x174",
+   "offset": "0x174",
+   "settings": [
+    "UI_SETP_FILM_SIM_SET"
+   ]
+  },
+  "cont_af_chase": {
+   "x70_offset": "0x178",
+   "offset": "0x178",
+   "settings": [
+    "UI_SETP_CONTINUOUS2",
+    "UI_SETP_CONTINUOUS_FPS",
+    "UI_SETP_FRONT_END_CONTINUOUS"
+   ]
+  },
+  "ui_disp_face_detect_mode": {
+   "x70_offset": "0x480",
+   "offset": "0x480",
+   "settings": [
+    "UI_SETP_FACEDETECT_MOVIE"
+   ]
+  },
+  "face_detect_side": {
+   "x70_offset": "0x484",
+   "offset": "0x484",
+   "settings": [
+    "UI_SETP_SELFTIMER"
+   ]
+  },
+  "eye_af": {
+   "x70_offset": "0x488",
+   "offset": "0x488",
+   "settings": [
+    "UI_SETP_EYE_AF"
+   ]
+  },
+  "red_eye_correct": {
+   "x70_offset": "0x490",
+   "offset": "0x490",
+   "settings": [
+    "UI_SETP_RED_EYE"
+   ]
+  },
+  "dcn_strength": {
+   "x70_offset": "0x49c",
+   "offset": "0x49c",
+   "settings": [
+    "UI_SETP_DCN_STRENGTH"
+   ]
+  },
+  "noise_reduction": {
+   "x70_offset": "0x4a0",
+   "offset": "0x4a0",
+   "settings": [
+    "UI_SETP_NR"
+   ]
+  },
+  "turning_angle": {
+   "x70_offset": "0x624",
+   "offset": "0x624",
+   "settings": [
+    "UI_SETP_TURNING_ANGLE"
+   ]
+  },
+  "turning_direction": {
+   "x70_offset": "0x628",
+   "offset": "0x628",
+   "settings": [
+    "UI_SETP_TURNING_DIRECTION"
+   ]
+  },
+  "gpsset": {
+   "x70_offset": "0x62c",
+   "offset": "0x62c",
+   "settings": [
+    "UI_SETP_GPS_SET"
+   ]
+  },
+  "gpslog": {
+   "x70_offset": "0x630",
+   "offset": "0x630",
+   "settings": [
+    "UI_SETP_GPS_LOG"
+   ]
+  },
+  "rec_fps": {
+   "x70_offset": "0x634",
+   "offset": "0x634",
+   "settings": [
+    "UI_SETP_CONTINUOUS2",
+    "UI_SETP_CONTINUOUS_FPS",
+    "UI_SETP_FRONT_END_CONTINUOUS"
+   ]
+  },
+  "cont_num": {
+   "x70_offset": "0x638",
+   "offset": "0x638",
+   "settings": [
+    "UI_SETP_CONTINUOUS2",
+    "UI_SETP_CONTINUOUS_NUM14_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM16_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM7_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM8_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUMBER"
+   ]
+  },
+  "before_rec_num": {
+   "x70_offset": "0x63c",
+   "offset": "0x63c",
+   "settings": [
+    "UI_SETP_CONTINUOUS_NUM14_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM16_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM7_BEF_S2",
+    "UI_SETP_CONTINUOUS_NUM8_BEF_S2"
+   ]
+  },
+  "adv_dis": {
+   "x70_offset": "0x640",
+   "offset": "0x640",
+   "settings": [
+    "UI_SETP_ADV_DIS"
+   ]
+  },
+  "rec_hight_light": {
+   "x70_offset": "0x644",
+   "offset": "0x644",
+   "settings": [
+    "UI_SETP_HIGHLIGHT"
+   ]
+  },
+  "rec_shadow": {
+   "x70_offset": "0x648",
+   "offset": "0x648",
+   "settings": [
+    "UI_SETP_SHADOW"
+   ]
+  },
+  "rec_nd_filter": {
+   "x70_offset": "0x64c",
+   "offset": "0x64c",
+   "settings": [
+    "UI_SETP_ND_FILTER"
+   ]
+  },
+  "lens_conv_setting": {
+   "x70_offset": "0x650",
+   "offset": "0x650",
+   "settings": [
+    "UI_SETP_LENS_CONV_SETTING"
+   ]
+  },
+  "mv_stl_frame": {
+   "x70_offset": "0x65c",
+   "offset": "0x65c",
+   "settings": [
+    "UI_SETP_MOVIE_STILL"
+   ]
+  },
+  "rec_check_depth": {
+   "x70_offset": "0x670",
+   "offset": "0x670",
+   "settings": [
+    "UI_SETP_FNUMBER_STEP",
+    "UI_SETP_SHUTTER_SPEED"
+   ]
+  },
+  "expand_mag": {
+   "x70_offset": "0x674",
+   "offset": "0x674",
+   "settings": [
+    "UI_SETP_REC_LCDDISP_OVF"
+   ]
+  },
+  "isolimit": {
+   "x70_offset": "0x678",
+   "offset": "0x678",
+   "settings": [
+    "UI_SETP_ISOAUTO_SET_BASE"
+   ]
+  },
+  "super_resolution_zoom": {
+   "x70_offset": "0x67c",
+   "offset": "0x67c",
+   "settings": [
+    "UI_SETP_SUPER_RESOLUTION_ZOOM_STEP"
+   ]
+  },
+  "super_resolution_quality": {
+   "x70_offset": "0x680",
+   "offset": "0x680",
+   "settings": [
+    "UI_SETP_SUPER_RESOLUTION_QUALITY"
+   ]
+  },
+  "super_resolution_zoom_step": {
+   "x70_offset": "0x688",
+   "offset": "0x688",
+   "settings": [
+    "UI_SETP_SUPER_RESOLUTION_ZOOM_STEP"
+   ]
+  },
+  "adv_filter": {
+   "x70_offset": "0x68c",
+   "offset": "0x68c",
+   "settings": [
+    "UI_SETP_REC_ADV_MODE_FILTER2"
+   ]
+  },
+  "date_print": {
+   "x70_offset": "0x6b4",
+   "offset": "0x6b4",
+   "settings": [
+    "UI_SETP_DATE_PRINT"
+   ]
+  },
+  "gpspos_print": {
+   "x70_offset": "0x6bc",
+   "offset": "0x6bc",
+   "settings": [
+    "UI_SETP_GPS_POS_PRINT"
+   ]
+  },
+  "mode3d2recsequence": {
+   "x70_offset": "0x6c4",
+   "offset": "0x6c4",
+   "settings": [
+    "UI_SETP_3D2REC_SEQUENCE"
+   ]
+  },
+  "manner_mode": {
+   "x70_offset": "0x6c8",
+   "offset": "0x6c8",
+   "settings": [
+    "UI_SETP_MANNER_MODE"
+   ]
+  },
+  "mf_assist_type": {
+   "x70_offset": "0x6cc",
+   "offset": "0x6cc",
+   "settings": [
+    "UI_SETP_MF_ASSIST"
+   ]
+  },
+  "mf_assist_peaking": {
+   "x70_offset": "0x6d0",
+   "offset": "0x6d0",
+   "settings": [
+    "UI_SETP_MF_ASSIST_PEAKING"
+   ]
+  },
+  "mf_assist_peaking_color": {
+   "x70_offset": "0x6d4",
+   "offset": "0x6d4",
+   "settings": [
+    "UI_SETP_MF_ASSIST_PEAKING"
+   ]
+  }
+ },
+ "conflicts": [],
+ "unpaired_cases": []
+}

@@ -1,0 +1,18 @@
+{
+  "date-stamp-clock": {
+    "sources": ["clock_test.c"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "date-stamp-negative-ink": {
+    "sources": [
+      "negative_ink_test.c", "../../lib/film-negative/negative.c", "../../lib/film-negative/packed.c",
+      "../../lib/still-passes/exr2/negative-tables/unpack.c",
+      "../../lib/still-passes/exr2/negative-tables/packed.generated.c", "../../lib/lz4/encoder.c"
+    ],
+    "includes": [
+      "../../lib/seven-segment/include", "../../lib/color/include", "../../lib/film-negative/include",
+      "../../lib/still-passes/exr2/negative-tables/include", "../../lib/lz4/include", "../../include"
+    ],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

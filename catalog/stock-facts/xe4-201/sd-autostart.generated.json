@@ -1,0 +1,59 @@
+{
+ "format_version": 1,
+ "kind": "xp4-sd-autostart",
+ "firmware_id": "xe4-201",
+ "source_sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+ "rom_sha256": "2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4",
+ "block": {
+  "flash_offset": "0x0",
+  "size": "0x20000",
+  "mapped_address": "0xf0000000",
+  "active_size": "0x7ba0",
+  "active_sha256": "22cfb96e68f74e24c231675059b796f0586474d10de72c721cfac55039d3dbf9",
+  "redirect_offset": "0x8a0",
+  "stock_continuation": "0xf0007b00",
+  "stub_offset": "0x8000",
+  "stub_max_size": "0x1000"
+ },
+ "sram": {
+  "run_address": "0xfff1e000",
+  "crc_table": "0xfff1f000",
+  "workspace": "0xfff1f400",
+  "scratch": "0xfff20000",
+  "stack_top": "0xfff2d000"
+ },
+ "rom": {
+  "mount": "0xfff023d0",
+  "open": "0xfff02480",
+  "read": "0xfff025e4",
+  "close": "0xfff027d8",
+  "clear_workspace": "0xfff00600",
+  "pad_a_enable": "0xfff04ebc",
+  "pad_b_enable": "0xfff04ed4",
+  "pads_a": [
+   "0x42"
+  ],
+  "pads_b": [
+   "0x86",
+   "0x87",
+   "0x88",
+   "0x89",
+   "0x8a",
+   "0x8c",
+   "0x8d"
+  ]
+ },
+ "card": {
+  "ram_dest": "0x0",
+  "max_ffboot_bytes": "0x400000",
+  "ffinit_prefix_bytes": "0x4800"
+ },
+ "ffinit_flash": {
+  "rom_load_serial_flash": "0xfff00730",
+  "flash_mode": "0x1",
+  "sram_load": "0xfff10000",
+  "image_offset": "0x2000",
+  "stage_one_offset": "0x800",
+  "stage_one_reserved": "0x2000"
+ }
+}

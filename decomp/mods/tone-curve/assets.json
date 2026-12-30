@@ -1,0 +1,6 @@
+{
+  "prefix": "tone_curve",
+  "generate": [
+    {"script": "generate.py", "target": true}
+  ]
+}

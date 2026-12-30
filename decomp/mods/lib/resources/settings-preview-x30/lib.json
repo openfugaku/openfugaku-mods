@@ -1,0 +1,6 @@
+{
+  "description": "X30 1.03 native stock-choice preview context from its 44-byte menu node and shorter cursor ABI.",
+  "architectures": [
+    "arm32"
+  ]
+}

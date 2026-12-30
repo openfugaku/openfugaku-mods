@@ -1,0 +1,5 @@
+{
+  "description": "X-Processor 5 stock menu tree (LP64 nodes, child rows, 0x60-byte records) and the row-order edit that the XP5 menu edit implementations apply.",
+  "architectures": ["aarch64"],
+  "flags": "-mgeneral-regs-only"
+}

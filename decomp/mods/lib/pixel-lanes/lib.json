@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Two 16-bit numbers a word: ARMv6's parallel instructions, and the same in C."
+}

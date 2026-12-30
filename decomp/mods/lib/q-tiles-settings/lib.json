@@ -1,0 +1,7 @@
+{
+  "layer": "feature",
+  "description": "XP5 Q-tile assignment persistence in FUJIMOD/SETTINGS.JSN",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

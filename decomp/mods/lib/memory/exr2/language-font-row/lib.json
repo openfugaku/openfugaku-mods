@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X30: the UI language font never loads its BIG5 (Traditional Chinese) row, whose 11 blocks would reach the mod region at 0x7c0000..0x840000; that language falls back to the Latin font row and its menu choice is unavailable.",
+  "stock_package": "target"
+}

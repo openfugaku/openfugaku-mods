@@ -1,0 +1,69 @@
+{
+ "format_version": 1,
+ "firmware_id": "xe3-132",
+ "source_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+ "patch_file": {
+  "name": "FMPATCH.BIN",
+  "capacity": 4345856
+ },
+ "staging": {
+  "address": 16719872,
+  "size": 4345856
+ },
+ "release_record_space": {
+  "address": 209024,
+  "size": 64
+ },
+ "resident_space": {
+  "address": 147456,
+  "size": 57344
+ },
+ "immediate_ranges": [
+  {
+   "address": 47120384,
+   "size": 1376256
+  },
+  {
+   "address": 48693248,
+   "size": 3735552
+  }
+ ],
+ "triggers": [
+  {
+   "name": "kernel-handoff",
+   "kind": "once",
+   "address": 380,
+   "word": 3785420803
+  },
+  {
+   "name": "unit6-complete",
+   "kind": "once",
+   "address": 13538276,
+   "word": 3904735728
+  },
+  {
+   "name": "unit7-map",
+   "kind": "range",
+   "address": 13641952,
+   "base_register": 0,
+   "length_register": 1
+  }
+ ],
+ "apply_abi": {
+  "access": 0,
+  "once_base": 0,
+  "once_length": 4294967295
+ },
+ "shared_variants": [
+  {
+   "device_selector": 1,
+   "hook7_site": 13641728,
+   "hook7_call": 13620412
+  },
+  {
+   "device_selector": 2,
+   "hook7_site": 13641952,
+   "hook7_call": 13620632
+  }
+ ]
+}

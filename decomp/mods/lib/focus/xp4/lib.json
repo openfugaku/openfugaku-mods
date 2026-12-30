@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 focus: the drive events, from BL hooks at the AF focus drive wrappers' request send and at the lens task's drive completions' position read",
+  "prefix": "FM_FocusXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mlong-calls"
+}

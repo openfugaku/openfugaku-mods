@@ -1,0 +1,43 @@
+{
+  "stock_settings_xp5_menu_values": {
+    "sources": [
+      "check.c",
+      "stock.c",
+      "../settings.c",
+      "../names.c",
+      "../../../stock_settings.c"
+    ],
+    "includes": [
+      "..",
+      "../../../include",
+      "stub"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "stock_settings_xp5_menu_values_native": {
+    "sources": [
+      "native.c",
+      "stock.c",
+      "../native.c",
+      "../settings.c",
+      "../names.c",
+      "../../../stock_settings.c"
+    ],
+    "includes": [
+      "..",
+      "../../../include",
+      "stub"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

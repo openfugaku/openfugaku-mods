@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bodies with a located operation status: whether the shooting controller (C_REC) is idle.",
+  "prefix": "FM_CameraStateExr2",
+  "stock_package": "target"
+}

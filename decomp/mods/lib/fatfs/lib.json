@@ -1,0 +1,18 @@
+{
+  "layer": "pure",
+  "description": "Pinned ChaN FatFs R0.16 for FAT32 read/write, driven by an injected sector device.",
+  "sources": [
+    "upstream/ff.c",
+    "upstream/ffunicode.c",
+    "diskio.c",
+    "fatfs.c"
+  ],
+  "flags": "-std=gnu99 -O2",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only -DX70_FATFS_BOOT"
+  }
+}

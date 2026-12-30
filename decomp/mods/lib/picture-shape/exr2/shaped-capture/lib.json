@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: a shape carried through the encode, its tags, the embedded previews and playback decoding.",
+  "stock_package": "target",
+  "aliases": {
+    "playback_wait_state": "g_0194c5a4"
+  }
+}

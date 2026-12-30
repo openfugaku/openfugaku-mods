@@ -1,0 +1,9 @@
+{
+  "prefix": "fn_scenes",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

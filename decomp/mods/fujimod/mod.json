@@ -1,0 +1,14 @@
+{
+  "name": "fujimod",
+  "layer": "feature",
+  "description": "FujiMod build identity and repository overlay on every screen, with a Dev Tools toggle.",
+  "configurable": {
+    "FM_BUILD_OVERLAY_DEFAULT": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  }
+}

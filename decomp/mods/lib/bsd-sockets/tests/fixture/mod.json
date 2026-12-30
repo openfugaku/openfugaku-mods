@@ -1,0 +1,4 @@
+{
+  "name": "bsd-sockets-fixture",
+  "description": "Compile-only check that the BSD socket layer links to the stock stack."
+}

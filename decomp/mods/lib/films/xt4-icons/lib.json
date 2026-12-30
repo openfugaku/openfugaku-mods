@@ -1,0 +1,5 @@
+{
+  "description": "X-T4 2.12: the added films' picker (36x36), Q tile (80x48) and badge (150x42) icons as mod icons (lib/xpp-icons, stock kind 1 GVFF): the X100VI 1.31's own artwork for Nostalgic Neg. and REALA ACE, Neutral cut from the X-T4's MONOCHROME canister in each size. generate.py writes them at build time; no extracted bytes are committed.",
+  "targets": ["xt4-212", "xs10-311", "xe4-201", "xt30ii-204"],
+  "assets": true
+}

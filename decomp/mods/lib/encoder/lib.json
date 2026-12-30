@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Register primary JPEG byte demands and select the still JPEG profile for a cropped primary and the first attempt scale for FINE",
+  "prefix": "FM_StillJpeg"
+}

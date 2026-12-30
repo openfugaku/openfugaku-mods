@@ -1,0 +1,80 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "health_file": {
+    "sources": [
+      "health_file_check.c",
+      "../health_file.c",
+      "../ota_store.c",
+      "../../sd-boot-v2-health/health.c",
+      "../../boot-message/boot_message.c",
+      "../../settings/json.c",
+      "../../json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "../../sd-boot-v2-documents/generated/ota-health.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-networks.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-release-file.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-release-manifest.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-state.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-system-manifest.generated.c"
+    ],
+    "includes": [
+      "../include",
+      "../../sd-boot-v2-health/include",
+      "../../boot-message/include",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../sd-boot-v2-documents/include",
+      "../../sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "replaced_release": {
+    "sources": [
+      "replaced_release_check.c",
+      "../ota_store.c",
+      "../../boot-message/boot_message.c",
+      "../../settings/json.c",
+      "../../json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "../../sd-boot-v2-documents/generated/ota-health.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-networks.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-release-file.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-release-manifest.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-state.generated.c",
+      "../../sd-boot-v2-documents/generated/ota-system-manifest.generated.c"
+    ],
+    "includes": [
+      "../include",
+      "../../boot-message/include",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../sd-boot-v2-documents/include",
+      "../../sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

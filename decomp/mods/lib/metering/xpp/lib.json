@@ -1,0 +1,25 @@
+{
+  "xpp": {
+    "arm_fast_path": true
+  },
+  "description": "XPP unclipped history, queued identity and opt-in report policy adapter",
+  "targets": [
+    "xt20-211",
+    "xpro3-200-xp4"
+  ],
+  "sources": [
+    "capture.c",
+    "frame.c",
+    "requests.c",
+    "report.c",
+    "carrier.c"
+  ],
+  "libs": [
+    "capture-crop",
+    "metering/history",
+    "queue-tags",
+    "metering",
+    "exposure/xpp/scene-report",
+    "event"
+  ]
+}

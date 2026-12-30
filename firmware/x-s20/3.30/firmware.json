@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "xs20-330",
+  "model": "X-S20",
+  "model_slug": "x-s20",
+  "version": "3.30",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "AArch64; checked initialized streams",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-s20/3.30/original/FWUP0031.DAT.zst",
+    "filename": "FWUP0031.DAT.zst",
+    "size": 45035776,
+    "sha256": "bb3a3479e36273108f021762ed00aaec6339891abfba06a716707bf734c540cc",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0031.DAT",
+      "size": 109365264,
+      "sha256": "ca1c02452f8eb7763a5a4d2b042665dd10156d63dfa63b8da316e0385889ea8b"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-s20-330-zv07xe22/FWUP0031.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-s20/",
+    "downloaded_at": "2026-10-25",
+    "release_date": "2025-07-22",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "flash_dat_bias": "0x274",
+    "streams": [
+      {
+        "name": "stream-00300274",
+        "dat_offset": "0x300274",
+        "packed_size": 5401070,
+        "decoded_size": 12011836,
+        "sha256": "0bce45c8bdf0b0e6f245431f61f42ecda87d69cf9fe761afe44a2719f7e55e06",
+        "header_word_bits": 64,
+        "base": "0x1101000",
+        "initialized_size": "0xb75000",
+        "executable": true
+      },
+      {
+        "name": "stream-00840274",
+        "dat_offset": "0x840274",
+        "packed_size": 7320350,
+        "decoded_size": 15470592,
+        "sha256": "9a0104aef3fa6a5579edb2cc06cd3f35e6e7044f33fdf1ebc1103a06ae405462",
+        "header_word_bits": 64,
+        "base": "0x291b000",
+        "initialized_size": "0xec1000",
+        "executable": true
+      },
+      {
+        "name": "stream-00f40274",
+        "dat_offset": "0xf40274",
+        "packed_size": 7544129,
+        "decoded_size": 14548992,
+        "sha256": "29bd25b1c620e593239506ff6f54340e6511b188213fae97caed2139d1c2c319",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x4ea4000",
+          "descriptor": "0x37b9138",
+          "basis": "Resident stream-00840274 holds the 64-bit pair (0x4ea4000, 0xde0000) at 0x37b9138; 0xde0000 is the complete decoded size, and the X-H2S 7.30 descriptor sits at the same page offset. Independently, eight absolute FONT_*.FDL filename pointers in 0x28-byte records at stream offsets 0x41d600..0x41d718 resolve to the strings at stream offsets 0x41d4e0..0x41d550 only at this base among 4 KiB-aligned bases within 16 MiB. The update load map's overlay-arena segment starts at the same address. Static only; no camera read."
+        }
+      },
+      {
+        "name": "stream-024a0274",
+        "dat_offset": "0x24a0274",
+        "packed_size": 3799142,
+        "decoded_size": 7395384,
+        "sha256": "ef5cb916fb4bfb50f238d772f167bb53fd3bd4dee5aae6e8a299a9a60c606d7b",
+        "executable": false
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "loader-00060274",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "size": "0x1e280",
+        "base": "0x40000",
+        "header_word_bits": 64,
+        "entry_point": "0x58420",
+        "executable": true,
+        "sha256": "84a2cfa813d6ce289a4dbd86488da73d943bc22661d72ef14d305a8a35f5f8d3"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xs20-330",
+    "status_lamp": "firmware/x-s20/3.30/status-lamp.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-s20/3.30/walkthrough.json",
+    "sha256": "eeeea4953cd2aac29c000c23e41c0ee852d5ac0672bf46e2b18a4319e6d51198"
+  }
+}

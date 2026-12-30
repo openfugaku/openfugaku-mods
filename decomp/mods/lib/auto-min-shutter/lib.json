@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Auto-ISO minimum shutter: the choices, the focal length factor and the fastest limit of each.",
+  "prefix": "FM_AutoMinShutter",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

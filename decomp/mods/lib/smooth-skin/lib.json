@@ -1,0 +1,15 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_smooth_skin.py"],
+  "description": "SMOOTH SKIN EFFECT on packed YYCbCr rasters: X100VI per-band gains on a four-band box split of the luma at quarter resolution, in place, in bands any core may run. Caller owns rasters, workspace, cores and caches.",
+  "flags": "-O2",
+  "aliases": {},
+  "aarch64": {
+    "sources": ["smooth_skin.c"]
+  },
+  "xpp": {
+    "sources": ["smooth_skin.c", "smooth_skin_row.S"],
+    "arm_fast_path": true
+  },
+  "architectures": ["arm32", "aarch64"]
+}

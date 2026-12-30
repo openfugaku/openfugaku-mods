@@ -1,0 +1,125 @@
+{
+  "handover": {
+    "sources": [
+      "../../session_handover.c",
+      "handover_check.c"
+    ],
+    "includes": [
+      "../.."
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ]
+  },
+  "handover_session_go": {
+    "sources": [
+      "../../session_handover.c",
+      "session_go_check.c"
+    ],
+    "includes": [
+      "../..",
+      "../../../include",
+      "../../../lib/actions/include",
+      "../../../lib/clay/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/rect/include",
+      "../../../lib/log/include",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  },
+  "handover_stock_opening": {
+    "sources": [
+      "stock_opening_check.c"
+    ],
+    "includes": [
+      "../..",
+      "../../../include",
+      "../../../lib/actions/include",
+      "../../../lib/clay/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/rect/include",
+      "../../../lib/log/include",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ]
+  },
+  "handover_publication": {
+    "sources": [
+      "../../session_publication.c",
+      "publication_check.c"
+    ],
+    "includes": [
+      "../..",
+      "../../../include",
+      "../../../lib/actions/include",
+      "../../../lib/clay/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/rect/include",
+      "../../../lib/log/include",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/stock-menu/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  }
+}

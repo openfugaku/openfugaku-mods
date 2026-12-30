@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: buffers from the page's own memory, stock's UI task through lib/tasks, lib/input's key filters, and the frames provider's display",
+  "prefix": "FM_FocalHostXp5",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

@@ -1,0 +1,27 @@
+{
+  "layer": "pure",
+  "tests": [
+    "tests/test_clarity.py",
+    "tests/test_xpp_clarity_host.py"
+  ],
+  "description": "Clarity (local midtone contrast) on packed YYCbCr rasters: the X100VI 1.31 CLARITY kernel, a base from cell-grid levels and an edge map, interpolated per pixel pair, and the weighted, kneed detail added to Y. Caller owns rasters, workspace, cores and caches.",
+  "sources": [
+    "clarity.c",
+    "arch/arm32/segment_32.S",
+    "arch/arm32/means_32.S"
+  ],
+  "flags": "-O2 -fno-strict-aliasing",
+  "aliases": {},
+  "xpp": {
+    "arm_fast_path": true,
+    "sources": [
+      "xpp/clarity_regs.c",
+      "arch/arm32/segment_32.S",
+      "arch/arm32/means_32.S"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

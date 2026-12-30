@@ -1,0 +1,5 @@
+{
+  "name": "restart-keeps-settings",
+  "layer": "feature",
+  "description": "Stock settings changed since the last POWER off, such as the DISP/BACK display mode, survive a USB restart"
+}

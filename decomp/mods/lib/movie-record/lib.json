@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The camera's own movie recording: notices when a recording starts and when it has ended.",
+  "prefix": "FM_MovieRecord"
+}

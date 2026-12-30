@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "bodies": [
+    { "firmware": "x70-110" },
+    { "firmware": "xe2-411" },
+    { "firmware": "xe2s-111" },
+    { "firmware": "xt4-212" },
+    { "firmware": "xe5-112" }
+  ]
+}

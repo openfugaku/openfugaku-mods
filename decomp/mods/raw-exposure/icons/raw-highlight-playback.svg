@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30">
+  <title>RAW HIGHLIGHT metering, playback: drawn brackets around a right arrow</title>
+  <path id="plate" fill="white" d="M0 0 L60 0 L60 30 L0 30 Z"/>
+  <path id="subject" fill="black" d="M18 2 L12 2 L12 28 L18 28 L18 25 L15 25 L15 5 L18 5 Z M48 2 L42 2 L42 5 L45 5 L45 25 L42 25 L42 28 L48 28 Z M29.38 7.2 L26.65 9.93 L29.79 13.07 L21.58 13.07 L21.58 16.93 L29.79 16.93 L26.65 20.07 L29.38 22.8 L37.18 15 Z"/>
+</svg>

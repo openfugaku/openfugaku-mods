@@ -1,0 +1,53 @@
+{
+  "film-effects-form-xp4-rows": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "film-effects-form-xp4-pages": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_FILM_EFFECTS_PAGES"
+    ]
+  },
+  "film-effects-form-xp4-halation-apart": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_FILM_EFFECTS_PAGES",
+      "-DXPP_HALATION_AFTER_CLARITY"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "architectures": ["arm32", "aarch64"],
+  "layer": "pure",
+  "description": "Pure arithmetic of the AF-C motion gate, the face gate, the first-rate guard and the half correction: no firmware address, no I/O",
+  "flags": "-std=gnu99"
+}

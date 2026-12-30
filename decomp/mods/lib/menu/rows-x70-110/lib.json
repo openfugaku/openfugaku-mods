@@ -1,0 +1,11 @@
+{
+  "description": "X70 1.10 stock menu tables for lib/menu/rows: availability, row kinds, label and value columns, option captions and tab rails.",
+  "libs": [
+    "menu",
+    "resources",
+    "resources/qfn-stock"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

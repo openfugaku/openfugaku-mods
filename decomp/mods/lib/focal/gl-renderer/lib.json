@@ -1,0 +1,59 @@
+{
+  "description": "Compositor layer trees batched for OpenGL ES 1.1",
+  "sources": [
+    "batch.c",
+    "capacity.c",
+    "draw.c",
+    "draw_resources.c",
+    "custom.c",
+    "atlas.c",
+    "occlusion.c",
+    "workload.c",
+    "image.c"
+  ],
+  "libs": [
+    "focal/display-list",
+    "focal/geometry",
+    "focal/layer",
+    "gpu",
+    "screen",
+    "rect",
+    "glyphs",
+    "vectors",
+    "log"
+  ],
+  "xpp": {
+    "compile_flags": ["-Os"]
+  },
+  "xp4": {
+    "compile_flags": ["-Os"]
+  },
+  "architectures": ["arm32", "aarch64"],
+  "aarch64": {
+    "sources": [
+      "batch.c",
+      "capacity.c",
+      "custom.c",
+      "arch/aarch64/draw.c",
+      "arch/aarch64/draw_resources.c",
+      "arch/aarch64/atlas.c",
+      "occlusion.c",
+      "workload.c",
+      "../software-renderer/software.c"
+    ],
+    "libs": [
+      "focal/display-list",
+      "focal/geometry",
+      "focal/layer",
+      "gpu",
+      "screen",
+      "glyphs",
+      "log",
+      "libc"
+    ]
+  },
+  "flags": "-O3 -std=gnu99 -Wno-missing-braces",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  }
+}

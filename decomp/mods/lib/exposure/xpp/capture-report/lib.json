@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "XPP capture meter path's scene-report call site for FM_MeteringSceneReport subscribers that filter every still (X-T20: XPP_METERING_SCENE_REPORT_CALL2)",
+  "stock_package": "target"
+}

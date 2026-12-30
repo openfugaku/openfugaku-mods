@@ -1,0 +1,23 @@
+{
+  "description": "SHOOTING MENU anchors of DYNAMIC RANGE, HIGHLIGHT TONE and SHADOW TONE: setting IDs and row keys of the selected body, and the parts of their owner (lib/tone-range) that go through lib/menu.",
+  "sources": [
+    "ui_task.c"
+  ],
+  "libs": [
+    "menu",
+    "menu-shooting",
+    "stock-settings"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/tone_range.c"
+    ],
+    "libs": [
+      "menu",
+      "stock-settings"
+    ]
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

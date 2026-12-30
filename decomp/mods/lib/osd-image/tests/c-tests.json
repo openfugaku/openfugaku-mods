@@ -1,0 +1,7 @@
+{
+  "contract": {
+    "sources": ["osd_frame_check.c", "../xp4/osd_image.c", "../glyph.c"],
+    "includes": ["../xp4/include", "../../../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

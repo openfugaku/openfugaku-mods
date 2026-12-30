@@ -1,0 +1,19 @@
+{
+  "xp5-parts": {
+    "sources": [
+      "../xp5/staged.c",
+      "parts_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../memory-map/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

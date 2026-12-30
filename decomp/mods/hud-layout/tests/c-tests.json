@@ -1,0 +1,55 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "boot_copy": {
+    "sources": [
+      "boot_copy_check.c",
+      "../decode.c",
+      "../boot_copy.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "..",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/boot-files/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/event/include",
+      "../../include"
+    ],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation",
+              "-DFM_FEATURE_KEY=160", "-DFM_FEATURE_HIDDEN_DEFAULT=0"]
+  },
+  "boot_copy_hidden_by_default": {
+    "sources": [
+      "boot_copy_check.c",
+      "../decode.c",
+      "../boot_copy.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "..",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/boot-files/include",
+      "../../lib/cardio/include",
+      "../../lib/lifetime/include",
+      "../../lib/event/include",
+      "../../include"
+    ],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation",
+              "-DFM_FEATURE_KEY=160", "-DFM_FEATURE_HIDDEN_DEFAULT=1"]
+  }
+}

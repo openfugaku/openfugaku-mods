@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "The camera's film lists as a feature over all of them sees them: the body's own films in lib/films, or lists of stock films only.",
+  "prefix": "FM_FilmLists"
+}

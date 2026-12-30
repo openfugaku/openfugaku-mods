@@ -1,0 +1,37 @@
+{
+  "name": "button-remap",
+  "runtime_teardown": "complete",
+  "description": "Remap AE-L to Movie REC by intercepting UI key events, configurable on the FUJIMOD page and saved in SETTINGS.JSN.",
+  "targets": [
+    "xs20-330",
+    "xe5-112"
+  ],
+  "feature": {
+    "key": 375
+  },
+  "libs": [
+    "features"
+  ],
+  "include": [
+    "include"
+  ],
+  "sources": [],
+  "aarch64": {
+    "sources": [
+      "button_remap_core.c",
+      "settings.c",
+      "keys/runtime.c"
+    ],
+    "libs": [
+      "actions",
+      "event",
+      "features",
+      "input",
+      "json",
+      "menu-projection/xp5",
+      "menu-tree",
+      "screen",
+      "settings"
+    ]
+  }
+}

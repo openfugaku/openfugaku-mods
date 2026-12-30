@@ -1,0 +1,33 @@
+manual_page = 'boot-setup'
+
+[[feature]]
+id = 'bootloader_install'
+name = 'BOOT SETUP'
+group = 'system'
+order = 91
+icon = 'boot-setup'
+where = 'fujimod_setup_item'
+summary = 'Choose MANUAL startup with the SD boot buttons or AUTOMATIC startup from the SD card. Automatic startup backs up internal data before it is enabled.'
+
+[[row]]
+menu = 'fujimod_setup.boot.boot_setup'
+feature = 'bootloader_install'
+summary = 'Optionally modify the internal firmware to boot FM_EXR2.BIN if present on the SD card. If there is a problem during start-up, the camera boots its original internal firmware instead.'
+[row.choices]
+'MANUAL' = 'Hold the SD boot buttons while turning the camera on to start Fujimod.'
+'AUTOMATIC' = 'Boot FM_EXR2.BIN if present on the SD card. Backs up internal data first.'
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHANGE']
+page = 'boot-setup'
+summary = "Choose how to start Fujimod."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHANGE', 'MANUAL']
+page = 'boot-setup'
+summary = "Start Fujimod using the button combination."
+
+[[manual_row]]
+path = ['SET-UP', 'FUJIMOD SET-UP', 'CHANGE', 'AUTOMATIC']
+page = 'boot-setup'
+summary = "Start Fujimod from the SD card at power-on."

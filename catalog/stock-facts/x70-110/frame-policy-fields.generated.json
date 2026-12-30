@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "firmware": "x70-110",
+ "base_symbol": "frame_policy",
+ "fields": {
+  "eddc_override": {
+   "offset": "0xeddc",
+   "accessor": "0x104edf0"
+  }
+ }
+}

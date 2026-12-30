@@ -1,0 +1,148 @@
+{
+  "name": "film-editor",
+  "description": "Card film editor",
+  "sources": [
+    "film_plot.c",
+    "film_editor.c"
+  ],
+  "libs": [
+    "event",
+    "work", "lifetime/work",
+    "cardio",
+    "session-ui",
+    "menu-shooting",
+    "menu/canvas",
+    "menu/canvas-host",
+    "menu/picker",
+    "menu-text",
+    "menu-dialog",
+    "settings",
+    "resources/catalog",
+    "films/files",
+    "film-storage",
+    "film-edit",
+    "fujimod-page",
+    "actions",
+    "menu-tree",
+    "features"
+  ],
+  "xpp": {
+    "libs": [
+      "event",
+      "work", "lifetime/work",
+      "cardio",
+      "session-ui",
+      "menu-shooting",
+      "menu/canvas",
+      "menu/canvas-host",
+      "menu/picker",
+      "menu-text",
+      "menu-dialog",
+      "settings",
+      "resources/catalog",
+      "films/files",
+    "film-storage",
+    "film-edit",
+      "fujimod-page"
+    ]
+  },
+  "feature": {
+    "key": 100
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "cold_text_sources": ["film_plot.c", "xpp/plot.c"],
+      "sources": [
+        "film_plot.c",
+        "xpp/menu.c",
+        "xpp/plot.c",
+        "xpp/preview.c",
+        "xpp/storage.c"
+      ],
+      "libs": [
+        "event",
+        "cardio",
+        "menu-shooting",
+        "films/files",
+    "film-storage",
+    "film-edit",
+        "films/live-preview",
+        "features",
+        "camera-state",
+        "xpp-icons/stock-feel",
+        "text-entry"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ],
+        "stock_reads": [
+          {
+            "data": "fm_stock_icon_film_editor",
+            "reader": "assignment_icon_record_reads"
+          },
+          {
+            "data": "fm_stock_icon_film_editor_gvff",
+            "reader": "filled_gvff_reads"
+          },
+          {
+            "data": "FM_FilmEditor_labels",
+            "reader": "film_editor_text_reads"
+          },
+          {
+            "data": "FM_FilmEditor_names",
+            "reader": "film_editor_text_reads"
+          },
+          {
+            "data": "FM_FilmEditor_title",
+            "reader": "film_editor_text_reads"
+          },
+          {
+            "data": "fm_stock_icon_film_editor_gvff",
+            "reader": "filled_gvff_reads"
+          },
+          {
+            "data": "film_live_descriptors",
+            "reader": "live_colour_descriptor_reads"
+          },
+          {
+            "data": "film_live_scratch",
+            "reader": "live_colour_value_reads"
+          },
+          {
+            "data": "xpp_menu_dynamic_tables",
+            "reader": "menu_dynamic_table_reads"
+          },
+          {
+            "data": "xpp_menu_dynamic_values",
+            "reader": "menu_dynamic_value_table_reads"
+          },
+          {
+            "data": "FM_Menu_dynamicRows",
+            "reader": "menu_dynamic_row_reads"
+          },
+          {
+            "data": "FM_Menu_dynamicResources",
+            "reader": "menu_dynamic_resource_reads"
+          },
+          {
+            "data": "FM_Menu_dynamicValueResources",
+            "reader": "menu_dynamic_value_resource_reads"
+          }
+        ]
+      }
+    }
+  },
+  "target_requires_mods": {
+    "xt20-211": [
+      "card-films"
+    ]
+  }
+}

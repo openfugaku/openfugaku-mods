@@ -1,0 +1,93 @@
+{
+  "description": "Own fixed-point OpenVG icon paths for the shared vector atlas",
+  "sources": [
+    "icons.c",
+    "outline_ids.c",
+    "icons.generated.c",
+    "tab_icons.generated.c"
+  ],
+  "xpp": {
+    "sources": [
+      "cpu/icons.c",
+      "outline_ids.c",
+      "icons.generated.c",
+      "tab_icons.generated.c",
+      "raster.c",
+      "xpp/icons.c"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "compile_flags": [
+        "-DX70_ICON_RASTER_PATHS=4u",
+        "-DFM_XT20_BULK_REGION=1"
+      ]
+    },
+    "xt2-441": {
+      "compile_flags": [
+        "-DX70_ICON_RASTER_PATHS=4u"
+      ]
+    },
+    "xe3-132": {
+      "compile_flags": [
+        "-DX70_ICON_RASTER_PATHS=4u"
+      ]
+    }
+  },
+  "xp4": {
+    "sources": [
+      "cpu/icons.c",
+      "outline_ids.c",
+      "icons.generated.c",
+      "tab_icons.generated.c",
+      "raster.c",
+      "xpp/icons.c"
+    ],
+    "libs": [
+      "vectors",
+      "memory",
+      "lifetime"
+    ]
+  },
+  "xp4_targets": {
+    "xe4-201": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xs10-311": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt3-511": {
+      "compile_flags": [
+        "-DX70_ICON_RASTER_PATHS=3u",
+        "-mlong-calls"
+      ]
+    }
+  },
+  "libs": [
+    "vectors"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": [
+      "outline_ids.c",
+      "icons.generated.c",
+      "tab_icons.generated.c",
+      "raster.c"
+    ],
+    "libs": [
+      "vectors",
+      "libc"
+    ]
+  },
+  "flags": "-std=gnu99",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  }
+}

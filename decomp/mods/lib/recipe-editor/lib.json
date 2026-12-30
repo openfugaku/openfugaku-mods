@@ -1,0 +1,17 @@
+{
+  "description": "The recipe editor's rows: a recipe's image settings in the X100VI's order, read from and written to stock actions and controlled custom settings.",
+  "aliases": {
+    "ui_input_base_snapshot": "g_00c9ab00"
+  },
+  "libs": [
+    "custom-settings",
+    "libc",
+    "actions",
+    "settings",
+    "menu-tree"
+  ],
+  "flags": "-Os -std=gnu99",
+  "architectures": [
+    "arm32"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "xlut": {
+    "sources": ["../xlut.c", "xlut_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror"]
+  }
+}

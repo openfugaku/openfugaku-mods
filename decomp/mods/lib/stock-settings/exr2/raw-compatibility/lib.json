@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "DIGITAL TELE-CONV. with RAW: the stock compatibility rule a feature can lift, on the body whose resolver row is located.",
+  "stock_package": "target",
+  "events": [
+    "FM_StockRuleLift"
+  ],
+  "layout_fields": [
+    "RAW_TELECONVERTER_COMPATIBILITY"
+  ]
+}

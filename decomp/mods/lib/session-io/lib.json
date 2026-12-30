@@ -1,0 +1,13 @@
+{
+  "description": "Shared stock settings and card-file operations for RAW/photo sessions and report retrieval; direct calls or worker-serviced requests use the same file entry",
+  "sources": [
+    "session_io.c",
+    "files.c"
+  ],
+  "libs": [
+    "libc",
+    "directory",
+    "cardio",
+    "lifetime"
+  ]
+}

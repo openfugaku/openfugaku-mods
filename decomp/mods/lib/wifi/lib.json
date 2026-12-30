@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "Offer defaults to the camera's Wi-Fi setup editor, and share stock's C heap with the Wi-Fi driver",
+  "prefix": "FM_Wifi",
+  "events": ["FM_WifiSetupField", "FM_WifiRemoteRequest",
+             "FM_WifiHeapWanted", "FM_WifiHeapFree", "FM_WifiHeapLeft"]
+}

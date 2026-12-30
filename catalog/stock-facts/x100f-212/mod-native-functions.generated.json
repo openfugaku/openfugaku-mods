@@ -1,0 +1,21 @@
+{
+ "format": "native-mod-symbols-v1",
+ "firmware": "x100f-212",
+ "firmware_sha256": "c0d4c31985aaf793e060924fbfdfbd7cf205a27986cda43c1806688e01523f89",
+ "exports": [
+  {
+   "name": "flash_read_wait",
+   "unit": "main",
+   "address": "0x00c4d930",
+   "ranges": [
+    [
+     "0x00c4d930",
+     "0x00c4d964"
+    ]
+   ],
+   "sha256": "7bed84cdf68e0bf645cacad59e225a20ff11f78c720332de636df0145932d5f9",
+   "semantics": "stock-flash-read-wait-destination-source-size-wait",
+   "review": "reviewed"
+  }
+ ]
+}

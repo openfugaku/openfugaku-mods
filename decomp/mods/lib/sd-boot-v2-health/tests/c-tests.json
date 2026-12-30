@@ -1,0 +1,21 @@
+{
+  "decision": {
+    "sources": [
+      "health_check.c",
+      "../health.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

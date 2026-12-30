@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "firmware_id": "xt4-212",
+ "serial_flash_word": null,
+ "mapped_read_states": [],
+ "card_contact": null,
+ "updater_peer": {
+  "uart_base": "0xfff39000",
+  "irq": 253,
+  "rl78_flash_bytes": 49152
+ },
+ "held_key": {
+  "kind": "gpio",
+  "debug_key": "DISP_B"
+ },
+ "dialog": {
+  "frame": null,
+  "title": {
+   "box": null,
+   "sha256": null
+  },
+  "footer": {
+   "box": null,
+   "opening": null,
+   "choice": null
+  },
+  "choices": {
+   "box": null,
+   "body": null,
+   "cancel": null,
+   "ok": null
+  },
+  "steps": [
+   {
+    "prompt": "opening",
+    "kind": "gpio",
+    "debug_key": "EXE_M"
+   },
+   {
+    "prompt": "body",
+    "kind": "gpio",
+    "debug_key": "EXE_M"
+   },
+   {
+    "prompt": "cancel",
+    "kind": "gpio",
+    "debug_key": "EXE_M"
+   },
+   {
+    "prompt": "ok",
+    "kind": "gpio",
+    "debug_key": "EXE_M"
+   },
+   {
+    "prompt": "opening",
+    "kind": "gpio",
+    "debug_key": "EXE_M"
+   }
+  ],
+  "release_sample": null,
+  "pulse_ticks": 9000000,
+  "idle_ticks": 9000000
+ },
+ "error_frame_sha256": null,
+ "erased_unit": "9",
+ "install_budget": 18000000000,
+ "cold_budget": 2500000000
+}

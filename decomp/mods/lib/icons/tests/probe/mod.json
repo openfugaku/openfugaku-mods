@@ -1,0 +1,5 @@
+{
+  "name": "icons-probe",
+  "description": "Rasterize own OpenVG icons into the shared vector atlas",
+  "libs": ["icons", "gl"]
+}

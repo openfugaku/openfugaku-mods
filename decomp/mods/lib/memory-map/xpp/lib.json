@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Cortex-A7 memory-map provider (X-Processor Pro and X-Processor 4): walks the live short-descriptor tables from TTBR0, TTBR1 and TTBCR, reading only identity-mapped table pages.",
+  "prefix": "FM_MemoryMap"
+}

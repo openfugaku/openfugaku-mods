@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose stock font engine is marked: the glyph job starts only while stock is outside it",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

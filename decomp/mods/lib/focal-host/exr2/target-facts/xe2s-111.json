@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "focal_host_display_bytes": {
+      "value": 3145728,
+      "kind": "stock-display"
+    },
+    "focal_host_display_width": {
+      "value": 1024,
+      "kind": "stock-display"
+    },
+    "focal_host_vglib_task": {
+      "value": 73,
+      "kind": "stock-task"
+    },
+    "focal_host_vglib_stock_priority": {
+      "value": 7,
+      "kind": "stock-task"
+    },
+    "focal_host_vglib_shown_priority": {
+      "value": 5,
+      "kind": "scheduling-policy"
+    },
+    "focal_host_full_press_down_address": {
+      "value": 12077349,
+      "kind": "stock-layout"
+    }
+  }
+}

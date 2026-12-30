@@ -1,0 +1,7 @@
+{
+  "film-groups": {
+    "sources": ["film_groups_check.c", "../film_groups.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

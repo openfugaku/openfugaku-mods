@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Borrow up to two main JPEG slots for temporary REC delivery buffers.",
+  "prefix": "FM_RecBuffers",
+  "flags": "-std=gnu99 -Os"
+}

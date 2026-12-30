@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II automatic exposure: the movie shutter on the X-E2S.",
+  "prefix": "FM_ExposureExr2",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

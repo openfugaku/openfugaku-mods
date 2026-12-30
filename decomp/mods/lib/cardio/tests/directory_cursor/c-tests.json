@@ -1,0 +1,7 @@
+{
+  "private-directory-cursor": {
+    "sources": ["cursor_check.c", "../../../directory/directory.c"],
+    "includes": [".", "../host", "../../../directory/include", "../../../../../app"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-pointer-to-int-cast"]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "conversion-opacity": {
+    "sources": [
+      "conversion_opacity_check.c",
+      "../conversion_opacity.c"
+    ],
+    "includes": [
+      "..",
+      "../../include",
+      "../../../settings/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "live-companion": {
+    "sources": [
+      "live_companion_test.c",
+      "../live_companion.c",
+      "../../../checksum/crc32.c"
+    ],
+    "includes": [
+      "..",
+      "../../include",
+      "../../../checksum/include",
+      "../../../films/picker/include", "../../../event/include", "../../../film-engine/include", "../../../films/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_LV3D_PRODUCT"
+    ]
+  }
+}

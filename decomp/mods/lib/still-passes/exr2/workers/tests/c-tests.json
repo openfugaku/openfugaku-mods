@@ -1,0 +1,96 @@
+{
+  "plane_rows": {
+    "sources": [
+      "../../stock.c",
+      "../../picture.c",
+      "../rows.c",
+      "../split.c",
+      "../local_contrast.c",
+      "../../../fm_still_passes.c",
+      "../../../../plane-bands/plane_bands.c",
+      "../../../../band-plan/band_plan.c",
+      "../../../../event/dispatch.c",
+      "plane_rows_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../include",
+      "../../../../look-order/include",
+      "../../../../warp-window/include",
+      "../../../../plane-bands/include",
+      "../../../../caches/include",
+      "../../../../core-jobs/include",
+      "../../../../core-jobs/handshake/include",
+      "../../../../core1-caches/include",
+      "../../../../capture-progress/include",
+      "../../../../effect-arena/include",
+      "../../../../clarity/include",
+      "../../../../band-plan/include",
+      "../../../../cache-copy/include",
+      "../../../../camera-state/include",
+      "../../../../event/include",
+      "../../../../row-crew/include",
+      "../../../../../include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "no_arm.h",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-pointer-to-int-cast",
+      "-Wno-uninitialized",
+      "-Wno-unused-parameter",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "exr2_rect": {
+    "sources": [
+      "../../stock.c",
+      "../../picture.c",
+      "../rows.c",
+      "../../../fm_still_passes.c",
+      "../../../../event/dispatch.c",
+      "exr2_rect_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../include",
+      "../../../include",
+      "../../../../look-order/include",
+      "../../../../warp-window/include",
+      "../../../../plane-bands/include",
+      "../../../../caches/include",
+      "../../../../core-jobs/include",
+      "../../../../core-jobs/handshake/include",
+      "../../../../core1-caches/include",
+      "../../../../capture-progress/include",
+      "../../../../effect-arena/include",
+      "../../../../clarity/include",
+      "../../../../band-plan/include",
+      "../../../../cache-copy/include",
+      "../../../../camera-state/include",
+      "../../../../event/include",
+      "../../../../row-crew/include",
+      "../../../../../include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "no_arm.h",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-pointer-to-int-cast",
+      "-Wno-uninitialized",
+      "-Wno-unused-parameter",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

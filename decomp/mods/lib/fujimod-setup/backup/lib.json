@@ -1,0 +1,13 @@
+{
+  "description": "FUJIMOD SET-UP's BACK UP INTERNAL DATA job over lib/nand-backup; the internal-data-backup mod links it.",
+  "libs": [
+    "fujimod-setup",
+    "nand-backup",
+    "lifetime",
+    "power-hold"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

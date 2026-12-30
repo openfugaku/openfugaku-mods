@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-T4 2.12: a Full HD setting runs the 4K readout; the scaler, the encoder and the clip's header get the Full HD frame",
+  "stock_package": "xt4-212"
+}

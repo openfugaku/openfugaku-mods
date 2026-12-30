@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Stock's shooting-display bottom-row sprite packets as stock_rec_sprites, for Focalized UI's native REC pilot; alias only (X70 1.10: state_sprites_01ab988c:sprite_table).",
+  "aliases": {
+    "stock_rec_sprites": "state_sprites_01ab988c:sprite_table"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "xt1-552",
+  "firmware": "xt1-552",
+  "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "camera_mode_offset": "0xbd6c",
+  "camera_previous_mode_offset": "0xbd70",
+  "camera_mode_store_coverage": 0,
+  "camera_record_transition_offset": "0x34",
+  "camera_rec_mode": 3,
+  "camera_record_transition": 1,
+  "custom_slot_live_profile": "7",
+  "custom_slot_current_selector": "8",
+  "kernel_tick_word_address": "0xfff004c4",
+  "ui_timer_oneshot_id": "0x10e",
+  "ui_timer_late_release_table": "0x00becd68",
+  "matte_completion_handles": "0x017df780",
+  "matte_completion_notify": "0x0117a77c",
+  "matte_canvas_max_bytes": "0x08000000",
+  "record_group_count": "0x60",
+  "record_group_sets": "12",
+  "record_group_reservation_bytes": "60",
+  "record_group_reference_row": "472",
+  "record_dram_end": "0x40000000",
+  "settings_processor": "exr2",
+  "library_wiring": "xt1-552",
+  "stock_units": [
+    "main",
+    "overlay46",
+    "overlay48",
+    "overlay49",
+    "kernel0",
+    "kernel1"
+  ],
+  "symbol_map": "firmware/xt1/5.52/facts.json",
+  "layout_map": "firmware/xt1/5.52/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x4d0000",
+      "size": "0x30000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "spill_regions": [
+    {
+      "name": "spare-high",
+      "address": "0x3ff78000",
+      "size": "0x57000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    }
+  ],
+  "bss_clears": [
+    {
+      "start": "0xb6ce40",
+      "end": "0xeff120"
+    },
+    {
+      "start": "0x15335e0",
+      "end": "0x193abe0"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x01d40000",
+  "memory_spare_end_0": "0x01ec8000",
+  "memory_spare_start_1": "0x3ff78000",
+  "memory_spare_end_1": "0x3ffcf000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "flash_update_refusal": "Stock loader block buffer differs from the preload scratch",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "still_plane_max_width": 4896,
+  "still_plane_max_height": 3264,
+  "still_plane_max_pitch": 9888,
+  "still_raf_preview_width": 1920,
+  "still_timer_reload": 30000,
+  "still_encode_semaphore": 106,
+  "still_cont_mode_offset": 12,
+  "still_ccd_raw_offset": 228,
+  "raf_tag_count": "10",
+  "generated_by": "tools.bringup.mod_target",
+  "af_meter_bucket_adapter": "native-normalized"
+}

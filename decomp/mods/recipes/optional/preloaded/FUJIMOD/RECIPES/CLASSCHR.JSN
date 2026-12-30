@@ -1,0 +1,30 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Classic Chrome (Fuji X Weekly)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/01/21/first-fujifilm-x-t1-film-simulation-recipes/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr200",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": -1,
+    "shift_blue": -1
+  },
+  "highlight": 1,
+  "shadow": 1,
+  "color": 2,
+  "sharpness": 0,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 3200,
+        "min_shutter_denominator": 60
+      }
+    }
+  }
+}

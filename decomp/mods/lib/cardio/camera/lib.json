@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Stock's asynchronous file requests as every EXR Processor II body has them, their callbacks and their log; X-Processor 5 answers the same requests over a worker",
+  "flags": "-Os",
+  "stock_package": "target"
+}

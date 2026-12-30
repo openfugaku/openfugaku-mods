@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_custom_settings_bkt",
+  "x-output-basename": "custom_settings_bkt.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "slot1": {"type": "string", "maxLength": 12, "default": ""},
+    "slot2": {"type": "string", "maxLength": 12, "default": ""}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

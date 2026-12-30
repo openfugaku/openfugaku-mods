@@ -1,0 +1,39 @@
+{
+  "name": "menu-stock-choices-film-test",
+  "description": "X-T20 test mod for the FILM SIMULATION binding of lib/menu-stock-choices: two extra film keys 0x20 and 0x21 over PROVIA, enrolled at FM_BootSettings, with labels in every role and no processing side",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "event",
+    "menu-stock-choices",
+    "menu-stock-choices/film",
+    "xpp-settings"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ],
+    "stock_reads": [
+      {
+        "data": "xpp_stock_film_menu_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_film_fn_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_film_quick_rows",
+        "reader": "menu_table_boot_row_read"
+      }
+    ]
+  }
+}

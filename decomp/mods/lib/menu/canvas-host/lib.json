@@ -1,0 +1,5 @@
+{
+  "description": "Opt-in live-overlay navigation, focused directions, popup transaction bridge, busy notices and held-stream ownership; x70_canvas_host.h.",
+  "sources": ["../canvas_host.c"],
+  "libs": ["menu/canvas", "menu-dialog"]
+}

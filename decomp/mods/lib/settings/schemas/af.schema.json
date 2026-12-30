@@ -1,0 +1,443 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_af",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "multi_frame_pdaf": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_processing": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_search": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "stock_policy": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "failure_fallback": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_recovery": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "diagnostic_sweep": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 2
+    },
+    "pd_frames": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 3,
+      "default": 3,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_window": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 3,
+      "js2cType": "int32_t",
+      "x-af-rule": 1
+    },
+    "peak_fit_samples": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 5,
+      "default": 3,
+      "js2cType": "int32_t",
+      "x-af-rule": 1
+    },
+    "drop_percent": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 10,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "drop_samples": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 2,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e02d": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 1,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e040": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 255,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e041": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 255,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "fallback_target": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_steps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2,
+      "default": 2,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_near_pulses": {
+      "type": "integer",
+      "minimum": -115,
+      "maximum": 1000,
+      "default": 71,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "sweep_step_pulses": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 20,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "sweep_frames": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16,
+      "default": 3,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_center_pulses": {
+      "type": "integer",
+      "minimum": -115,
+      "maximum": 1000,
+      "default": -9,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_min_move_pulses": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 400,
+      "default": 24,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_restrict_scan": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_scan_lo_pulses": {
+      "type": "integer",
+      "minimum": -200,
+      "maximum": 1200,
+      "default": -130,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "anchor_scan_hi_pulses": {
+      "type": "integer",
+      "minimum": -200,
+      "maximum": 1200,
+      "default": 215,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_plane": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_flicker_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 50,
+      "default": 10,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_noise_percent": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 1000,
+      "default": 200,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_prior_lines": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 4,
+      "default": 3,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_prior_min_shift": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4000,
+      "default": 64,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_prior_max_shift": {
+      "type": "integer",
+      "minimum": 64,
+      "maximum": 5000,
+      "default": 4000,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_prior_spread": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1024,
+      "default": 256,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_prior_radius": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 400,
+      "default": 100,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_min_rise_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "default": 100,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_pair_policy": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_fb1c": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_estimate_recovery": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "contrast_dark_mix": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_target_protection": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e160": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e161": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e162": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e163": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e164": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e165": {
+      "type": "integer",
+      "minimum": -128,
+      "maximum": 127,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e03a": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 255,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "policy_e043": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 255,
+      "default": -1,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "remeasure_dark_margin": {
+      "type": "integer",
+      "minimum": -32768,
+      "maximum": 32767,
+      "default": 200,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "xe2_focus": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_far_correction": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_far_gain": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 2000,
+      "default": 600,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "pd_far_threshold": {
+      "type": "integer",
+      "minimum": 50,
+      "maximum": 1000,
+      "default": 250,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "scan_limit": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    },
+    "scan_near_limit_pulses": {
+      "type": "integer",
+      "minimum": -110,
+      "maximum": 1200,
+      "default": 206,
+      "js2cType": "int32_t",
+      "x-af-rule": 0
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

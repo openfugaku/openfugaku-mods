@@ -1,0 +1,7 @@
+{
+  "contract": {
+    "sources": ["../dispatch.c", "event_first.c", "event_contract_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

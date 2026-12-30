@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II PC Auto Save manual network editor initialization",
+  "prefix": "FM_Wifi",
+  "flags": "-Os -std=gnu99",
+  "stock_package": "target"
+}

@@ -1,0 +1,1 @@
+{"prefix": "core1", "generate": [{"script": "core1_target.py", "target": true}]}

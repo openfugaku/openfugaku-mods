@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_subject_zoom",
+  "x-output-basename": "subject_zoom.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "zoom": {
+      "type": "string",
+      "enum": [
+        "off",
+        "press"
+      ],
+      "default": "press"
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "prefix": "stock_tone_range",
+  "generate": [{"script": "generate.py", "target": true}]
+}

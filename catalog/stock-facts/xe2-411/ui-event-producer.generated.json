@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "xe2-411",
+ "registration": {
+  "address": "0x9d74a4",
+  "size": 44,
+  "sha256": "8b1cd6ae40936b46a318caa8568f74071bf0a43f76f33b34f6ca024dbdd84db7"
+ },
+ "producer": {
+  "address": "0x9d6fb0",
+  "size": 264,
+  "sha256": "d928e5a58073fb851a128eb3fd2d8eae13bdead4b320818eda889aad20cd56d3"
+ },
+ "wrapper": {
+  "address": "0x9d7438",
+  "size": 28,
+  "sha256": "d40f5b80e47dbda1d304bdf29cf0784065be4c8ad539b8044c553be1a1fa3d6b"
+ }
+}

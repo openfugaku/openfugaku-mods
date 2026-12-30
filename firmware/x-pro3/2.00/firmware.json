@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "xpro3-200",
+  "model": "X-Pro3",
+  "model_slug": "x-pro3",
+  "version": "2.00",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-pro3/2.00/original/FWUP0021.DAT",
+    "filename": "FWUP0021.DAT",
+    "size": 50087104,
+    "sha256": "30ca22af2e1341c65d8f0637cc5e3ec675628cee8f517de0f1275bb5725c9f39",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-pro3-200-nnfbc524/FWUP0021.DAT",
+    "outer_type": 6,
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro3/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2023-05-24"
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "flash_dat_bias": "0x274",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "sha256": "c45dbd72ba3f2733c73713ae301fb0ac3c359df14d5cae5c0d94cfe6bb154f23",
+        "header_word_bits": 32,
+        "base": "0xf21000",
+        "initialized_size": "0x72f000",
+        "executable": true
+      },
+      {
+        "name": "stream-00580274",
+        "dat_offset": "0x580274",
+        "sha256": "bc49ab43766dea21e43b812e2dc6f8b473c7bb4ca0cd4decd7427da659934546",
+        "header_word_bits": 32,
+        "base": "0x1ce3000",
+        "initialized_size": "0x844000",
+        "executable": true
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1b0c0",
+        "entry_point": "0x576ac",
+        "sha256": "bae8613409663200796fef039468f00895924921f07179c987e368f4bc0a6111",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "extent",
+        "dat_offset": "0x20274",
+        "base": "0x0",
+        "initialized_size": "0xb700",
+        "entry_point": "0x100",
+        "sha256": "0d23caaedab3b52a2a1c023001c3de41ac3a43299b3fce7e59bb057d3fde3169",
+        "executable": true,
+        "basis": "Original reset vector at 0 and reset entry at 0x100. Full decoded DAT extent 0x20274+0x40000 SHA-256 28174d37409f7eb900eeaf58b9f925f62c4a99dad878b2509ecc8fdfee5b9cb5. Reset code 0x134..0x148 clears BSS [0xb700,0xfec0), bounds from literals at 0x3d0/0x3d4; BSS is a separate explicit caller fixture, never initialized loader image bytes."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xpro3-200"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "configuration_id": "xpro3-200"
+}

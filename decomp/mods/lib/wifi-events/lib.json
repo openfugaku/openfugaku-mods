@@ -1,0 +1,36 @@
+{
+  "description": "Station Wi-Fi occurrences stock reports only to its log: a network refusing the key during the WPA handshake",
+  "sources": [
+    "events.c"
+  ],
+  "target_libs": {
+    "x70-110": [
+      "wifi-events/x70-110"
+    ],
+    "xt10-131": [
+      "wifi-events/x70-110"
+    ],
+    "x100t-111": [
+      "wifi-events/x70-110"
+    ],
+    "xt20-211": []
+  },
+  "xpp": {
+    "target_sources": {
+      "xt20-211": [
+        "xt20-211/supplicant.c"
+      ]
+    }
+  },
+  "xp4": {
+    "target_libs": {
+      "xt30-201": [
+        "wifi-events/xp4"
+      ],
+      "xt30ii-204": []
+    }
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "description": "Menu rows read on demand from stock tables and lib/menu's mod rows, with live availability and values, and the menu roots' tab rails. include/x70_menu_rows.h.",
+  "sources": [
+    "rows.c",
+    "row_bounds.c"
+  ],
+  "libs": [
+    "menu"
+  ],
+  "target_libs": {
+    "x70-110": [
+      "menu/rows-x70-110"
+    ],
+    "xe2-411": [
+      "menu/rows-xe2"
+    ],
+    "xe2s-111": [
+      "menu/rows-xe2"
+    ]
+  },
+  "architectures": [
+    "arm32"
+  ],
+  "xpp": {
+    "sources": [],
+    "libs": [
+      "menu/rows-xpp"
+    ],
+    "target_libs": {
+      "xt20-211": [
+        "menu/rows-xpp"
+      ],
+      "xt2-441": [
+        "menu/rows-xpp"
+      ],
+      "xe3-132": [
+        "menu/rows-xpp"
+      ]
+    }
+  }
+}

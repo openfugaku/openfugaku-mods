@@ -1,0 +1,14 @@
+{
+  "raw_conversion_state": {
+    "sources": [
+      "state_check.c",
+      "../state.c",
+      "../../../../makernote/short-value/short_value.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../makernote/short-value/include"
+    ],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

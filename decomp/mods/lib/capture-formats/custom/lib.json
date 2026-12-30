@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Read and save aspect ratios in the shared screen settings",
+  "prefix": "FM_CaptureFormats",
+  "flags": "-Os -mgeneral-regs-only"
+}

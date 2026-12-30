@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "xpro1-382",
+  "model": "X-Pro1",
+  "model_slug": "x-pro1",
+  "version": "3.82",
+  "generation": {
+    "sensor": "X-Trans CMOS",
+    "sensor_id": "x-trans-i",
+    "processor": "EXR Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb not assessed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x-pro1/3.82/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 38274200,
+    "sha256": "709e26f6dd77e922660010628fb20937b269be871b188b8810eb2cb4d5d33236",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-pro1-382-9cy17ibx/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro1/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2020-09-17",
+    "outer_type": 4
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0010025c",
+        "dat_offset": "0x10025c",
+        "packed_size": 1292933,
+        "decoded_size": 2443712,
+        "sha256": "be5e61a562270c12e9c90fc98ea1ec2c262d7da3f5c40504c15a4eb512964c19",
+        "header_word_bits": 32,
+        "base": "0x774000",
+        "initialized_size": "0x2549c0",
+        "executable": true
+      },
+      {
+        "name": "stream-0024025c",
+        "dat_offset": "0x24025c",
+        "packed_size": 2159433,
+        "decoded_size": 4045568,
+        "sha256": "76d474a607a1a6c95bb69b7f82a6d7d8599dedd2a7b7de6d17f1cfe5fe5844a8",
+        "header_word_bits": 32,
+        "base": "0xe0ec80",
+        "initialized_size": "0x3dbb00",
+        "executable": true
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xd7a0",
+        "entry_point": "0x40020",
+        "sha256": "bfdb29ecd090878289db26944cddfc2d7bf6ea832dd16e41e032213693e08e0a",
+        "executable": true
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xd760",
+        "entry_point": "0xd0020",
+        "sha256": "14cea1290e2e69c60e052df0c52d9af7b26be4e203e091c7ebc002d057e80290",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "extent",
+        "dat_offset": "0x4025c",
+        "base": "0x0",
+        "initialized_size": "0x40000",
+        "entry_point": "0x0",
+        "sha256": "ff31ef67c7b024a33ea3757cbff3d9564618c9660a90bbbbfecffaf6a31f24a7",
+        "executable": true,
+        "basis": "First-stage loader image at RAM 0 (firmware/x-pro1/3.82/update-load-map.json ram_plans 'loader+sync' and loader_init). Holds the reset targets 0x4000 and 0x14000 (one per core). In a live FF80 RAM read of a running 3.82 body, the per-core vector and data pages 0x0-0x3fff and 0x10000-0x13fff differ (37% of words match) and 0x4000-0x7fff partly differs (83%); every other word matches. The SD-boot loader plan supplies the zero-address entry; this independent analysis image does not establish Boot ROM relocation or reset memory."
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-module-2",
+        "method": "extent",
+        "dat_offset": "0xc8025c",
+        "base": "0x130000",
+        "size": "0x215a54",
+        "sha256": "cf5e91f4a28f0c716742dc4ae1e9ddc408e1b3db14ad871ec25e2f8e6c798779",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map unit 2 (resident module). A live FF80 RAM read of a running 3.82 body matches these bytes word for word."
+      },
+      {
+        "name": "resident-3",
+        "method": "extent",
+        "dat_offset": "0x154025c",
+        "base": "0x510000",
+        "size": "0x81134",
+        "sha256": "87f3e8794e1613e78cefa24dea5dc2cb22a8c855bcae689ed1b15ea1bb604984",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map unit 3 (resident). A live FF80 RAM read of a running 3.82 body matches these bytes word for word."
+      },
+      {
+        "name": "overlay-bank-0",
+        "method": "extent",
+        "dat_offset": "0x46025c",
+        "base": "0x1420000",
+        "size": "0x9a9a0",
+        "sha256": "15cffc2e220f68d75410bbe24d73b69257d35d44a72731a64b33631bb6227642",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map overlay_banks id 0 (semaphore 65), raw in the unit-6 arena at its offset from 0x1420000. A live FF80 RAM read of a running 3.82 body matches these bytes word for word. All four banks were resident together in that read; swapping is not established."
+      },
+      {
+        "name": "overlay-bank-5",
+        "method": "extent",
+        "dat_offset": "0x50025c",
+        "base": "0x14c0000",
+        "size": "0x235e0",
+        "sha256": "170cf179f61355c88ccc9391cafbdfcce18c40e02c2eac3a26bc3a93a204387f",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map overlay_banks id 5 (semaphore 66), raw in the unit-6 arena at its offset from 0x1420000. A live FF80 RAM read of a running 3.82 body matches 99.9% of words (the rest is data). All four banks were resident together in that read; swapping is not established."
+      },
+      {
+        "name": "overlay-bank-2",
+        "method": "extent",
+        "dat_offset": "0x54025c",
+        "base": "0x1500000",
+        "size": "0xb8d00",
+        "sha256": "d0603cf1e571af854a3aa76de0c359e05b012c7eb21d59ea18c6c8d61d536436",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map overlay_banks id 2 (semaphore 67), raw in the unit-6 arena at its offset from 0x1420000. A live FF80 RAM read of a running 3.82 body matches these bytes word for word. All four banks were resident together in that read; swapping is not established."
+      },
+      {
+        "name": "overlay-bank-3",
+        "method": "extent",
+        "dat_offset": "0x60025c",
+        "base": "0x15c0000",
+        "size": "0xd99a0",
+        "sha256": "a48129f984fcbaded4902393d1d0f02b1e8c79963b8d8302e937dd0ed04850ae",
+        "executable": true,
+        "basis": "firmware/x-pro1/3.82/update-load-map.json load_map overlay_banks id 3 (semaphore 68), raw in the unit-6 arena at its offset from 0x1420000. A live FF80 RAM read of a running 3.82 body matches these bytes word for word. All four banks were resident together in that read; swapping is not established."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xpro1-382"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "boot_rom": {
+    "address": 2147483648,
+    "content": {
+      "size": 16384,
+      "sha256": "7dc7e332a90802d9069d54be4487df0cc731820c9942692245e9ce5a5cec31d7"
+    }
+  }
+}

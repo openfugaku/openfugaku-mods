@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Protect the submitted and displayed pictures when the local preview queue is reset.",
+  "stock_package": "xt30ii-204",
+  "events": ["FM_MovieViewPendingAsked"]
+}

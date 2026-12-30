@@ -1,0 +1,315 @@
+{
+  "name": "xt30ii-204",
+  "firmware": "xt30ii-204",
+  "firmware_sha256": "723220a2c3781fa10585b1ed173a4df89aefe6208880f96fca97527bf398862c",
+  "unit": "main",
+  "arch": "arm32",
+  "abi": "aapcs32-le",
+  "backend": "xp4",
+  "settings_processor": "xprocessor4",
+  "symbol_map": "firmware/x-t30-ii/2.04/facts.json",
+  "layout_map": "firmware/x-t30-ii/2.04/facts.json",
+  "stock_units": [
+    "main",
+    "stream-00b00274",
+    "kernel"
+  ],
+  "cpu": "cortex-a7",
+  "delivery": "sd-card ffboot.bin (decomp/mods/lib/ffinit)",
+  "event_delivery": {
+    "basis": "reviewed"
+  },
+  "required_mods": {
+    "image": [
+      "fujimod"
+    ],
+    "runtime": []
+  },
+  "region": {
+    "name": "located-0",
+    "address": "0xfc0000",
+    "size": "0x27000"
+  },
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0xfc0000",
+      "size": "0x27000"
+    }
+  ],
+  "card_regions": [
+    {
+      "name": "located-0",
+      "address": "0xfc0000",
+      "size": "0x27000",
+      "executable": true,
+      "data_region": "located-0-data",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-0-data",
+      "address": "0xe90000",
+      "size": "0x6c000",
+      "executable": false,
+      "writable": true,
+      "status": "reviewed"
+    }
+  ],
+  "card_sizing": {
+    "policy": "measured",
+    "margin_percent": 0,
+    "build": {
+      "target": "xt3-511",
+      "firmware_sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+      "mods": [
+        "film-sims",
+        "fujimod",
+        "hide-films",
+        "noise-reduction",
+        "recipe-exif",
+        "recipes"
+      ]
+    },
+    "used": {
+      "located-0-data": "0x6be58",
+      "located-0": "0x26658"
+    },
+    "sizes": {
+      "located-0-data": "0x6c000",
+      "located-0": "0x27000"
+    }
+  },
+  "bss_clears": [],
+  "uncached_alias": "0x0",
+  "audit": {
+    "ui_mode": {
+      "address": "0x1b7b518",
+      "fact": "ui_mode (facts.json)",
+      "evidence": "reviewed"
+    },
+    "modes": {
+      "REC": 3,
+      "PLAY": 4,
+      "SETUP_REC": 5,
+      "SETUP_PLAY": 6
+    },
+    "ui_modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "mode_evidence": {
+      "ui_modes": "reviewed"
+    },
+    "persistent": {
+      "settings_bank0": {
+        "address": "0x1abe7dc",
+        "size": "0xa5f4",
+        "evidence": "reviewed"
+      },
+      "settings_bank_slots": {
+        "address": "0x1ac8dd0",
+        "size": "0xa5f4",
+        "evidence": "reviewed"
+      }
+    },
+    "persistent_writers": {}
+  },
+  "library_wiring": "xt30ii-204",
+  "focal_panel_width": 720,
+  "focal_panel_height": 480,
+  "log_ring_capacity": 960,
+  "shared_session_bytes": 49152,
+  "setp_property_limit": "0x789",
+  "develop_profile_noise_level": "0x88",
+  "ui_message_size": "0x38",
+  "ui_high_keys": [
+    "0x2011",
+    "0x2012",
+    "0x201f",
+    "0x2024",
+    "0x203c"
+  ],
+  "pool_base": "0x05d5d000",
+  "pool_semaphore": "0x5f",
+  "pool_reservation": "0x300000",
+  "stock_addresses": "firmware/x-t30-ii/2.04/mod-stock-addresses.json",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "menu_layout": {
+    "table_header": {
+      "size": "0x20",
+      "fields": [
+        {
+          "name": "index",
+          "offset": 0,
+          "type": "u16"
+        },
+        {
+          "name": "kind",
+          "offset": 2,
+          "type": "u8"
+        },
+        {
+          "name": "flags",
+          "offset": 3,
+          "type": "u8"
+        },
+        {
+          "name": "property",
+          "offset": 4,
+          "type": "u16"
+        },
+        {
+          "name": "reserved",
+          "offset": 6,
+          "type": "u16"
+        },
+        {
+          "name": "rows_per_page",
+          "offset": 8,
+          "type": "u32"
+        },
+        {
+          "name": "zero",
+          "offset": 12,
+          "type": "u32"
+        },
+        {
+          "name": "parent",
+          "offset": 16,
+          "type": "u32"
+        },
+        {
+          "name": "rows",
+          "offset": 20,
+          "type": "rows"
+        },
+        {
+          "name": "resources",
+          "offset": 24,
+          "type": "resources"
+        },
+        {
+          "name": "id",
+          "offset": 28,
+          "type": "u32"
+        }
+      ]
+    },
+    "row_end": "0x7ffffffe",
+    "image_size_rows": {
+      "fn": 20,
+      "quick": 7,
+      "evidence": "reviewed"
+    },
+    "declaration_bounds": {
+      "entries": 30,
+      "values": 16,
+      "evidence": "reviewed"
+    },
+    "text_words": {
+      "label_tag": "0xfe800000",
+      "label_tag_mask": "0xff800000",
+      "declared_bias": "0xfe000000",
+      "evidence": "reviewed"
+    },
+    "evidence": "reviewed",
+    "ui_info": {
+      "fn_index": {
+        "symbol": "ui_info_fn_index"
+      },
+      "quick_slot": {
+        "symbol": "ui_info_quick_slot"
+      }
+    },
+    "table_array": "0x16f08c8",
+    "key_list": {
+      "address": "0x14e7fb8",
+      "key_bytes": 2,
+      "stride": 8
+    },
+    "stock_tables": {
+      "chooser": "UIMENUCOM_FUNCTION_PXL_TBL",
+      "quick": "UIMENUCOM_QUICKMENU_PIXEL_TBL",
+      "setup_option": "UIMENUCOM_SETUP_FRAME_NO_MEM_TBL",
+      "image_option": "UIMENUCOM_RECMENU_PIXEL_TBL"
+    },
+    "list_heads": {
+      "buttons": "setup_button_table",
+      "movie": "recmenu_movie_table"
+    },
+    "section_lists": {
+      "connection": {
+        "table": "UIMENUCOM_SETUP_CONNECT_SETTING_TBL",
+        "label_word": 2
+      },
+      "playback": {
+        "table": "UIMENUCOM_PLAYMENU_TBL",
+        "label_word": 1
+      }
+    },
+    "object_types": {
+      "message": "0x10",
+      "text": "0xd",
+      "icon": "0x8",
+      "evidence": "reviewed"
+    }
+  },
+  "defines": {
+    "FM_MOVIE_FRAME_HEIGHT_FRAME_CALLERS": [
+      "0x2180764",
+      "0x222ad28",
+      "0x222af4c",
+      "0x222bb08"
+    ],
+    "FM_MOVIE_FRAME_HEIGHT_PROFILE_CALLER": "0x2229c9c",
+    "FM_MOVIE_FRAME_JOB_FILE": "0x6014",
+    "FM_MOVIE_FRAME_JOB_OUTPUT_SIZE": "0xa26",
+    "FM_MOVIE_FRAME_JOB_SESSION": "0x6010",
+    "FM_MOVIE_FRAME_WIDTH_FRAME_CALLERS": [
+      "0x2180750",
+      "0x222ad18",
+      "0x222af3c",
+      "0x222baf8"
+    ],
+    "FM_MOVIE_FRAME_WIDTH_PROFILE_CALLER": "0x2229c80",
+    "X70_CLARITY_MAX_COLUMNS": "0xc3",
+    "X70_CLARITY_MAX_HEIGHT": "0x1040",
+    "X70_CLARITY_MAX_ROWS": "0x82",
+    "X70_CLARITY_MAX_WIDTH": "0x1860",
+    "XPP_BANK_SELECT_RECALL": "0x1",
+    "XPP_CARDIO_READ_STREAM": "0x1",
+    "XPP_MEDIA_FIND_END": "0x6",
+    "XPP_MEDIA_FIND_FIRST": "0x136f",
+    "XPP_MEDIA_FIND_NEXT": "0x1370",
+    "XPP_MENU_STICK_DOWN": "0x3e",
+    "XPP_MENU_STICK_EVENTS": "0x1",
+    "XPP_MENU_STICK_LEFT": "0x40",
+    "XPP_MENU_STICK_PUSH": "0x42",
+    "XPP_MENU_STICK_PUSH_IS_OK": "0x1",
+    "XPP_MENU_STICK_RIGHT": "0x3c",
+    "XPP_MENU_STICK_UP": "0x3a",
+    "XPP_OVERLAY_EVF_HEIGHT": "0x300",
+    "XPP_OVERLAY_EVF_LIVE_HEIGHT": "0x2aa",
+    "XPP_OVERLAY_EVF_LIVE_TOP": "0x2b",
+    "XPP_OVERLAY_EVF_WIDTH": "0x400",
+    "XPP_OVERLAY_LCD_HEIGHT": "0x258",
+    "XPP_OVERLAY_LCD_WIDTH": "0x384",
+    "XPP_OVERLAY_PRESENT_ENABLE": "0x1",
+    "XPP_STILL_BEGIN_SLOT_PHASE": "0x3",
+    "XPP_STILL_LONG_CALL_BEGIN": "0x1",
+    "XPP_STILL_MAX_HEIGHT": "0x1040",
+    "XPP_STILL_MAX_PITCH": "0x30c0",
+    "XPP_STILL_MAX_WIDTH": "0x1860",
+    "XPP_STILL_MIN_WIDTH": "0xc30",
+    "XPP_STILL_SQUARE_SIZES": [
+      "0xb80",
+      "0x820"
+    ],
+    "XPP_UNCACHED_ALIAS_MASK": "0x0"
+  },
+  "generated_by": "tools.bringup.mod_target"
+}

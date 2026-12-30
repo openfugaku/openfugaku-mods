@@ -1,0 +1,45 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Reggie's Portra",
+  "author": "Reggie Ballesteros (Reggie B); posted by Ritchie Roesch",
+  "source_url": "https://fujixweekly.com/2022/06/11/fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr_auto",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 2,
+    "shift_blue": -4
+  },
+  "highlight": -1,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF"
+}

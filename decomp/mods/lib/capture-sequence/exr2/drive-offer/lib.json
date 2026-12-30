@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: a declared action's options as one more mode of stock's DRIVE screen and of DRIVE in Q and Fn.",
+  "prefix": "FM_DriveOffer",
+  "stock_package": "target"
+}

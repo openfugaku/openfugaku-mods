@@ -1,0 +1,22 @@
+{
+  "prefix": "settings_codecs",
+  "backends": [
+    "arm32",
+    "xpp",
+    "xp4",
+    "aarch64"
+  ],
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true,
+      "ninja_plan": "asset_inputs.py",
+      "generated_inputs": {
+        "--action-catalog": {
+          "owner": "lib-actions",
+          "file": "fm_assignment_catalog.generated.json"
+        }
+      }
+    }
+  ]
+}

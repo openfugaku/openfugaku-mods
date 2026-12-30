@@ -1,0 +1,10 @@
+manual_page = 'edit-save-custom-setting'
+
+[[feature]]
+id = 'recipe_qr_export'
+name = 'SHOW QR CODE'
+group = 'recipes'
+order = 11
+icon = 'recipes'
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES', '{favorite}']
+summary = 'Display a QR code to share the saved recipe.'

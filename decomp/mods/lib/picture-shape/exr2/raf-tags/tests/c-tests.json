@@ -1,0 +1,7 @@
+{
+  "append": {
+    "sources": ["append_check.c", "../serialize.c", "../../../../picture-metadata/plan/raf_records.c"],
+    "includes": ["host", "../include", "../../../../picture-metadata/plan/include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

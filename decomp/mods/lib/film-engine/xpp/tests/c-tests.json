@@ -1,0 +1,17 @@
+{
+  "active-look": {
+    "sources": ["active_look_check.c", "../active_look.c", "../../../film-recipe/film_recipe.c"],
+    "includes": ["../include", "../../../film-recipe/include", "../../../../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "live-forced-film": {
+    "sources": ["refresh_check.c", "../live-rebuild/rebuild.c"],
+    "includes": ["host", "../include", "../../include", "../../../film-look-xpp/include", "../../../event/include", "../../../../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror", "-DXPP_LIVE_TRACK_POLICY=1"]
+  },
+  "isp-snapshot": {
+    "sources": ["isp_snapshot_check.c", "../isp_snapshot.c"],
+    "includes": ["../include", "../../include", "../../../film-look-xpp/include", "../../../event/include", "../../../../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "setting-bracket-plan": {
+    "sources": ["plan.c", "../setting_bracket.c"],
+    "includes": ["../include", "../../development/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

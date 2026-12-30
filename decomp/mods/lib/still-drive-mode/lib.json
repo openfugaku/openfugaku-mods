@@ -1,0 +1,8 @@
+{
+  "layer": "interface",
+  "description": "A feature's drive mode that stands for STILL IMAGE: chosen where the body chooses its drive, off again with any other",
+  "prefix": "FM_StillDriveMode",
+  "events": [
+    "FM_StillDriveModesCollect"
+  ]
+}

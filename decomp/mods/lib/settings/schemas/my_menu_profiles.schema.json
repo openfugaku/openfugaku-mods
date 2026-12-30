@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "my_menu_profiles",
+  "title": "MY MENU profiles",
+  "description": "The my_menu section of FUJIMOD/MYMENU.JSN. Target limits also apply to UTF-8 bytes and retained extension data.",
+  "x-lossless-codec": true,
+  "type": "object",
+  "required": ["version", "active", "pin_dots", "pin_shortcut", "profiles"],
+  "properties": {
+    "version": {"const": 2},
+    "active": {"type": "string", "minLength": 1, "maxLength": 31},
+    "pin_dots": {"type": "boolean"},
+    "pin_shortcut": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 31,
+      "description": "A lib/bindings control name or off.",
+      "default": "af_lock_button"
+    },
+    "open_to": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 31,
+      "description": "Where the menu opens: last, or a page key the body offers (such as a tab of its rail).",
+      "default": "last"
+    },
+    "profiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "icon", "entries"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1, "maxLength": 31},
+          "name": {"type": "string", "minLength": 1, "maxLength": 31},
+          "icon": {"type": "string", "minLength": 1, "maxLength": 31},
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["uid", "ref"],
+              "properties": {
+                "uid": {"type": "integer", "minimum": 1, "maximum": 65535},
+                "ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 95,
+                  "description": "A #Heading, stock:<occurrence>, mod:<path>, or opaque future reference."
+                },
+                "extra": {"type": "object"}
+              }
+            }
+          },
+          "extra": {"type": "object"}
+        }
+      }
+    },
+    "extra": {"type": "object"}
+  }
+}

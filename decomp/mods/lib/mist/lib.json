@@ -1,0 +1,24 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_host.py"],
+  "description": "MIST FILTER on packed YYCbCr rasters: a diffusion filter in linear light (scatter source above a soft knee, two-scale replicate-edge box halos at cell resolution, energy-conserving composite, veil, black lift, saturation, tints) in bounded stages, and the type x grade style table generated from params.json. Plain C; the caller owns rasters, workspace, cores and caches.",
+  "sources": [
+    "mist.c",
+    "setting.c",
+    "mist_pairs.S"
+  ],
+  "flags": "-O2 -fno-strict-aliasing -fomit-frame-pointer",
+  "aliases": {},
+  "xpp": {
+    "sources": [
+      "xpp/mist_regs.c",
+      "mist_pairs.S"
+    ],
+    "arm_fast_path": true
+  },
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only"},
+  "aarch64": {
+    "sources": ["mist.c", "setting.c"]
+  },
+  "architectures": ["arm32", "aarch64"]
+}

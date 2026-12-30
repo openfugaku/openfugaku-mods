@@ -1,0 +1,165 @@
+{
+  "description": "The stock REC menu of the X-Processor Pro and X-Processor 4 bodies as Focal rows: tabs, rows, captions and current values read from the stock menu tables",
+  "sources": [
+    "model.c",
+    "placeholder.c",
+    "choices.c",
+    "live.c"
+  ],
+  "xpp": {
+    "target_sources": {
+      "xe4-201": [
+        "xt3_menu_model.c",
+        "stock_string.c",
+        "xt3_quick_model.c",
+        "quick_slot_set_single.c",
+        "xt3_quick_movie_none.c",
+        "custom_setting_none.c",
+        "custom_save_slots.c",
+        "choices_apply_rows.c"
+      ],
+      "xs10-311": [
+        "xt3_menu_model.c",
+        "stock_string.c",
+        "xt3_quick_model.c",
+        "quick_slot_set_stock.c",
+        "xt3_quick_movie_none.c",
+        "custom_setting_none.c",
+        "custom_save_slots.c",
+        "choices_apply_rows.c"
+      ],
+      "xt3-511": [
+        "xt3_menu_model.c",
+        "stock_string.c",
+        "xt3_quick_model.c",
+        "quick_slot_set_single.c",
+        "xt3_quick_movie.c",
+        "custom_setting_dispatcher.c",
+        "custom_save_slots.c",
+        "choices_apply_rows.c"
+      ],
+      "xt4-212": [
+        "xt3_menu_model.c",
+        "stock_string.c",
+        "xt3_quick_model.c",
+        "xt3_quick_movie_sets.c",
+        "custom_setting_none.c",
+        "custom_save_profile_copy.c",
+        "choices_apply_setparam.c"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xe4-201": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xs10-311": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt3-511": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt4-212": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    }
+  },
+  "libs": [
+    "focal/stock-text",
+    "focal/components",
+    "menu",
+    "libc"
+  ],
+  "firmware_target_fields": {
+    "xt4-212": ["setp_menu_open_bit"]
+  },
+  "weak_calls": {
+    "menu_open": "the body's stock menu state is a target data word, not a library's code; an image without the menu reads it as closed",
+    "menu_function_button": "the body's stock menu state is a target data word, not a library's code; an image without the menu reads it as 0",
+    "rec_setparam": "a stock routine each body names in its target or its stock address file; a body that names none keeps stock's publish",
+    "rec_setparam_blocked": "a stock routine each body names in its target or its stock address file; a body that names none keeps stock's publish",
+    "input_sync_from_settings": "a stock routine only some targets name; a body that names none keeps stock's INPUT copy, and the X-T4's must stay unnamed: it writes defaults over the film simulation, white balance and ISO"
+  },
+  "target_libs": {
+    "xe4-201": [
+      "custom-setting-extras",
+      "stock-settings",
+      "stock-settings/xp4"
+    ],
+    "xs10-311": [
+      "custom-setting-extras",
+      "stock-settings",
+      "stock-settings/xp4"
+    ],
+    "xt3-511": [
+      "custom-setting-extras",
+      "stock-settings",
+      "stock-settings/xp4"
+    ],
+    "xt4-212": []
+  },
+  "targets": [
+    "xe4-201",
+    "xs10-311",
+    "xt20-211",
+    "xt2-441",
+    "xt3-511",
+    "xt4-212",
+    "xe3-132"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "xpp_targets": {
+    "xt20-211": {
+      "sources": [
+        "xpp/reader.c",
+        "xpp/rail.c",
+        "xpp/q.c",
+        "xpp/q_artwork.c",
+        "choices_apply_setparam.c"
+      ],
+      "libs": [
+        "focal/components",
+        "menu/rows-xpp",
+        "libc"
+      ],
+      "data_text_sources": ["xpp/reader.c"]
+    },
+    "xt2-441": {
+      "sources": [
+        "xpp/reader.c",
+        "xpp/rail.c",
+        "xpp/q.c",
+        "xpp/q_artwork.c",
+        "choices_apply_setparam.c"
+      ],
+      "libs": [
+        "focal/components",
+        "menu/rows-xpp",
+        "libc"
+      ]
+    },
+    "xe3-132": {
+      "sources": [
+        "xpp/reader.c",
+        "xpp/rail.c",
+        "xpp/q.c",
+        "xpp/q_artwork.c"
+      ],
+      "libs": [
+        "focal/components",
+        "menu/rows-xpp",
+        "libc"
+      ]
+    }
+  }
+}

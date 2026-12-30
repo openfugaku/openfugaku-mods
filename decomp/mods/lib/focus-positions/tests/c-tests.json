@@ -1,0 +1,8 @@
+{
+  "focus_positions": {
+    "sources": ["focus_positions_check.c", "../table.c", "../steps.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": ["m"]
+  }
+}

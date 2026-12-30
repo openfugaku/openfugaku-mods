@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: tells one subscriber when stock has finished drawing a display update, at the return of the current screen's draw callback.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "target_fields": [
+    "stock_update_end_site",
+    "stock_update_end_word"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "icon_raster": {
+    "sources": [
+      "raster_check.c",
+      "../icons.generated.c"
+    ],
+    "includes": [
+      "../include",
+      "../../vectors/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-ffp-contract=off"
+    ],
+    "libraries": []
+  }
+}

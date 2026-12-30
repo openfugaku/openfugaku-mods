@@ -1,0 +1,24 @@
+{
+  "prefix": "framing_guideline",
+  "backends": [
+    "arm32"
+  ],
+  "actions": {
+    "shape_guideline.menu.icon": {
+      "svg": "icons/framing_guideline.svg"
+    },
+    "shape_guideline.none.menu.icon": {"resource": "shape_guideline_none_icon"},
+    "shape_guideline.grid_9.menu.icon": {"resource": "shape_guideline_grid9_icon"},
+    "shape_guideline.grid_24.menu.icon": {"resource": "shape_guideline_grid24_icon"},
+    "shape_guideline.hd_framing.menu.icon": {"resource": "shape_guideline_hd_icon"},
+    "shape_guideline.golden_ratio.menu.icon": {"resource": "shape_golden_icon"},
+    "shape_guideline.golden_spiral_bottom_left.menu.icon": {"resource": "shape_golden_spiral_bottom_left_icon"},
+    "shape_guideline.golden_spiral_bottom_right.menu.icon": {"resource": "shape_golden_spiral_bottom_right_icon"},
+    "shape_guideline.golden_spiral_top_left.menu.icon": {"resource": "shape_golden_spiral_top_left_icon"},
+    "shape_guideline.golden_spiral_top_right.menu.icon": {"resource": "shape_golden_spiral_top_right_icon"},
+    "shape_guideline.dynamic_symmetry.menu.icon": {"resource": "shape_dynamic_symmetry_icon"},
+    "next_framing_guideline.menu.icon": {
+      "reuse": "shape_guideline.menu.icon"
+    }
+  }
+}

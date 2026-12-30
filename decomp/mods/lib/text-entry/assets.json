@@ -1,0 +1,9 @@
+{
+  "prefix": "text_entry",
+  "generate": [
+    {
+      "script": "generate_stock_keyboard.py",
+      "target": true
+    }
+  ]
+}

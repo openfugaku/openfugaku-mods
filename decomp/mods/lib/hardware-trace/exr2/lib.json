@@ -1,0 +1,7 @@
+{
+  "description": "EXR II task context and shared timer for hardware traces",
+  "layer": "implementation",
+  "prefix": "FM_Trace",
+  "stock_package": "target",
+  "flags": "-Os"
+}

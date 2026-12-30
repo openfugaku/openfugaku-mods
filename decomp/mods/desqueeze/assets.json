@@ -1,0 +1,7 @@
+{
+  "prefix": "desqueeze",
+  "backends": ["arm32"],
+  "actions": {
+    "shape_desqueeze.menu.icon": {"svg": "icons/desqueeze.svg"}
+  }
+}

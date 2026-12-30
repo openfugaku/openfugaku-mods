@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "xt1-552",
+ "registration": {
+  "address": "0x90f7d4",
+  "size": 44,
+  "sha256": "d31cce5233645ae677b816e4da54b0d506338b651cf7de418b5303fae315c7e5"
+ },
+ "producer": {
+  "address": "0x90f304",
+  "size": 260,
+  "sha256": "d917c8a9298ea757e0d3ed5e6bb2f05f1d7b8415cc8181859c18a2ba42b481c9"
+ },
+ "wrapper": {
+  "address": "0x90f768",
+  "size": 28,
+  "sha256": "fa4426764e4d3fa17a2f60c107d5e087530c4253df8ed5523fe8842dcfe34d08"
+ }
+}

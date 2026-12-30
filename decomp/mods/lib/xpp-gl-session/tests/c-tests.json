@@ -1,0 +1,12 @@
+{
+  "lazy-band-900x600": {
+    "sources": ["lazy_band_check.c", "../xt3-511/copy.c"],
+    "includes": ["../include", "../api/include"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-DXP4_GL_FRAME_WIDTH=900u", "-DXP4_GL_FRAME_HEIGHT=600u", "-DXP4_GL_PIXMAP_WIDTH=912u"]
+  },
+  "lazy-band-720x480": {
+    "sources": ["lazy_band_check.c", "../xt3-511/copy.c"],
+    "includes": ["../include", "../api/include"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-DXP4_GL_FRAME_WIDTH=720u", "-DXP4_GL_FRAME_HEIGHT=480u", "-DXP4_GL_PIXMAP_WIDTH=720u"]
+  }
+}

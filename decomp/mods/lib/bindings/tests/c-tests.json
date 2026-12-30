@@ -1,0 +1,132 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py",
+    "bindings": "../host_inputs.py",
+    "actions": "../../actions/host_inputs.py"
+  },
+  "control_catalog": {
+    "sources": [
+      "control_api_check.c"
+    ],
+    "includes": [
+      "$bindings",
+      "$actions",
+      "../include",
+      "../core",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  },
+  "indicator_protocol": {
+    "sources": [
+      "indicator_protocol_check.c",
+      "../core/change.c"
+    ],
+    "includes": [
+      "$bindings",
+      "$actions",
+      "$settings",
+      "../include",
+      "../core",
+      "../../event/include",
+      "../../actions/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../resources/include",
+      "../../settings/include",
+      "../../json/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "xpp_step": {
+    "sources": [
+      "xpp_step_check.c"
+    ],
+    "includes": [
+      "../xpp",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "control_rows": {
+    "sources": [
+      "control_rows_check.c"
+    ],
+    "includes": [
+      "host-control-rows",
+      "host",
+      "../xpp/include",
+      "../include",
+      "../../actions/include",
+      "../../menu-tree/include",
+      "../../event/include",
+      "../../../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-DXPP_TARGET",
+      "-DFM_XT20_STOCK_MENU",
+      "-DXPP_CONTROLS_DIAL_PAGE"
+    ]
+  }
+}

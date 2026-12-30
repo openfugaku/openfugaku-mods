@@ -1,0 +1,13 @@
+{
+  "still_record": {
+    "sources": ["../still_record.c", "still_record_check.c"],
+    "includes": ["../include", "../../include", "../../../event/include", "../../../still-passes/include",
+                 "../../../../include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "still_options": {
+    "sources": ["../still_options.c", "still_options_check.c"],
+    "includes": ["host"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast"]
+  }
+}

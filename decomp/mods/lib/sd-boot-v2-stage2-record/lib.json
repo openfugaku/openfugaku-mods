@@ -1,0 +1,13 @@
+{
+  "libs": [],
+  "description": "Shared stage-2 boot record ABI for the EXR II boot program and the runtime confirmation mod.",
+  "flags": "-std=gnu99 -O2",
+  "architectures": [
+    "arm32"
+  ],
+  "soc_libs": {
+    "exr2": [
+      "sd-boot-v2-stage2-record/exr2"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "description": "Compact hardware event names and wire layout shared by timing probes.",
+  "layer": "pure"
+}

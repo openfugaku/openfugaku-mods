@@ -1,0 +1,8 @@
+{
+  "af_tune_policy": {
+    "sources": ["policy_check.c", "../af_tune_policy.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

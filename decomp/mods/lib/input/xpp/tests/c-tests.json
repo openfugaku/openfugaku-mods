@@ -1,0 +1,23 @@
+{
+  "input_xpp": {
+    "sources": [
+      "check.c",
+      "../provider.c",
+      "../../xp5/keys-only/provider.c",
+      "../../xp5/keys-only/no_touch.c",
+      "../../input.c",
+      "../../../menu/xp4/key_poster.c"
+    ],
+    "includes": [
+      "stub",
+      "../../include",
+      "../../../critical-sections/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

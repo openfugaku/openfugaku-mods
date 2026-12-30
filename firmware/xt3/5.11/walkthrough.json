@@ -1,0 +1,677 @@
+{
+  "schema": 1,
+  "firmware_id": "xt3-511",
+  "firmware_sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+  "body_id": "xt3",
+  "implementations": {
+    "camera": "emulator.viewer.xt3_511.walkthrough:XT3Camera",
+    "inventory": "emulator.viewer.xt3_511.card:CardBuild",
+    "stock_settings": "emulator.viewer.xt3_511.stock_settings:change_settings"
+  },
+  "physical_camera": "emulator.viewer.xt3_511.usb_camera:XT3UsbCamera",
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xt3-511",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "up": "UP",
+      "down": "DOWN",
+      "left": "LEFT",
+      "right": "RIGHT",
+      "menu_ok": "EXE_M",
+      "quick": "Q",
+      "back": "DISP_BACK",
+      "fn1": "FUNCTION",
+      "fn2": "FUNCTION2",
+      "focus_press": "8DIR_PUSH",
+      "front_dial_press": "CMD2_PUSH",
+      "rear_dial_press": "CMD_PUSH",
+      "ae_lock": "AE-LOCK",
+      "af_lock": "AF-LOCK"
+    },
+    "gpio": {
+      "kind": "catalog_control_ids",
+      "basis": "reviewed"
+    },
+    "adc": {
+      "channels": {
+        "3": {
+          "kind": "buttons",
+          "rest": 4088,
+          "levels": {
+            "UP": 0,
+            "DOWN": 258,
+            "LEFT": 486,
+            "RIGHT": 901,
+            "EXE_M": 1236,
+            "Q": 1852,
+            "DISP_BACK": 2249,
+            "8DIR_PUSH": 2893
+          },
+          "bands": {
+            "UP": [
+              0,
+              0
+            ],
+            "DOWN": [
+              258,
+              258
+            ],
+            "LEFT": [
+              486,
+              486
+            ],
+            "RIGHT": [
+              901,
+              901
+            ],
+            "EXE_M": [
+              1071,
+              1540
+            ],
+            "Q": [
+              1800,
+              2000
+            ],
+            "DISP_BACK": [
+              2249,
+              2249
+            ],
+            "8DIR_PUSH": [
+              2893,
+              2893
+            ]
+          }
+        },
+        "11": {
+          "kind": "buttons",
+          "rest": 4093,
+          "levels": {
+            "AE-LOCK": 2811,
+            "AF-LOCK": 3376
+          },
+          "bands": {
+            "AE-LOCK": [
+              2811,
+              2811
+            ],
+            "AF-LOCK": [
+              3376,
+              3376
+            ]
+          }
+        },
+        "1": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 1001,
+          "levels": {
+            "DRV-MOV": 386,
+            "DRV-BKT": 1001,
+            "DRV-C_H": 1501,
+            "DRV-C_L": 2007,
+            "DRV-ONE": 2517,
+            "DRV-MULTI": 3035,
+            "DRV-ADV": 3571,
+            "DRV-PANO": 3970
+          },
+          "bands": {
+            "DRV-MOV": [
+              30,
+              742
+            ],
+            "DRV-BKT": [
+              743,
+              1248
+            ],
+            "DRV-C_H": [
+              1249,
+              1753
+            ],
+            "DRV-C_L": [
+              1754,
+              2261
+            ],
+            "DRV-ONE": [
+              2262,
+              2772
+            ],
+            "DRV-MULTI": [
+              2773,
+              3297
+            ],
+            "DRV-ADV": [
+              3298,
+              3845
+            ],
+            "DRV-PANO": [
+              3846,
+              4095
+            ]
+          }
+        },
+        "2": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 672,
+          "levels": {
+            "MET_SP": 71,
+            "MET_CN": 204,
+            "MET_MU": 672,
+            "MET_AV": 3235
+          },
+          "bands": {
+            "MET_SP": [
+              0,
+              143
+            ],
+            "MET_CN": [
+              144,
+              264
+            ],
+            "MET_MU": [
+              466,
+              2374
+            ],
+            "MET_AV": [
+              2375,
+              4095
+            ]
+          }
+        },
+        "5": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 351,
+          "levels": {
+            "ISO_L": 147,
+            "I200": 531,
+            "I200_1_3": 708,
+            "I200_2_3": 885,
+            "I400": 1062,
+            "I400_1_3": 1239,
+            "I400_2_3": 1416,
+            "I800": 1593,
+            "I800_1_3": 1770,
+            "I800_2_3": 1947,
+            "I1600": 2124,
+            "I1600_1_3": 2301,
+            "I1600_2_3": 2479,
+            "I3200": 2656,
+            "I3200_1_3": 2835,
+            "I3200_2_3": 3014,
+            "I6400": 3193,
+            "I6400_1_3": 3372,
+            "I6400_2_3": 3552,
+            "I12800": 3733,
+            "ISO_H1": 3914,
+            "ISO_A": 4050
+          },
+          "bands": {
+            "ISO_L": [
+              30,
+              264
+            ],
+            "I200": [
+              443,
+              619
+            ],
+            "I200_1_3": [
+              620,
+              796
+            ],
+            "I200_2_3": [
+              797,
+              973
+            ],
+            "I400": [
+              974,
+              1150
+            ],
+            "I400_1_3": [
+              1151,
+              1327
+            ],
+            "I400_2_3": [
+              1328,
+              1504
+            ],
+            "I800": [
+              1505,
+              1681
+            ],
+            "I800_1_3": [
+              1682,
+              1858
+            ],
+            "I800_2_3": [
+              1859,
+              2035
+            ],
+            "I1600": [
+              2036,
+              2212
+            ],
+            "I1600_1_3": [
+              2213,
+              2390
+            ],
+            "I1600_2_3": [
+              2391,
+              2567
+            ],
+            "I3200": [
+              2568,
+              2745
+            ],
+            "I3200_1_3": [
+              2746,
+              2924
+            ],
+            "I3200_2_3": [
+              2925,
+              3103
+            ],
+            "I6400": [
+              3104,
+              3282
+            ],
+            "I6400_1_3": [
+              3283,
+              3462
+            ],
+            "I6400_2_3": [
+              3463,
+              3642
+            ],
+            "I12800": [
+              3643,
+              3823
+            ],
+            "ISO_H1": [
+              3824,
+              4005
+            ],
+            "ISO_A": [
+              4006,
+              4095
+            ]
+          },
+          "unclaimed": {
+            "row-80": [
+              265,
+              442
+            ]
+          }
+        },
+        "6": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 2643,
+          "levels": {
+            "S-B": 191,
+            "S-T": 469,
+            "S-1/1": 702,
+            "S-1/2": 932,
+            "S-1/4": 1161,
+            "S-1/8": 1390,
+            "S-1/15": 1619,
+            "S-1/30": 1848,
+            "S-1/60": 2080,
+            "S-1/125": 2314,
+            "S-1/250": 2643,
+            "S-1/500": 2794,
+            "S-1/1000": 3041,
+            "S-1/2000": 3294,
+            "S-1/4000": 3555,
+            "S-1/8000": 3824,
+            "S-A": 4028
+          },
+          "bands": {
+            "S-B": [
+              30,
+              352
+            ],
+            "S-T": [
+              353,
+              586
+            ],
+            "S-1/1": [
+              587,
+              817
+            ],
+            "S-1/2": [
+              818,
+              1047
+            ],
+            "S-1/4": [
+              1048,
+              1275
+            ],
+            "S-1/8": [
+              1276,
+              1504
+            ],
+            "S-1/15": [
+              1505,
+              1733
+            ],
+            "S-1/30": [
+              1734,
+              1963
+            ],
+            "S-1/60": [
+              1964,
+              2196
+            ],
+            "S-1/125": [
+              2197,
+              2432
+            ],
+            "S-1/250": [
+              2433,
+              2671
+            ],
+            "S-1/500": [
+              2672,
+              2916
+            ],
+            "S-1/1000": [
+              2917,
+              3166
+            ],
+            "S-1/2000": [
+              3167,
+              3422
+            ],
+            "S-1/4000": [
+              3423,
+              3687
+            ],
+            "S-1/8000": [
+              3688,
+              3960
+            ],
+            "S-A": [
+              3961,
+              4095
+            ]
+          }
+        },
+        "7": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 3625,
+          "levels": {
+            "E-D=C": 165,
+            "E-D+3.0": 399,
+            "E-D+2.7": 596,
+            "E-D+2.3": 791,
+            "E-D+2.0": 985,
+            "E-D+1.0": 1562,
+            "E-D+0.7": 1755,
+            "E-D+0.3": 1950,
+            "E-D=0": 2146,
+            "E-D-0.3": 2344,
+            "E-D-0.7": 2546,
+            "E-D-1.0": 2752,
+            "E-D-2.0": 3396,
+            "E-D-2.3": 3625,
+            "E-D-2.7": 3857,
+            "E-D-3.0": 4035
+          },
+          "bands": {
+            "E-D=C": [
+              30,
+              300
+            ],
+            "E-D+3.0": [
+              301,
+              498
+            ],
+            "E-D+2.7": [
+              499,
+              694
+            ],
+            "E-D+2.3": [
+              695,
+              888
+            ],
+            "E-D+2.0": [
+              889,
+              1081
+            ],
+            "E-D+1.0": [
+              1466,
+              1658
+            ],
+            "E-D+0.7": [
+              1659,
+              1852
+            ],
+            "E-D+0.3": [
+              1853,
+              2047
+            ],
+            "E-D=0": [
+              2048,
+              2244
+            ],
+            "E-D-0.3": [
+              2245,
+              2444
+            ],
+            "E-D-0.7": [
+              2445,
+              2648
+            ],
+            "E-D-1.0": [
+              2649,
+              2855
+            ],
+            "E-D-2.0": [
+              3285,
+              3508
+            ],
+            "E-D-2.3": [
+              3509,
+              3738
+            ],
+            "E-D-2.7": [
+              3739,
+              3975
+            ],
+            "E-D-3.0": [
+              3976,
+              4095
+            ]
+          },
+          "unclaimed": {
+            "row-86": [
+              3068,
+              3284
+            ],
+            "row-87": [
+              2856,
+              3067
+            ],
+            "row-95": [
+              1274,
+              1465
+            ],
+            "row-96": [
+              1082,
+              1273
+            ]
+          }
+        }
+      },
+      "samples": [
+        1850,
+        1001,
+        672,
+        4088,
+        4088,
+        351,
+        2643,
+        3625,
+        2004,
+        4093,
+        2258,
+        4093
+      ],
+      "hold_instructions": 24000000,
+      "basis": "reviewed"
+    },
+    "touch": {
+      "screen": [
+        720,
+        480
+      ],
+      "mapping": "pixels",
+      "basis": "reviewed"
+    },
+    "switches": {
+      "focus_mode_selector": {
+        "pads": [
+          {
+            "port": 15,
+            "pin": 2
+          },
+          {
+            "port": 15,
+            "pin": 3
+          }
+        ],
+        "levels": {
+          "MF_AF_A": [
+            true,
+            false
+          ],
+          "MF_AF_C": [
+            true,
+            true
+          ],
+          "MF_AF_M": [
+            false,
+            true
+          ]
+        },
+        "basis": "reviewed"
+      }
+    },
+    "unsupported": {}
+  },
+  "execution": {
+    "max_render_instructions": 800000000,
+    "step_instructions": 5000000,
+    "quiet_instructions": 60000000,
+    "page_quiet_instructions": 250000000,
+    "scheduling_quantum": 64,
+    "walkthrough_cpu_seconds": 14400
+  },
+  "boot": {
+    "budget": 3000000000,
+    "rec_hold_until": 1500000000,
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3
+  },
+  "observation": {
+    "ui_mode": 25985544,
+    "menu_cursor_row": 25045516,
+    "menu_open": 25048068,
+    "touch_record": 25983668,
+    "key_bitmap": {
+      "address": 25983608,
+      "ranges": [
+        [
+          1,
+          75
+        ],
+        [
+          4097,
+          4106
+        ],
+        [
+          8192,
+          8278
+        ],
+        [
+          12288,
+          12354
+        ],
+        [
+          16384,
+          16430
+        ],
+        [
+          20480,
+          20537
+        ]
+      ],
+      "basis": "reviewed"
+    },
+    "record_mode": {
+      "address": 25431004,
+      "movie": 44,
+      "movie_extension": ".MOV",
+      "drive_dial": {
+        "channel": 1,
+        "movie": 386
+      },
+      "basis": "reviewed"
+    },
+    "basis": "reviewed"
+  },
+  "guides": {
+    "fujimod": "decomp/mods/fujimod/walkthroughs/bodies/xt3_menu.py",
+    "focalized-ui": "decomp/mods/focalized-ui/xt3/walkthroughs",
+    "sd-autostart": "decomp/mods/sd-autostart/xt3/walkthroughs",
+    "clarity": "decomp/mods/clarity/walkthroughs/bodies/xt3_menu.py",
+    "color-chrome": "decomp/mods/color-chrome/walkthroughs/stock-effect",
+    "recipes": "decomp/mods/recipes/walkthroughs/keypad/menu.py",
+    "film-sims": "decomp/mods/film-sims/walkthroughs/focal-menu",
+    "hide-films": "decomp/mods/hide-films/walkthroughs/focal-menu",
+    "card-films": "decomp/mods/card-films/walkthroughs/bodies/xt3_menu.py",
+    "tone-curve": "decomp/mods/tone-curve/walkthroughs/bodies/xt3_menu.py",
+    "tone-steps": "decomp/mods/tone-steps/xt3/walkthroughs",
+    "custom-settings-bkt": "decomp/mods/custom-settings-bkt/walkthroughs/bodies/xt3_bracketing.py",
+    "noise-reduction": "decomp/mods/noise-reduction/walkthroughs/bodies/xt3_menu.py",
+    "aspect-ratio": "decomp/mods/aspect-ratio/walkthroughs/bodies/xt3_menu.py",
+    "surround-view": "decomp/mods/surround-view/walkthroughs/bodies/xt3_menu.py",
+    "framing-guideline": "decomp/mods/framing-guideline/walkthroughs/bodies/xt3_menu.py",
+    "date-folders-xp4": "decomp/mods/date-folders/xt3/walkthroughs",
+    "sd-volume-name-xp4": "decomp/mods/sd-volume-name/xt3/walkthroughs",
+    "memory-check": "decomp/mods/memory-check/xt3/walkthroughs",
+    "shutter-count": "decomp/mods/shutter-count/walkthroughs/bodies/xt3_menu.py",
+    "no-limit": "decomp/mods/no-limit/walkthroughs/bodies/xt3_menu.py",
+    "light-leaks": "decomp/mods/light-leaks/walkthroughs/page-tables",
+    "film-borders": "decomp/mods/film-borders/walkthroughs/page-tables",
+    "date-stamp": "decomp/mods/date-stamp/xt3/walkthroughs",
+    "controls": "decomp/mods/controls/walkthroughs/bodies/xt3_menu.py",
+    "lib-bindings": {
+      "none": "its guides drive the X70 SET-UP binding rows, x70-110 stock actions and X70 stock value pickers; the X-T3 binding rows and values are walked by controls/menu"
+    },
+    "lib-menu": {
+      "none": "its guides open stock SHOOTING and SET-UP menu rows and value popouts; on the X-T3 Focalized UI consumes MENU/OK and the stock REC menu does not open (lib/menu/xpp/README.md, Pages on the I.Q. list)"
+    },
+    "lib-cardio": {
+      "none": "its guides power on with an X70 recipe and dial-binding card (x70-110 stock actions), time the X70 boot pump and check the stock SHOOTING MENU; the X-T3 links lib-cardio/unpaced"
+    },
+    "lib-features": {
+      "none": "its guides read X70 stock menu nodes (struct x70_menu_node) and stock rows; the X-T3 HIDE FEATURES page is walked by focalized-ui/menu/hide_features"
+    },
+    "lib-screen-cache": {
+      "none": "its guides need the X70 control-mod stock choices and board HDMI profiles; the X-T3 OVERLAY RENDERING row is walked by fujimod/xt3_menu/overlay_rendering"
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 600.0,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  }
+}

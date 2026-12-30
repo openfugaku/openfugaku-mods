@@ -1,0 +1,7 @@
+{
+  "tone-effects-xp5": {
+    "sources": ["xp5.c", "../arch/aarch64/capture.c", "../../lib/tone-effects/presets.c", "../../lib/tone-effects/tone_fx.c"],
+    "includes": ["../arch/aarch64", "../../lib/tone-effects/include", "../../lib/still-passes/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-fno-strict-aliasing"]
+  }
+}

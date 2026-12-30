@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "The chroma row and luma bands of a look, where their builders are reviewed",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99",
+  "target_fields": ["film_profile_identity_matrix"]
+}

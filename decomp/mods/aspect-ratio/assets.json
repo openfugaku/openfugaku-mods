@@ -1,0 +1,21 @@
+{
+  "prefix": "shape_aspect_ratio",
+  "backends": [
+    "arm32",
+    "xpp",
+    "xp4"
+  ],
+  "actions": {
+    "shape_aspect.menu.icon": {
+      "resource": "shape_aspect_icon"
+    },
+    "shape_aspect.qtile.icon": {
+      "reuse": "shape_aspect.menu.icon"
+    }
+  },
+  "icons": {
+    "aspect_ratio_editor_item.menu.icon": {
+      "svg": "icons/edit_aspect_ratios.svg"
+    }
+  }
+}

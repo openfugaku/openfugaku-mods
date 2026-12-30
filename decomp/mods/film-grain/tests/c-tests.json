@@ -1,0 +1,19 @@
+{
+  "grain_exr2": {
+    "sources": ["grain_exr2_check.c"],
+    "includes": ["../../lib/grain/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "grain_gate": {
+    "sources": ["grain_gate_check.c"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "grain_view": {
+    "sources": ["grain_view_check.c"],
+    "includes": ["../../include", "../../../../tools/film_grain", "../../lib/grain", "../../lib/grain/include",
+                 "../../lib/still-passes/include", "../../lib/spare-memory/include", "../../lib/memory/include",
+                 "../../lib/core1-caches/include", "../../lib/caches/include", "../../lib/core-jobs/include",
+                 "../../lib/core-jobs/handshake/include"],
+    "flags": ["-std=gnu11", "-fwrapv", "-O1", "-Wall", "-Werror", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast", "-Wno-unknown-attributes"]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "firmware_id": "xt3-511",
+  "firmware_sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+  "implementation": "emulator.viewer.xt3_511.menu_parity:XT3MenuParity",
+  "tree": {
+    "registry_key": "menu_tree",
+    "sha256": "843b426581b0d6943d8320c94882914b72be362adb71c052fffa6d7306c8160c"
+  },
+  "style": {
+    "stock": "stock",
+    "gl": "fujimod",
+    "settings_file": "FUJIMOD/SETTINGS.JSN",
+    "initial_settings": {
+      "menu": {
+        "style": "stock"
+      }
+    },
+    "evidence": [
+      "decomp/mods/focalized-ui/xt3_menu_style.c"
+    ]
+  },
+  "inputs": [
+    {
+      "id": "UP",
+      "kind": "key",
+      "name": "up"
+    },
+    {
+      "id": "DOWN",
+      "kind": "key",
+      "name": "down"
+    },
+    {
+      "id": "LEFT",
+      "kind": "key",
+      "name": "left"
+    },
+    {
+      "id": "RIGHT",
+      "kind": "key",
+      "name": "right"
+    },
+    {
+      "id": "MENU-OK",
+      "kind": "key",
+      "name": "menu_ok"
+    },
+    {
+      "id": "Q",
+      "kind": "key",
+      "name": "quick"
+    },
+    {
+      "id": "DISP-BACK",
+      "kind": "key",
+      "name": "back"
+    },
+    {
+      "id": "rear-command-dial-",
+      "kind": "turn",
+      "control": "rear_command_dial",
+      "steps": -1
+    },
+    {
+      "id": "rear-command-dial+",
+      "kind": "turn",
+      "control": "rear_command_dial",
+      "steps": 1
+    },
+    {
+      "id": "front-command-dial-",
+      "kind": "turn",
+      "control": "front_command_dial",
+      "steps": -1
+    },
+    {
+      "id": "front-command-dial+",
+      "kind": "turn",
+      "control": "front_command_dial",
+      "steps": 1
+    }
+  ],
+  "observation": {
+    "register_module": "fujimod.emulator.registers",
+    "return_register": "LR",
+    "byteorder": "little",
+    "code_aliases": [
+      "0x0"
+    ],
+    "cores": [
+      0,
+      1
+    ],
+    "readable_memory": [
+      [
+        "0x0",
+        "0x04000000"
+      ]
+    ],
+    "pointer_width": 4,
+    "calls": [
+      {
+        "name": "settings.write",
+        "category": "settings",
+        "address": "0x01d2e128",
+        "arguments": [
+          "R0",
+          "R1",
+          "R2"
+        ],
+        "key_arguments": [
+          0
+        ],
+        "value_argument": 1
+      },
+      {
+        "name": "power.restart",
+        "category": "power_timer",
+        "address": "0x01d19730",
+        "arguments": []
+      },
+      {
+        "name": "power.reset",
+        "category": "power_timer",
+        "address": "0x01cb2564",
+        "arguments": []
+      }
+    ],
+    "fields": [
+      {
+        "name": "ui.mode",
+        "category": "ui_state",
+        "address": "0x18c8208",
+        "width": 1
+      },
+      {
+        "name": "settings.record_mode",
+        "category": "settings",
+        "address": "0x1840bdc",
+        "width": 1
+      },
+      {
+        "name": "settings.focus_mode",
+        "category": "settings",
+        "address": "0x1840c40",
+        "width": 1
+      },
+      {
+        "name": "settings.pixel",
+        "category": "settings",
+        "address": "0x1840c41",
+        "width": 1
+      },
+      {
+        "name": "settings.aspect",
+        "category": "settings",
+        "address": "0x1840c46",
+        "width": 1
+      },
+      {
+        "name": "settings.af_area_x",
+        "category": "settings",
+        "address": "0x1840c6c",
+        "width": 1,
+        "signed": true
+      }
+    ],
+    "devices": []
+  },
+  "exit_state_prefixes": [
+    "ui.mode"
+  ],
+  "exit_inputs": [
+    "DISP-BACK",
+    "Q"
+  ],
+  "exit_methods": [
+    {
+      "id": "BACK",
+      "kind": "key",
+      "name": "back"
+    }
+  ],
+  "press_properties": [],
+  "editor_nodes": [],
+  "editors": [],
+  "editor_intents": [],
+  "evidence": [
+    "firmware/xt3/5.11/menu-tree-capture.txt",
+    "decomp/mods/targets/xt3-511.json",
+    "decomp/mods/focalized-ui/xt3_menu_style.c"
+  ]
+}

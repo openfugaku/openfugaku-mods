@@ -1,0 +1,11 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_hit_regions.py", "tests/test_layers.py"],
+  "description": "Clay UI layout (repos/clay, our fork with compositor layers; zlib license), compiled once for mods; consumers include clay.h and build with -std=gnu99",
+  "xpp": {
+    "compile_flags": ["-Wno-missing-braces", "-Wno-unused-variable", "-Wno-unknown-pragmas", "-Os"]
+  },
+  "flags": "-std=gnu99 -Wno-missing-braces -Wno-unused-variable -Wno-unknown-pragmas",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16", "aarch64": "-O3"},
+  "architectures": ["arm32", "aarch64"]
+}

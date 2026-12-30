@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Fill a buffer with random bytes",
+  "prefix": "FM_Entropy"
+}

@@ -1,0 +1,8 @@
+{
+  "scratch": {
+    "sources": ["scratch_check.c", "../raster.c", "../../../../glyphs/glyphs.c", "../../../../glyph-coverage/coverage.c"],
+    "includes": ["host", "../../../../glyph-coverage/include", "../../../../glyphs/include", "../../../../spare-memory/include", "../../../../memory/include", "../../../../event/include", "../../../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-Wno-int-to-pointer-cast", "-Wno-unused-parameter", "-Wno-missing-field-initializers"],
+    "libraries": []
+  }
+}

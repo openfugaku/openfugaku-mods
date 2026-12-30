@@ -1,0 +1,15 @@
+{
+  "xmp_sidecar": {
+    "sources": [
+      "xmp_sidecar_check.c",
+      "../xmp_sidecar.c",
+      "../../../raw-crop-file/xmp.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../raw-crop-file",
+      "../../capture-crop/include"
+    ],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

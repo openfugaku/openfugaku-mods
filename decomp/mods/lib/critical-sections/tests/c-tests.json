@@ -1,0 +1,12 @@
+{
+  "critical_sections": {
+    "sources": ["../critical.c", "critical_sections.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-pthread"]
+  },
+  "critical_sections_checked_spin": {
+    "sources": ["../critical.c", "checked_spin.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-pthread", "-O1", "-DX70MOD_DEBUG", "-DFM_CRITICAL_SPIN_LIMIT=4096u"]
+  }
+}

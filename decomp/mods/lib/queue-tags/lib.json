@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_tags.py"],
+  "description": "Bounded metadata for allocated native messages, independent of FIFO ordering",
+  "architectures": ["arm32", "aarch64"]
+}

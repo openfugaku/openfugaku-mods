@@ -1,0 +1,6 @@
+{
+  "description": "OSD image objects queued during the stock overlay render pass: bitmaps, solid rectangles and glyph-sheet text in 720x480 LCD pixels (no 640->720 resampling). Generated assets (x70mod_assets.h). README.md.",
+  "sources": ["osd_image.c", "text.c", "glyph.c", "code_loaded.c", "tint.c"],
+  "xpp": {"sources": ["xpp/osd_image.c", "text.c", "glyph.c"]},
+  "xp4": {"include": "xp4/include", "sources": ["xp4/osd_image.c", "glyph.c"]}
+}

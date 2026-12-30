@@ -1,0 +1,9 @@
+{
+  "description": "Selects the stock binding of the shared XP5 choice editor for each body that has one.",
+  "architectures": ["aarch64"],
+  "target_libs": {
+    "xe5-112": ["menu/xp5-registry/choices"],
+    "xm5-130": ["menu/xp5-registry/choices"],
+    "xs20-330": ["menu/xp5-registry/choices"]
+  }
+}

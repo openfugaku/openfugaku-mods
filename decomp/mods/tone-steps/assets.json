@@ -1,0 +1,7 @@
+{
+  "prefix": "tone_steps",
+  "generate": [
+    {"script": "icons.py", "ninja_plan": "icon_inputs.py"},
+    {"script": "generate.py", "target": true}
+  ]
+}

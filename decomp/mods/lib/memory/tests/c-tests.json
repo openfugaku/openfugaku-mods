@@ -1,0 +1,123 @@
+{
+  "conformance": {
+    "sources": [
+      "../memory.c",
+      "conformance.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "exr2-provider": {
+    "sources": [
+      "../exr2/provider.c",
+      "../../memory-canary/memory_canary.c",
+      "provider_exr2.c"
+    ],
+    "includes": [
+      ".",
+      "./host",
+      "../include",
+      "../../../include",
+      "../../critical-sections/include",
+      "../../memory-canary/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_MEMORY_HOST_TEST"
+    ]
+  },
+  "exr2-provider-spill": {
+    "sources": [
+      "../exr2/provider.c",
+      "../../memory-canary/memory_canary.c",
+      "provider_exr2_spill.c"
+    ],
+    "includes": [
+      ".",
+      "./host",
+      "../include",
+      "../../../include",
+      "../../critical-sections/include",
+      "../../memory-canary/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_MEMORY_HOST_TEST"
+    ]
+  },
+  "session-provider": {
+    "sources": [
+      "../xpp/provider.c",
+      "provider_session.c"
+    ],
+    "includes": [
+      ".",
+      "./host-session",
+      "../include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_MEMORY_HOST_TEST"
+    ]
+  },
+  "xp5-session-provider": {
+    "sources": [
+      "../xp5/provider.c",
+      "../xp5/no-graphics-pool/none.c",
+      "provider_session.c"
+    ],
+    "includes": [
+      ".",
+      "./host-session",
+      "../include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_MEMORY_HOST_TEST"
+    ]
+  },
+  "stock-heap": {
+    "sources": [
+      "../memory.c",
+      "../xpp/stock-heap/heap.c",
+      "stock_heap.c"
+    ],
+    "includes": [
+      ".",
+      "./host-stock-heap",
+      "../include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Dmalloc=fake_malloc",
+      "-Dfree=fake_free"
+    ]
+  }
+}

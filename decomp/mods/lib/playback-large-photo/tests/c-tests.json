@@ -1,0 +1,7 @@
+{
+  "playback-large-photo": {
+    "sources": ["asked_check.c", "../playback_large_photo.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

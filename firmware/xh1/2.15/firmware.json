@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "id": "xh1-215",
+  "configuration_id": "xh1-215",
+  "model": "X-H1",
+  "model_slug": "xh1",
+  "version": "2.15",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/xh1/2.15/original/FWUP0015.DAT",
+    "filename": "FWUP0015.DAT",
+    "size": 54407600,
+    "sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-h1-215-og6u23as/FWUP0015.DAT",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00230274",
+        "dat_offset": "0x230274",
+        "sha256": "46a43ce844bd94639c24ba34ebb2c7c3e59126d4d36b37f07ffa32ecffe1ae95",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x59c000",
+        "executable": true
+      },
+      {
+        "name": "stream-004d0274",
+        "dat_offset": "0x4d0274",
+        "sha256": "b810f24f16856b7e11ed0d387af100a89cd49a63b63d7c508be129a546feb851",
+        "header_word_bits": 32,
+        "base": "0x156d000",
+        "initialized_size": "0x796000",
+        "executable": true
+      }
+    ],
+    "flash_dat_bias": "0x274",
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1bb00",
+        "entry_point": "0x57980",
+        "sha256": "dd945d1e4c30a347fc89541bcb9192ae46104305c9bef888dbcf3b2c14860dd4",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x120274",
+        "base": "0x950000",
+        "size": "0x400",
+        "sha256": "606e0d3c90a8bd05fa2d2e2e5c8265e15075e3dc3d29c1f0f04d965e18915e84",
+        "executable": false,
+        "basis": "Section table at flash 0x120000, RAM 0x950000 (load_map table_dat/table_address in update-load-map.json): the X-T20 2.11 layout of 9-word rows and the extended-region table, with X-H1's own load addresses, sizes and flash offsets. Stock application code reads its descriptor pointer from 0x950004 (0xd407c8)."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x130274",
+        "base": "0x950400",
+        "size": "0x392c0",
+        "sha256": "e83d68ad18d4dd7ee6026754a1b89c99782dc69da3d194a2d02dc15f42f9b422",
+        "executable": true,
+        "basis": "Section-table row 3 (update-load-map.json unit 3): load 0x950400, size 0x392c0, flash 0x130000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1b0274",
+        "base": "0xa50400",
+        "size": "0x392c0",
+        "sha256": "7e324b3a7354d9e89b4b5cefa93a6784ab908d44119b9b9f862f7e86375d81e4",
+        "executable": true,
+        "basis": "Section-table row 4 (update-load-map.json unit 4): load 0xa50400, size 0x392c0, flash 0x1b0000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x1570274",
+        "base": "0x1e0000",
+        "size": "0x433af8",
+        "sha256": "7efd05db7034ca74d1495a478d5a58f3f5f819cefbe68bb54f47d87aad87279d",
+        "executable": false,
+        "basis": "Section-table row 1 (update-load-map.json unit 1): load 0x1e0000, size 0x433af8, flash 0x1570000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x1b30274",
+        "base": "0x6f0000",
+        "size": "0x90330",
+        "sha256": "1767b5a2896fb32b294c1252b99ac302cb886d71a4c8ae4951114ec45d0af294",
+        "executable": false,
+        "basis": "Section-table row 2 (update-load-map.json unit 2): load 0x6f0000, size 0x90330, flash 0x1b30000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-0",
+        "method": "extent",
+        "dat_offset": "0x900274",
+        "base": "0x2658000",
+        "size": "0x706000",
+        "sha256": "9eaee062f47f97201310e3578e537f54e8fbdd29420be56df1f88d08c6825ada",
+        "executable": true,
+        "basis": "Overlay bank 0 of section 7 (update-load-map.json overlay_banks): load 0x2658000, size 0x706000, at the bank address minus the section base 0x2658000 into the section's flash 0x900000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-2",
+        "method": "extent",
+        "dat_offset": "0x1006274",
+        "base": "0x2d5e000",
+        "size": "0x8000",
+        "sha256": "635fa4320ae73abcdfb7271462b8b9dbdbca5d28c8216b92b1824149962a6f8b",
+        "executable": true,
+        "basis": "Overlay bank 2 of section 7 (update-load-map.json overlay_banks): load 0x2d5e000, size 0x8000, at the bank address minus the section base 0x2658000 into the section's flash 0x900000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-3",
+        "method": "extent",
+        "dat_offset": "0x100e274",
+        "base": "0x2d66000",
+        "size": "0x376000",
+        "sha256": "e1ad3e99cd09e94b6db9794500e2e9f8f057ed2bfe5ce1109786c204af73f1e0",
+        "executable": true,
+        "basis": "Overlay bank 3 of section 7 (update-load-map.json overlay_banks): load 0x2d66000, size 0x376000, at the bank address minus the section base 0x2658000 into the section's flash 0x900000. Its SHA-256 equals the load map's. Static mapping from the section and extended-region tables; not checked against a camera RAM capture."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xh1-215"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null,
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+    }
+  },
+  "walkthrough": {
+    "path": "firmware/xh1/2.15/walkthrough.generated.json",
+    "sha256": "5282ab20b9c70ed2822090888fec4629da19e9b10407011b42d2bbdf214073dd"
+  }
+}

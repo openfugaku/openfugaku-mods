@@ -1,0 +1,430 @@
+{
+  "description": "Native X-Processor Pro and X-T3 Film Simulation BKT pickers and per-frame film selection",
+  "targets": [
+    "xt20-211",
+    "xe3-132",
+    "xt3-511"
+  ],
+  "libs": [
+    "film-bracket",
+    "menu-stock-choices"
+  ],
+  "target_libs": {
+    "xt20-211": [
+      "films/xt20-choice"
+    ],
+    "xe3-132": [
+      "films/xt20-choice"
+    ],
+    "xt3-511": [
+      "films/xt3-choice"
+    ]
+  },
+  "xpp": {
+    "arm_fast_path": true
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "xpp_stock_bracket1_records",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_records",
+            "reader": "menu_value_resource_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_value_resource_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_value_resource_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket1_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_records",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_records",
+            "reader": "menu_value_resource_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_table_row_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_value_resource_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_value_resource_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket2_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket3_records",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_records",
+            "reader": "menu_value_resource_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_table_row_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_value_resource_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_value_resource_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_stock_bracket3_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          }
+        ]
+      }
+    }
+  }
+}

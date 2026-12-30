@@ -1,0 +1,17 @@
+{
+  "prefix": "color_chrome",
+  "backends": ["arm32"],
+  "icons": {
+    "color_chrome_item.menu.icon": {
+      "svg": "icons/color_chrome.svg"
+    }
+  },
+  "actions": {
+    "color_chrome_effect.menu.icon": {
+      "reuse": "color_chrome_item.menu.icon"
+    },
+    "color_chrome_blue.menu.icon": {
+      "svg": "icons/color_chrome_blue.svg"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "contract": {
+    "sources": [
+      "../dsp_jobs.c",
+      "../../memory-map/memory_map.c",
+      "../../memory-map/host/provider.c",
+      "../../memory-map/short-descriptor/short_descriptor.c",
+      "../../memory/memory.c",
+      "../../caches/caches.c",
+      "../../event/dispatch.c",
+      "support.c",
+      "../host/provider.c",
+      "programs.c",
+      "contract.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../host/include",
+      "../../memory-map/include",
+      "../../memory-map/host/include",
+      "../../memory-map/short-descriptor/include",
+      "../../memory/include",
+      "../../caches/include", "../../caches/xpp/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "lost": {
+    "sources": [
+      "../dsp_jobs.c",
+      "../../memory-map/memory_map.c",
+      "../../memory-map/host/provider.c",
+      "../../memory-map/short-descriptor/short_descriptor.c",
+      "../../memory/memory.c",
+      "../../caches/caches.c",
+      "../../event/dispatch.c",
+      "support.c",
+      "../host/provider.c",
+      "programs.c",
+      "lost.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../host/include",
+      "../../memory-map/include",
+      "../../memory-map/host/include",
+      "../../memory-map/short-descriptor/include",
+      "../../memory/include",
+      "../../caches/include", "../../caches/xpp/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "slow": {
+    "sources": [
+      "../dsp_jobs.c",
+      "../../memory-map/memory_map.c",
+      "../../memory-map/host/provider.c",
+      "../../memory-map/short-descriptor/short_descriptor.c",
+      "../../memory/memory.c",
+      "../../caches/caches.c",
+      "../../event/dispatch.c",
+      "support.c",
+      "../host/provider.c",
+      "programs.c",
+      "slow.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../host/include",
+      "../../memory-map/include",
+      "../../memory-map/host/include",
+      "../../memory-map/short-descriptor/include",
+      "../../memory/include",
+      "../../caches/include", "../../caches/xpp/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "camera": {
+    "sources": [
+      "../dsp_jobs.c",
+      "../../memory-map/memory_map.c",
+      "../../memory-map/host/provider.c",
+      "../../memory-map/short-descriptor/short_descriptor.c",
+      "../../memory/memory.c",
+      "../../caches/caches.c",
+      "../../event/dispatch.c",
+      "support.c",
+      "../camera/provider.c",
+      "camera.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../memory-map/include",
+      "../../memory-map/host/include",
+      "../../memory-map/short-descriptor/include",
+      "../../memory/include",
+      "../../caches/include", "../../caches/xpp/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

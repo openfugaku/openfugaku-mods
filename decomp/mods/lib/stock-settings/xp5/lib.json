@@ -1,0 +1,14 @@
+{
+  "layer": "implementation",
+  "description": "Read grouped stock film choices and compact qualified XP5 film pickers.",
+  "prefix": "FM_StockSettingsXp5",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only",
+  "target_fields": [
+    "film_settings",
+    "film_family_settings"
+  ],
+  "weak_calls": {
+    "FM_StockFilmHiddenKeys": "The installed film visibility feature supplies its saved preferences."
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "firmware": "xe2s-111",
+ "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "verified": [
+  {
+   "name": "located-0",
+   "address": "0x390000",
+   "size": "0x270000"
+  },
+  {
+   "name": "cache-pre-text",
+   "address": "0x2488000",
+   "size": "0xe0000"
+  }
+ ],
+ "allowed_unverified": [
+  {
+   "name": "cache-high",
+   "address": "0x1f60000",
+   "size": "0xa0000"
+  }
+ ]
+}

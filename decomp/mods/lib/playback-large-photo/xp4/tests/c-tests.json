@@ -1,0 +1,20 @@
+{
+  "playback-large-photo-xt4": {
+    "sources": [
+      "playback_check.c",
+      "../../playback_large_photo.c"
+    ],
+    "includes": [
+      "..",
+      "../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+        "-Wno-unknown-pragmas",
+      "-DFM_PLAYBACK_LARGE_PHOTO_HOST_TEST=1"
+    ]
+  }
+}

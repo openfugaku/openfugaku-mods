@@ -1,0 +1,17 @@
+{
+  "contract": {
+    "sources": ["../camera_state.c", "../../event/dispatch.c", "camera_state_check.c"],
+    "includes": ["../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  },
+  "xp4-provider": {
+    "sources": [
+      "../camera_state.c",
+      "../../event/dispatch.c",
+      "../xp4/arch/arm32/provider.c",
+      "xp4/camera_state_xp4_check.c"
+    ],
+    "includes": ["xp4/host", "../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

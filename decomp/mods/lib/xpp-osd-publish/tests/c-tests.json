@@ -1,0 +1,129 @@
+{
+  "recheck-xp4": {
+    "sources": [
+      "recheck_check.c",
+      "../xp4/recheck.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../xp4"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "vglib-output-hook": {
+    "sources": [
+      "vglib_output_hook_check.c",
+      "../vglib_output_hook.c",
+      "../../event/dispatch.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "vglib_test_target.h"
+    ]
+  },
+  "frame-window-xt4": {
+    "sources": [
+      "frame_window_xt4_check.c",
+      "../../event/dispatch.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../event/include",
+      "../xp4"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "stretch-viewfinder-720x480": {
+    "sources": [
+      "stretch_viewfinder_check.c",
+      "../xp4/stretch.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../xp4"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_GL_FRAME_WIDTH=720u",
+      "-DXP4_GL_FRAME_HEIGHT=480u",
+      "-DTEST_VIEWFINDER_WIDTH=1024u",
+      "-DTEST_VIEWFINDER_HEIGHT=768u"
+    ]
+  },
+  "stretch-viewfinder-900x600": {
+    "sources": [
+      "stretch_viewfinder_check.c",
+      "../xp4/stretch.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../xp4"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_GL_FRAME_WIDTH=900u",
+      "-DXP4_GL_FRAME_HEIGHT=600u",
+      "-DTEST_VIEWFINDER_WIDTH=1280u",
+      "-DTEST_VIEWFINDER_HEIGHT=960u"
+    ]
+  },
+  "scanout-xt4": {
+    "sources": [
+      "scanout_xt4_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../xpp-cache-va",
+      "../../xpp-cache-va/include",
+      "../../../include",
+      "../xp4"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_GL_FRAME_WIDTH=900u",
+      "-DXP4_GL_FRAME_HEIGHT=600u",
+      "-DXP4_GL_PIXMAP_WIDTH=912u"
+    ]
+  }
+}

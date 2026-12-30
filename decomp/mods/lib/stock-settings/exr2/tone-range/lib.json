@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: DYNAMIC RANGE, HIGHLIGHT TONE and SHADOW TONE read, applied and held through stock's setting service.",
+  "prefix": "FM_StockToneRange",
+  "stock_package": "target"
+}

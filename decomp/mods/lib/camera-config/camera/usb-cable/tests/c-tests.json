@@ -1,0 +1,11 @@
+{
+  "usb-debug-cable": {
+    "sources": ["cable_check.c"],
+    "includes": [
+      "../../../../usb-function/tests/host",
+      "../../../../../include",
+      "../../../include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

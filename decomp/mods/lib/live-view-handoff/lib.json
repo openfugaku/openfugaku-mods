@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Dispatch presentation and painting over each completed live-view frame before stock stages it.",
+  "tests": ["tests/test_live_view_handoff_xt20.py"]
+}

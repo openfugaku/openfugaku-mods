@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Values of EXIF and Fujifilm MakerNote tags in a JPEG file in memory.",
+  "prefix": "FM_JpegTags",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

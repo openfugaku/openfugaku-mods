@@ -1,0 +1,12 @@
+{
+  "contract": {
+    "sources": ["../memory_map.c", "../host/provider.c", "../short-descriptor/short_descriptor.c", "contract.c"],
+    "includes": ["../include", "../host/include", "../short-descriptor/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "xp5": {
+    "sources": ["../memory_map.c", "../xp5/provider.c", "xp5_check.c"],
+    "includes": ["../include", "../xp5/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

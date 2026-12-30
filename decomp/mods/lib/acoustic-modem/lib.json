@@ -1,0 +1,5 @@
+{
+  "description": "Acoustic recipe modem: a 48 kHz stereo 16-FSK receiver for the recipe-by-sound link, four profiles in parallel (robust, fast, ultra, ultra-robust), Reed-Solomon and CRC checked, with payload field parsing and the compact payload (version 2, expanded to TLV). Song mode (SONG.md): the recipe in an audible tune's lead melody. include/acoustic_modem.h, include/acoustic_song.h.",
+  "flags": "-O2 -std=gnu99",
+  "layer": "pure"
+}

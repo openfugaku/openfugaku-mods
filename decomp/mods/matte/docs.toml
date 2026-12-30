@@ -1,0 +1,6 @@
+manual_page = 'image-size-and-image-quality'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'MATTE']
+page = 'image-size-and-image-quality'
+summary = 'Add a solid border around saved JPEG photographs. By default, each custom setting saves its own MATTE values. Recalling an older custom setting leaves the current MATTE values in place.'

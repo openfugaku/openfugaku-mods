@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 focus drive events: call hooks at the AF focus drive wrappers and at the lens task's drive completions",
+  "prefix": "FM_FocusDriveEventsXp5",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

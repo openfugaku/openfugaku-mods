@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The chain on a body that holds the passes' memory while an effect is on",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

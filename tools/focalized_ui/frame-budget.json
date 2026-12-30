@@ -1,0 +1,12 @@
+{
+  "schema": "focalized-ui-frame-budget/1",
+  "source": {
+    "status": "awaiting_camera_calibration",
+    "specification": "decomp/mods/lib/frame-telemetry/README.md"
+  },
+  "limits": {
+    "refresh_ms": 18.333333333333332,
+    "work_ms": 13.75
+  },
+  "phase_scales": null
+}

@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "Formats the FujiMod Recipe EXIF UserComment text from active recipe fields",
+  "flags": "-Os -std=gnu99",
+  "tests": [
+    "tests/test_comment.py"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "date-folders-test",
+  "description": "X-T20 test mod for lib/menu's X-T20 engine: a DATE FOLDERS entry with a row in SET UP > SAVE DATA SET-UP",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu"
+  ]
+}

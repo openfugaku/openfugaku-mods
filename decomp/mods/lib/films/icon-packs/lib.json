@@ -1,0 +1,14 @@
+{
+  "description": "FILM ICONS packs: builds the selected pack's film icon GVFF blobs on the heap and answers the film icon resource ids with them (README.md).",
+  "sources": ["icon_packs.c", "icon_packs.generated.c", "stock_icons.c"],
+  "libs": ["lifetime", "word-access", "resources", "vectors", "event"],
+  "weak_calls": {
+    "film_card_icon_target": "film-sims is a mod over this library: it links lib/films/icon-packs and answers which card icon a film uses, so a \"libs\" entry would be a cycle."
+  },
+  "architectures": ["arm32"],
+  "xpp": {
+    "sources": ["icon_packs.c", "icon_packs.generated.c", "xpp/icons_x100f.c", "xpp/stock_art.c",
+                "xpp/stock_art.generated.c"],
+    "libs": ["lifetime", "word-access", "resources", "vectors", "xpp-icons", "films/xt20-icons"]
+  }
+}

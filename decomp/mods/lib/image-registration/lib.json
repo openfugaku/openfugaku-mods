@@ -1,0 +1,9 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_warp.py"],
+  "description": "CPU image matching, fractional registration, coordinate geometry and valid resampling",
+  "sources": ["fit.c", "match.c", "geometry.c", "warp.c"],
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-Os -std=gnu99",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"}
+}

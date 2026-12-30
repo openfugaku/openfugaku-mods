@@ -1,0 +1,48 @@
+{
+  "description": "Row-local in-place passes over an encoder's plane, split between CPU0 and core 1: core 1 runs interrupt-masked claimed bands in place when no cache line holds two rows' data (else in a private double buffer that CPU0 copies), CPU0 takes unclaimed bands, and a CPU0-only fallback. core_rows.c shares out a calculation's rows in other memory (lib/row-crew). On X30 (target_libs plane-bands/meet) the copy scheme's cores meet instead of splitting a fixed half.",
+  "libs": ["capture-progress", "caches", "cache-copy", "core1-job", "core1-caches", "libc", "band-plan", "row-crew"],
+  "sources": ["core_rows.c", "plane_bands.c"],
+  "flags": "-Os",
+  "xpp": {
+    "sources": ["xpp/core_rows.c"],
+    "libs": ["row-crew", "tasks", "stack-budget", "libc"],
+    "target_fields": []
+  },
+  "target_fields": ["uncached_alias"],
+  "symbols": ["diagnostic_trace_tick_register"],
+  "configurable": {
+    "FM_CAPTURE_PROGRESS": {"values": [0, 1], "default": 0},
+    "FM_PLANE_BANDS_ALTERNATE": {"values": [0, 1, 2], "default": 0}
+  },
+  "target_libs": {
+    "x100f-212": [],
+    "x100s-121": [],
+    "x100t-111": [],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": ["plane-bands/meet"],
+    "x70-110": [],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xa3-222": [],
+    "xe2-411": [],
+    "xe2s-111": [],
+    "xe4-201": [],
+    "xe5-112": [],
+    "xh2-530": [],
+    "xh2s-730": [],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xpro3-200": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xs20-330": [],
+    "xt1-552": [],
+    "xt10-131": [],
+    "xt2-441": [],
+    "xt20-211": [],
+    "xt3-511": [],
+    "xt30-201": [],
+    "xt5-431": []
+  }
+}

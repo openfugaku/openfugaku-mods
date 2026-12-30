@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Authenticate up to five message fragments with a 32-byte key",
+  "prefix": "FM_MessageAuth"
+}

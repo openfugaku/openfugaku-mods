@@ -1,0 +1,14 @@
+manual_page = 'devtools-bug-reports'
+
+[[feature]]
+id = 'bug_reports'
+name = 'Bug Reports'
+group = 'system'
+order = 80
+icon = 'bug'
+summary = 'Hold the delete button for 1.5 seconds to save a diagnostic report to the memory card and display a QR code.'
+where = 'bug_report_shortcut'
+
+[[card]]
+menu = 'bug_report_shortcut'
+summary = 'Choose whether holding the delete button saves a bug report.'

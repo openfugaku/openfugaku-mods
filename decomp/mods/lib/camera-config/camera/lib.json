@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Write the RAM copy of a stock configuration byte.",
+  "stock_package": "target"
+}

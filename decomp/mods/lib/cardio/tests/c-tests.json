@@ -1,0 +1,9 @@
+{
+  "cardio-contract": {
+    "sources": [
+      "contract_check.c", "../fm_cardio_media.c", "../fm_cardio_queue.c", "../fm_cardio_files.c", "../host/host.c"
+    ],
+    "includes": ["host", "../include", "../host/include", "../../cardio-job-engine/include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

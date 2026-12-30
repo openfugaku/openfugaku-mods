@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "Deliver samples from the camera microphone to a consumer."
+}

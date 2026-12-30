@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Capture crop rectangle geometry",
+  "libs": ["libc"],
+  "architectures": ["arm32", "aarch64"]
+}

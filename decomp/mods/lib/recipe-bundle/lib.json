@@ -1,0 +1,4 @@
+{
+  "layer": "feature",
+  "description": "The card film of an imported recipe bundle: finds the same film on the SD card or writes it under a free number (FUJIMOD\\FILMS). The mod also needs cardio, event, lifetime, menu and recipe-share; with films/files the film is loaded at once."
+}

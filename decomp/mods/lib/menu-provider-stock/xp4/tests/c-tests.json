@@ -1,0 +1,52 @@
+{
+  "xt3_stock_menu": {
+    "sources": [
+      "../provider.c",
+      "../actions.c",
+      "../identity.c",
+      "../../../menu-tree/fm_stock_names.c",
+      "../../../stock-settings/xp4/apply.c",
+      "../../../actions/tests/host/registered_actions.c",
+      "../../../actions/fm_menu_revision.c",
+      "../../../menu-tree/fm_menu.c",
+      "../../../menu-tree/fm_mod_menu.c",
+      "../../../menu-tree/tests/no_declarations.c",
+      "../../../menu-tree/tests/conformance.c",
+      "provider_check.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../include",
+      "../../../menu-tree/include",
+      "../../../menu/include",
+      "../../../menu-kind/include",
+      "../../../menu-tree/tests",
+      "../../../actions/include",
+      "../../../event/include",
+      "../../../stock-settings/xp4/include",
+      "../../../../include",
+      "../../../stock-menu/include",
+      "../../../menu/xpp/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-DFM_MENU_HAS_STOCK_NAMES=1",
+      "-DXPP_MENU_PAGES_MAX=4",
+      "-DFOCAL_XP4_MENU_PAGE_KIND=4u",
+      "-DFOCAL_XP4_MENU_PAGE_KIND_ALT=6u",
+      "-DFOCAL_XP4_MENU_LIVE_PICKER_KIND=2u",
+      "-DFOCAL_XP4_PROPERTY_ISO_AUTO=0x38eu",
+      "-DFOCAL_XP4_PROPERTY_BUTTON=0x25au",
+      "-DFOCAL_XP4_PROPERTY_FN=0x2dcu"
+    ],
+    "libraries": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "prefix": "noise_floor",
+  "generate": [
+    {"script": "generate.py", "target": true},
+    {"script": "../../../stock-settings/exr2/input-fields/generate.py", "target": true}
+  ]
+}

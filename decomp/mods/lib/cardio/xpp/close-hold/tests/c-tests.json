@@ -1,0 +1,7 @@
+{
+  "cardio-xpp-close-hold": {
+    "sources": ["check.c"],
+    "includes": [".", "../../../include", "../../../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

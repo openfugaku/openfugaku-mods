@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bodies whose stills are saved without a canvas around the photograph.",
+  "prefix": "FM_Exr2Canvas",
+  "stock_package": "target"
+}

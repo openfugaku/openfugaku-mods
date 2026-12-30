@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock IMAGE SIZE records and still aspect table preparation.",
+  "prefix": "FM_Xp5Aspect",
+  "stock_package": "target",
+  "flags": "-Oz -mgeneral-regs-only",
+  "target_fields": ["image_size_table", "image_size_table_count", "image_size_table_words"]
+}

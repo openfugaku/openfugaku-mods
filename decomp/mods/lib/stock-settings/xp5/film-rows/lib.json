@@ -1,0 +1,20 @@
+{
+  "layer": "implementation",
+  "description": "XP5 hook at stock's row availability calls: a hidden film answers hidden to the list stepper and the lists.",
+  "prefix": "FM_StockSettingsXp5FilmRows",
+  "stock_package": "target",
+  "events": [
+    "FM_StockRowStatus"
+  ],
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only",
+  "weak_calls": {
+    "FM_StockSettingsXp5FilmList": "The enclosing stock-settings/xp5 library defines it and cannot be named in libs; every build that links this library links it."
+  },
+  "target_fields": [
+    "film_row_rebuild_word",
+    "film_row_describe_word",
+    "film_row_node_word",
+    "film_row_child_word",
+    "film_row_sub_word"
+  ]
+}

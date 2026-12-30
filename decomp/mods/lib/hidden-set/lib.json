@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Hidden flags per stable key over caller-owned bit storage: key lookup, membership and the last-shown guard."
+}

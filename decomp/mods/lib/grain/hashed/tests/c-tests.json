@@ -1,0 +1,7 @@
+{
+  "hashed-grain": {
+    "sources": ["grain_test.c", "../hashed.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

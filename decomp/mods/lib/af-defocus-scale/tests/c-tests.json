@@ -1,0 +1,8 @@
+{
+  "defocus_scale": {
+    "sources": ["defocus_scale_check.c", "../af_defocus_scale.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

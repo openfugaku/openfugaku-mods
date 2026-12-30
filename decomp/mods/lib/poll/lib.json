@@ -1,0 +1,19 @@
+{
+  "layer": "feature",
+  "description": "Bounded polling on the shared deferred work timer",
+  "libs": [
+    "event",
+    "work",
+    "lifetime/work",
+    "critical-sections",
+    "timer-clock",
+    "lifetime"
+  ],
+  "tests": [
+    "tests/test_poll.py"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

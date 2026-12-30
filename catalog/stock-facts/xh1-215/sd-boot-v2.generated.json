@@ -1,0 +1,57 @@
+{
+ "format_version": 1,
+ "firmware_id": "xh1-215",
+ "source_sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+ "patch_file": {
+  "name": "FMPATCH.BIN",
+  "capacity": 4718592
+ },
+ "staging": {
+  "address": 17747968,
+  "size": 4718592
+ },
+ "resident_space": {
+  "address": 147456,
+  "size": 57344
+ },
+ "release_record_space": {
+  "address": 209024,
+  "size": 64
+ },
+ "immediate_ranges": [
+  {
+   "address": 51380224,
+   "size": 983040
+  },
+  {
+   "address": 55050240,
+   "size": 2949120
+  }
+ ],
+ "triggers": [
+  {
+   "name": "kernel-handoff",
+   "kind": "once",
+   "address": 380,
+   "word": 3785420803
+  },
+  {
+   "name": "unit6-complete",
+   "kind": "once",
+   "address": 13782028,
+   "word": 3904735728
+  },
+  {
+   "name": "unit7-map",
+   "kind": "range",
+   "address": 13892860,
+   "base_register": 0,
+   "length_register": 1
+  }
+ ],
+ "apply_abi": {
+  "access": 0,
+  "once_base": 0,
+  "once_length": 4294967295
+ }
+}

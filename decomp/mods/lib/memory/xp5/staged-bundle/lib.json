@@ -1,0 +1,9 @@
+{
+  "description": "Where the SD boot v2 loader stages the X-E5 resident loader's bundle, and where bundles read that loader's words",
+  "layer": "implementation",
+  "target_fields": [
+    "sd_boot_staged_bundle",
+    "sd_boot_staged_bundle_bytes",
+    "card_loader_status"
+  ]
+}

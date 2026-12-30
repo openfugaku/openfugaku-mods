@@ -1,0 +1,185 @@
+{
+  "name": "x70-110",
+  "firmware": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "camera_mode_offset": "0xce08",
+  "camera_previous_mode_offset": "0xce0c",
+  "camera_mode_store_coverage": 1,
+  "camera_record_transition_offset": "0x30",
+  "camera_rec_mode": 3,
+  "camera_record_transition": 1,
+  "sd_card_detect_state_address": "0x00b63169",
+  "sd_card_identity_address": "0x40d0ed80",
+  "library_wiring": "x70-110",
+  "cpu0_debug_identity": 16387,
+  "interval_count_setting": "0x180",
+  "interval_times_setting": "0x17d",
+  "custom_slot_live_profile": "7",
+  "custom_slot_current_selector": "8",
+  "kernel_tick_word_address": "0xfff004c4",
+  "kernel0_irq_return_spsr_write": "0x00040360",
+  "kernel0_dispatch_return_spsr_write": "0x000438f4",
+  "kernel1_irq_return_spsr_write": "0x000d0360",
+  "kernel1_dispatch_return_spsr_write": "0x000d38f4",
+  "cpu_prefetch_abort_resume_return": "0x008a07ec",
+  "cpu_data_abort_resume_return": "0x008a08a0",
+  "cpu_finish_abort_status_write": "0x008a08b4",
+  "ui_timer_oneshot_id": "0x10f",
+  "ui_timer_late_release_table": "0x0",
+  "flash_update": {
+    "format": "exr2-type4",
+    "alignment": 131072,
+    "preload_flash_offset": 44171264,
+    "preload_flash_capacity": 8912896,
+    "preload_units": [
+      5
+    ],
+    "preload": {
+      "call": 7556,
+      "expected_call": "0xeb00013b",
+      "section4_reader": 8824,
+      "block_reader": 8548,
+      "scratch": 1134313472
+    }
+  },
+  "required_mods": {
+    "image": [
+      "updater-allows-older-firmware",
+      "fujimod"
+    ],
+    "runtime": []
+  },
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x390000",
+      "size": "0x270000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x1988000",
+      "size": "0x18000",
+      "status": "reviewed"
+    }
+  ],
+  "spill_regions": [
+    {
+      "name": "cache-high",
+      "address": "0x1f40000",
+      "size": "0xc0000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    },
+    {
+      "name": "cache-pre-text",
+      "address": "0x2488000",
+      "size": "0xe0000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x00390000",
+  "memory_spare_end_0": "0x00600000",
+  "memory_spare_start_1": "0x01f40000",
+  "memory_spare_end_1": "0x02000000",
+  "memory_spare_start_2": "0x02488000",
+  "memory_spare_end_2": "0x02568000",
+  "bss_clears": [
+    {
+      "start": "0xbe0960",
+      "end": "0xf586a0"
+    },
+    {
+      "start": "0x1514160",
+      "end": "0x1987160"
+    }
+  ],
+  "layout_map": "decomp/firmwares/x70-110/mod-layout.json",
+  "mod_facts": "firmware/x70/1.10/facts.json",
+  "settings_processor": "exr2",
+  "af_meter_bucket_adapter": "profile-remapped",
+  "region": null,
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "still_plane_max_width": 4896,
+  "still_plane_max_height": 3264,
+  "still_plane_max_pitch": 9888,
+  "still_raf_preview_width": 1920,
+  "still_timer_reload": 30000,
+  "grain_large_taps": [
+    48,
+    30,
+    13,
+    249,
+    48,
+    33,
+    15,
+    234
+  ],
+  "still_encode_semaphore": 109,
+  "still_cont_mode_offset": 16,
+  "still_ccd_raw_offset": 108,
+  "matte_completion_handles": "0x01824ec8",
+  "matte_completion_notify": "0x0118060c",
+  "matte_canvas_max_bytes": "0x08000000",
+  "record_group_count": "0x5e",
+  "record_group_sets": "10",
+  "record_group_reservation_bytes": "26",
+  "record_group_reference_row": "201",
+  "record_dram_end": "0x20000000",
+  "raf_tag_count": "10",
+  "picture_metadata": {
+    "maker_note": {
+      "namespace": "reviewed",
+      "symbol": "exif_maker_directory_table",
+      "address": "0x01cd9b88",
+      "count": 156,
+      "stride": 32,
+      "capacity": 256,
+      "sha256": "ec64859648877b18e2f22a060e2d710127e42e17c44a29fefe47a9e7e3dcc855"
+    },
+    "retained": [
+      {
+        "owner": "film-grain",
+        "ids": [
+          "0x1047",
+          "0x104c",
+          "0x1f01"
+        ]
+      },
+      {
+        "owner": "monochromatic-color",
+        "ids": [
+          "0x1f02"
+        ]
+      },
+      {
+        "owner": "smooth-skin",
+        "ids": [
+          "0x1f05"
+        ]
+      },
+      {
+        "owner": "tone-steps",
+        "ids": [
+          "0x1f04"
+        ]
+      }
+    ]
+  },
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "drive_setting": "0x268",
+  "drive_ae_bkt_setting": "0x1d2",
+  "drive_iso_bkt_setting": "0x226",
+  "drive_wb_bkt_setting": "0x22d",
+  "drive_adv_setting": "0x275",
+  "drive_menu_root": "0x80"
+}

@@ -1,0 +1,32 @@
+{
+  "layer": "implementation",
+  "description": "XP5 stock IMAGE SIZE dimensions and remaining-frame estimates for added aspect ratios.",
+  "prefix": "FM_Xp5AspectPopup",
+  "stock_package": "target",
+  "events": [
+    "FM_StockRowStatus"
+  ],
+  "flags": "-Oz -mgeneral-regs-only",
+  "target_fields": [
+    "uilib_text_ready",
+    "image_size_value_node_setting",
+    "aspect_popup_alt_count_site",
+    "aspect_popup_alt_count_word",
+    "aspect_popup_alt_dimensions_site",
+    "aspect_popup_alt_dimensions_word",
+    "aspect_popup_count_site",
+    "aspect_popup_count_word",
+    "aspect_popup_dimensions_site",
+    "aspect_popup_dimensions_word",
+    "aspect_menu_count_site",
+    "aspect_menu_count_word",
+    "aspect_menu_dimensions_site",
+    "aspect_menu_dimensions_word",
+    "aspect_menu_row_count_site",
+    "aspect_menu_row_count_word",
+    "aspect_live_count_site",
+    "aspect_live_count_word",
+    "aspect_live_alt_count_site",
+    "aspect_live_alt_count_word"
+  ]
+}

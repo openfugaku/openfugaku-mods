@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "No heap: FM_Memory_heapAllocate returns 0 (X-Processor Pro and 4 bodies whose allocator is not located)."
+}

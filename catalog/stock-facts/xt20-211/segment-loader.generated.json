@@ -1,0 +1,45 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt20-211",
+ "source_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+ "stage2": {
+  "dat_offset": 131676,
+  "size": 65536,
+  "sha256": "8e8912786fed94bd29540895b00cdd26e3003a5f13ea098a3f6fcd4a9ecf731d",
+  "kernel_jump": {
+   "address": 380,
+   "word": 3785420803
+  },
+  "boot_source_flag": {
+   "address": 58416,
+   "value": 1
+  }
+ },
+ "ffsys": {
+  "dat_offset": 1132,
+  "size": 2048,
+  "sha256": "d72448807cd394f157e31f38f1fb8eac4f628b7ddb674fa1fc1c447c68103d8e"
+ },
+ "payload": {
+  "address": 132608,
+  "end": 262144
+ },
+ "early_units": [
+  0,
+  3,
+  4,
+  5
+ ],
+ "hooks": {
+  "unit6_loaded": {
+   "unit": 6,
+   "address": 13469172,
+   "word": 3904735728
+  },
+  "unit7_map": {
+   "unit": 7,
+   "address": 13542564,
+   "call": 13522108
+  }
+ }
+}

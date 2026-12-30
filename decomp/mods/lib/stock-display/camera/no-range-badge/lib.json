@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "A body whose dynamic range status icon is not located keeps stock's.",
+  "prefix": "FM_StockDisplay"
+}

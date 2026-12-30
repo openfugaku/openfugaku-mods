@@ -1,0 +1,96 @@
+{
+  "description": "FocalUI's standard controls and the default theme: the option list, the alert, the picker wheel, the slider, the tab rail, the title bar and the rest",
+  "sources": [
+    "AdjustmentList.c",
+    "Artwork.c",
+    "ChoiceStrip.c",
+    "ChangedDot.c",
+    "Dial.c",
+    "RowCard.c",
+    "dial_motion.c",
+    "Switch.c",
+    "BackButton.c",
+    "Caret.c",
+    "Checkbox.c",
+    "Checkmark.c",
+    "Confirmation.c",
+    "Custom.c",
+    "Image.c",
+    "DropShadow.c",
+    "FloatingChevron.c",
+    "FlyOutPicker.c",
+    "FocusBar.c",
+    "FullPageTitle.c",
+    "Grid.c",
+    "GridView.c",
+    "Group.c",
+    "KeyActionRow.c",
+    "KeyHint.c",
+    "ListEditor.c",
+    "ListItem.c",
+    "lazy_access.c",
+    "InlineText.c",
+    "arch/arm32/Line.c",
+    "LinkChip.c",
+    "ListScreen.c",
+    "LivePicker.c",
+    "LiveSlider.c",
+    "Monogram.c",
+    "NumberPad.c",
+    "OptionList.c",
+    "Pointer.c",
+    "PopupTitleBar.c",
+    "popup_panel.c",
+    "Row.c",
+    "ScrollArrow.c",
+    "SectionFrame.c",
+    "SettingsSummary.c",
+    "ShiftMap.c",
+    "ShiftGrid.c",
+    "Spinner.c",
+    "arch/arm32/Strokes.c",
+    "arch/aarch64/Strokes.c",
+    "TabRail.c",
+    "TextKeyboard.c",
+    "TitleBar.c",
+    "Value.c",
+    "ValueEditor.c",
+    "VectorIcon.c",
+    "WindowTitleBar.c",
+    "theme.c",
+    "look.c"
+  ],
+  "libs": [
+    "elapsed",
+    "libc",
+    "clay",
+    "focal/ui",
+    "focal-host",
+    "focal/gl-renderer",
+    "focal/row-window",
+    "glyphs",
+    "vectors",
+    "icons"
+  ],
+  "flags": "-Os -std=gnu99 -Wno-missing-braces",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "compile_flags": [
+    "-Wno-missing-braces"
+  ],
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  },
+  "xpp": {
+    "compile_flags": [
+      "-Os"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "cold_text_sources": ["TextKeyboard.c", "Monogram.c", "Caret.c", "DropShadow.c", "look.c"]
+    }
+  }
+}

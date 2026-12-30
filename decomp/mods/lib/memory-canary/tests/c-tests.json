@@ -1,0 +1,7 @@
+{
+  "canary": {
+    "sources": ["../memory_canary.c", "canary.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

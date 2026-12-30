@@ -1,0 +1,21 @@
+{
+ "format": "native-mod-symbols-v1",
+ "firmware": "xt20-211",
+ "firmware_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+ "exports": [
+  {
+   "name": "flash_read_wait",
+   "unit": "main",
+   "address": "0x00c51644",
+   "ranges": [
+    [
+     "0x00c51644",
+     "0x00c51678"
+    ]
+   ],
+   "sha256": "7bed84cdf68e0bf645cacad59e225a20ff11f78c720332de636df0145932d5f9",
+   "semantics": "stock-flash-read-wait-destination-source-size-wait",
+   "review": "reviewed"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+  "library_wiring": "xpro2-511",
+  "shared_session_bytes": 4096,
+  "abi": "aapcs32-le",
+  "ui_message_size": "0x4c",
+  "arch": "arm32",
+  "backend": "xpp",
+  "bss_clears": [],
+  "card_blobs": [
+    {
+      "name": "sd_flash_read_mode",
+      "address": "0x721000",
+      "file": "xpro2-511/sd-flash-read-mode.hex",
+      "sha256": "3f17766a3b7562642547ac2514eb22d520e1cb157d352b6d9099d003e3529d82",
+      "redirect": {
+        "address": "0x20",
+        "old": "0x00103000",
+        "new": "0x721000",
+        "evidence": "reviewed"
+      },
+      "evidence": "reviewed"
+    }
+  ],
+  "card_regions": [
+    {
+      "name": "located-0",
+      "address": "0x720000",
+      "size": "0x1000",
+      "executable": true,
+      "data_region": "located-1",
+      "status": "reviewed"
+    },
+    {
+      "name": "flash-read-mode",
+      "address": "0x721000",
+      "size": "0x1000",
+      "executable": true,
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x721800",
+      "size": "0x800",
+      "executable": false,
+      "status": "reviewed"
+    },
+    {
+      "name": "menu-engine-code",
+      "address": "0x6f1000",
+      "size": "0x1A800",
+      "executable": true,
+      "data_region": "menu-engine-data",
+      "status": "reviewed"
+    },
+    {
+      "name": "menu-engine-data",
+      "address": "0x70b800",
+      "size": "0x14800",
+      "executable": false,
+      "status": "reviewed"
+    },
+    {
+      "name": "dual-mod-code",
+      "address": "0x670000",
+      "size": "0x80000",
+      "executable": true,
+      "data_region": "dual-mod-data",
+      "status": "reviewed",
+      "compile_defines": [
+        "FM_JSON_PARENT_LINKS",
+        "XPP_MENU_DYNAMIC",
+        "XPP_MENU_IQ_PAGES",
+        "XPP_XPRO2_DUAL_MOD"
+      ]
+    },
+    {
+      "name": "dual-mod-data",
+      "address": "0x170000",
+      "size": "0x70000",
+      "executable": false,
+      "writable": true,
+      "status": "reviewed"
+    }
+  ],
+  "branch_reach": "long",
+  "card_words": [
+    {
+      "address": "0xb3369c",
+      "old": "0xeb018419",
+      "new": "0xe3a000fe",
+      "name": "sd_battery_config_fe: battery configuration read returns 0xfe",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0xb97b60",
+      "old": "0xe92d4bf0",
+      "new": "0xe12fff1e",
+      "name": "sd_settings_save_off: settings save returns at once",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0xbbd2b4",
+      "old": "0x1a000001",
+      "new": "0xe320f000",
+      "name": "sd_dram2_force_bring_up: start-up check always brings up the second DRAM controller",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0x13629e8",
+      "old": "0x05d351c4",
+      "new": "0x03a05001",
+      "name": "sd_start_type_normal_eq: start type reads 1 (equal arm)",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0x13629f0",
+      "old": "0x15d351b6",
+      "new": "0x13a05001",
+      "name": "sd_start_type_normal_ne: start type reads 1 (not-equal arm)",
+      "evidence": "reviewed"
+    }
+  ],
+  "cpu": "cortex-a7",
+  "delivery": "sd-card ffboot.bin (tools/sd_boot/xpp_mods.py)",
+  "dram_headers": {
+    "image_offset": "0x25c",
+    "initial": {
+      "flash_offset": "0x284",
+      "sha256": "946ba2b364ed81d1e66eb7f19e3da8ef5d39038079ae1d0eba5910d47511198d"
+    },
+    "alternate": {
+      "flash_offset": "0xa84",
+      "sha256": "fffb159a1a1b26fc350d4d7782c46863eec0ab678e270f2d49734110e8f024d0"
+    },
+    "mod_card": "alternate",
+    "evidence": "reviewed"
+  },
+  "firmware": "xpro2-511",
+  "ui_high_keys": [
+    "0x2011",
+    "0x2019",
+    "0x2029"
+  ],
+  "firmware_sha256": "6f9792e53a776ee116732a6df4425b0f5393ad2f53655f573924afe9c61dc54d",
+  "float_abi": "soft",
+  "name": "xpro2-511",
+  "region": {
+    "name": "qualified-above-mapped-segments",
+    "address": "0x13260000",
+    "size": "0x40000",
+    "status": "reviewed"
+  },
+  "settings_processor": "xprocessor-pro",
+  "stock_units": [
+    "main"
+  ],
+  "symbol_map": "firmware/x-pro2/5.11/facts.json",
+  "stock_addresses": "firmware/x-pro2/5.11/mod-stock-addresses.json",
+  "uncached_alias": "0x40000000",
+  "unit": "main",
+  "free_windows": [
+    {
+      "address": "0x6f1000",
+      "size": "0x37000",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0x670000",
+      "size": "0x80000",
+      "evidence": "reviewed"
+    },
+    {
+      "address": "0x170000",
+      "size": "0x70000",
+      "evidence": "reviewed"
+    }
+  ],
+  "menu_layout": {
+    "resident_icon_descriptors": true,
+    "table_array": "0xe215ec",
+    "table_header": {
+      "size": "0x1c",
+      "fields": [
+        {
+          "name": "index",
+          "offset": 0,
+          "type": "u16"
+        },
+        {
+          "name": "property",
+          "offset": 2,
+          "type": "u16"
+        },
+        {
+          "name": "rows_per_page",
+          "offset": 4,
+          "type": "u32"
+        },
+        {
+          "name": "zero",
+          "offset": 8,
+          "type": "u32"
+        },
+        {
+          "name": "parent",
+          "offset": 12,
+          "type": "u32"
+        },
+        {
+          "name": "rows",
+          "offset": 16,
+          "type": "rows"
+        },
+        {
+          "name": "resources",
+          "offset": 20,
+          "type": "resources"
+        },
+        {
+          "name": "id",
+          "offset": 24,
+          "type": "u32"
+        }
+      ]
+    },
+    "row_end": "0x7ffffffe",
+    "key_list": {
+      "address": "0xd30920",
+      "key_bytes": 1,
+      "stride": 8
+    },
+    "stock_tables": {
+      "chooser": "UIMENUCOM_FUNCTION_PXL_TBL",
+      "quick": "UIMENUCOM_QUICKMENU_PIXEL_TBL",
+      "setup_option": "UIMENUCOM_SETUP_FRAME_NO_MEM_TBL",
+      "image_option": "UIMENUCOM_RECMENU_PIXEL_TBL"
+    },
+    "stock_table_ids": {
+      "UIMENUCOM_FUNCTION_PXL_TBL": 7,
+      "UIMENUCOM_QUICKMENU_PIXEL_TBL": 82,
+      "UIMENUCOM_SETUP_FRAME_NO_MEM_TBL": 368,
+      "UIMENUCOM_RECMENU_PIXEL_TBL": 187,
+      "UIMENUCOM_SETUP_BASE_TBL": 241,
+      "UIMENUCOM_SETUP_SHOW_TBL": 243,
+      "UIMENUCOM_RECMENU_FOCUS_TBL": 45,
+      "UIMENUCOM_RECMENU_REC_TBL": 46
+    },
+    "image_size_rows": {
+      "fn": 4,
+      "quick": 4,
+      "evidence": "reviewed"
+    },
+    "list_heads": {
+      "buttons": "setup_button_table",
+      "movie": "recmenu_movie_table"
+    },
+    "evidence": "reviewed",
+    "declaration_bounds": {
+      "entries": 8,
+      "values": 48,
+      "evidence": "reviewed"
+    },
+    "ui_info": {
+      "fn_index": {
+        "symbol": "ui_info",
+        "offset": "0xb4fc"
+      },
+      "quick_slot": {
+        "symbol": "ui_info",
+        "offset": "0xb4fd"
+      },
+      "evidence": "reviewed"
+    },
+    "text_words": {
+      "label_tag": "0xfe000000",
+      "label_tag_mask": "0xff000000",
+      "declared_bias": "0x0",
+      "evidence": "reviewed"
+    },
+    "object_types": {
+      "message": "0x12",
+      "text": "0xd",
+      "icon": "0x8",
+      "evidence": "reviewed"
+    }
+  },
+  "card_compile_defines": [
+    "FM_JSON_PARENT_LINKS",
+    "XPP_MENU_DYNAMIC",
+    "XPP_MENU_IQ_PAGES",
+    "XPP_MENU_PROBE_SCALE"
+  ],
+  "header": "decomp/mods/targets/xpro2-511.h",
+  "card_receipt": {
+    "name": "RECEIPT.BIN",
+    "bytes": "0x200000",
+    "evidence": "reviewed"
+  }
+}

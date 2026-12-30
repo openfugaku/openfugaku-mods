@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the auto ISO limits a feature supplies, answered for AUTO3 by the three stock functions every reader of them asks",
+  "prefix": "FM_ExposureXpp",
+  "stock_package": "target",
+  "target_fields": ["auto_iso_shooting_only"],
+  "flags": "-std=gnu99 -Os"
+}

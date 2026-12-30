@@ -1,0 +1,4 @@
+{
+  "layer": "feature",
+  "description": "Arms the memory service's free-memory canary at boot and checks it at every camera mode change, logging damage to the event ring."
+}

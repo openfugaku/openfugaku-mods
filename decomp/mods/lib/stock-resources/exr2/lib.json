@@ -1,0 +1,6 @@
+{
+  "description": "EXR II stock text and artwork handles",
+  "layer": "implementation",
+  "stock_package": "target",
+  "flags": "-Os"
+}

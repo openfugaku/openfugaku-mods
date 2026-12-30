@@ -1,0 +1,11 @@
+{
+  "name": "recipe-exif",
+  "layer": "feature",
+  "description": "Writes the active recipe name and its settings into each saved JPEG as an EXIF UserComment, with an ON/OFF row in the camera's menus.",
+  "requires_mods": [
+    "recipes"
+  ],
+  "feature": {
+    "key": 260
+  }
+}

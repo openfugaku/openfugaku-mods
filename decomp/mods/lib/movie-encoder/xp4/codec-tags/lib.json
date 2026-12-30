@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Offer HEVC Main 10 and F-Log2, label recordings with the selected codec and accept camera Main 10 files on playback.",
+  "stock_package": "xt30ii-204"
+}

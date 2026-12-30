@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose burst, half-press requests and DRIVE modes are not located for averaging: nothing is offered."
+}

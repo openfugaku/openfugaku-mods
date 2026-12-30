@@ -1,0 +1,78 @@
+{
+  "description": "NOISE REDUCTION as a stock option list with the levels below stock's lowest: EXR II's menu and Q lists with each level's stages (exr2/), and the X-Processor Pro I.Q., My Menu and Q lists on X-T20, X-T2 and X-E3 (UI_SETP_NR). The native custom-setting editor keeps its stock choices.",
+  "sources": [
+    "exr2/rows.c",
+    "exr2/stage_lines.c"
+  ],
+  "libs": [
+    "decimal",
+    "event",
+    "menu",
+    "menu-shooting",
+    "resources",
+    "development",
+    "stock-settings/exr2/input-fields"
+  ],
+  "xpp": {
+    "sources": [
+      "noise.c",
+      "xpp/rows.c"
+    ],
+    "libs": [
+      "menu-stock-choices",
+      "development"
+    ],
+    "audit": {
+      "stock_reads": [
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_noise_quick_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_option_info_read_7"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_value_resource_read_2"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_value_resource_read_8"
+        },
+        {
+          "data": "xpp_stock_noise_menu_rows",
+          "reader": "menu_value_resource_read_4"
+        },
+        {
+          "data": "xpp_stock_noise_menu_records",
+          "reader": "menu_value_resource_read_3"
+        }
+      ]
+    }
+  }
+}

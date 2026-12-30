@@ -1,0 +1,81 @@
+{
+  "description": "FUJIMOD card page at the end of the SHOOTING MENU; the mod tools name it with .parent_item = &fujimod_page_item. Also generates its row icons and those of the rows on it (icons.py).",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "libs": [
+    "menu-shooting",
+    "menu/card-pages",
+    "actions",
+    "menu-tree"
+  ],
+  "xpp": {
+    "sources": [
+      "arch/arm32/page.c"
+    ],
+    "libs": [
+      "menu-shooting",
+      "menu/card-pages",
+      "actions",
+      "menu-tree"
+    ],
+    "target_libs": {
+      "xt20-211": [
+        "menu-setup"
+      ],
+      "xt2-441": [],
+      "xe3-132": [],
+      "xh1-215": [],
+      "x100f-212": [],
+      "xpro2-511": []
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": [
+        "menu-setup",
+        "menu/card-pages",
+        "actions",
+        "menu-tree"
+      ]
+    },
+    "xt2-441": {
+      "libs": [
+        "menu-setup",
+        "menu/card-pages",
+        "actions",
+        "menu-tree"
+      ]
+    },
+    "xe3-132": {
+      "libs": [
+        "menu-setup",
+        "menu/card-pages",
+        "actions",
+        "menu-tree"
+      ]
+    }
+  },
+  "xp4": {
+    "sources": [
+      "arch/arm32/page.c"
+    ],
+    "libs": [
+      "menu-shooting",
+      "menu/card-pages",
+      "actions",
+      "menu-tree"
+    ],
+    "target_libs": {
+      "gfx100s-213": [],
+      "xe4-201": [],
+      "xt3-511": [],
+      "xt30-201": [],
+      "xt4-212": [],
+      "xs10-311": [],
+      "xpro3-200-xp4": [],
+      "xt30ii-204": []
+    }
+  }
+}

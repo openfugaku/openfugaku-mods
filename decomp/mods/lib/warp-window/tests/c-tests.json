@@ -1,0 +1,21 @@
+{
+  "window": {
+    "sources": [
+      "window_check.c",
+      "../window.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": [
+      "m"
+    ]
+  }
+}

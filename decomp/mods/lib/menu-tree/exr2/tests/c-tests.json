@@ -1,0 +1,102 @@
+{
+  "projection": {
+    "sources": [
+      "../fm_projection.c",
+      "../../../menu/arch/arm32/feature_hidden.c",
+      "../../fm_menu.c",
+      "../../../actions/fm_menu_revision.c",
+      "../../fm_mod_menu.c",
+      "../../../actions/tests/host/registered_actions.c",
+      "../../tests/fake_providers.c",
+      "projection_check.c",
+      "../../tests/no_declarations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../tests",
+      "../../../actions/include",
+      "../../../../include",
+      "../../../event/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../menu/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../../../../repos/utest.h",
+      "../../../resources/include",
+      "../../../stock-menu/include",
+      "../../../menu-kind/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "model_cost": {
+    "sources": [
+      "../fm_projection.c",
+      "../../../menu/arch/arm32/feature_hidden.c",
+      "../../fm_menu.c",
+      "../../../actions/fm_menu_revision.c",
+      "../../fm_mod_menu.c",
+      "../../../actions/tests/host/registered_actions.c",
+      "../../tests/fake_providers.c",
+      "model_cost_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../tests",
+      "../../../actions/include",
+      "../../../../include",
+      "../../../event/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../menu/include",
+      "../../../menu/rows/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../../../../repos/utest.h",
+      "../../../resources/include",
+      "../../../stock-menu/include",
+      "../../../menu-kind/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC",
+      "-DFM_MENU_MODEL_COST"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

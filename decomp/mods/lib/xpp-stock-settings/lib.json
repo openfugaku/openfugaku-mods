@@ -1,0 +1,6 @@
+{
+  "description": "X70 stock settings calls and the stock input block on X-Processor Pro bodies: ui_setting_current_value and ui_apply_setting over the body's own property getter and apply routine, and ui_input_settings with only the fields checked on the body. README.md.",
+  "architectures": [
+    "arm32"
+  ]
+}

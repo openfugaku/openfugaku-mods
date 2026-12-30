@@ -1,0 +1,6 @@
+{
+  "prefix": "smooth_skin",
+  "actions": {
+    "smooth_skin.menu.icon": {"svg": "icons/smooth_skin.svg"}
+  }
+}

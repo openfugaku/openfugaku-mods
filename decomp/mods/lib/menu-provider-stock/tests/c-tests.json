@@ -1,0 +1,114 @@
+{
+  "stock_menu": {
+    "sources": [
+      "../fm_stock_menu.c",
+      "../../menu-tree/fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../../menu-tree/fm_mod_menu.c",
+      "../../menu-tree/exr2/fm_projection.c",
+      "../../menu/arch/arm32/feature_hidden.c",
+      "../../menu-tree/exr2/tests/closed_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "../../menu-tree/tests/conformance.c",
+      "stock_menu_check.c",
+      "../../menu-tree/tests/no_declarations.c",
+      "../../menu/rows/row_bounds.c",
+      "../../menu/rows/tests/generations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu-tree/include",
+      "../../menu-tree/exr2/include",
+      "../../menu-tree/tests",
+      "../../actions/include",
+      "../../../include",
+      "../../event/include",
+      "../../settings/include",
+      "../../json/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../menu/rows/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../../../../repos/utest.h",
+      "../../resources/include",
+      "../../stock-resources/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "stock_icons": {
+    "sources": [
+      "../fm_stock_menu.c",
+      "../../menu-tree/fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../../menu-tree/fm_mod_menu.c",
+      "../../menu-tree/exr2/fm_projection.c",
+      "../../menu/arch/arm32/feature_hidden.c",
+      "../../menu-tree/exr2/tests/closed_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "../../menu-tree/tests/conformance.c",
+      "stock_icon_check.c",
+      "../../menu-tree/tests/no_declarations.c",
+      "../../menu/rows/row_bounds.c",
+      "../../menu/rows/tests/generations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu-tree/include",
+      "../../menu-tree/exr2/include",
+      "../../menu-tree/tests",
+      "../../actions/include",
+      "../../../include",
+      "../../event/include",
+      "../../settings/include",
+      "../../json/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../menu/rows/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../../../../repos/utest.h",
+      "../../resources/include",
+      "../../stock-resources/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

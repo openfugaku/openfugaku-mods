@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_LiveFrames",
+  "description": "The camera's own live-view pictures as encoded JPEG frames, one at a time at a chosen size, lent to one client as memory chunks. The order of requests (size, start, take control when refused, fetch, give back, stop, return control) is written once here; a provider makes each request of its camera."
+}

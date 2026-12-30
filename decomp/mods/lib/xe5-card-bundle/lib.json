@@ -1,0 +1,4 @@
+{
+  "description": "Validate and install an X-E5 SD card mod bundle through caller-provided operations",
+  "layer": "pure"
+}

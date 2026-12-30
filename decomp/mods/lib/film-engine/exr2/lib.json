@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Puts a film's look in the EXR II scan builders and records what each still developed with",
+  "prefix": "FM_FilmExr2",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

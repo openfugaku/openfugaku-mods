@@ -1,0 +1,6 @@
+{
+  "description": "Boot-patch resident range facts generated from the FujiMod catalog",
+  "target_fields": [
+    "boot_patch_resident_base"
+  ]
+}

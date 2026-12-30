@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "First-attempt JPEG quality and still development noise reduction gains",
+  "prefix": "FM_StillQuality"
+}

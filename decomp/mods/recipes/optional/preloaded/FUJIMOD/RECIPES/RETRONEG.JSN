@@ -1,0 +1,47 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Retro Negative",
+  "author": "Serhat (@sartfilm)",
+  "author_url": "https://instagram.com/sartfilm",
+  "source_url": "https://filmsimrecipes.com/project/retro-negative/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr100",
+  "grain": {
+    "roughness": "weak",
+    "size": "large"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "fluorescent_2",
+    "shift_red": -4,
+    "shift_blue": -7
+  },
+  "highlight": 0,
+  "shadow": 2,
+  "color": 3,
+  "sharpness": -1,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "clarity": -4,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF; ISO not given -> AUTO 1 (200-6400, 1/60)"
+}

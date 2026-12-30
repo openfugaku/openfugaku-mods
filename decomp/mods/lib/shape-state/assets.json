@@ -1,0 +1,8 @@
+{
+  "backends": ["arm32"],
+  "prefix": "shape_state",
+  "generate": [{"script": "icon.py", "ninja_plan": "icon_inputs.py"}],
+  "icons": {
+    "shape_item.menu.icon": {"resource": "shape_page_icon"}
+  }
+}

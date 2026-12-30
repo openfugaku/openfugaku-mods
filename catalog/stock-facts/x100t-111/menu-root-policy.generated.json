@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "firmware_id": "x100t-111",
+ "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+ "root_table_address": 11899548,
+ "root_count": 182,
+ "root_table_sha256": "fb9f4fa52d4303b8a02d71b03ee632e7a1146763629b9baa3e02cf6696861a65",
+ "fn_view_root": 146,
+ "picker_root": 151,
+ "menu_page_roots": [
+  136,
+  137,
+  154,
+  148
+ ]
+}

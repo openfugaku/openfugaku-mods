@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "X-Processor 5 overlay rows: run-length encoding of indexed pixels into 5-byte runs (alpha, blue, green, red, length minus one)",
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-std=gnu99"
+}

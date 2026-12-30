@@ -1,0 +1,25 @@
+manual_page = 'software-nd'
+
+[[feature]]
+id = 'software_nd'
+menu = 'software_nd_item'
+group = 'photography'
+order = 15
+path = ['DRIVE']
+summary = 'Take long exposures in bright conditions by blending short exposures taken over a longer duration. Experimental.'
+inspired_by = ['OM SYSTEM cameras']
+[[feature.controls]]
+menu = 'software_nd_item'
+primary = true
+choices = ['OFF', 'AUTO', 'ND2', 'ND4', 'ND8', 'ND16']
+
+[[card]]
+menu = 'software_nd_item'
+summary = 'Take long exposures in bright conditions by blending short exposures taken over a longer duration. Experimental.'
+[card.choices]
+'AUTO' = 'Choose a strength from the scene at half-press.'
+'ND2' = 'Two stops of attenuation.'
+'ND4' = 'Four stops of attenuation.'
+'ND8' = 'Eight stops of attenuation.'
+'ND16' = 'Sixteen stops of attenuation.'
+'OFF' = 'Take a single picture, as without this mod.'

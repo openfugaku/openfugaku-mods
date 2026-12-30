@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Validate an XP5 emulator converter publication against its pixel buffer",
+  "prefix": "FM_LinearOSD",
+  "flags": "-Os"
+}

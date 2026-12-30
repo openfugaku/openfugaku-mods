@@ -1,0 +1,16 @@
+manual_page = 'sd-card-folders-and-names'
+
+[[feature]]
+id = 'date_card_name'
+menu = 'sd_volume_name_item'
+group = 'system'
+order = 60
+icon = 'card'
+summary = 'Name memory cards after the date they are formatted.'
+
+[[card]]
+menu = 'sd_volume_name_item'
+summary = 'Choose whether FORMAT names the memory card after the date, such as 2026-10-22.'
+[card.choices]
+'ON' = 'Formatted cards are named after the date.'
+'OFF' = 'Formatted cards are left unnamed, as on an unmodified camera.'

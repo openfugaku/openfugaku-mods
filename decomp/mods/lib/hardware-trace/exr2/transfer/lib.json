@@ -1,0 +1,7 @@
+{
+  "description": "Observe live station and transport state during file delivery.",
+  "layer": "implementation",
+  "stock_package": "target",
+  "prefix": "FM_Trace",
+  "flags": "-std=gnu99 -Os"
+}

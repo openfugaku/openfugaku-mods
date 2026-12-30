@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The leased memory: a fixed cached block in REC and a graphics-pool extent for RAW CONVERSION",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

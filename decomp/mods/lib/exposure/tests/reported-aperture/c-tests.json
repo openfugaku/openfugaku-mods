@@ -1,0 +1,45 @@
+{
+  "unavailable": {
+    "sources": [
+      "../../reported_aperture.c",
+      "unavailable_check.c"
+    ],
+    "includes": [
+      "../../include",
+      "../../../lens-observation/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "../../reported_aperture.c",
+      "../../xpp/arch/arm32/reported_aperture.c",
+      "../../../lens-link/lens_link.c",
+      "../../../event/dispatch.c",
+      "xpp_check.c"
+    ],
+    "includes": [
+      "../../include",
+      "../../../lens-observation/include",
+      "../../xpp/include",
+      "include",
+      "../../../lens-link/include",
+      "../../../lens-link/tests",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_TEST_CLIENTS=1",
+      "-include",
+      "event_sections.h"
+    ]
+  }
+}

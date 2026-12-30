@@ -1,0 +1,14 @@
+{
+  "layer": "implementation",
+  "description": "EXR II single autofocus: reads the half-press's phase measurement, changes its decision, and asks a feature for the tolerances and method choices stock reads.",
+  "events": [
+    "FM_FocusAfPreparing",
+    "FM_FocusAfPrepared",
+    "FM_FocusAfInputAsked"
+  ],
+  "prefix": "FM_FocusExr2",
+  "stock_package": "target",
+  "configurable": {
+    "FM_AF_DROP_FOLDED_DECIDE_HOOK": {"values": [0, 1], "default": 0}
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://fujimod.com/schemas/ota-boot-health.schema.json",
+  "x-c-id": "ota_health",
+  "title": "FujiMod OTA boot health",
+  "description": "HEALTH.JSN records whether the latest session of a release ended healthy. Stage 3 opens a session at every boot of the release; the runtime closes it once the camera has run for a while after REC. A boot that finds the session still open counts one more unclean session; a confirmed release with too many in a row is abandoned. A torn or missing document counts nothing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slot",
+    "gen",
+    "open",
+    "unclean"
+  ],
+  "properties": {
+    "slot": {
+      "type": "string",
+      "enum": ["a", "b"],
+      "description": "The system manifest slot of the release."
+    },
+    "gen": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647,
+      "js2cType": "int32_t",
+      "description": "The release's manifest gen; another gen starts a fresh count."
+    },
+    "open": {
+      "type": "boolean",
+      "description": "The session that stage 3 started has not yet been closed by the runtime."
+    },
+    "unclean": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "js2cType": "int32_t",
+      "description": "Sessions of this release in a row, before the open one, that ended without being closed."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "libs": ["menu/canvas"],
+  "aliases": {"x70_canvas_picker_packets": "status_panel_01b04024:sprite_table"}
+}

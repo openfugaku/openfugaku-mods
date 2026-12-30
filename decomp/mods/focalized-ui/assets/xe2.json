@@ -1,0 +1,1032 @@
+{
+  "HOME": {
+    "resolve": {
+      "glyph": "0xf0c5"
+    },
+    "matches": [
+      "0xf0c5",
+      "0xff00046b",
+      "0xff000520"
+    ]
+  },
+  "DESTINATION": {
+    "resolve": {
+      "glyph": "0xf0c4"
+    },
+    "matches": [
+      "0xf0c4",
+      "0xff00045b",
+      "0xff00051f"
+    ]
+  },
+  "SCROLL_UP": {
+    "resolve": {
+      "vector": "0xff0004fb"
+    },
+    "matches": [
+      "0xff0004fb"
+    ]
+  },
+  "SCROLL_DOWN": {
+    "resolve": {
+      "vector": "0xff0004e4"
+    },
+    "matches": [
+      "0xff0004e4"
+    ]
+  },
+  "CHEVRON": {
+    "resolve": {
+      "vector": "0xfed91bd8"
+    },
+    "matches": [
+      "0xf006",
+      "0xff0004e7"
+    ]
+  },
+  "BACK": {
+    "resolve": {
+      "vector": "0xff0003e0"
+    },
+    "matches": [
+      "0xff0003e0"
+    ]
+  },
+  "DATE_TIME": {
+    "resolve": {
+      "glyph": "0xf0c2"
+    },
+    "matches": [
+      "0xf0c2"
+    ]
+  },
+  "TIME_DIFFERENCE": {
+    "resolve": {
+      "glyph": "0xf0c3"
+    },
+    "matches": [
+      "0xf0c3"
+    ]
+  },
+  "LANGUAGE": {
+    "resolve": {
+      "glyph": "0xf0c6"
+    },
+    "matches": [
+      "0xf0c6"
+    ]
+  },
+  "RESET": {
+    "resolve": {
+      "glyph": "0xf0cd"
+    },
+    "matches": [
+      "0xf0cd"
+    ]
+  },
+  "SOUND_FLASH": {
+    "resolve": {
+      "glyph": "0xf0ca"
+    },
+    "matches": [
+      "0xf0ca"
+    ]
+  },
+  "SOUND_SETUP": {
+    "resolve": {
+      "glyph": "0xf0df"
+    },
+    "matches": [
+      "0xf0df"
+    ]
+  },
+  "SCREEN_SETUP": {
+    "resolve": {
+      "glyph": "0xf0cf"
+    },
+    "matches": [
+      "0xf0cf"
+    ]
+  },
+  "SCENE_POSITION": {
+    "resolve": {
+      "glyph": "0xf02a"
+    },
+    "matches": [
+      "0xf02a"
+    ]
+  },
+  "AUTOFOCUS_SETTING": {
+    "resolve": {
+      "glyph": "0xf18a"
+    },
+    "matches": [
+      "0xf18a"
+    ]
+  },
+  "ISO": {
+    "resolve": {
+      "glyph": "0xf03d"
+    },
+    "matches": [
+      "0xf03d"
+    ]
+  },
+  "IMAGE_SIZE": {
+    "resolve": {
+      "glyph": "0xf055"
+    },
+    "matches": [
+      "0xf055"
+    ]
+  },
+  "IMAGE_QUALITY": {
+    "resolve": {
+      "glyph": "0xf063"
+    },
+    "matches": [
+      "0xf063"
+    ]
+  },
+  "DYNAMIC_RANGE": {
+    "resolve": {
+      "glyph": "0xf064"
+    },
+    "matches": [
+      "0xf064"
+    ]
+  },
+  "FILM_SIMULATION": {
+    "resolve": {
+      "glyph": "0xf069"
+    },
+    "matches": [
+      "0xf069"
+    ]
+  },
+  "SELF_TIMER": {
+    "resolve": {
+      "glyph": "0xf1ce"
+    },
+    "matches": [
+      "0xf1ce"
+    ]
+  },
+  "INTERVAL_TIMER_SHOOTING": {
+    "resolve": {
+      "glyph": "0xf296"
+    },
+    "matches": [
+      "0xf296"
+    ]
+  },
+  "WHITE_BALANCE": {
+    "resolve": {
+      "glyph": "0xf076"
+    },
+    "matches": [
+      "0xf076"
+    ]
+  },
+  "COLOR": {
+    "resolve": {
+      "glyph": "0xf082"
+    },
+    "matches": [
+      "0xf082",
+      "0xff000568"
+    ]
+  },
+  "SHARPNESS": {
+    "resolve": {
+      "glyph": "0xf217"
+    },
+    "matches": [
+      "0xf217"
+    ]
+  },
+  "HIGHLIGHT_TONE": {
+    "resolve": {
+      "glyph": "0xf230"
+    },
+    "matches": [
+      "0xf230"
+    ]
+  },
+  "SHADOW_TONE": {
+    "resolve": {
+      "glyph": "0xf231"
+    },
+    "matches": [
+      "0xf231"
+    ]
+  },
+  "FILM_STANDARD": {
+    "resolve": {
+      "glyph": "0xf06a"
+    },
+    "matches": [
+      "0xf06a"
+    ]
+  },
+  "FILM_VIVID": {
+    "resolve": {
+      "glyph": "0xf06b"
+    },
+    "matches": [
+      "0xf06b"
+    ]
+  },
+  "FILM_SOFT": {
+    "resolve": {
+      "glyph": "0xf06c"
+    },
+    "matches": [
+      "0xf06c"
+    ]
+  },
+  "FILM_CLASSIC_CHROME": {
+    "resolve": {
+      "glyph": "0xf2b9"
+    },
+    "matches": [
+      "0xf2b9"
+    ]
+  },
+  "FILM_PRO_NEG_HIGH": {
+    "resolve": {
+      "glyph": "0xf201"
+    },
+    "matches": [
+      "0xf201"
+    ]
+  },
+  "FILM_PRO_NEG_STANDARD": {
+    "resolve": {
+      "glyph": "0xf202"
+    },
+    "matches": [
+      "0xf202"
+    ]
+  },
+  "FILM_MONOCHROME": {
+    "resolve": {
+      "glyph": "0xf06d"
+    },
+    "matches": [
+      "0xf06d"
+    ]
+  },
+  "FILM_MONOCHROME_YELLOW": {
+    "resolve": {
+      "glyph": "0xf1b4"
+    },
+    "matches": [
+      "0xf1b4"
+    ]
+  },
+  "FILM_MONOCHROME_RED": {
+    "resolve": {
+      "glyph": "0xf1b3"
+    },
+    "matches": [
+      "0xf1b3"
+    ]
+  },
+  "FILM_MONOCHROME_GREEN": {
+    "resolve": {
+      "glyph": "0xf1b5"
+    },
+    "matches": [
+      "0xf1b5"
+    ]
+  },
+  "FILM_SEPIA": {
+    "resolve": {
+      "glyph": "0xf06e"
+    },
+    "matches": [
+      "0xf06e"
+    ]
+  },
+  "FLASH_AUTO": {
+    "resolve": {
+      "glyph": "0xf1af"
+    },
+    "matches": [
+      "0xf1af"
+    ]
+  },
+  "FLASH_COMMANDER": {
+    "resolve": {
+      "glyph": "0xf130"
+    },
+    "matches": [
+      "0xf130"
+    ]
+  },
+  "FLASH_FORCED": {
+    "resolve": {
+      "glyph": "0xf1b0"
+    },
+    "matches": [
+      "0xf1b0"
+    ]
+  },
+  "FOCUS_STANDARD": {
+    "resolve": {
+      "vector": "0xff0005b5"
+    },
+    "matches": [
+      "0xff0005b5"
+    ]
+  },
+  "FOCUS_SPLIT_IMAGE": {
+    "resolve": {
+      "vector": "0xff0005b2"
+    },
+    "matches": [
+      "0xff0005b2"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_1": {
+    "resolve": {
+      "vector": "0xff0005b7"
+    },
+    "matches": [
+      "0xff0005b7"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_2": {
+    "resolve": {
+      "vector": "0xff0005b6"
+    },
+    "matches": [
+      "0xff0005b6"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_3": {
+    "resolve": {
+      "vector": "0xff0005b4"
+    },
+    "matches": [
+      "0xff0005b4"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_4": {
+    "resolve": {
+      "vector": "0xff0005b3"
+    },
+    "matches": [
+      "0xff0005b3"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_5": {
+    "resolve": {
+      "vector": "0xff0005b1"
+    },
+    "matches": [
+      "0xff0005b1"
+    ]
+  },
+  "FOCUS_PEAKING_STYLE_6": {
+    "resolve": {
+      "vector": "0xff0005b0"
+    },
+    "matches": [
+      "0xff0005b0"
+    ]
+  },
+  "IMAGE_SIZE_LARGE": {
+    "resolve": {
+      "glyph": "0xf056"
+    },
+    "matches": [
+      "0xf056"
+    ]
+  },
+  "IMAGE_SIZE_MEDIUM": {
+    "resolve": {
+      "glyph": "0xf057"
+    },
+    "matches": [
+      "0xf057"
+    ]
+  },
+  "IMAGE_SIZE_SMALL": {
+    "resolve": {
+      "glyph": "0xf058"
+    },
+    "matches": [
+      "0xf058"
+    ]
+  },
+  "FILTER_TOY_CAMERA": {
+    "resolve": {
+      "glyph": "0xf23d"
+    },
+    "matches": [
+      "0xf23d"
+    ]
+  },
+  "FILTER_MINIATURE": {
+    "resolve": {
+      "glyph": "0xf23c"
+    },
+    "matches": [
+      "0xf23c"
+    ]
+  },
+  "FILTER_POP_COLOR": {
+    "resolve": {
+      "glyph": "0xf23f"
+    },
+    "matches": [
+      "0xf23f"
+    ]
+  },
+  "FILTER_HIGH_KEY": {
+    "resolve": {
+      "glyph": "0xf23b"
+    },
+    "matches": [
+      "0xf23b"
+    ]
+  },
+  "FILTER_LOW_KEY": {
+    "resolve": {
+      "glyph": "0xf280"
+    },
+    "matches": [
+      "0xf280"
+    ]
+  },
+  "FILTER_DYNAMIC_TONE": {
+    "resolve": {
+      "glyph": "0xf23e"
+    },
+    "matches": [
+      "0xf23e"
+    ]
+  },
+  "FILTER_SOFT_FOCUS": {
+    "resolve": {
+      "glyph": "0xf273"
+    },
+    "matches": [
+      "0xf273"
+    ]
+  },
+  "FILTER_PARTIAL_RED": {
+    "resolve": {
+      "glyph": "0xf235"
+    },
+    "matches": [
+      "0xf235"
+    ]
+  },
+  "FILTER_PARTIAL_ORANGE": {
+    "resolve": {
+      "glyph": "0xf239"
+    },
+    "matches": [
+      "0xf239"
+    ]
+  },
+  "FILTER_PARTIAL_YELLOW": {
+    "resolve": {
+      "glyph": "0xf236"
+    },
+    "matches": [
+      "0xf236"
+    ]
+  },
+  "FILTER_PARTIAL_GREEN": {
+    "resolve": {
+      "glyph": "0xf237"
+    },
+    "matches": [
+      "0xf237"
+    ]
+  },
+  "FILTER_PARTIAL_BLUE": {
+    "resolve": {
+      "glyph": "0xf23a"
+    },
+    "matches": [
+      "0xf23a"
+    ]
+  },
+  "FILTER_PARTIAL_PURPLE": {
+    "resolve": {
+      "glyph": "0xf238"
+    },
+    "matches": [
+      "0xf238"
+    ]
+  },
+  "WHITE_BALANCE_CUSTOM": {
+    "resolve": {
+      "glyph": "0xf07e"
+    },
+    "matches": [
+      "0xf07e"
+    ]
+  },
+  "WHITE_BALANCE_COLOR_TEMPERATURE": {
+    "resolve": {
+      "glyph": "0xf1c4"
+    },
+    "matches": [
+      "0xf1c4"
+    ]
+  },
+  "WHITE_BALANCE_DAYLIGHT": {
+    "resolve": {
+      "glyph": "0xf077"
+    },
+    "matches": [
+      "0xf077"
+    ]
+  },
+  "WHITE_BALANCE_SHADE": {
+    "resolve": {
+      "glyph": "0xf078"
+    },
+    "matches": [
+      "0xf078"
+    ]
+  },
+  "WHITE_BALANCE_FLUORESCENT_1": {
+    "resolve": {
+      "glyph": "0xf07a"
+    },
+    "matches": [
+      "0xf07a"
+    ]
+  },
+  "WHITE_BALANCE_FLUORESCENT_2": {
+    "resolve": {
+      "glyph": "0xf07b"
+    },
+    "matches": [
+      "0xf07b"
+    ]
+  },
+  "WHITE_BALANCE_FLUORESCENT_3": {
+    "resolve": {
+      "glyph": "0xf07c"
+    },
+    "matches": [
+      "0xf07c"
+    ]
+  },
+  "WHITE_BALANCE_INCANDESCENT": {
+    "resolve": {
+      "glyph": "0xf079"
+    },
+    "matches": [
+      "0xf079"
+    ]
+  },
+  "WHITE_BALANCE_UNDERWATER": {
+    "resolve": {
+      "glyph": "0xf07d"
+    },
+    "matches": [
+      "0xf07d"
+    ]
+  },
+  "VOLUME_HIGH": {
+    "resolve": {
+      "glyph": "0xf1d4"
+    },
+    "matches": [
+      "0xf1d4"
+    ]
+  },
+  "VOLUME_MEDIUM": {
+    "resolve": {
+      "glyph": "0xf1d3"
+    },
+    "matches": [
+      "0xf1d3"
+    ]
+  },
+  "VOLUME_LOW": {
+    "resolve": {
+      "glyph": "0xf1d2"
+    },
+    "matches": [
+      "0xf1d2"
+    ]
+  },
+  "LANGUAGE_ENGLISH": {
+    "resolve": {
+      "glyph": "0xf704"
+    },
+    "matches": [
+      "0xf704"
+    ]
+  },
+  "LANGUAGE_FRENCH": {
+    "resolve": {
+      "glyph": "0xf705"
+    },
+    "matches": [
+      "0xf705"
+    ]
+  },
+  "LANGUAGE_GERMAN": {
+    "resolve": {
+      "glyph": "0xf706"
+    },
+    "matches": [
+      "0xf706"
+    ]
+  },
+  "LANGUAGE_SPANISH": {
+    "resolve": {
+      "glyph": "0xf707"
+    },
+    "matches": [
+      "0xf707"
+    ]
+  },
+  "LANGUAGE_PORTUGUESE": {
+    "resolve": {
+      "glyph": "0xf70c"
+    },
+    "matches": [
+      "0xf70c"
+    ]
+  },
+  "LANGUAGE_ITALIAN": {
+    "resolve": {
+      "glyph": "0xf708"
+    },
+    "matches": [
+      "0xf708"
+    ]
+  },
+  "LANGUAGE_DUTCH": {
+    "resolve": {
+      "glyph": "0xf70b"
+    },
+    "matches": [
+      "0xf70b"
+    ]
+  },
+  "LANGUAGE_RUSSIAN": {
+    "resolve": {
+      "glyph": "0xf70d"
+    },
+    "matches": [
+      "0xf70d"
+    ]
+  },
+  "LANGUAGE_ARABIC": {
+    "resolve": {
+      "glyph": "0xf719"
+    },
+    "matches": [
+      "0xf719"
+    ]
+  },
+  "LANGUAGE_CHINESE_SIMPLIFIED": {
+    "resolve": {
+      "glyph": "0xf709"
+    },
+    "matches": [
+      "0xf709"
+    ]
+  },
+  "LANGUAGE_CHINESE_TRADITIONAL": {
+    "resolve": {
+      "glyph": "0xf710"
+    },
+    "matches": [
+      "0xf710"
+    ]
+  },
+  "LANGUAGE_KOREAN": {
+    "resolve": {
+      "glyph": "0xf70a"
+    },
+    "matches": [
+      "0xf70a"
+    ]
+  },
+  "LANGUAGE_JAPANESE": {
+    "resolve": {
+      "glyph": "0xf703"
+    },
+    "matches": [
+      "0xf703"
+    ]
+  },
+  "LANGUAGE_TURKISH": {
+    "resolve": {
+      "glyph": "0xf70f"
+    },
+    "matches": [
+      "0xf70f"
+    ]
+  },
+  "LANGUAGE_DANISH": {
+    "resolve": {
+      "glyph": "0xf716"
+    },
+    "matches": [
+      "0xf716"
+    ]
+  },
+  "LANGUAGE_NORWEGIAN": {
+    "resolve": {
+      "glyph": "0xf717"
+    },
+    "matches": [
+      "0xf717"
+    ]
+  },
+  "LANGUAGE_SWEDISH": {
+    "resolve": {
+      "glyph": "0xf714"
+    },
+    "matches": [
+      "0xf714"
+    ]
+  },
+  "LANGUAGE_FINNISH": {
+    "resolve": {
+      "glyph": "0xf718"
+    },
+    "matches": [
+      "0xf718"
+    ]
+  },
+  "LANGUAGE_POLISH": {
+    "resolve": {
+      "glyph": "0xf713"
+    },
+    "matches": [
+      "0xf713"
+    ]
+  },
+  "LANGUAGE_HUNGARIAN": {
+    "resolve": {
+      "glyph": "0xf712"
+    },
+    "matches": [
+      "0xf712"
+    ]
+  },
+  "LANGUAGE_CZECH": {
+    "resolve": {
+      "glyph": "0xf711"
+    },
+    "matches": [
+      "0xf711"
+    ]
+  },
+  "LANGUAGE_SLOVAK": {
+    "resolve": {
+      "glyph": "0xf715"
+    },
+    "matches": [
+      "0xf715"
+    ]
+  },
+  "LANGUAGE_UKRAINIAN": {
+    "resolve": {
+      "glyph": "0xf71c"
+    },
+    "matches": [
+      "0xf71c"
+    ]
+  },
+  "LANGUAGE_LITHUANIAN": {
+    "resolve": {
+      "glyph": "0xf71b"
+    },
+    "matches": [
+      "0xf71b"
+    ]
+  },
+  "LANGUAGE_GREEK": {
+    "resolve": {
+      "glyph": "0xf71a"
+    },
+    "matches": [
+      "0xf71a"
+    ]
+  },
+  "LANGUAGE_THAI": {
+    "resolve": {
+      "glyph": "0xf70e"
+    },
+    "matches": [
+      "0xf70e"
+    ]
+  },
+  "LANGUAGE_PERSIAN": {
+    "resolve": {
+      "glyph": "0xf71d"
+    },
+    "matches": [
+      "0xf71d"
+    ]
+  },
+  "LANGUAGE_INDONESIAN": {
+    "resolve": {
+      "glyph": "0xf71e"
+    },
+    "matches": [
+      "0xf71e"
+    ]
+  },
+  "LANGUAGE_ROMANIAN": {
+    "resolve": {
+      "glyph": "0xf71f"
+    },
+    "matches": [
+      "0xf71f"
+    ]
+  },
+  "LANGUAGE_VIETNAMESE": {
+    "resolve": {
+      "glyph": "0xf720"
+    },
+    "matches": [
+      "0xf720"
+    ]
+  },
+  "LANGUAGE_HEBREW": {
+    "resolve": {
+      "glyph": "0xf721"
+    },
+    "matches": [
+      "0xf721"
+    ]
+  },
+  "LANGUAGE_LATVIAN": {
+    "resolve": {
+      "glyph": "0xf722"
+    },
+    "matches": [
+      "0xf722"
+    ]
+  },
+  "LANGUAGE_BULGARIAN": {
+    "resolve": {
+      "glyph": "0xf723"
+    },
+    "matches": [
+      "0xf723"
+    ]
+  },
+  "LANGUAGE_SERBIAN": {
+    "resolve": {
+      "glyph": "0xf724"
+    },
+    "matches": [
+      "0xf724"
+    ]
+  },
+  "LANGUAGE_KAZAKH": {
+    "resolve": {
+      "glyph": "0xf725"
+    },
+    "matches": [
+      "0xf725"
+    ]
+  },
+  "SCENE_ADVANCED_AUTO": {
+    "resolve": {
+      "glyph": "0xf279"
+    },
+    "matches": [
+      "0xf279"
+    ]
+  },
+  "SCENE_PORTRAIT": {
+    "resolve": {
+      "glyph": "0xf00e"
+    },
+    "matches": [
+      "0xf00e"
+    ]
+  },
+  "SCENE_PORTRAIT_ENHANCER": {
+    "resolve": {
+      "glyph": "0xf00f"
+    },
+    "matches": [
+      "0xf00f"
+    ]
+  },
+  "SCENE_LANDSCAPE": {
+    "resolve": {
+      "glyph": "0xf010"
+    },
+    "matches": [
+      "0xf010"
+    ]
+  },
+  "SCENE_SPORT": {
+    "resolve": {
+      "glyph": "0xf011"
+    },
+    "matches": [
+      "0xf011"
+    ]
+  },
+  "SCENE_NIGHT": {
+    "resolve": {
+      "glyph": "0xf012"
+    },
+    "matches": [
+      "0xf012"
+    ]
+  },
+  "SCENE_NIGHT_TRIPOD": {
+    "resolve": {
+      "glyph": "0xf013"
+    },
+    "matches": [
+      "0xf013"
+    ]
+  },
+  "SCENE_FIREWORKS": {
+    "resolve": {
+      "glyph": "0xf014"
+    },
+    "matches": [
+      "0xf014"
+    ]
+  },
+  "SCENE_SUNSET": {
+    "resolve": {
+      "glyph": "0xf015"
+    },
+    "matches": [
+      "0xf015"
+    ]
+  },
+  "SCENE_SNOW": {
+    "resolve": {
+      "glyph": "0xf016"
+    },
+    "matches": [
+      "0xf016"
+    ]
+  },
+  "SCENE_BEACH": {
+    "resolve": {
+      "glyph": "0xf017"
+    },
+    "matches": [
+      "0xf017"
+    ]
+  },
+  "SCENE_UNDERWATER": {
+    "resolve": {
+      "glyph": "0xf01d"
+    },
+    "matches": [
+      "0xf01d"
+    ]
+  },
+  "SCENE_PARTY": {
+    "resolve": {
+      "glyph": "0xf018"
+    },
+    "matches": [
+      "0xf018"
+    ]
+  },
+  "SCENE_FLOWER": {
+    "resolve": {
+      "glyph": "0xf019"
+    },
+    "matches": [
+      "0xf019"
+    ]
+  },
+  "SCENE_TEXT": {
+    "resolve": {
+      "glyph": "0xf01a"
+    },
+    "matches": [
+      "0xf01a"
+    ]
+  },
+  "FACE_DETECTION": {
+    "resolve": {
+      "vector": "0xff000420"
+    },
+    "matches": [
+      "0xff000420"
+    ]
+  }
+}

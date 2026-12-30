@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Heap blocks from the camera's own allocator (located malloc and free), switched on at boot: X-Processor Pro and 4 bodies whose wiring selects it.",
+  "prefix": "FM_Memory",
+  "stock_package": "target"
+}

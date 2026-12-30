@@ -1,0 +1,4 @@
+{
+  "prefix": "fast_clarity_xp4",
+  "generate": [{"script": "kernel.py", "target": true}]
+}

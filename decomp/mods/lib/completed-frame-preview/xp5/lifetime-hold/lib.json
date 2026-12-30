@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 completed-frame preview, retreat variant: the lease is held with lib/lifetime, so the SD card loader's guard drains the preview (FM_FramePreviewXp5_retreat) before it restores the hooks.",
+  "prefix": "FM_FramePreview",
+  "stock_package": "target"
+}

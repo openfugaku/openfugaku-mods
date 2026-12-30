@@ -1,0 +1,4 @@
+{
+  "name": "image-merge-x70-core-test",
+  "description": "Offline ARM entry points for native image geometry ABI tests"
+}

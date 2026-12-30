@@ -1,0 +1,168 @@
+{
+  "name": "custom-settings-bkt",
+  "unported": {"xe3-132": "The X-E3 native custom-setting bracket menu and capture bindings are not mapped."},
+  "description": "One shutter press develops one JPEG per selected custom setting",
+  "feature": {
+    "key": 40
+  },
+  "sources": [
+    "capture.c",
+    "capture_hooks.S",
+    "drive_x70.c",
+    "menu.c",
+    "settings.c"
+  ],
+  "libs": [
+    "actions",
+    "cardio",
+    "custom-settings",
+    "drive-modes",
+    "event",
+    "work", "lifetime/work",
+    "films/picker",
+    "menu",
+    "menu/card-pages",
+    "menu-shooting",
+    "menu-text",
+    "menu-tree",
+    "settings",
+    "spare-memory",
+    "still-passes",
+    "stock-settings",
+    "features"
+  ],
+  "symbols": [
+    "configuration_read_65c",
+    "configuration_read_664",
+    "configuration_read_678",
+    "conversion_read_value_0d",
+    "current_frame_control",
+    "record_controller_state",
+    "record_allocate_capture_handles",
+    "record_apply_handle_configuration",
+    "record_select_capture_handles",
+    "record_finish_capture_category",
+    "record_current_prepare_capture_operation",
+    "record_snapshot_options",
+    "record_current_capture",
+    "rec_merge_work_resources",
+    "ui_input_set_cont_mode",
+    "ui_input_settings",
+    "ui_caller_0107f668_helper_3"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/settings.c",
+      "xpp/menu.c"
+    ],
+    "libs": [
+      "event",
+      "development",
+      "setting-bracket",
+      "setting-bracket/badge",
+      "libc",
+      "menu",
+      "drive-modes",
+      "settings",
+      "xpp-settings",
+      "xpp-icons"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank0_mirror"
+      ]
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xpp/settings.c",
+      "xpp/menu.c"
+    ],
+    "libs": [
+      "event",
+      "development",
+      "setting-bracket",
+      "setting-bracket/badge",
+      "libc",
+      "menu",
+      "drive-modes",
+      "settings",
+      "xpp-settings",
+      "xpp-icons"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank0_mirror"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xs10-311": {
+      "sources": [
+        "xpp/settings.c",
+        "xpp/menu.c"
+      ],
+      "libs": [
+        "event",
+        "development",
+        "setting-bracket",
+        "libc",
+        "menu",
+        "settings",
+        "xpp-settings"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    },
+    "gfx100s-213": {
+      "sources": [
+        "xpp/settings.c",
+        "xpp/menu.c"
+      ],
+      "libs": [
+        "event",
+        "development",
+        "setting-bracket",
+        "picture-naming",
+        "libc",
+        "menu",
+        "drive-modes",
+        "settings",
+        "xpp-settings"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  },
+  "target_requires_mods": {
+    "x70-110": [
+      "recipes"
+    ]
+  }
+}

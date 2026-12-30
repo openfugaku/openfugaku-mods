@@ -1,0 +1,41 @@
+{
+  "core_rows": {
+    "sources": ["core_rows.c"],
+    "includes": [
+      "host",
+      "../include",
+      "../../row-crew/include",
+      "../../core-jobs/include",
+      "../../core-jobs/handshake/include",
+      "../../core1-caches/include",
+      "../../caches/include"
+    ],
+    "flags": ["-std=gnu99", "-O2", "-Wall", "-Wextra", "-Werror", "-Wno-int-to-pointer-cast"]
+  },
+  "tiles": {
+    "sources": ["tiles_check.c", "../../band-plan/band_plan.c"],
+    "includes": [
+      "host",
+      "../include",
+      "../../band-plan/include",
+      "../../cache-copy/include",
+      "../../capture-progress/include",
+      "../../core-jobs/include", "../../core-jobs/handshake/include",
+      "../../core1-caches/include",
+      "../../caches/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-pointer-to-int-cast",
+      "-Wno-unused-function",
+      "-DFM_PLANE_BANDS_ALTERNATE=0",
+      "-pthread"
+    ],
+    "libraries": ["pthread"]
+  }
+}

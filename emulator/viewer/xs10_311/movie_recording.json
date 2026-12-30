@@ -1,0 +1,42 @@
+{
+  "mali_v61": {
+    "base": 4292870144,
+    "irq": 138,
+    "ticks": 1000,
+    "queues": 268931072,
+    "h264": {
+      "width": 1920,
+      "height": 1080,
+      "level": 42
+    },
+    "stop_state_change": true,
+    "go_state_change": true,
+    "decode": true
+  },
+  "movdc_packed10": true,
+  "recc_movie_raw": {
+    "address": 1073741824,
+    "pitch": 13824,
+    "site": [
+      0,
+      0
+    ]
+  },
+  "storage_dma_audio": {
+    "channels": [
+      4,
+      7,
+      8
+    ],
+    "bytes_per_second": 384000,
+    "irq_at_end": true
+  },
+  "frame_start_pulse": true,
+  "basis": {
+    "mali_v61": "reviewed",
+    "movdc_packed10": "reviewed",
+    "recc_movie_raw": "reviewed",
+    "storage_dma_audio": "reviewed",
+    "frame_start_pulse": "reviewed"
+  }
+}

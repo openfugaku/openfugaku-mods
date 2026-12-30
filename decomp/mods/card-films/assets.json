@@ -1,0 +1,9 @@
+{
+  "prefix": "card_films",
+  "blobs": [
+    {
+      "name": "leica_x",
+      "file": "builtin/leica-x/FUJIMOD/FILMS/213LEICA.JSN"
+    }
+  ]
+}

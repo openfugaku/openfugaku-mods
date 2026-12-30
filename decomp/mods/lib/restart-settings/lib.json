@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Stock settings survive restarts that skip stock's POWER shutdown",
+  "prefix": "FM_RestartSettings"
+}

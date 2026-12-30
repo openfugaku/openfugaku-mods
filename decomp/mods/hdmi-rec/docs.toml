@@ -1,0 +1,16 @@
+manual_page = 'hdmi-output'
+
+[[feature]]
+id = 'hdmi_output'
+menu = 'hdmi_rec_behavior_item'
+group = 'videography'
+order = 30
+icon = 'hdmi'
+summary = 'Display the shooting view on an HDMI device.'
+
+[[card]]
+menu = 'hdmi_rec_behavior_item'
+summary = 'Choose whether an HDMI device shows the shooting view or playback only.'
+[card.choices]
+'LIVE VIEW' = 'The HDMI device shows the shooting view.'
+'PLAYBACK ONLY' = 'The HDMI device shows playback only, as on an unmodified camera.'

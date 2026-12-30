@@ -1,0 +1,4 @@
+/* Public ID, adapter, menu item, label resource, Q records, capacity, assignments.
+ * The ids are existing actions (actions.generated.h); this mod is never shipped. */
+ACTION(SURROUND_VIEW, value_binding, qfn_test_value_item, qfn_value_label, value_records, 3, X70_QFN_ASSIGN_BOTH)
+ACTION(FRAMING_GUIDELINE, action_binding, qfn_test_action_item, qfn_action_label, 0, 0, X70_QFN_ASSIGN_FN)

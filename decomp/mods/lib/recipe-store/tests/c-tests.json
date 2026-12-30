@@ -1,0 +1,19 @@
+{
+  "recipe-store": {
+    "sources": [
+      "recipe_store_check.c",
+      "../recipe_store.c"
+    ],
+    "includes": [
+      "../include",
+      "../../focal-editor/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "The badge of a bracket of custom settings, on the canvas of stock's BKT badges.",
+  "prefix": "FM_SettingBracket",
+  "tests": ["tests/test_badge.py"]
+}

@@ -1,0 +1,44 @@
+{
+ "firmware_sha256": "414a5ddec3c858c24e0193f0a1c0e7720b95dc6f7d47422b60030c06a165db84",
+ "stock_selector": {
+  "transfer_clock_divider": 4,
+  "ram_edits": [
+   {
+    "address": 11748,
+    "old": 4181722720,
+    "new": 3533963264,
+    "what": "reviewed"
+   }
+  ],
+  "cleared": [
+   {
+    "address": 266240,
+    "size": 221472,
+    "what": "reviewed"
+   },
+   {
+    "address": 99233792,
+    "size": 16719872,
+    "what": "reviewed"
+   }
+  ]
+ },
+ "evidence": {
+  "secondary_entry": {
+   "address": "0x21cc",
+   "words": [
+    "0x58001420",
+    "0xf9400000",
+    "0xf100041f",
+    "0x540002e0"
+   ],
+   "selector_literal": "0x2450"
+  },
+  "section_decode": {
+   "address": "0x2d78",
+   "section": 6,
+   "destination_load": "0x2de4",
+   "call": "0x27e0"
+  }
+ }
+}

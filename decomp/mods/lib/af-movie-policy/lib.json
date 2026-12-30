@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Pure Movie AF-C cadence arrival-skip and standby-glide policy.",
+  "flags": "-std=gnu99 -ffreestanding"
+}

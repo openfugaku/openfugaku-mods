@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "firmware_id": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "facts": {
+    "focalized_ui_view_arena_bytes": {
+      "value": 40960,
+      "kind": "allocation-policy"
+    },
+    "focalized_ui_heading_mode_auto": {
+      "value": 0,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_advanced_sr_auto": {
+      "value": 1,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_portrait": {
+      "value": 5,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_landscape": {
+      "value": 8,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_sport": {
+      "value": 11,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_special_first": {
+      "value": 14,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_special_second": {
+      "value": 15,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_panorama": {
+      "value": 29,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_multiple_exposure": {
+      "value": 31,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_advanced_filter": {
+      "value": 32,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_program_first": {
+      "value": 33,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_shutter_priority": {
+      "value": 34,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_aperture_priority": {
+      "value": 35,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_manual": {
+      "value": 36,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_program_second": {
+      "value": 37,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_mode_movie": {
+      "value": 44,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_variant_first": {
+      "value": 4,
+      "kind": "stock-value"
+    },
+    "focalized_ui_heading_variant_count": {
+      "value": 3,
+      "kind": "stock-value"
+    },
+    "focalized_ui_gvff_magic": {
+      "value": 1179014727,
+      "kind": "resource-format"
+    },
+    "focalized_ui_gvff_solid_paint": {
+      "value": 6912,
+      "kind": "resource-format"
+    },
+    "focalized_ui_vector_namespace_mask": {
+      "value": 4278190080,
+      "kind": "resource-format"
+    },
+    "focalized_ui_calendar_event_tag": {
+      "value": 16973824,
+      "kind": "stock-value"
+    },
+    "focalized_ui_zone_home_offset": {
+      "value": 70624,
+      "kind": "stock-layout"
+    },
+    "focalized_ui_zone_destination_offset": {
+      "value": 70632,
+      "kind": "stock-layout"
+    },
+    "focalized_ui_cpu0_debug_identity": {
+      "value": 16387,
+      "kind": "hardware-identity"
+    },
+    "focalized_ui_playback_root_address": {
+      "value": 10994376,
+      "kind": "stock-address"
+    },
+    "focalized_ui_playback_execution_accepted": {
+      "value": 2,
+      "kind": "stock-value"
+    },
+    "focalized_ui_input_key_power": {
+      "value": 6,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_ok": {
+      "value": 1,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_up": {
+      "value": 2,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_down": {
+      "value": 3,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_left": {
+      "value": 4,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_right": {
+      "value": 5,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_disp_back": {
+      "value": 9,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_s1": {
+      "value": 7,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_r1_s1": {
+      "value": 530,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_s2": {
+      "value": 8,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_r1_s2": {
+      "value": 531,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_r2_s1": {
+      "value": 532,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_r2_s2": {
+      "value": 533,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_cmdl_left": {
+      "value": 43,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_cmdl_right": {
+      "value": 44,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_q": {
+      "value": 49,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_play": {
+      "value": 11,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_drive": {
+      "value": 23,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_af_ae_lock": {
+      "value": 529,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_function": {
+      "value": 39,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_function2": {
+      "value": 550,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_delete": {
+      "value": 557,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_eye_sensor": {
+      "value": 50,
+      "kind": "stock-key"
+    },
+    "focalized_ui_input_key_view": {
+      "value": 548,
+      "kind": "stock-key"
+    },
+    "focalized_ui_record_executor_accepted": {
+      "value": 2,
+      "kind": "stock-value"
+    },
+    "focalized_ui_record_executor_completed": {
+      "value": 4294967295,
+      "kind": "stock-value"
+    },
+    "focalized_ui_ui_event_q_hold": {
+      "value": 2576,
+      "kind": "stock-value"
+    },
+    "focalized_ui_key_lock_timer_offset": {
+      "value": 50680,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_q_edit_offset": {
+      "value": 53700,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_playback_busy_offset": {
+      "value": 50424,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_live_leave_event": {
+      "value": 17,
+      "kind": "stock-value"
+    },
+    "focalized_ui_live_commit_kind": {
+      "value": 31,
+      "kind": "stock-value"
+    },
+    "focalized_ui_live_restore_kind": {
+      "value": 28,
+      "kind": "stock-value"
+    },
+    "focalized_ui_live_snapshot_offset": {
+      "value": 49392,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_live_snapshot_setting_offset": {
+      "value": 49396,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_live_snapshot_origin_offset": {
+      "value": 49404,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "focalized_ui_custom_wb_substate": {
+      "value": 15,
+      "kind": "stock-value"
+    },
+    "focalized_ui_live_beep_call": {
+      "value": 6,
+      "kind": "stock-value"
+    },
+    "focalized_ui_input_commit_snapshot": {
+      "value": 0,
+      "kind": "stock-value"
+    },
+    "focalized_ui_focus_area_function_key": {
+      "value": 565,
+      "kind": "stock-value"
+    },
+    "focalized_ui_direction_refresh_event": {
+      "value": 2368,
+      "kind": "stock-value"
+    },
+    "focalized_ui_direction_refresh_follow_event": {
+      "value": 1289,
+      "kind": "stock-value"
+    },
+    "focalized_ui_rail_single_shot_category": {
+      "value": 34471936,
+      "kind": "stock-value"
+    },
+    "focalized_ui_rail_continuous_shot_category": {
+      "value": 33751040,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_setting": {
+      "value": 20,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_35_step": {
+      "value": 1,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_50_step": {
+      "value": 2,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_26_art": {
+      "value": 4278190111,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_38_art": {
+      "value": 4278190112,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_35_art": {
+      "value": 4278190113,
+      "kind": "stock-value"
+    },
+    "focalized_ui_teleconverter_50_art": {
+      "value": 4278190114,
+      "kind": "stock-value"
+    },
+    "focalized_ui_lens_conversion_setting": {
+      "value": 33,
+      "kind": "stock-value"
+    },
+    "focalized_ui_lens_conversion_wide": {
+      "value": 1,
+      "kind": "stock-value"
+    },
+    "focalized_ui_lens_conversion_art": {
+      "value": 4278190311,
+      "kind": "stock-value"
+    },
+    "focalized_ui_touch_panel": {
+      "value": 1,
+      "kind": "body-control"
+    },
+    "focalized_ui_focal_owned_controllers": {
+      "value": 1,
+      "kind": "body-policy"
+    },
+    "focalized_ui_quick_menu_position": {
+      "value": 885,
+      "kind": "stock-value"
+    },
+    "focalized_ui_ui_event_fn_hold": {
+      "value": 2575,
+      "kind": "stock-value"
+    },
+    "focalized_ui_fn_request_flags_offset": {
+      "value": 53660,
+      "kind": "stock-value"
+    },
+    "focalized_ui_fn_hold_lock_selector": {
+      "value": 327,
+      "kind": "stock-value"
+    },
+    "focalized_ui_rail_direction_offset": {
+      "value": 69896,
+      "kind": "stock-value"
+    },
+    "focalized_ui_focus_grid_x": {
+      "value": 27382268,
+      "kind": "stock-value"
+    },
+    "focalized_ui_focus_grid_y": {
+      "value": 27382648,
+      "kind": "stock-value"
+    },
+    "focalized_ui_fn_cycle_return": {
+      "value": 17248432,
+      "kind": "stock-value"
+    },
+    "focalized_ui_setup_controller_ready": {
+      "value": 2,
+      "kind": "stock-value"
+    },
+    "focalized_ui_pc_save_origin_offset": {
+      "value": 52776,
+      "kind": "stock-value"
+    },
+    "focalized_ui_pc_save_playback_entry": {
+      "value": 16405520,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wlan_function_offset": {
+      "value": 67152,
+      "kind": "stock-value"
+    },
+    "focalized_ui_pc_profiles_pointer": {
+      "value": 25027668,
+      "kind": "stock-value"
+    },
+    "focalized_ui_pc_camera_snapshot": {
+      "value": 22898252,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wps_presentation_address": {
+      "value": 23207632,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wireless_peer_pointer": {
+      "value": 13040748,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wireless_confirm_offset": {
+      "value": 53460,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wireless_count_pointer": {
+      "value": 12987856,
+      "kind": "stock-value"
+    },
+    "focalized_ui_wireless_count_offset": {
+      "value": 3298,
+      "kind": "stock-value"
+    },
+    "focalized_ui_network_parameters_pointer": {
+      "value": 12981136,
+      "kind": "stock-value"
+    },
+    "focalized_ui_network_identity_pointer": {
+      "value": 13033640,
+      "kind": "stock-value"
+    },
+    "focalized_ui_network_mac_offset": {
+      "value": 348,
+      "kind": "stock-value"
+    },
+    "focalized_ui_network_ssid_offset": {
+      "value": 68528,
+      "kind": "stock-value"
+    },
+    "focalized_ui_raw_cursor_role": {
+      "value": 68,
+      "kind": "stock-value"
+    },
+    "focalized_ui_raw_settings_scene": {
+      "value": 374,
+      "kind": "stock-value"
+    },
+    "focalized_ui_raw_update_address": {
+      "value": 17258888,
+      "kind": "stock-value"
+    },
+    "focalized_ui_raw_first_setting": {
+      "value": 779,
+      "kind": "stock-value"
+    },
+    "focalized_ui_raw_edit_buffer_address": {
+      "value": 13388960,
+      "kind": "stock-value"
+    },
+    "focalized_ui_rotate_scene": {
+      "value": 296,
+      "kind": "stock-value"
+    },
+    "focalized_ui_rotate_setting": {
+      "value": 821,
+      "kind": "stock-value"
+    },
+    "focalized_ui_crop_open_address": {
+      "value": 16475048,
+      "kind": "stock-value"
+    },
+    "focalized_ui_crop_scene": {
+      "value": 298,
+      "kind": "stock-value"
+    },
+    "focalized_ui_crop_setting": {
+      "value": 830,
+      "kind": "stock-value"
+    },
+    "focalized_ui_resize_open_address": {
+      "value": 16859776,
+      "kind": "stock-value"
+    },
+    "focalized_ui_resize_scene": {
+      "value": 326,
+      "kind": "stock-value"
+    },
+    "focalized_ui_resize_setting": {
+      "value": 834,
+      "kind": "stock-value"
+    },
+    "focalized_ui_slide_show_open_address": {
+      "value": 16420920,
+      "kind": "stock-value"
+    },
+    "focalized_ui_slide_show_scene": {
+      "value": 294,
+      "kind": "stock-value"
+    },
+    "focalized_ui_slide_show_setting": {
+      "value": 774,
+      "kind": "stock-value"
+    },
+    "focalized_ui_print_order_open_address": {
+      "value": 16435136,
+      "kind": "stock-value"
+    },
+    "focalized_ui_print_order_scene": {
+      "value": 314,
+      "kind": "stock-value"
+    },
+    "focalized_ui_print_order_setting": {
+      "value": 822,
+      "kind": "stock-value"
+    },
+    "focalized_ui_print_order_copies_offset": {
+      "value": 74308,
+      "kind": "stock-value"
+    },
+    "focalized_ui_print_order_total_address": {
+      "value": 26244508,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_open_address": {
+      "value": 16423180,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_setting": {
+      "value": 812,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_picker_scene": {
+      "value": 291,
+      "kind": "stock-value"
+    },
+    "focalized_ui_image_search_create_execution": {
+      "value": 644,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_filter_ready_scene": {
+      "value": 286,
+      "kind": "stock-value"
+    },
+    "focalized_ui_image_search_active_offset": {
+      "value": 63648,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_active_offset": {
+      "value": 63512,
+      "kind": "stock-value"
+    },
+    "focalized_ui_image_search_result_scene": {
+      "value": 328,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_grid_pointer": {
+      "value": 12987856,
+      "kind": "stock-value"
+    },
+    "focalized_ui_date_search_grid_offset": {
+      "value": 588,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_chooser_scene": {
+      "value": 331,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_finish_address": {
+      "value": 16900184,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_index_offset": {
+      "value": 63700,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_select_all_request": {
+      "value": 17173628,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_counts_pointer": {
+      "value": 13260680,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_preview_end": {
+      "value": 16900088,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_pending_offset": {
+      "value": 50424,
+      "kind": "stock-value"
+    },
+    "focalized_ui_photobook_erase_request": {
+      "value": 17173144,
+      "kind": "stock-value"
+    },
+    "focalized_ui_q_photometry_setting": {
+      "value": 640,
+      "kind": "stock-value"
+    },
+    "focalized_ui_q_iso_setting": {
+      "value": 473,
+      "kind": "stock-value"
+    },
+    "focalized_ui_q_alternate_style_setting": {
+      "value": 458,
+      "kind": "stock-value"
+    },
+    "focalized_ui_fn_title_choice_offset": {
+      "value": 53696,
+      "kind": "stock-value"
+    }
+  }
+}

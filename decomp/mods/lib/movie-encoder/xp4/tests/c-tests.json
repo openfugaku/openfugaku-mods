@@ -1,0 +1,32 @@
+{
+  "movie_encoder_xp4": {
+    "sources": ["../movie_encoder.c", "movie_encoder_xp4_check.c"],
+    "includes": ["host", "../include", "../../include"],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-DFM_MOVIE_ENCODER_XP4_TYPE_OFFSET=0xa8c",
+      "-DFM_MOVIE_ENCODER_XP4_FULL_HD_TYPE=1",
+      "-DFM_MOVIE_ENCODER_XP4_UHD_FIRST_TYPE=4",
+      "-DFM_MOVIE_ENCODER_XP4_UHD_LAST_TYPE=7"
+    ]
+  },
+  "movie_encoder_xp4_xt3": {
+    "sources": ["../movie_encoder.c", "movie_encoder_xp4_check.c"],
+    "includes": ["host", "../include", "../../include"],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-DFM_MOVIE_ENCODER_XP4_TYPE_OFFSET=0xa00",
+      "-DFM_MOVIE_ENCODER_XP4_FULL_HD_TYPE=3",
+      "-DFM_MOVIE_ENCODER_XP4_UHD_FIRST_TYPE=1",
+      "-DFM_MOVIE_ENCODER_XP4_UHD_LAST_TYPE=2"
+    ]
+  }
+}

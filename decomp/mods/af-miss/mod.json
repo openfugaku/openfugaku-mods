@@ -1,0 +1,8 @@
+{
+  "name": "af-miss",
+  "layer": "feature",
+  "description": "AF MISS: where the lens goes when single autofocus finds nothing, on bodies whose stock camera moves it",
+  "feature": {
+    "key": 11
+  }
+}

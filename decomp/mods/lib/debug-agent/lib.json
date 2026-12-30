@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "Remote debugging service: authenticated memory, call, SD card file and shell requests over the camera's network, and trial, confirmation and rollback of the mod payload it starts",
+  "tests": ["tests/test_protocol.py", "tests/test_wireless_binding.py"],
+  "private_include_dirs": ["private"],
+  "flags": "-std=gnu99 -Os -mgeneral-regs-only"
+}

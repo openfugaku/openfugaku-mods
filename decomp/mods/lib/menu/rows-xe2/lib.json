@@ -1,0 +1,11 @@
+{
+  "description": "X-E2 and X-E2S stock menu rows, option captions, and tab rails.",
+  "libs": [
+    "menu",
+    "resources",
+    "resources/qfn-stock"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

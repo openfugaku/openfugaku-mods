@@ -1,0 +1,16 @@
+{
+  "firmware": "xpro1-382",
+  "firmware_sha256": "709e26f6dd77e922660010628fb20937b269be871b188b8810eb2cb4d5d33236",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xpro1-382": {
+      "headers": [],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xpro1-382/facts.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xpro1-382/facts.generated.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose exposure during an interval timer run is not located: stock's exposure.",
+  "flags": "-std=gnu99 -ffreestanding"
+}

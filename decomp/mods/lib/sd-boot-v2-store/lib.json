@@ -1,0 +1,11 @@
+{
+  "description": "Atomic OTA card store: A/B manifests, replace recovery, resumable downloads, mark-and-sweep eviction, boot state, boot health and stage-2 chaining over injected file and SHA-256 operations.",
+  "libs": [
+    "settings",
+    "sd-boot-v2-documents",
+    "sd-boot-v2-health",
+    "boot-message",
+    "libc"
+  ],
+  "flags": "-std=gnu99 -O2"
+}

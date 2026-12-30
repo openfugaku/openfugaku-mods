@@ -1,0 +1,21 @@
+{
+  "stock_resources_xp5_glyphs": {
+    "sources": [
+      "check.c",
+      "../glyphs.c",
+      "../../../../glyphs/glyphs.c",
+      "../../../../glyphs/wants.c"
+    ],
+    "includes": [
+      "../../../include",
+      "../../../../glyphs/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DX70_GLYPHS_EXTERNAL_PAGES=1"
+    ]
+  }
+}

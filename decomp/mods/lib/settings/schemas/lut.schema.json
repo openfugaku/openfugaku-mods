@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_lut",
+  "x-output-basename": "lut.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "active": {"type": "string", "maxLength": 19, "default": ""},
+    "held": {"type": "string", "maxLength": 19, "default": ""},
+    "preview": {"type": "string", "enum": ["standard", "full"], "default": "full"},
+    "still_max": {"type": "boolean", "default": false},
+    "opacity": {"type": "integer", "minimum": 0, "maximum": 100, "default": 100},
+    "slots": {
+      "type": "array",
+      "maxItems": 7,
+      "items": {"type": "string", "maxLength": 19, "default": ""}
+    },
+    "slot_opacity": {
+      "type": "array",
+      "maxItems": 7,
+      "items": {"type": "integer", "minimum": 0, "maximum": 100, "default": 100}
+    },
+    "per_lut_opacity": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {"type": "string", "maxLength": 22, "default": ""}
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

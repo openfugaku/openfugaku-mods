@@ -1,0 +1,8 @@
+{
+  "layer": "interface",
+  "description": "Run one bounded job of a build-declared program on the image processor's DSP, naming up front the memory it may use, and learn how it ended.",
+  "prefix": "FM_DspJobs",
+  "events": [
+    "FM_DspJobsChanged"
+  ]
+}

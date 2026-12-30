@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_driver",
+  "generate": [{"script": "gen_target_facts.py", "target": true}]
+}

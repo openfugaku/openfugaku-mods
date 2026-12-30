@@ -1,0 +1,9 @@
+{
+  "rows": {
+    "sources": ["rows_check.c"],
+    "includes": ["host", "../../lib/bindings/include", "../../lib/actions/include", "../../lib/menu-tree/include",
+                 "../../include", "../../lib/event/include", "../../lib/stock-menu/include",
+                 "../../lib/menu-kind/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-unused-parameter", "-Wno-missing-field-initializers"]
+  }
+}

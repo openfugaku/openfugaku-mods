@@ -1,0 +1,8 @@
+{
+  "gate": {
+    "sources": ["gate_check.c", "../gate.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

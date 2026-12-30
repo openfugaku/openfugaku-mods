@@ -1,0 +1,5 @@
+{
+  "name": "focalized-ui-input-profile-probe",
+  "description": "Emulator fixture: capture native menu observer inputs for Focalized UI key mapping.",
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16 -Wno-missing-braces"
+}

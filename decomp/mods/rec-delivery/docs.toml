@@ -1,0 +1,46 @@
+manual_page = 'companion-app-setup'
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP']
+page = 'companion-app-setup'
+summary = "Pair with Fujimod Companion and send new photos to the phone."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'SCAN QR CODE']
+page = 'companion-app-setup'
+summary = "Scan the pairing code shown in Fujimod Companion."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'PAIRED PHONE']
+page = 'companion-app-setup'
+summary = "Show the hotspot name of the paired phone."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'CONNECT NOW']
+page = 'companion-app-setup'
+summary = "Join the phone's hotspot and check that the phone answers."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'TRANSFER STATUS']
+page = 'companion-app-setup'
+summary = "Show the state of the transfer."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'AUTO IMAGE TRANSFER']
+page = 'companion-app-setup'
+summary = "Send each new JPEG to the paired phone."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'QUEUED IMAGES']
+page = 'companion-app-setup'
+summary = "Show how many photos are waiting to be sent."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'CANCEL QUEUED ITEMS']
+page = 'companion-app-setup'
+summary = "Stop sending the photos that are waiting. The photos stay on the SD card."
+
+[[manual_row]]
+path = ['SET-UP', 'COMPANION APP SETUP', 'FORGET PHONE']
+page = 'companion-app-setup'
+summary = "Remove the pairing with the phone."

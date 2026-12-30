@@ -1,0 +1,155 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "$id": "settings_controls_quick_menu",
+  "properties": {
+    "1": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "2": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "3": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "4": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "5": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "6": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "7": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "8": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "9": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "10": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "11": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "12": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "13": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "14": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "15": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    },
+    "16": {
+      "type": "string",
+      "enum": [
+        "unset"
+      ],
+      "default": "unset",
+      "js2cType": "x70_action_t",
+      "x-action": true
+    }
+  }
+}

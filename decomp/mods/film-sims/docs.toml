@@ -1,0 +1,59 @@
+manual_page = 'film-simulation'
+
+[[feature]]
+id = 'film_simulation'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x16
+title = 'FILM SIMULATION'
+group = 'recipes'
+order = 20
+icon = 'film'
+summary = 'Simulate the effects of additional types of film. Create your own film simulations in EDIT/SAVE FILM SIMULATION.'
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x16
+primary = true
+choices = ['ETERNA/CINEMA', 'ETERNA BLEACH BYPASS', 'CLASSIC Neg.',
+           'NOSTALGIC Neg.', 'REALA ACE', 'Neutral']
+icons = ['eterna', 'bleach-bypass', 'classic-neg', 'nostalgic-neg', 'reala-ace', '']
+
+[[card]]
+id = 'film_simulation'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x16
+manual = 'menu_shooting/film_simulation'
+changes = 'Adds ETERNA, Classic Negative, Neutral and approximations of three film simulations from newer cameras, and films saved on the memory card. Monochrome and SEPIA move to the end of the list.'
+
+[[card]]
+menu = 'film_icons_item'
+targets = ['x70-110']
+summary = 'Choose the artwork of every film simulation icon: the FILM SIMULATION list and its menu row, the Q menu, RECIPES, the film editor, card films and the shooting display.'
+[card.choices]
+'STOCK' = 'The standard film canister icons.'
+'TILES' = 'A rounded tile with a two-letter code (PV, VV, CC, AC and so on). Monochrome films fill the tile; a filter adds a bar with its letter; card films have a folded corner.'
+'FRAMES' = 'A film-strip frame with the code in its window. Monochrome films show a negative window, with the filter beside the M or A; card films have a folded corner.'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'FILM SIMULATION BKT']
+page = 'film-simulation'
+summary = "Choose three film simulations to apply to each shot in film simulation bracketing."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'FILM SIMULATION BKT', 'FILM 1']
+page = 'film-simulation'
+summary = "Choose the film simulation for the first image."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'FILM SIMULATION BKT', 'FILM 2']
+page = 'film-simulation'
+summary = "Choose the film simulation for the second image."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'FILM SIMULATION BKT', 'FILM 3']
+page = 'film-simulation'
+summary = "Choose the film simulation for the third image."
+
+[[manual_row]]
+path = ['SET-UP', 'SCREEN SET-UP', 'FILM ICONS']
+targets = ['x70-110']
+page = 'film-simulation'

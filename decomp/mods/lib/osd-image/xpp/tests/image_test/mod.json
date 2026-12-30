@@ -1,0 +1,13 @@
+{
+  "name": "osd-image-xpp-test",
+  "description": "X-T20 test mod for lib/osd-image and lib/menu/screen-overlays: a screen overlay that queues one 2x2 kind-2 image each pass while osd_image_test_shown is set",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "event",
+    "osd-image",
+    "menu/screen-overlays",
+    "xpp-settings"
+  ]
+}

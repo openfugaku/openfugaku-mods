@@ -1,0 +1,22 @@
+manual_page = 'tone'
+
+[[feature]]
+id = 'd_range_priority'
+menu = 'd_range_priority_item'
+group = 'recipes'
+order = 55
+summary = 'Protect highlights by combining DYNAMIC RANGE, HIGHLIGHT TONE and SHADOW TONE in one choice.'
+[[feature.controls]]
+menu = 'd_range_priority_item'
+primary = true
+choices = ['OFF', 'AUTO', 'WEAK', 'STRONG']
+
+[[card]]
+menu = 'd_range_priority_item'
+summary = 'An active level sets DYNAMIC RANGE, HIGHLIGHT TONE and SHADOW TONE together; OFF restores the values they had before. The underlying rows stay set while a level is active.'
+related = [['setting_control', 'keep D RANGE PRIORITY the same for every custom setting, or give each its own']]
+[card.choices]
+'AUTO' = 'DYNAMIC RANGE AUTO, HIGHLIGHT TONE -2, SHADOW TONE -2.'
+'WEAK' = 'DYNAMIC RANGE DR200, HIGHLIGHT TONE -2, SHADOW TONE -2.'
+'STRONG' = 'DYNAMIC RANGE DR400, HIGHLIGHT TONE -2, SHADOW TONE -2.'
+'OFF' = 'Return DYNAMIC RANGE, HIGHLIGHT TONE and SHADOW TONE to their own values.'

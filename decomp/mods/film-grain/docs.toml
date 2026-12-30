@@ -1,0 +1,36 @@
+manual_page = 'grain-effect-and-clarity'
+
+[[feature]]
+id = 'film_grain'
+name = 'Film Grain'
+group = 'recipes'
+order = 85
+summary = 'Add film-like grain to JPEG photographs.'
+thanks = ['grain modeling informed by [spektrafilm](https://github.com/andreavolpato/spektrafilm)']
+where = 'film_grain_effect_item'
+[[feature.controls]]
+menu = 'film_grain_graininess_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+[[feature.controls]]
+menu = 'film_grain_size_item'
+choices = ['SMALL', 'LARGE']
+
+
+[[card]]
+menu = 'film_grain_graininess_item'
+summary = 'Choose how strong the grain is. Bursts in continuous drive are recorded without grain.'
+related = [['setting_control', 'keep GRAIN EFFECT the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'film_grain_size_item'
+summary = 'Choose how coarse the grain is.'
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION', 'GRAIN EFFECT']
+page = 'raw-conversion'
+summary = "Add grain to the converted image."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'GRAIN EFFECT']
+page = 'grain-effect-and-clarity'
+summary = "Choose the strength and size of the grain."

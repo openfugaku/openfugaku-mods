@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: averages the frames of stock's continuous drive into the last one and saves only that",
+  "prefix": "FM_BurstAverage",
+  "stock_package": "target",
+  "flags": "-std=gnu99"
+}

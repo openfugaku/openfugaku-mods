@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Movie sizes a feature adds to stock's MOVIE MODE list, declared by width, height and frame rates.",
+  "prefix": "FM_MovieSize"
+}

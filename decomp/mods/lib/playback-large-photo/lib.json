@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Playback's own decode of a saved photo's JPEG, for a file larger than the camera itself makes: shown whole, with its own size printed, and open to RAW CONVERSION.",
+  "prefix": "FM_PlaybackLargePhoto",
+  "flags": "-Os -std=gnu99"
+}

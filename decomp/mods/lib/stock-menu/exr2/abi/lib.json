@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II stock menu node and cursor ABI for x70_menu_types.h: fm_menu_abi.h, generated from the body's menu_tree descriptor and MENU_CURSOR_CLASSIFIER layout; header only.",
+  "public_generated": true
+}

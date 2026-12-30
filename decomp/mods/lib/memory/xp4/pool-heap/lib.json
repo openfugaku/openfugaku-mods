@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "XP4 lifetime blocks from the stock heap and the reserved graphics pool.",
+  "stock_package": "target",
+  "owns_stock": [
+    "xpp_native_heap_allocate",
+    "xpp_native_heap_release"
+  ],
+  "flags": "-O2 -std=gnu99"
+}

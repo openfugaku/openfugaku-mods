@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Stock's static DRIVE screen layout bank (overlay48 descriptor_layout_bank), on the bodies whose wiring selects it (X70 1.10, X-E2 4.11, X-E2S 1.11); lib/drive-modes/exr2 render.c draws from it. A body that builds these packets on the stack (X100T 1.11) has them in lib/drive-modes/exr2/layouts.json instead.",
+  "aliases": {
+    "x70_drive_packets": "descriptor_selection:descriptor_layout_bank"
+  }
+}

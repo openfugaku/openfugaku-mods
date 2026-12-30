@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Optional capture progress phases and CPU0 observation points for still passes and their row workers."
+}

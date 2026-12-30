@@ -1,0 +1,13 @@
+{
+  "layer": "pure",
+  "description": "Focal UI motion: curve math, animations and the finger tracker",
+  "flags": "-Os -std=gnu99 -fno-math-errno",
+  "xpp": {"compile_flags": ["-Os", "-fno-math-errno"]},
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Effect arena from the EXR II memory implementation (the graphics pool, cached where proven, then the stock heap), for bodies without a spare-memory reservation",
+  "libs": [
+    "memory/exr2/runtime",
+    "core1-job"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

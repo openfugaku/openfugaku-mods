@@ -1,0 +1,17 @@
+{
+  "film-rows-xt3": {
+    "sources": ["visibility_check.c", "../visibility.c", "../../../xt3-choice/rows.c", "../../../films.c", "../../../movie.c", "../../../names.c", "../../../../film-groups/film_groups.c", "../../../../film-engine/film_engine.c", "../../../../film-engine/host/film_engine_host.c", "../../../../event/dispatch.c"],
+    "includes": ["host", "../../../xt3-choice/include", "../../../xt3/include", "../../../../film-engine/xp4/include", "../../../../film-engine/xp4/single-latch/include", "../../include", "../../../include", "../../../../film-engine/include", "../../../../film-engine/host/include", "../../../../film-look-xpp/include", "../../../../menu-stock-choices/include", "../../../live-policy/include", "../../../../film-groups/include", "../../../../menu/xpp/include", "../../../../event/include", "../../../../still-passes/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-missing-field-initializers"]
+  },
+  "film-rows-xt20": {
+    "sources": ["visibility_check.c", "../visibility.c", "../../../xt20-choice/rows.c", "../../../films.c", "../../../movie.c", "../../../names.c", "../../../../film-groups/film_groups.c", "../../../../film-engine/film_engine.c", "../../../../film-engine/host/film_engine_host.c", "../../../../event/dispatch.c"],
+    "includes": ["host", "../../../xt20-choice/include", "../../../xt20/include", "../../../../film-engine/xpp/include", "../../include", "../../../include", "../../../../film-engine/include", "../../../../film-engine/host/include", "../../../../film-look-xpp/include", "../../../../menu-stock-choices/include", "../../../live-policy/include", "../../../../film-groups/include", "../../../../menu/xpp/include", "../../../../event/include", "../../../../still-passes/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-missing-field-initializers"]
+  },
+  "film-rows-xe3": {
+    "sources": ["visibility_check.c", "../visibility.c", "../../../xt20-choice/rows.c", "../../../films.c", "../../../movie.c", "../../../names.c", "../../../../film-groups/film_groups.c", "../../../../film-engine/film_engine.c", "../../../../film-engine/host/film_engine_host.c", "../../../../event/dispatch.c"],
+    "includes": ["host", "../../../xt20-choice/include", "../../../xt20/include", "../../../../film-engine/xpp/include", "../../include", "../../../include", "../../../../film-engine/include", "../../../../film-engine/host/include", "../../../../film-look-xpp/include", "../../../../menu-stock-choices/include", "../../../live-policy/include", "../../../../film-groups/include", "../../../../menu/xpp/include", "../../../../event/include", "../../../../still-passes/include"],
+    "flags": ["-DXPP_FILM_CARD_SNAPSHOTS", "-DXPP_SETP_FILM_SIM=0x20e", "-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-missing-field-initializers"]
+  }
+}

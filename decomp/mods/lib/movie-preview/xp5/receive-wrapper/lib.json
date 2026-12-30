@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5, UI tick variant: ui_receive_wrapper's call of dispatch_receive_message (GFX100RF, as on the X-H2S) runs the tick a feature attached through FM_MoviePreview_attach first.",
+  "prefix": "FM_MoviePreview",
+  "stock_package": "target"
+}

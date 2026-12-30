@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "Color negative on packed Y0 Y1 Cb Cr rasters: an unconverted C-41 scan (orange-masked base, low-contrast density curve) from a positive, per-channel tables generated from model.py. Caller owns the raster, cores and caches.",
+  "flags": "-O2 -fno-strict-aliasing",
+  "tests": [
+    "tests/test_negative.py"
+  ]
+}

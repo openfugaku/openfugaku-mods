@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the stock draw past lib/menu's osd_line_object_draw entry hook.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

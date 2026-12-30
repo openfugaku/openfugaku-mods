@@ -1,0 +1,25 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Sepia (X-Trans II variant)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/07/01/sepia-the-forgotten-film-simulation/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Sepia",
+  "dynamic_range": "dr200",
+  "highlight": 2,
+  "shadow": 2,
+  "sharpness": -1,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: ISO not given -> AUTO 1 (200-6400, 1/60)"
+}

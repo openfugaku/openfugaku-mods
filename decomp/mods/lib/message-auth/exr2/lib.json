@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II wireless stack. Authenticate up to five message fragments with a 32-byte key",
+  "prefix": "FM_MessageAuth",
+  "stock_package": "target"
+}

@@ -1,0 +1,34 @@
+{
+  "description": "lib/menu binding for the selected body's located SAVE DATA SET-UP list: owns its child/record table words and appends the X70_MENU_ITEM rows that name it.",
+  "sources": [
+    "save_data.c"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu/card-pages"
+  ],
+  "target_libs": {
+    "x100s-121": [],
+    "x100t-111": ["menu-setup"],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": [],
+    "x70-110": [],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xe2-411": [],
+    "xe2s-111": [],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xt1-552": [],
+    "xt10-131": []
+  },
+  "xpp": {
+    "sources": ["xpp/save_data.c"],
+    "include": "xpp/include",
+    "libs": ["menu"]
+  }
+}

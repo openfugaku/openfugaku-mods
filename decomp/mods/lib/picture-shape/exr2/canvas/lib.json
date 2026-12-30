@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: a still composed on a canvas larger than the photograph, rendered by the stock resize engine.",
+  "prefix": "FM_Exr2Canvas",
+  "stock_package": "target",
+  "target_fields": [
+    "matte_completion_handles",
+    "matte_completion_notify",
+    "uncached_alias"
+  ]
+}

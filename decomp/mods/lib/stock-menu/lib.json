@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Read stock's menu catalog in place: its pages, rows, named places and configured Q and function-button layouts, and stock's remembered menu position (stock's menu opened at a row). include/fm_stock_menu.h, include/fm_stock_menu_aim.h.",
+  "flags": "-std=gnu99"
+}

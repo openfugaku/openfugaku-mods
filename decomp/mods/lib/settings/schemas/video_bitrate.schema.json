@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_video_bitrate",
+  "x-output-basename": "video_bitrate.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "bitrate": {"type": "string", "enum": ["stock", "12mbps", "16mbps", "24mbps", "50mbps", "72mbps", "100mbps"], "default": "stock"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

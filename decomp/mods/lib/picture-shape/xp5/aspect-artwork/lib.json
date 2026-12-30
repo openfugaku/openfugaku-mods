@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the 65:24 and 7:6 pictures of stock's aspect ratio and IMAGE SIZE lists, drawn from own vector sources at build time.",
+  "prefix": "FM_AspectArtwork",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

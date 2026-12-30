@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "The worker as a stock task that sends whole-file requests to stock's storage task, for bodies whose file functions fail outside it; a write waits until stock has no file open on the SD card",
+  "stock_package": "target",
+  "target_fields": [
+    "stock_open_file_table",
+    "stock_open_file_drive_bytes"
+  ]
+}

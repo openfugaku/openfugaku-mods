@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Recipe files on the SD card: their folders and names, listing them, reading one's JSON, and the C1 to C7 assignments and marks SETTINGS.JSN keeps for them",
+  "prefix": "FM_Recipe",
+  "flags": "-Os -std=gnu99"
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "Target-independent async RAW development state machine and parameter model",
+  "data_text_sources": [
+    "raw_develop_sm.c"
+  ]
+}

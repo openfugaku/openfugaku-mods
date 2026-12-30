@@ -1,0 +1,112 @@
+{
+ "kind": "xp5-sd-autostart-nand",
+ "format_version": 1,
+ "firmware_id": "xm5-130",
+ "update_filename": "FWUP0034.DAT",
+ "source_sha256": "0ee53160737b770ca9927b11885140228df1142d2694ba2e8e32b127f205c03c",
+ "flash": {
+  "kind": "serial-nand",
+  "device": "W35N01JW",
+  "jedec_id": "0x00efdc21",
+  "jedec_id_addr": "0x000ef490",
+  "nand_mode_addr": "0x000ef5c0",
+  "driver_magic_addr": "0x02256920",
+  "driver_magic_value": "0x77666555",
+  "system_mode_addr": "0x02b1a870",
+  "service_mode_value": 7,
+  "mapped_address": "0xf0000000",
+  "flash_size": "0x08000000",
+  "unit_size": "0x40000",
+  "erase_size": "0x20000",
+  "unit1_offset": "0x40000",
+  "unit1_stock_sha256": "1dba42da9dffcbdcd5c22f2bd22188f1ff518a966cc5dbf04020350560fec59a",
+  "unit1_stock_crc32": "0x223087b2",
+  "scratch_unit_offset": "0x7fc0000",
+  "stock_continuation": "0x0",
+  "flash_read": "0x0149426c",
+  "flash_write": "0x0149381c",
+  "flash_erase": "0x0149429c"
+ },
+ "nand_unit1_layout": {
+  "hook_address": "0x0000",
+  "hook_stock_word": "0xaa1f03e1",
+  "entry_address": "0x186b0",
+  "part2_address": "0x001c8",
+  "part2_end": "0x00800"
+ },
+ "rom": {
+  "clear_workspace": "0xfff07f80",
+  "mount": "0xfff03d58",
+  "open": "0xfff03df0",
+  "read": "0xfff03f20",
+  "close": "0xfff03d30",
+  "sd_clk_reg": "0xff90c32c",
+  "sd_clk_val": "0x0100007f",
+  "sd_rst_reg": "0xff90c940",
+  "sd_rst_val": "0x01000003",
+  "sd_pad_writes": [
+   [
+    "0xff90c150",
+    "0x0000001f"
+   ],
+   [
+    "0xff9072d8",
+    "0x03c00000"
+   ],
+   [
+    "0xff9072d0",
+    "0x00c00040"
+   ],
+   [
+    "0xff9072d0",
+    "0x03000100"
+   ],
+   [
+    "0xff9072c8",
+    "0x18001800"
+   ],
+   [
+    "0xff9072c4",
+    "0x18000000"
+   ],
+   [
+    "0xff90734c",
+    "0x03000100"
+   ]
+  ],
+  "sdhci_present_state": "0xff9b0024",
+  "sdhci_card_inserted_mask": "0x00010000",
+  "sdhci_present_polls": "0x40",
+  "sdhci_present_spin": "0x8000"
+ },
+ "sram": {
+  "auto_buffer": "0x20000000",
+  "auto_max_bytes": "0x40000",
+  "run_address": "0xff832200",
+  "workspace": "0xff833400",
+  "report": "0x00600f00",
+  "crc_table": "0xff833800",
+  "stack_top": "0xff835000"
+ },
+ "reset_stage": {
+  "flash_offset": "0x40000",
+  "ram_address": "0x0",
+  "size": "0x19000",
+  "crc32": "0x77a3847c",
+  "sha256": "c104186f9aacfe6c7a1dc06141beee72b5e20f4c4b2a92ff3ca9176003a4829e",
+  "section4_call_site": "0x2864",
+  "section4_call_old": "0x940001b3",
+  "section4_decode_fn": "0x2f30",
+  "trampoline_address": "0x300",
+  "trampoline_max_bytes": "0x500"
+ },
+ "stage2": {
+  "mode": "direct",
+  "patch_min": "0x011c1000",
+  "patch_max": "0x02da59a0"
+ },
+ "region": {
+  "min": "0x00600000",
+  "max": "0x00680000"
+ }
+}

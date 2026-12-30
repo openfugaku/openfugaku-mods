@@ -1,0 +1,39 @@
+{
+  "libs": [],
+  "name": "usb-debug-xpp",
+  "description": "Volatile USB debugging control on X-Processor Pro",
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "xe3-132"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "sources": [
+    "debug.c",
+    "entry.S"
+  ],
+  "xpp_targets": {
+    "xt20-211": {
+      "sources": ["menu.c"],
+      "libs": ["dev-tools", "xpp-settings", "xpp-icons/stock-feel"],
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+        "stock_reads": [
+          {"data": "fm_stock_icon_usb_debug", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_usb_debug_gvff", "reader": "filled_gvff_reads"}
+        ],
+        "exceptions": []
+      }
+    }
+  },
+  "audit": {
+    "modes": [
+      "REC"
+    ],
+    "persistent_writes": [],
+    "stock_reads": [],
+    "exceptions": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Translation table pool and SD card runtime limits for the X-E5 resident loader",
+  "layer": "implementation",
+  "target_fields": [
+    "mod_load_window_first",
+    "mod_load_window_end",
+    "stock_page_pool",
+    "stock_page_bytes",
+    "stock_page_limit",
+    "mod_load_margin_pages",
+    "stock_page_count"
+  ]
+}

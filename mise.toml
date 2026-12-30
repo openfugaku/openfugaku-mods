@@ -1,0 +1,96 @@
+# Install with `mise install`; build scripts only check these tools.
+[settings]
+auto_install = false
+
+[tools]
+# The second Python generates strict checkpoints for Pyodide's exact runtime.
+python = ["3.14.8", "3.14.2"]
+uv = "0.13.1"
+node = "26.12.0"
+pnpm = "12.18.0"
+# The pinned nightly supplies rust-src for the Wasm build and is the one
+# toolchain for native builds, formatting and Clippy.
+rust = [
+  { version = "nightly-2026-10-10", profile = "minimal",
+    components = ["rust-src", "rustfmt", "clippy", "llvm-tools"],
+    targets = ["wasm32-unknown-unknown"] },
+]
+emsdk = "6.0.13"
+cmake = "4.4.4"
+ninja = "1.13.2"
+# Clang, LLD and the compiler runtimes come from conda-forge so macOS and
+# Linux use one install path. tools/host-cc, first on PATH, makes `cc` and
+# `clang` this compiler, ahead of Emscripten's clang.
+"conda:clang" = "23.1.4"
+"conda:lld" = "23.1.4"
+"conda:ccache" = "4.14.3"
+"conda:ffmpeg" = "9.0.2"
+"conda:openimagedenoise" = "2.5.1"
+"conda:exiftool" = "13.64"
+"conda:zsh" = { version = "5.9.2", os = ["linux", "macos"] }
+# libprotobuf carries protoc, which prost-build runs for the Fujimod native
+# extension; conda-forge's `protobuf` is only the Python package.
+"conda:libprotobuf" = "7.36.2"
+
+[env]
+CARGO_HOME = "{{config_root}}/.tools/rust-native/cargo"
+RUSTUP_HOME = "{{config_root}}/.tools/rust-native/rustup"
+# Released SD cards, autostart flash and boot caches of the emulator.
+FUJIMOD_STATE_DIR = "{{config_root}}/state/emulator"
+FUJIMOD_JAVASCRIPT_PACKAGE = "{{config_root}}/.tools/fujimod-packages/javascript/active"
+# Cargo's linker and C builds find the system compiler before Mise's `cc` shim.
+_.path = ["{{config_root}}/tools/host-cc", "{{config_root}}/.tools/fujimod-packages/cli/bin"]
+EMSDK_PYTHON = "{{config_root}}/.venv/bin/python"
+
+[tasks.setup]
+description = "Install the submodules, toolchains and Python packages"
+run = [
+  "git submodule update --init --recursive",
+  "mise install python uv",
+  "uv sync --locked",
+  "mise install",
+  # Locked, so the install does not edit Fujimod's lockfile and mark every build as
+  # modified. That lockfile has neither this file's tools nor your own global ones, so
+  # both configurations stay out.
+  "MISE_CEILING_PATHS={{config_root}} MISE_GLOBAL_CONFIG_FILE={{config_root}}/.tools/no-global-tools.toml mise --cd fujimod install --locked",
+  "mise exec -- cargo fetch --locked --manifest-path tools/sd-card-loaders/Cargo.toml",
+  ".venv/bin/python -m decomp.toolchain.ensure gcc4 --source",
+  ".venv/bin/python -m decomp.toolchain.ensure gcc7 --source --jobs 8",
+  ".venv/bin/python -m decomp.toolchain.ensure gcc9 --source --jobs 8",
+  ".venv/bin/python decomp/toolchain/arm-gnu-13/setup.py",
+  ".venv/bin/python -m tools.workspace.fujimod_packages python",
+]
+
+[tasks.build]
+description = "Build a camera's SD card release: mise run build x70-110"
+usage = '''
+arg "<camera>" help="Firmware ID, as in README.md"
+flag "--device-selector <variant>" help="X-E3 only: the camera's hardware variant, 1 or 2"
+'''
+run = ".venv/bin/python -m tools.build_fujimod build --target $usage_camera ${usage_device_selector:+--device-selector $usage_device_selector} --release --image-mode latest"
+
+[tasks.test]
+description = "Run the tests of the mods, their libraries and the C checks"
+# Bytecode beside a source changes its directory's time, and with it every build step that lists the directory.
+env = { PYTHONPYCACHEPREFIX = "{{config_root}}/.tools/bytecode" }
+run = [
+  ".venv/bin/python -m tools.ctest",
+  ".venv/bin/python -m pytest -n logical --dist=loadfile -m 'not slow' -o timeout=300 -o ninja_duplicate_builds=report -q decomp/mods",
+]
+
+[tasks.boot]
+description = "Boot a built release in the emulator to its shooting screen: mise run boot x70-110"
+usage = '''
+arg "<camera>" help="Firmware ID, as in README.md"
+flag "--picture <file>" help="Save the camera's screen as this PNG"
+'''
+run = ".venv/bin/python -m tools.walkthroughs.boot --target $usage_camera --build out/firmware/$usage_camera/release/mods ${usage_picture:+--picture $usage_picture}"
+
+[tasks.walkthroughs]
+description = "Drive a built release in the emulator: every hero walkthrough"
+usage = 'arg "<camera>" help="Firmware ID, as in README.md"'
+run = """
+.venv/bin/python -m tools.sd_boot.xp4_settings_watch prepare --firmware $usage_camera && \\
+.venv/bin/python -m tools.walkthroughs run --target $usage_camera --heroes --mode integration \\
+  --build out/firmware/$usage_camera/release/mods --out out/walkthroughs/$usage_camera
+"""

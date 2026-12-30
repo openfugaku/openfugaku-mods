@@ -1,0 +1,238 @@
+{
+  "xpp-still-workspaces": {
+    "sources": [
+      "memory_check.c",
+      "../leased/memory.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../../include",
+      "../include",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_STILL_ARENA_BYTES=0x74000u"
+    ]
+  },
+  "xpp-still-cached-arena-ownership": {
+    "sources": [
+      "cached_arena_check.c",
+      "../cached-arena/cached_arena.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../../../spare-memory/include",
+      "../../include",
+      "../include",
+      "../../../event/include",
+      "../../../caches/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_STILL_CACHED_ARENA_BYTES=0x200000u",
+      "-DXPP_STILL_RAW_EDITOR=1"
+    ]
+  },
+  "xpp-still-rests": {
+    "sources": [
+      "rest_check.c",
+      "../picture.c",
+      "../../fm_still_passes.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../include",
+      "../../../event/include",
+      "../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xpp-still-source-windows": {
+    "sources": [
+      "windows_check.c"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../include",
+      "../../include",
+      "../../../event/include"
+    ]
+  },
+  "xp4-stock-heap-reserve": {
+    "sources": [
+      "stock_heap_check.c",
+      "../../../memory/xp4/pool-heap/heap.c",
+      "../held/heap/arena_backing.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../../../xpp-gl/tests/include",
+      "../../include",
+      "../include",
+      "../../../event/include",
+      "../../../lifetime/include",
+      "../../../lifetime/tests/host/include",
+      "../../../memory/include",
+      "../../../memory/xp4/pool-heap/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_TARGET",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_HOST_TEST",
+      "-Dmalloc=stock_malloc",
+      "-Dfree=stock_free"
+    ]
+  },
+  "xp4-stock-heap-reserve-bulk-arena": {
+    "sources": [
+      "stock_heap_check.c",
+      "../../../memory/xp4/pool-heap/heap.c",
+      "../held/heap/arena_backing.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../../../xpp-gl/tests/include",
+      "../../include",
+      "../include",
+      "../../../event/include",
+      "../../../lifetime/include",
+      "../../../lifetime/tests/host/include",
+      "../../../memory/include",
+      "../../../memory/xp4/pool-heap/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_TARGET",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_HOST_TEST",
+      "-Dmalloc=stock_malloc",
+      "-Dfree=stock_free",
+      "-DXPP_STILL_ARENA_BULK"
+    ]
+  },
+  "xpp-still-small-preview": {
+    "sources": [
+      "small_preview_check.c"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-address"
+    ],
+    "includes": [
+      "../../include",
+      "../../../event/include",
+      "../../../caches/include"
+    ],
+    "platforms": [
+      "linux"
+    ]
+  },
+  "xpp-still-resize-order": {
+    "sources": [
+      "resize_order_check.c",
+      "../leased/resize.c"
+    ],
+    "includes": [
+      "resize_stubs",
+      "../include",
+      "../../include",
+      "../../../event/include",
+      "../../../caches/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-pointer-to-int-cast",
+      "-DXPP_CAPTURE_KIND_OFFSET=0x418",
+      "-DXPP_CAPTURE_KIND_NORMAL=0x21",
+      "-DXPP_STILL_CAPTURE_DRIVE_OFFSET=0x414",
+      "-DXPP_STILL_EARLY_DRIVES={0u}",
+      "-DXPP_STILL_SMALL_PREVIEW=1",
+      "-DXPP_STILL_RAF_PREVIEW=1"
+    ],
+    "platforms": [
+      "linux"
+    ]
+  },
+  "xpp-still-fused": {
+    "sources": [
+      "fused_check.c",
+      "../fused/fused.c",
+      "../stock.c",
+      "../picture.c",
+      "../../fm_still_passes.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../include",
+      "../../../event/include",
+      "../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unknown-pragmas"
+    ]
+  },
+  "xp4-held-arena-placed": {
+    "sources": [
+      "held_arena_check.c",
+      "../held/arena.c",
+      "../held/heap/arena_backing.c"
+    ],
+    "includes": [
+      "../../../look-order/include",
+      "../../../xpp-gl/tests/include",
+      "../../include",
+      "../include",
+      "../../../event/include",
+      "../../../lifetime/include",
+      "../../../menu/include",
+      "../../../settings/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_TARGET",
+      "-DA7_CARD_TARGET",
+      "-DXPP_STILL_ARENA_BULK"
+    ]
+  }
+}

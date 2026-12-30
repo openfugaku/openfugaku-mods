@@ -1,0 +1,9 @@
+{
+  "prefix": "film_grain",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "film_grain_effect_item.menu.icon": {
+      "svg": "icons/film_grain.svg"
+    }
+  }
+}

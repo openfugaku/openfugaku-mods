@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X70: the digital teleconverter's step as stock saves, applies and resets it, and the names of its row.",
+  "stock_package": "target"
+}

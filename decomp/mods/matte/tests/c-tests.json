@@ -1,0 +1,124 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "matte-inset-settings": {
+    "sources": [
+      "inset_settings_check.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "../../lib/picture-shape/xp4/canvas/include",
+      "$settings",
+      "../../lib/event/include",
+      "../../lib/json/include",
+      "../../lib/settings/include",
+      "../../lib/picture-shape/include",
+      "../../lib/still-passes/include",
+      "../../lib/actions/include",
+      "../../lib/menu-tree/include",
+      "../../lib/menu-kind/include",
+      "../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "matte-scaled-settings": {
+    "sources": [
+      "scaled_settings_check.c",
+      "../stored.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../include",
+      "../../lib/cardio/include",
+      "../../lib/event/include",
+      "../../lib/event/host/include",
+      "../../lib/json/include",
+      "../../lib/matte/include",
+      "../../lib/settings/include",
+      "../../lib/xpp-settings/include",
+      "../../lib/picture-shape/include",
+      "../../lib/still-passes/include",
+      "../../lib/capture-crop/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "matte-stored": {
+    "sources": [
+      "stored_check.c",
+      "scaled_settings.c",
+      "../settings.c",
+      "../stored.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "../../lib/picture-shape/exr2/canvas/include",
+      "$settings",
+      "../../include",
+      "../../lib/cardio/include",
+      "../../lib/event/include",
+      "../../lib/event/host/include",
+      "../../lib/json/include",
+      "../../lib/matte/include",
+      "../../lib/settings/include",
+      "../../lib/xpp-settings/include",
+      "../../lib/picture-shape/include",
+      "../../lib/still-passes/include",
+      "../../lib/capture-crop/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "matte-scaled-start": {
+    "sources": [
+      "scaled_start_check.c",
+      "../../lib/event/dispatch.c"
+    ],
+    "includes": [
+      "start_host",
+      "../../include",
+      "../../lib/event/include",
+      "../../lib/look-order/include",
+      "../../lib/matte/include",
+      "../../lib/picture-shape/include",
+      "../../lib/playback-large-photo/include",
+      "../../lib/still-passes/include",
+      "../../lib/capture-crop/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

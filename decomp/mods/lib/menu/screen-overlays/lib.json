@@ -1,0 +1,60 @@
+{
+  "description": "Opt-in screen overlay pass for X-Processor Pro bodies (x70_screen_overlay.h); on the X70 lib/menu provides it. README.md.",
+  "sources": [],
+  "libs": [
+    "elapsed",
+    "menu"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "weak_calls": {
+    "x70_screen_cache_begin": "lib/screen-cache defines it and depends on this library, so naming it in libs would be a cycle",
+    "x70_screen_cache_end": "lib/screen-cache defines it and depends on this library, so naming it in libs would be a cycle",
+    "FM_XppStill_playbackWaitVisible": "lib/xpp-still/playback-wait answers it through the image's still-effect libraries; naming that library here reorders the link and drops fujimod's FM_XppStill_processing, so the call stays weak and an image without the still pass keeps stock's clock mark"
+  },
+  "configurable": {
+    "FM_OWN_LAYER": {"values": [0, 1], "default": 1}
+  },
+  "xpp": {
+    "sources": [
+      "registry.c",
+      "xpp/overlay.c"
+    ],
+    "libs": [
+      "elapsed",
+      "menu"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "registry.c",
+      "xp4/overlay.c"
+    ],
+    "include": "xp4/include",
+    "libs": [
+      "elapsed",
+      "osd-image",
+      "lifetime",
+      "event"
+    ],
+    "target_sources": {
+      "xt4-212": [
+        "xt4-212/frame_tick.c",
+        "xt4-212/own_layer.c"
+      ]
+    },
+    "target_libs": {
+      "gfx100s-213": [],
+      "xe4-201": [],
+      "xpro3-200-xp4": [],
+      "xs10-311": [],
+      "xt3-511": [],
+      "xt30-201": [],
+      "xt30ii-204": [],
+      "xt4-212": [
+        "bulk-zero"
+      ]
+    }
+  }
+}

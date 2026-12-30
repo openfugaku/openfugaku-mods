@@ -1,0 +1,19 @@
+{
+  "firmware": "xm1-150",
+  "firmware_sha256": "43d67afa1a2bc9ae8481bc0acf02cb085ed0f515122dcbd26addcae102cd1490",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xm1-150": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xm1-150/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xm1-150/facts.generated.json"
+      }
+    }
+  }
+}

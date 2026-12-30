@@ -1,0 +1,34 @@
+{
+  "mali_v61": {
+    "base": 4292870144,
+    "irq": 138,
+    "ticks": 1000,
+    "queues": 268931072,
+    "h264": {
+      "width": 3840,
+      "height": 2160,
+      "level": 51
+    },
+    "stop_state_change": true
+  },
+  "movdc_packed10": true,
+  "recc_movie_raw": {
+    "address": 1073741824,
+    "pitch": 13824,
+    "site": [
+      0,
+      0
+    ]
+  },
+  "frame_start_pulse": true,
+  "camera_settings": {
+    "shoot_without_lens": "on"
+  },
+  "basis": {
+    "mali_v61": "reviewed",
+    "movdc_packed10": "reviewed",
+    "recc_movie_raw": "reviewed",
+    "frame_start_pulse": "reviewed",
+    "camera_settings": "reviewed"
+  }
+}

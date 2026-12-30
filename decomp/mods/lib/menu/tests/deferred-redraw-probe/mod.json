@@ -1,0 +1,5 @@
+{
+  "name": "menu-deferred-redraw-probe",
+  "description": "Choice-close redraw scheduling and owner-row check fixture.",
+  "libs": ["menu-shooting", "menu/card-pages"]
+}

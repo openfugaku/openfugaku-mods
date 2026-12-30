@@ -1,0 +1,31 @@
+{
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "film_simulation",
+        "stock": 13
+      },
+      {
+        "setting": "noise_reduction"
+      }
+    ]
+  },
+  "name": "Kodachrome 64 REMIX",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "description": "Typical exposure compensation +1/3 to +2/3 (reader reply)",
+  "source_url": "https://fujixweekly.com/2020/02/03/my-fujifilm-x-t1-x-trans-ii-kodachrome-64-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "based_on": "KODACH64.JSN",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "white_balance": "daylight",
+  "white_balance_blue": -3,
+  "high_iso_nr": -2,
+  "iso": -1,
+  "highlight": 2,
+  "shadow": 1,
+  "auto_iso1": {
+    "maximum": 3200
+  },
+  "matte_enabled": "off"
+}

@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "EXR II autofocus decision and brightness gate: the hooks where stock decides and reads its gate, the gate's meter and keys (include/x70_af_gate.def), and a repeated exposure at rest. af-scene-capture uses it directly.",
+  "events": [
+    "FM_FocusAfDecided",
+    "FM_FocusAfGateAsked"
+  ],
+  "prefix": "x70_af",
+  "stock_package": "target"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "X-T3 5.11 and X-Pro3 2.00: HIGHLIGHT TONE and SHADOW TONE as stock option lists for lib/menu-stock-choices. X-T3 (properties 0x31e and 0x320): I.Q./MY MENU, Q and custom-setting editor tables in tone.c. X-Pro3 (0x3fc and 0x3fe): Q and TONE CURVE option lists in xpro3-200-xp4/tone.c.",
+  "targets": ["xt3-511", "xpro3-200-xp4"],
+  "sources": [],
+  "xp4": {
+    "target_sources": {
+      "xt3-511": ["tone.c"],
+      "xpro3-200-xp4": ["xpro3-200-xp4/tone.c"]
+    }
+  }
+}

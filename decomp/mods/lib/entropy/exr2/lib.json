@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II wireless stack. Fill a buffer with random bytes",
+  "prefix": "FM_Entropy",
+  "stock_package": "target"
+}

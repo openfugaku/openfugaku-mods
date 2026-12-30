@@ -1,0 +1,8 @@
+{
+  "x70-resource-set": {
+    "sources": ["resource_set_check.c"],
+    "includes": ["host", "../include", "../../record-memory/include", "../../memory/exr2/runtime/include",
+                 "../../core-jobs/include", "../../core-jobs/handshake/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-int-to-pointer-cast"]
+  }
+}

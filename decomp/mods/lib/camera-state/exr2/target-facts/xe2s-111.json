@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "camera_mode_offset": {
+      "value": 48444,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    },
+    "camera_previous_mode_offset": {
+      "value": 48448,
+      "kind": "stock-layout",
+      "symbol": "frame_policy"
+    }
+  }
+}

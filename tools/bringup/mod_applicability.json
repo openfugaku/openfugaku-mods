@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "description": "Shipped FujiMod mods that EXR Processor II and Milbeaut EV9XES bodies, and bodies of other processors with their own entry in body_capabilities.json, cannot run or already offer in stock firmware, mods whose code is for one instruction set only, and mod options a body cannot expose. The X70 reference product runs every mod with every option unless the mod has a reference_exception record naming the X70 stock feature that already provides it natively. A mod absent from this file applies to every body with every option. Read and checked by tools/bringup/applicability.py against tools/bringup/body_capabilities.json and the catalog controls.",
+  "platforms": {
+    "x-processor-5": {
+      "processor": "X-Processor 5",
+      "mods": {
+        "sd-boot-v2-runtime": "Built on the EXR Processor II SD boot v2 patch facts and the ARM32 resident base. X-Processor 5 bodies start from the SD boot v1 image.",
+        "sd-boot-v2-stage1-internal-flash-install": "Installs the EXR Processor II stage 1 loader into internal flash. X-Processor 5 bodies use the SD boot v1 image.",
+        "hardware-divide": "Drives the EXR Processor II divide peripheral. AArch64 has native SDIV and UDIV.",
+        "live-view-speedups": "Patches EXR Processor II ARM32 live view routines.",
+        "fast-processing": "Switches the X30's two-core still processing, which runs jobs on that body's second core.",
+        "lens-compatibility": "Has no menu row, and its only lens profile is for the X-E3 1.32, so it does nothing on these bodies.",
+        "sd-autostart": "Installs the X-Processor Pro and X-Processor 4 autostart stub in internal flash. X-Processor 5 bodies have an autostart of their own, chosen in BOOT SETUP."
+      }
+    },
+    "x-processor-4": {
+      "processor": "X-Processor 4",
+      "mods": {
+        "sd-boot-v2-runtime": "The EXR Processor II implementation of SD boot v2: built on the EXR Processor II SD boot v2 patch facts and the ARM32 resident base. An X-Processor 4 SD boot v2 needs an implementation of its own.",
+        "sd-boot-v2-stage1-internal-flash-install": "The EXR Processor II implementation of the SD boot v2 stage 1 install: it writes the EXR Processor II stage 1 loader into internal flash. An X-Processor 4 SD boot v2 needs an implementation of its own."
+      }
+    }
+  },
+  "mods": {
+    "menu-tap": {
+      "inapplicable": {
+        "missing": ["touchscreen"],
+        "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100s", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xq"],
+        "reason": "Tap routing in the stock menu needs a touchscreen. These bodies have no touch panel and no touch control in their catalog controls."
+      }
+    },
+    "raw-teleconverter": {
+      "inapplicable": {
+        "missing": ["digital_teleconverter"],
+        "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100s", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xa3", "xq", "xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Extends the X70 DIGITAL TELE-CONV. 35 mm and 50 mm crop to RAW. No other body has a stock digital teleconverter. The X-M5 has none either: its manual names no DIGITAL TELE-CONV. (SPORTS FINDER MODE, manual printed p. 173, is a 1.25× crop switched ON or OFF), and no menu page has its row."
+      },
+      "architecture": {
+        "runs_on": ["arm32"],
+        "reason": "The stock rule it lifts is the X70's, an ARM32 body."
+      }
+    },
+    "digital-focal-length": {
+      "inapplicable": {
+        "missing": ["digital_teleconverter"],
+        "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100s", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xa3", "xq", "xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Renames and persists the stock DIGITAL TELE-CONV. choice. No other body has a stock digital teleconverter. The X-M5 has none either: its manual names no DIGITAL TELE-CONV. (SPORTS FINDER MODE, manual printed p. 173, is a 1.25× crop switched ON or OFF), and no menu page has its row. Its DIGITAL CROP is the digital-crop mod."
+      }
+    },
+    "digital-crop": {
+      "inapplicable": {
+        "missing": ["interchangeable_lens"],
+        "bodies": ["x70", "x100s", "x100t", "x20", "x30", "xq"],
+        "reason": "Crops for a longer focal length on a lens that cannot zoom to it. These fixed-lens bodies have DIGITAL FOCAL LENGTH over the stock DIGITAL TELE-CONV. instead."
+      },
+      "reference_exception": {
+        "native": "digital_teleconverter",
+        "reason": "The X70 stock firmware provides it natively as DIGITAL TELE-CONV. (35mm and 50mm crops of its fixed 28mm-equivalent lens), which DIGITAL FOCAL LENGTH extends."
+      }
+    },
+    "ota-update": {
+      "inapplicable": {
+        "missing": ["wireless"],
+        "bodies": ["x100s", "x20"],
+        "reason": "Runs an OTA update over the built-in Wi-Fi station. These bodies support Eye-Fi cards only and have no WIRELESS COMMUNICATION menu."
+      }
+    },
+    "controls": {
+      "partial": [
+        {
+          "option": "bindings_row_exposure_compensation_dial",
+          "missing": ["control:exposure_compensation_dial"],
+          "bodies": ["xm1", "xa1", "xa2", "xq"],
+          "reason": "These bodies have no exposure compensation dial."
+        },
+        {
+          "option": "bindings_row_command_control",
+          "missing": ["control:command_control"],
+          "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xq"],
+          "reason": "Only the X70 and X100S have the rear command control this row binds."
+        },
+        {
+          "option": "bindings_row_command_control_press",
+          "missing": ["control:command_control"],
+          "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xq"],
+          "reason": "Only the X70 and X100S have the rear command control whose press this row binds."
+        },
+        {
+          "option": "control_ring_setting",
+          "missing": ["control:control_ring"],
+          "bodies": ["xe2", "xe2s", "xt1", "xt10", "x100s", "x100t", "x20", "xm1", "xa1", "xa2"],
+          "reason": "Only the X70, X30, XQ1 and XQ2 have a control ring and a stock CONTROL RING SETTING menu."
+        },
+        {
+          "option": "bindings_row_auto_mode_selector_lever",
+          "missing": ["control:auto_mode_selector_lever"],
+          "bodies": ["xe2", "xe2s", "xt1", "x100s", "x100t", "x20", "x30", "xm1", "xa1", "xa2", "xq"],
+          "reason": "Only the X70 and X-T10 have the Auto mode selector lever."
+        },
+        {
+          "option": "bindings_row_shutter_speed_dial",
+          "missing": ["control:shutter_speed_dial"],
+          "bodies": ["x20", "x30", "xm1", "xa1", "xa2", "xq"],
+          "reason": "These bodies have no shutter speed dial; shutter speed comes from the command dial and the mode dial."
+        },
+        {
+          "option": "bindings_row_aperture_ring",
+          "missing": ["control:aperture_ring"],
+          "bodies": ["x20", "x30", "xq"],
+          "reason": "These fixed zooms have no aperture ring. Interchangeable-lens bodies apply through the lens ring, so they are not listed."
+        },
+        {
+          "option": "bindings_row_focus_mode_selector",
+          "missing": ["control:focus_mode_selector"],
+          "bodies": ["xm1", "xa1", "xa2", "xq"],
+          "reason": "These bodies set the focus mode in the menu and have no focus mode selector."
+        },
+        {
+          "option": "bindings_row_af_ae_lock_button",
+          "missing": ["control:af_ae_lock_button"],
+          "bodies": ["xm1", "xa1", "xa2", "xq"],
+          "reason": "These bodies have no AF-L or AE-L button."
+        },
+        {
+          "option": "bindings_row_drive_button",
+          "missing": ["control:drive_button"],
+          "bodies": ["xm1", "xa1", "xa2", "xq"],
+          "reason": "These bodies have no drive button or drive dial."
+        },
+        {
+          "option": "bindings_row_quick_menu_button",
+          "missing": ["control:quick_menu_button"],
+          "bodies": ["xq"],
+          "reason": "The XQ1 and XQ2 have an E-Fn button instead of a Q button."
+        }
+      ]
+    },
+    "recipes": {
+      "partial": [
+        {
+          "option": "recipes_root",
+          "values": "C1-C7",
+          "missing": ["custom_banks"],
+          "limit": 7,
+          "bodies": {
+            "x100s": 3,
+            "x20": 2,
+            "xm1": 1,
+            "xa1": 1,
+            "xa2": 1,
+            "xa3": 1,
+            "xq": 1,
+            "xs10": 4,
+            "xs20": 4,
+            "xm5": 4
+          },
+          "reason": "The pin choices run to C7. These bodies have fewer stock custom banks, so their ports expose only the banks the body has."
+        }
+      ]
+    },
+    "hardware-divide": {
+      "architecture": {
+        "runs_on": ["arm32"],
+        "reason": "The replacement is Cortex-R4 Thumb UDIV code for the stock __aeabi_uldivmod."
+      }
+    },
+    "live-view-speedups": {
+      "architecture": {
+        "runs_on": ["arm32"],
+        "reason": "Its replacements are ARM32 code for the stock ARM32 routines."
+      }
+    },
+    "monochromatic-color": {
+      "inapplicable": {
+        "stock": ["monochromatic_color"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds MONOCHROMATIC COLOR toning (warm/cool, magenta/green). The X-S10 (manual printed p. 110, menu_tree node 111), the X-E4 (manual printed p. 108) and the X-S20 (manual printed p. 134) have it in stock firmware. The X-T4 has the same in stock firmware (manual printed p. 106). The X-M5 has it too (manual printed pp. 136 and 209)."
+      }
+    },
+    "color-chrome": {
+      "inapplicable": {
+        "stock": ["color_chrome_fx_blue"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds COLOR CHROME EFFECT and COLOR CHROME FX BLUE rows. The X-S10 (manual printed pp. 110-111, stock I.Q. rows 0x118 and 0x119) and the X-E4 (manual printed pp. 108-109) have both in stock firmware; a port would add a second FX BLUE row. The X-S20 has both as well (manual printed p. 135). The X-T4 has the same in stock firmware (manual printed pp. 106-107). The X-M5 has both as well (manual printed p. 137)."
+      }
+    },
+    "pixel-map": {
+      "inapplicable": {
+        "stock": ["pixel_mapping"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Hides hot and stuck pixels with a per-photo pass from a user list. The X-S10 (manual printed p. 119) and the X-E4 (manual printed p. 117) have a stock PIXEL MAPPING command that runs the camera's own defect mapping, as the X-T20 2.11 record in this mod's mod.json notes for that body. The X-S20 has the same command (manual printed p. 143). The X-T4 has the same in stock firmware (manual printed p. 115). The X-M5 has the same command (manual printed p. 146)."
+      }
+    },
+    "iso-auto-min-shutter": {
+      "inapplicable": {
+        "stock": ["auto_iso_min_shutter_auto"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds MIN. SHUTTER SPEED: AUTO to ISO AUTO SETTING. The X-S10 (manual printed p. 84, menu_tree node 109) and the X-E4 (manual printed p. 83) offer AUTO there in stock firmware for AUTO1-AUTO3. So does the X-S20 (manual printed p. 105). The X-T4 has the same in stock firmware (manual printed p. 147). So does the X-M5 (manual printed p. 109)."
+      }
+    },
+    "ae-bkt-setting": {
+      "inapplicable": {
+        "stock": ["ae_bkt_setting"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds AE BKT frames, step and order settings. The X-S10 (manual printed p. 142, menu_tree node 136) and the X-E4 (manual printed p. 144) have AE BKT SETTING with FRAMES/STEP SETTING, 1 FRAME/CONTINUOUS and SEQUENCE SETTING in stock firmware. So does the X-S20 (manual printed p. 170), with 2, 3, 5, 7 or 9 frames where the mod has 3. The X-T4 has the same in stock firmware (manual printed p. 137). So does the X-M5 (manual printed p. 175), with 2, 3, 5, 7 or 9 frames where the mod has 3."
+      }
+    },
+    "color-space": {
+      "inapplicable": {
+        "stock": ["color_space"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Applies the X100VI color-space block to EXR Processor II film stages. The stock X-Processor 4 still pipeline of the X-S10 (manual printed p. 119) and the X-E4 (manual printed p. 117) applies its own COLOR SPACE (sRGB, Adobe RGB) to every film simulation. The X-S20 has the same COLOR SPACE (manual printed p. 143). The X-T4 has the same in stock firmware (manual printed p. 114). The X-M5 has the same COLOR SPACE (manual printed p. 146)."
+      }
+    },
+    "d-range-priority": {
+      "inapplicable": {
+        "stock": ["d_range_priority"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds D RANGE PRIORITY (AUTO, WEAK, STRONG) that sets DYNAMIC RANGE and the highlight and shadow tones together. The X-S10 (manual printed p. 116), the X-E4 (manual printed p. 114) and the X-S20 (manual printed p. 140) have D RANGE PRIORITY with AUTO, STRONG, WEAK and OFF in stock firmware. The X-T4 has the same in stock firmware (manual printed p. 112). So has the X-M5 (manual printed p. 143)."
+      }
+    },
+    "tone-steps": {
+      "inapplicable": {
+        "stock": ["tone_half_steps"],
+        "bodies": ["xs10", "xs20", "xt4", "xm5"],
+        "reason": "Adds HIGHLIGHT and SHADOW in half steps from -2 to +4 and COLOR from -4 to +4. The X-S10 (manual printed p. 116) and the X-S20 (manual printed p. 141) offer all of these in stock firmware: TONE CURVE HIGHLIGHTS and SHADOWS -2 to +4 in half steps and COLOR -4 to +4. The X-T4 has the same (manual printed pp. 112-113, half steps in its 13-row conversion tables). The X-M5 stores half steps too: TONE CURVE from -2 to +4 (manual printed p. 144) has 13 rows for each of HIGHLIGHTS and SHADOWS."
+      }
+    },
+    "clarity": {
+      "inapplicable": {
+        "stock": ["clarity"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds CLARITY (-5 to +5) for still JPEGs in the SHOOTING MENU. The X-S10 (manual printed p. 118) and the X-E4 (manual printed p. 116) have CLARITY from -5 to +5 in stock firmware, so the mod would add a second CLARITY row beside the stock one. So has the X-S20 (manual printed p. 142). The X-T4 has the same in stock firmware (manual printed p. 114). So has the X-M5 (manual printed p. 145)."
+      }
+    },
+    "hdmi-rec": {
+      "inapplicable": {
+        "stock": ["hdmi_display_mirror"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds HDMI output that follows the LCD in shooting, menus and playback. The X-S10 (manual printed pp. 159 and 276) and the X-E4 (manual printed p. 160) mirror the camera display on HDMI in stock firmware, with HDMI OUTPUT INFO DISPLAY choosing whether the shooting information is shown. The X-S20 does the same (manual printed pp. 51-52 and 193). The X-T4 has the same in stock firmware (manual printed p. 159). The X-M5 does the same (manual printed pp. 51-52 and 200)."
+      }
+    },
+    "f-log": {
+      "inapplicable": {
+        "stock": ["f_log_recording"],
+        "bodies": ["xs10", "xs20", "xt4", "xm5"],
+        "reason": "Adds F-Log recording to MOVIE SET-UP. The X-S10 records F-Log in stock firmware: MOVIE SETTING > F-Log RECORDING (manual printed p. 157). The X-S20 records F-Log, F-Log2 and HLG: MOVIE SETTING > F-Log/HLG RECORDING (manual printed p. 195). The X-T4 has the same in stock firmware (manual printed p. 157). So has the X-M5 (manual printed p. 202)."
+      }
+    },
+    "movie-film": {
+      "inapplicable": {
+        "stock": ["movie_film_simulation"],
+        "bodies": ["xs20", "xm5"],
+        "reason": "Adds a film simulation for movies that is independent of the still picture one. The X-S20 has it in stock firmware: F FILM SIMULATION in the movie IMAGE QUALITY SETTING (manual printed p. 202). So has the X-M5 (manual printed p. 209)."
+      }
+    },
+    "multiple-exposure-control": {
+      "inapplicable": {
+        "stock": ["multiple_exposure_control"],
+        "bodies": ["xs10", "xe4", "xs20", "xt4", "xm5"],
+        "reason": "Adds the newer bodies' MULTIPLE EXPOSURE CONTROL to the X-E2S MULTIPLE EXPOSURE: ADDITIVE, AVERAGE, BRIGHT and DARK, RETRY and up to nine frames. The X-S10 (manual printed pp. 99-100; setting UI_SETP_MULTI_EXPO_SETTING) and the X-E4 (manual printed pp. 98-99 and 145) have all of these in stock firmware, so a port would add a second blend-mode row. The X-S20 has them too (manual printed pp. 121-122). The X-T4 has the same in stock firmware (manual printed pp. 93-94 and 148). The X-M5 has them too (manual printed pp. 125-127)."
+      }
+    },
+    "tone-curve": {
+      "inapplicable": {
+        "stock": ["tone_curve_page"],
+        "bodies": ["xs20", "xm5"],
+        "reason": "Puts HIGHLIGHTS and SHADOWS on one TONE CURVE page. The X-S20 has that page in stock firmware (manual printed p. 141), from -2 to +4; the mod has -2 to +2. So does the X-M5 (manual printed p. 144)."
+      }
+    },
+    "interval-timer": {
+      "inapplicable": {
+        "stock": ["interval_timer_options"],
+        "bodies": ["xs20", "xm5"],
+        "reason": "Adds the endless NUMBER OF TIMES, exposure smoothing and interval priority to interval timer shooting. The X-S20 has all three in stock firmware (manual printed pp. 174-175). So has the X-M5 (manual printed pp. 178-180)."
+      }
+    },
+    "focus-bkt": {
+      "inapplicable": {
+        "stock": ["focus_bkt"],
+        "bodies": ["xs20", "xm5"],
+        "reason": "Adds FOCUS BKT with FRAMES, STEP and INTERVAL. The X-S20 has it in stock firmware (manual printed pp. 113-114), with an AUTO mode the mod does not have. So has the X-M5 (manual printed pp. 116-117)."
+      }
+    },
+    "menu-order": {
+      "inapplicable": {
+        "stock": ["x100vi_menu_order"],
+        "bodies": ["xs20", "xm5"],
+        "reason": "Puts the rows of the single SHOOTING MENU list of older bodies in the order of the X100VI. The X-S20 stock menu has tabs, and its IMAGE QUALITY SETTING rows are in that order already (manual printed pp. 128-144). So are the X-M5's (manual printed pp. 130-147)."
+      }
+    }
+  }
+}

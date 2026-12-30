@@ -1,0 +1,6 @@
+{
+  "prefix": "ae_bkt",
+  "icons": {
+    "ae_bkt_setting_item.menu.icon": {"svg": "icons/ae_bkt.svg"}
+  }
+}

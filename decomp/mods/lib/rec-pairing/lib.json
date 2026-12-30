@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "flags": "-std=gnu99 -Os",
+  "description": "Validate and decode a Companion phone hotspot invitation",
+  "prefix": "FM_RecPairing"
+}

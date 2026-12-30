@@ -1,0 +1,19 @@
+{
+  "firmware": "x100s-121",
+  "firmware_sha256": "bd0530be00e22d9e807f295acb51693c1ede47e5ee6d276169a67c7beb7cf08d",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "x100s-121": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/x100s-121/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/x100s-121/facts.generated.json"
+      }
+    }
+  }
+}

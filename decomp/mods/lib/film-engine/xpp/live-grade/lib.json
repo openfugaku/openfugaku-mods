@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Shows a look being edited in live view's own matrix and tone stages, on a body whose live profile is known",
+  "prefix": "FM_FilmXpp",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

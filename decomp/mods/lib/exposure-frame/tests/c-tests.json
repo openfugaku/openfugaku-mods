@@ -1,0 +1,7 @@
+{
+  "exposure-frame": {
+    "sources": ["exposure_frame_check.c", "../exposure_frame.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

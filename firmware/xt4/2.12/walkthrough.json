@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "firmware_id": "xt4-212",
+  "firmware_sha256": "853d273b5603d3a2b93493f0ebd6a762b0b4b6bdc70317777775ae5f8ed93bc5",
+  "body_id": "xt4",
+  "implementations": {
+    "camera": "emulator.viewer.xt4_212.walkthrough:XT4Camera",
+    "inventory": "emulator.viewer.xt3_511.card:CardBuild"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xt4-212",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "up": "UP",
+      "down": "DOWN",
+      "left": "LEFT",
+      "right": "RIGHT",
+      "menu_ok": "EXE_M",
+      "back": "DISP_B",
+      "quick": "K_Q",
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY"
+    },
+    "gpio": {
+      "kind": "catalog_control_ids",
+      "basis": "reviewed"
+    },
+    "unsupported": {
+      "touch": "The X-T4 touch panel's controller and coordinates are not decoded; this adapter drives only GPIO keys."
+    },
+    "stock_lens_scene": {
+      "picture": "bars",
+      "picture_focus": "75%",
+      "basis": "reviewed"
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 60,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "execution": {
+    "max_render_instructions": 1000000000,
+    "step_instructions": 5000000,
+    "quiet_instructions": 150000000,
+    "page_quiet_instructions": 300000000,
+    "scheduling_quantum": 64,
+    "walkthrough_cpu_seconds": 14400
+  },
+  "boot": {
+    "budget": 4000000000,
+    "rec_hold_until": 0,
+    "rec_initialized": {
+      "address": 52367432,
+      "mask": 8192,
+      "basis": "reviewed"
+    },
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5
+  },
+  "observation": {
+    "ui_mode": 28810936,
+    "menu_cursor_row": 27541644,
+    "menu_open": 27544592,
+    "menu_node": 27541636,
+    "dial_event": {
+      "entry": 18891004,
+      "basis": "reviewed"
+    },
+    "ibis": {
+      "setting": {
+        "address": 28091887,
+        "width": 1
+      },
+      "route": {
+        "rail": [
+          260,
+          261,
+          262,
+          263,
+          270,
+          269
+        ],
+        "tab": 262,
+        "item": 94,
+        "commit_instructions": 600000000
+      },
+      "modes": [
+        {
+          "id": "shooting-only",
+          "label": "SHOOTING ONLY",
+          "option": 2,
+          "value": 1,
+          "link_mode": 2
+        },
+        {
+          "id": "off",
+          "label": "OFF",
+          "option": 4,
+          "value": 2,
+          "link_mode": 0
+        },
+        {
+          "id": "continuous",
+          "label": "CONTINUOUS",
+          "option": 0,
+          "value": 0,
+          "link_mode": 1
+        }
+      ],
+      "link": {
+        "device": "xp4-spi2",
+        "mode_command": 128,
+        "mode_mask": 7,
+        "sent": {
+          "address": 26525588,
+          "width": 1
+        },
+        "status_commands": [
+          41,
+          42,
+          282
+        ]
+      },
+      "settle_seconds": 0.3,
+      "half_press_seconds": 0.6,
+      "basis": "reviewed"
+    },
+    "basis": "reviewed",
+    "focus_result": {
+      "address": 26518394,
+      "width": 1,
+      "focused": [
+        2
+      ],
+      "basis": "reviewed"
+    }
+  },
+  "guides": {
+    "fujimod": [
+      "decomp/mods/fujimod/walkthroughs/bodies/xt4_menu.py",
+      "decomp/mods/fujimod/walkthroughs/bodies/xt4_x100vi.py",
+      "decomp/mods/fujimod/walkthroughs/photo.py"
+    ],
+    "sd-autostart": "decomp/mods/sd-autostart/xt4/walkthroughs",
+    "menu-animations": "decomp/mods/menu-animations/xt4/walkthroughs",
+    "internal-data-backup": "decomp/mods/internal-data-backup/xt4/walkthroughs",
+    "film-sims": "decomp/mods/film-sims/walkthroughs/stock-menu",
+    "hide-films": [
+      "decomp/mods/hide-films/walkthroughs/bodies/xt4_menu.py",
+      "decomp/mods/hide-films/walkthroughs/bodies/xt4_x100vi.py"
+    ],
+    "recipes": "decomp/mods/recipes/walkthroughs/bodies/xt4_menu.py",
+    "noise-reduction": [
+      "decomp/mods/noise-reduction/walkthroughs/bodies/xt4_menu.py",
+      "decomp/mods/noise-reduction/walkthroughs/bodies/xt4_x100vi.py"
+    ],
+    "focalized-ui": "decomp/mods/focalized-ui/xt4/walkthroughs",
+    "recipe-exif": "decomp/mods/recipe-exif/walkthroughs/bodies/xt4_menu.py",
+    "halation": "decomp/mods/halation/walkthroughs/bodies/xt4_menu.py",
+    "matte": "decomp/mods/matte/walkthroughs/bodies/xt4_menu.py",
+    "controls": "decomp/mods/controls/walkthroughs/bodies/xt4_menu.py",
+    "date-stamp": "decomp/mods/date-stamp/walkthroughs/bodies/xt4_menu.py",
+    "light-leaks": "decomp/mods/light-leaks/walkthroughs/bodies/xt4_menu.py",
+    "film-borders": [
+      "decomp/mods/film-borders/walkthroughs/bodies/xt4_menu.py",
+      "decomp/mods/film-borders/walkthroughs/bodies/xt4_photo.py"
+    ],
+    "tone-effects": "decomp/mods/tone-effects/walkthroughs/bodies/xt4_menu.py",
+    "highlight-meter": "decomp/mods/highlight-meter/walkthroughs/bodies/xt4_menu.py",
+    "raw-exposure": "decomp/mods/raw-exposure/walkthroughs/bodies/xt4_menu.py",
+    "aspect-ratio": "decomp/mods/aspect-ratio/walkthroughs/bodies/xt4_menu.py",
+    "surround-view": "decomp/mods/surround-view/walkthroughs/bodies/xt4_menu.py",
+    "framing-guideline": "decomp/mods/framing-guideline/walkthroughs/bodies/xt4_menu.py",
+    "desqueeze": "decomp/mods/desqueeze/walkthroughs/bodies/xt4_menu.py",
+    "open-gate": "decomp/mods/open-gate/xt4/walkthroughs",
+    "lib-fujimod-setup-page": "decomp/mods/lib/fujimod-setup-page/xt4/walkthroughs",
+    "lib-bindings": {
+      "none": "its guides record the X70 dial value catalog (x70-110 stock actions) through the X70 card inventory; the X-T4 FN1 BUTTON and COMMAND CONTROL bindings are walked by controls/menu"
+    },
+    "lib-cardio": {
+      "none": "its guides power on with an X70 recipe and dial-binding card (x70-110 stock actions), time the X70 boot pump and check the stock SHOOTING MENU; the X-T4 links lib-cardio/unpaced and its card load is walked by recipes/menu"
+    },
+    "lib-features": {
+      "none": "its guides read X70 stock menu nodes (struct x70_menu_node) and stock rows; the X-T4 HIDE FEATURES page is walked by focalized-ui/menu/hide_features"
+    },
+    "interval-timer": "decomp/mods/interval-timer/walkthroughs/bodies/xt4_menu.py",
+    "snap-focus": [
+      "decomp/mods/snap-focus/walkthroughs/bodies/xt4_menu.py",
+      "decomp/mods/snap-focus/walkthroughs/bodies/xt4_fn_snap.py"
+    ]
+  }
+}

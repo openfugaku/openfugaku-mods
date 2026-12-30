@@ -1,0 +1,26 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 Linux wake and locked RPMsg shell wrapper implementation.",
+  "stock_package": "target",
+  "prefix": "FM_LinuxShell",
+  "target_fields": [
+    "linux_window_base",
+    "linux_window_size",
+    "linux_helper_page",
+    "linux_staging_address"
+  ],
+  "owns_stock": [
+    "linux_load_task_wake",
+    "overlay_unit_wait_loaded",
+    "rpmsg_shell_exec",
+    "rtc_format_str",
+    "rtc_get_raw",
+    "rtos_sleep_ticks",
+    "tx_time_get",
+    "wifi_profile_read",
+    "wlan_sta_connect",
+    "wlan_sta_init",
+    "wlan_sta_register"
+  ],
+  "flags": "-Os -mgeneral-regs-only"
+}

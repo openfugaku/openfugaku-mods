@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose stock suspends the touch panel task while TOUCH SCREEN MODE is off: woken while a page captures touch",
+  "target_fields": [
+    "touch_panel_enable",
+    "touch_panel_suspend",
+    "touch_panel_state",
+    "touch_event_turn"
+  ],
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

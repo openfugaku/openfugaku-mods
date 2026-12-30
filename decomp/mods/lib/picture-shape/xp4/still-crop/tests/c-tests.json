@@ -1,0 +1,21 @@
+{
+  "crop": {
+    "sources": [
+      "crop_check.c",
+      "../crop.c"
+    ],
+    "includes": [
+      "..",
+      "../../../../capture-crop/include",
+      "../../../../still-passes/include",
+      "../../../../event/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

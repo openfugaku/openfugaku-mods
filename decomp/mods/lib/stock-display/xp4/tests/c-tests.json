@@ -1,0 +1,11 @@
+{
+  "stock_display_xp4": {
+    "sources": ["check.c", "../../collect.c"],
+    "includes": [
+      "../../include",
+      "../../camera/packet-typed/include",
+      "../../../../include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

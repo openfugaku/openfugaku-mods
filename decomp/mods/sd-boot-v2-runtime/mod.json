@@ -1,0 +1,77 @@
+{
+  "name": "sd-boot-v2-runtime",
+  "description": "Confirm a FujiMod release at REC and request promotion of a chained FM_EXR2.NEW",
+  "runtime_teardown": "complete",
+  "unported": {
+    "x100f-212": "EXR II boot runtime requires a boot-patch resident space",
+    "x100s-121": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_disp_mode, ui_map_direction_notification_code, ui_setting_current_value",
+    "xa1-150": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_shutter_speed, ui_map_direction_notification_code, ui_setting_current_value",
+    "xa2-130": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_shutter_speed, ui_map_direction_notification_code, ui_setting_current_value",
+    "xm1-150": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_shutter_speed, ui_map_direction_notification_code, ui_setting_current_value",
+    "xq1-121": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_shutter_speed, ui_input_set_disp_mode, ui_map_direction_notification_code, ui_setting_current_value",
+    "xq2-101": "lib/resources/native-state needs stock accessors the target does not locate: ui_input_set_focus_mode, ui_input_set_shutter_speed, ui_input_set_disp_mode, ui_map_direction_notification_code, ui_setting_current_value",
+    "xt1-552": "lib/sd-boot-v2-patch-facts needs the target field boot_patch_resident_base"
+  },
+  "sources": [
+    "runtime.c",
+    "attempts.c",
+    "decision.c"
+  ],
+  "libs": [
+    "event",
+    "sd-boot-v2-patch-facts",
+    "boot-handoff",
+    "restart",
+    "camera-state",
+    "sd-boot-v2-sd-card-store",
+    "lifetime",
+    "tasks",
+    "lifetime/tasks",
+    "sd-boot-v2-stage2-record",
+    "sd-boot-v2-store",
+    "sd-boot-v2-health",
+    "caches",
+    "dram",
+    "stack-budget"
+  ],
+  "target_sources": {"x70-110": ["locales.c"]},
+  "target_libs": {"x70-110": ["actions", "spare-memory"]},
+  "extension": {
+    "name": "locales",
+    "boot": true,
+    "targets": ["x70-110"],
+    "sources": ["locales_extension.c"],
+    "libs": ["actions", "libc"]
+  },
+  "xpp": {
+    "extension": null,
+    "libs": [
+      "event",
+      "boot-handoff",
+      "camera-state",
+      "sd-boot-v2-sd-card-store",
+      "tasks",
+      "lifetime/tasks",
+      "sd-boot-v2-stage2-record",
+      "sd-boot-v2-store",
+      "caches",
+      "stack-budget"
+    ],
+    "audit": {
+      "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+      "persistent_writes": []
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+        "persistent_writes": [],
+        "stock_reads": [
+          {"data": "FM_release_worker_stack", "reader": "storage_copy_word_read"},
+          {"data": "FM_release_work", "reader": "storage_copy_word_read"}
+        ]
+      }
+    }
+  }
+}

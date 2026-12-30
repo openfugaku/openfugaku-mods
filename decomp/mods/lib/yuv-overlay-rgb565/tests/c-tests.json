@@ -1,0 +1,7 @@
+{
+  "overlay": {
+    "sources": ["yuv_overlay_test.c", "../yuv_overlay_rgb565.c"],
+    "includes": ["../include", "../../color/include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

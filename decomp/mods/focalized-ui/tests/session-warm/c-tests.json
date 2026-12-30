@@ -1,0 +1,37 @@
+{
+  "session_warm_menu": {
+    "sources": [
+      "warm_menu_check.c"
+    ],
+    "includes": [
+      "../../../include",
+      "../../../lib/actions/include",
+      "../../../lib/clay/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/focal/motion/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/rect/include",
+      "../../../lib/log/include",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  }
+}

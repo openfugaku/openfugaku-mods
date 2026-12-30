@@ -1,0 +1,7 @@
+{
+  "stock_settings_xp5_properties": {
+    "sources": ["../settings.c", "check.c"],
+    "includes": ["stub", "../../../include", "../../../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

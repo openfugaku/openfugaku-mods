@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "firmware_id": "x100t-111",
+  "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+  "facts": {
+    "runtime_memory_uncached_alias": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_low": {
+      "value": 33554432,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_high": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_pool_base": {
+      "value": 1125412864,
+      "kind": "stock-heap"
+    },
+    "runtime_memory_pool_bytes": {
+      "value": 5242880,
+      "kind": "stock-heap"
+    }
+  }
+}

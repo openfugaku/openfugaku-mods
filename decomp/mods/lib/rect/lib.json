@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Screen rectangles: intersection, bounds, subtraction, disjoint damage sets and covering export sets",
+  "flags": "-O2 -std=gnu99"
+}

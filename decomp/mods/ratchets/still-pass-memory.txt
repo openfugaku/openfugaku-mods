@@ -1,0 +1,34 @@
+# Sources of the still passes that still take memory while the camera runs, and how many such calls each has
+# (decomp/tools/mod_memory_plan.py). Counts only shrink: declare the memory, then lower the count or remove the line.
+
+# X-E4, X-T3, X-T30, X-T30 II, X-Pro3 and GFX100S: the arena, the passes' scratch and the tables kept between
+# photos come from stock's heap (XPP_STILL_SCRATCH_ON_HEAP, held/heap). The X-T4's arena lies in its bulk region; its
+# scratch and tables still come from the heap, until it declares XPP_STILL_PASSES_BULK. The way out is the X-S10's: a
+# bulk region in two of stock's log buffers, which a camera has shown stock leaves alone.
+# Missing for the X-T3 and X-T4, which have that region: a camera's test pattern over all of it, with the two clears
+# removed and ACTIVITY LOG on and off (the X-T3's outlived one round with it off). Missing for the others: also the
+# region itself; there is only static analysis.
+lib/still-passes/xpp/held/heap/arena_backing.c 2
+lib/still-passes/xpp/held/heap/include/target/xpp_still_kept.h 1
+lib/still-passes/xpp/stock.c 1
+
+# X-T4: a slot of stock's image pool for one photo (memory/xpp/xt4-image-pool). Refused, HALATION is drawn by the plain
+# pass or by the four cores, with the same picture.
+lib/fast-halation/xp4/dsp_pass.c 1
+lib/still-passes/xpp/light-lanes/light_lanes.c 1
+# X-T4: the work memory for a scaled photo's thumbnail and preview; not the photo itself.
+lib/picture-shape/xp4/scaled-canvas/capture.c 1
+
+# RAW CONVERSION in playback on the X-T20 and X-T2 leases stock's graphics pool.
+lib/still-passes/xpp/cached-arena/cached_arena.c 1
+lib/still-passes/xpp/cached-arena/conversion_cache.c 1
+lib/still-passes/xpp/raw-conversion/raw_conversion_body.c 1
+
+# X-Processor 5.
+lib/picture-shape/xp5/window.c 2
+lib/still-passes/xp5/picture.c 1
+
+# Not a photo's effect: the focus peaking overlay and two development probes.
+capture-recorder/recorder.c 1
+focus-peaking/xpp/peaking_xpp.c 1
+resizer-probe/probe.c 2

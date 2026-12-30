@@ -1,0 +1,11 @@
+{
+  "description": "x70_ota_file_ops over FatFs, with fixed caller-owned file handles and no heap.",
+  "flags": "-std=gnu99 -O2",
+  "libs": [
+    "fatfs",
+    "sd-boot-v2-store"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

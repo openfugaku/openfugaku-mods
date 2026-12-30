@@ -1,0 +1,518 @@
+{
+  "schema": 1,
+  "seed": {
+    "commit": "a964675b545c011b4cd3eb0f1e2affc3f276efda",
+    "files": [
+      "lib/settings/generated/bindings.h",
+      "lib/settings/generated/actions.h"
+    ],
+    "note": "Existing ordinals preserved; NEXT_PHOTOMETRY, NEXT_FRAMING_GUIDELINE and RAW_VIEW are explicit binding operations; IMPORT_RECIPE appended."
+  },
+  "stock_names": [
+    "af_mode",
+    "aperture",
+    "drange",
+    "drive",
+    "exposure_compensation",
+    "facedetect",
+    "film_simulation",
+    "flash",
+    "flash_com",
+    "focus_mode",
+    "highlight",
+    "iso",
+    "mf_assist_and_peaking",
+    "nr",
+    "photometrymode",
+    "pixel",
+    "quality",
+    "rec_adv_mode_filter",
+    "selftimer",
+    "shadow",
+    "sharpness",
+    "shutter_speed",
+    "shutter_type",
+    "stillcolor",
+    "teleconverter",
+    "wb_kelvin",
+    "wb_tuning_b",
+    "wb_tuning_r",
+    "white_balance"
+  ],
+  "known_stock_names": [
+    "exposure_compensation",
+    "shutter_speed",
+    "aperture",
+    "iso",
+    "isoauto_set",
+    "photometrymode",
+    "film_simulation",
+    "white_balance",
+    "wb_kelvin",
+    "wb_tuning_r",
+    "wb_tuning_b",
+    "drange",
+    "highlight",
+    "shadow",
+    "stillcolor",
+    "sharpness",
+    "nr",
+    "pixel",
+    "quality",
+    "focus_mode",
+    "af_mode",
+    "facedetect",
+    "mf_assist_and_peaking",
+    "drive",
+    "rec_adv_mode_filter",
+    "selftimer",
+    "shutter_type",
+    "teleconverter",
+    "flash",
+    "flash_com"
+  ],
+  "bindings": [
+    {
+      "id": 0,
+      "name": "stock"
+    },
+    {
+      "id": 1,
+      "name": "af_mode"
+    },
+    {
+      "id": 2,
+      "name": "aperture"
+    },
+    {
+      "id": 3,
+      "name": "drange"
+    },
+    {
+      "id": 4,
+      "name": "drive"
+    },
+    {
+      "id": 5,
+      "name": "exposure_compensation"
+    },
+    {
+      "id": 6,
+      "name": "facedetect"
+    },
+    {
+      "id": 7,
+      "name": "film_simulation"
+    },
+    {
+      "id": 8,
+      "name": "flash"
+    },
+    {
+      "id": 9,
+      "name": "flash_com"
+    },
+    {
+      "id": 10,
+      "name": "focus_mode"
+    },
+    {
+      "id": 11,
+      "name": "highlight"
+    },
+    {
+      "id": 12,
+      "name": "iso"
+    },
+    {
+      "id": 13,
+      "name": "mf_assist_and_peaking"
+    },
+    {
+      "id": 14,
+      "name": "nr"
+    },
+    {
+      "id": 15,
+      "name": "photometrymode"
+    },
+    {
+      "id": 16,
+      "name": "pixel"
+    },
+    {
+      "id": 17,
+      "name": "quality"
+    },
+    {
+      "id": 18,
+      "name": "rec_adv_mode_filter"
+    },
+    {
+      "id": 19,
+      "name": "selftimer"
+    },
+    {
+      "id": 20,
+      "name": "shadow"
+    },
+    {
+      "id": 21,
+      "name": "sharpness"
+    },
+    {
+      "id": 22,
+      "name": "shutter_speed"
+    },
+    {
+      "id": 23,
+      "name": "shutter_type"
+    },
+    {
+      "id": 24,
+      "name": "stillcolor"
+    },
+    {
+      "id": 25,
+      "name": "teleconverter"
+    },
+    {
+      "id": 26,
+      "name": "wb_kelvin"
+    },
+    {
+      "id": 27,
+      "name": "wb_tuning_b"
+    },
+    {
+      "id": 28,
+      "name": "wb_tuning_r"
+    },
+    {
+      "id": 29,
+      "name": "white_balance"
+    },
+    {
+      "id": 30,
+      "name": "aspect_ratio"
+    },
+    {
+      "id": 31,
+      "name": "digital_focal_length"
+    },
+    {
+      "id": 32,
+      "name": "select_recipe"
+    },
+    {
+      "id": 33,
+      "name": "set_hyperfocal"
+    },
+    {
+      "id": 34,
+      "name": "snap_focus"
+    },
+    {
+      "id": 35,
+      "name": "snap_focus_distance"
+    },
+    {
+      "id": 36,
+      "name": "software_nd"
+    },
+    {
+      "id": 37,
+      "name": "surround_view"
+    },
+    {
+      "id": 38,
+      "name": "next_photometry"
+    },
+    {
+      "id": 39,
+      "name": "next_framing_guideline"
+    },
+    {
+      "id": 40,
+      "name": "raw_view"
+    },
+    {
+      "id": 41,
+      "name": "import_recipe"
+    },
+    {
+      "id": 42,
+      "name": "custom_setting"
+    },
+    {
+      "id": 43,
+      "name": "film_grain"
+    },
+    {
+      "id": 44,
+      "name": "clarity"
+    },
+    {
+      "id": 45,
+      "name": "color_chrome_effect"
+    },
+    {
+      "id": 46,
+      "name": "color_chrome_fx_blue"
+    },
+    {
+      "id": 47,
+      "name": "tone_curve"
+    },
+    {
+      "id": 48,
+      "name": "d_range_priority"
+    },
+    {
+      "id": 49,
+      "name": "framing_guideline"
+    },
+    {
+      "id": 50,
+      "name": "film_frame"
+    },
+    {
+      "id": 51,
+      "name": "light_leaks"
+    },
+    {
+      "id": 52,
+      "name": "highlight_rolloff"
+    },
+    {
+      "id": 53,
+      "name": "vignette"
+    },
+    {
+      "id": 54,
+      "name": "raw_view_assist"
+    },
+    {
+      "id": 55,
+      "name": "as_ae_lock_button"
+    },
+    {
+      "id": 56,
+      "name": "as_af_lock_button"
+    },
+    {
+      "id": 57,
+      "name": "as_af_ae_lock_button"
+    },
+    {
+      "id": 58,
+      "name": "as_quick_menu_button"
+    },
+    {
+      "id": 59,
+      "name": "shutter"
+    },
+    {
+      "id": 60,
+      "name": "movie_rec"
+    },
+    {
+      "id": 61,
+      "name": "next_face"
+    }
+  ],
+  "actions": [
+    {
+      "id": 0,
+      "name": "unset"
+    },
+    {
+      "id": 1,
+      "name": "af_mode"
+    },
+    {
+      "id": 2,
+      "name": "aperture"
+    },
+    {
+      "id": 3,
+      "name": "drange"
+    },
+    {
+      "id": 4,
+      "name": "drive"
+    },
+    {
+      "id": 5,
+      "name": "exposure_compensation"
+    },
+    {
+      "id": 6,
+      "name": "facedetect"
+    },
+    {
+      "id": 7,
+      "name": "film_simulation"
+    },
+    {
+      "id": 8,
+      "name": "flash"
+    },
+    {
+      "id": 9,
+      "name": "flash_com"
+    },
+    {
+      "id": 10,
+      "name": "focus_mode"
+    },
+    {
+      "id": 11,
+      "name": "highlight"
+    },
+    {
+      "id": 12,
+      "name": "iso"
+    },
+    {
+      "id": 13,
+      "name": "mf_assist_and_peaking"
+    },
+    {
+      "id": 14,
+      "name": "nr"
+    },
+    {
+      "id": 15,
+      "name": "photometrymode"
+    },
+    {
+      "id": 16,
+      "name": "pixel"
+    },
+    {
+      "id": 17,
+      "name": "quality"
+    },
+    {
+      "id": 18,
+      "name": "rec_adv_mode_filter"
+    },
+    {
+      "id": 19,
+      "name": "selftimer"
+    },
+    {
+      "id": 20,
+      "name": "shadow"
+    },
+    {
+      "id": 21,
+      "name": "sharpness"
+    },
+    {
+      "id": 22,
+      "name": "shutter_speed"
+    },
+    {
+      "id": 23,
+      "name": "shutter_type"
+    },
+    {
+      "id": 24,
+      "name": "stillcolor"
+    },
+    {
+      "id": 25,
+      "name": "teleconverter"
+    },
+    {
+      "id": 26,
+      "name": "wb_kelvin"
+    },
+    {
+      "id": 27,
+      "name": "wb_tuning_b"
+    },
+    {
+      "id": 28,
+      "name": "wb_tuning_r"
+    },
+    {
+      "id": 29,
+      "name": "white_balance"
+    },
+    {
+      "id": 30,
+      "name": "aspect_ratio"
+    },
+    {
+      "id": 31,
+      "name": "digital_focal_length"
+    },
+    {
+      "id": 32,
+      "name": "framing_guideline"
+    },
+    {
+      "id": 33,
+      "name": "raw_view"
+    },
+    {
+      "id": 34,
+      "name": "select_recipe"
+    },
+    {
+      "id": 35,
+      "name": "set_hyperfocal"
+    },
+    {
+      "id": 36,
+      "name": "snap_focus"
+    },
+    {
+      "id": 37,
+      "name": "snap_focus_distance"
+    },
+    {
+      "id": 38,
+      "name": "software_nd"
+    },
+    {
+      "id": 39,
+      "name": "surround_view"
+    },
+    {
+      "id": 40,
+      "name": "next_photometry"
+    },
+    {
+      "id": 41,
+      "name": "next_framing_guideline"
+    },
+    {
+      "id": 42,
+      "name": "import_recipe"
+    },
+    {
+      "id": 43,
+      "name": "quick_menu"
+    },
+    {
+      "id": 44,
+      "name": "shutter"
+    },
+    {
+      "id": 45,
+      "name": "movie_rec"
+    },
+    {
+      "id": 46,
+      "name": "recipe_editor"
+    },
+    {
+      "id": 47,
+      "name": "next_face"
+    }
+  ]
+}

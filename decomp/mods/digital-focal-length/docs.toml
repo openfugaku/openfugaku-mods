@@ -1,0 +1,23 @@
+manual_page = 'the-digital-teleconverter'
+
+[[feature]]
+id = 'digital_focal_length'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x6b
+group = 'photography'
+order = 45
+icon = 'tele-conv'
+summary = 'Choose a focal length that stays selected.'
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x6b
+primary = true
+choices = ['28mm', '35mm', '50mm']
+
+[[card]]
+id = 'digital_tele_conv'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x6b
+manual = 'menu_shooting/digital-telecon'
+changes = 'Remembers the chosen focal length after turning the camera off, and after burst and other modes that turn the teleconverter off.'
+summary = '28mm is the lens without the teleconverter. With WIDE CONVERSION LENS on, the choices are 21mm, 26mm and 38mm. DIGITAL FOCAL LENGTH is also a button action: each press steps to the next focal length.'

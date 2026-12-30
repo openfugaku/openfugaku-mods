@@ -1,0 +1,14 @@
+{
+  "layer": "pure",
+  "description": "Layout: Clay components into compositor layer display lists",
+  "libs": ["clay", "focal/display-list", "glyphs", "focal/layer", "libc", "rect"],
+  "xpp": {
+    "compile_flags": ["-Os"]
+  },
+  "flags": "-std=gnu99 -Wno-missing-braces",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16", "aarch64": "-O3"},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

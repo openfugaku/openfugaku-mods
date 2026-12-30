@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "firmware": "xe2-411",
+ "base_symbol": "ui_input_settings",
+ "fields": {
+  "iso": {
+   "offset": "0x88",
+   "setter": "0x8fb748",
+   "settings": [
+    "UI_SETP_ISO"
+   ]
+  },
+  "drange": {
+   "offset": "0x90",
+   "setter": "0x8fd818",
+   "settings": [
+    "UI_SETP_DRANGE"
+   ]
+  },
+  "rec_hight_light": {
+   "offset": "0x644",
+   "setter": "0x8fdea8",
+   "settings": [
+    "UI_SETP_HIGHLIGHT"
+   ]
+  },
+  "rec_shadow": {
+   "offset": "0x648",
+   "setter": "0x8fdf18",
+   "settings": [
+    "UI_SETP_SHADOW"
+   ]
+  },
+  "quality": {
+   "offset": "0x60",
+   "setter": "0x8fb048",
+   "settings": [
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "ccd_raw": {
+   "offset": "0x6c",
+   "setter": "0x8fb208",
+   "settings": [
+    "UI_SETP_QUALITY"
+   ]
+  },
+  "ea_pixel": {
+   "offset": "0x58",
+   "setter": "0x8fae18",
+   "settings": [
+    "UI_SETP_PIXEL"
+   ]
+  },
+  "focus_mode": {
+   "offset": "0x54",
+   "setter": "0x8fabe8",
+   "settings": [
+    "UI_SETP_FOCUS"
+   ]
+  },
+  "cont_mode": {
+   "offset": "0x10",
+   "setter": "0x8fa714",
+   "settings": [
+    "UI_SETP_CONTINUOUS"
+   ]
+  },
+  "aspect": {
+   "offset": "0x68",
+   "setter": "0x8fb128",
+   "settings": [
+    "UI_SETP_ASPECT"
+   ]
+  },
+  "media_write": {
+   "offset": "0x71c",
+   "setter": "0x8fe920"
+  },
+  "mf_assist_type": {
+   "offset": "0x6cc",
+   "setter": "0x8fbac8",
+   "settings": [
+    "UI_SETP_MF_ASSIST"
+   ]
+  },
+  "mf_assist_peaking": {
+   "offset": "0x6d0",
+   "setter": "0x8fbb38",
+   "settings": [
+    "UI_SETP_MF_ASSIST_PEAKING"
+   ]
+  },
+  "mf_assist_peaking_color": {
+   "offset": "0x6d4",
+   "setter": "0x8fbba8",
+   "settings": [
+    "UI_SETP_MF_ASSIST_PEAKING"
+   ]
+  },
+  "disp_mode": {
+   "offset": "0xf0",
+   "setter": "0x8fc618",
+   "settings": [
+    "UI_SETP_CHD_B",
+    "UI_SETP_CHD_COLOR",
+    "UI_SETP_CHD_R",
+    "UI_SETP_REC_LCDDISP_OVF",
+    "UI_SETP_VIGNT"
+   ]
+  }
+ }
+}

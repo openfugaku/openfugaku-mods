@@ -1,0 +1,26 @@
+manual_page = 'image-size-and-image-quality'
+
+[[feature]]
+id = 'jpeg_max'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3d
+group = 'photography'
+order = 50
+icon = 'ultrafine'
+summary = 'Choose ULTRAFINE or ULTRAFINE+RAW to save JPEGs with finer compression.'
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3d
+primary = true
+choices = ['FINE', 'NORMAL', 'FINE+RAW', 'NORMAL+RAW', 'RAW', 'ULTRAFINE', 'ULTRAFINE+RAW']
+stock = ['FINE', 'NORMAL', 'FINE+RAW', 'NORMAL+RAW', 'RAW']
+
+[[card]]
+id = 'image_quality'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3d
+manual = 'menu_shooting/image_quality'
+changes = 'New ULTRAFINE quality level preserves even more detail. Variable file size, may be as large as RAW files in rare cases.'
+[card.choices]
+'ULTRAFINE' = 'Save a JPEG with finer compression than FINE.'
+'ULTRAFINE+RAW' = 'Save a RAW file and an ULTRAFINE JPEG.'

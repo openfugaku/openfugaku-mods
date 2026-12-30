@@ -1,0 +1,41 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-firmware-inputs.generated.schema.json",
+  "schema": 1,
+  "id": "x70-110-browser-usb-inputs",
+  "firmware_id": "x70-110",
+  "source_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "firmware": {
+    "usb_irq_wiring": {
+      "views": [
+        {
+          "name": "irq",
+          "address": 11448480,
+          "size": 12,
+          "sha256": "5cc548bd54d16b6bd80ce6376a79b9ccbc8a7b17e379bcab9c9b58e7f1ebcbb1",
+          "sampling": "immutable-source"
+        },
+        {
+          "name": "dma_irq",
+          "address": 11449140,
+          "size": 12,
+          "sha256": "879883a19c7732f9ec2115a2a01006f101c4762956464fd7107bc25166125600",
+          "sampling": "immutable-source"
+        }
+      ]
+    }
+  },
+  "nand_inputs": [],
+  "settings": {
+    "nand": "nand",
+    "requested": {
+      "debug": "on"
+    }
+  },
+  "manifest": {
+    "kind": "exr2",
+    "node": "usb"
+  },
+  "limits": [
+    "Explicit synthetic connected cable, charger status and endpoint timing; no physical-camera behavior qualification."
+  ]
+}

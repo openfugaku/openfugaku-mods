@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "firmware_id": "x100t-111",
+ "replacements": [
+  {
+   "stock": "0x2f2",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff00038a",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff000a2d",
+   "artwork": "jpeg_ultra_fine_q"
+  },
+  {
+   "stock": "0xff0003c0",
+   "artwork": "jpeg_ultra_fine_letter",
+   "box": "artwork"
+  }
+ ],
+ "info_plate": null,
+ "fn_captions": {
+  "fine": "0xc06",
+  "fine_raw": "0xc08"
+ }
+}

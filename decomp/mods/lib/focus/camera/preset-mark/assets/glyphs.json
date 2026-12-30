@@ -1,0 +1,108 @@
+{
+ "height": 15,
+ "width": 174,
+ "glyphs": [
+  {
+   "ch": "0",
+   "x": 0,
+   "width": 10,
+   "advance": 10
+  },
+  {
+   "ch": "1",
+   "x": 11,
+   "width": 6,
+   "advance": 6
+  },
+  {
+   "ch": "2",
+   "x": 18,
+   "width": 10,
+   "advance": 10
+  },
+  {
+   "ch": "3",
+   "x": 29,
+   "width": 10,
+   "advance": 11
+  },
+  {
+   "ch": "4",
+   "x": 40,
+   "width": 11,
+   "advance": 11
+  },
+  {
+   "ch": "5",
+   "x": 52,
+   "width": 10,
+   "advance": 10
+  },
+  {
+   "ch": "6",
+   "x": 63,
+   "width": 10,
+   "advance": 11
+  },
+  {
+   "ch": "7",
+   "x": 74,
+   "width": 10,
+   "advance": 10
+  },
+  {
+   "ch": "8",
+   "x": 85,
+   "width": 10,
+   "advance": 11
+  },
+  {
+   "ch": "9",
+   "x": 96,
+   "width": 10,
+   "advance": 10
+  },
+  {
+   "ch": ".",
+   "x": 107,
+   "width": 4,
+   "advance": 4
+  },
+  {
+   "ch": "m",
+   "x": 112,
+   "width": 16,
+   "advance": 16
+  },
+  {
+   "ch": "I",
+   "x": 129,
+   "width": 4,
+   "advance": 4
+  },
+  {
+   "ch": "N",
+   "x": 134,
+   "width": 12,
+   "advance": 13
+  },
+  {
+   "ch": "F",
+   "x": 147,
+   "width": 11,
+   "advance": 11
+  },
+  {
+   "ch": "H",
+   "x": 159,
+   "width": 12,
+   "advance": 12
+  },
+  {
+   "ch": " ",
+   "x": 172,
+   "width": 1,
+   "advance": 4
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: stock's resident font engine as lib/glyphs' rasterizer. One character at a time, white on a transparent background, through stock's own text size and raster calls into the caller's scratch; stock's text configuration is read back before and set again after. Text and the picture characters of stock's font, in the camera's language.",
+  "prefix": "FM_StockResources",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "uilib_text_ready",
+    "stock_font_handle",
+    "stock_font_class",
+    "stock_font_colors",
+    "stock_font_option_get",
+    "stock_font_configure",
+    "stock_font_text_size",
+    "stock_font_raster"
+  ]
+}

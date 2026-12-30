@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_af_mf",
+  "generate": [{"script": "menu_af_mf.py", "target": true}]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Fujifilm's remote codes for what a recipe names, and finding a code's row in a stock conversion table",
+  "prefix": "FM_RecipeCode",
+  "flags": "-Os -std=gnu99"
+}

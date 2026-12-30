@@ -1,0 +1,7 @@
+{
+  "xe5-card-bundle": {
+    "sources": ["bundle_test.c", "../bundle.c", "../../checksum/crc32.c"],
+    "includes": ["../include", "../../checksum/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

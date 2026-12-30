@@ -1,0 +1,9 @@
+{
+  "layer": "interface",
+  "description": "Select the saved frame geometry shared by live framing and JPEG capture",
+  "prefix": "FM_CaptureFormats",
+  "events": [
+    "FM_CaptureFormatsQuery"
+  ],
+  "flags": "-Os"
+}

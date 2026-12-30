@@ -1,0 +1,8 @@
+{
+  "description": "Clears the target's bulk zero region (X70_DATA_REGION_BULK buffers) before any other late-start function; on the X-T20 also keeps the mods' high DRAM when the USB diagnostic service attaches",
+  "targets": ["xs10-311", "xt3-511", "xt30-201", "xt20-211"],
+  "architectures": ["arm32"],
+  "flags": "-O2 -std=gnu99",
+  "sources": ["zero.c"],
+  "xpp": {"target_sources": {"xt20-211": ["xt20-211/service_fill.c"]}}
+}

@@ -1,0 +1,20 @@
+{
+  "prefix": "film_borders",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "borders_item.menu.icon": {
+      "resource": "film_borders_icon"
+    }
+  },
+  "actions": {
+    "borders_enabled.menu.icon": {
+      "resource": "film_borders_icon"
+    },
+    "borders_style.menu.icon": {
+      "resource": "film_borders_icon"
+    },
+    "negative.menu.icon": {
+      "resource": "negative_icon"
+    }
+  }
+}

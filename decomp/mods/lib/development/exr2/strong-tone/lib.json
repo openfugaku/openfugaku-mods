@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the X100VI's STRONG gain table and luma bands in the passes lib/films builds.",
+  "prefix": "FM_Development",
+  "stock_package": "target"
+}

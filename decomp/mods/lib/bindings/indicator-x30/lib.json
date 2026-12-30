@@ -1,0 +1,5 @@
+{
+  "description": "Header-only X30 indicator selection; the parent keeps the original indicator translation unit and object order.",
+  "sources": [],
+  "libs": ["event", "resources/item-record-x30"]
+}

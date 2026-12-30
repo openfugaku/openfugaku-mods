@@ -1,0 +1,65 @@
+{
+  "menu_style_with_tree": {
+    "sources": [
+      "../../../lib/json/json.c",
+      "menu_style_check.c"
+    ],
+    "includes": [
+      "host",
+      "../..",
+      "../../../include",
+      "../../../lib/json/include",
+      "../../../lib/settings/include",
+      "../../../lib/bindings/include",
+      "../../../../app",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-variable",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-DFM_XPP_NATIVE_FOCAL_MENU=1",
+      "-DEXPECTED_STYLE=FOCALIZED_XT3_STYLE_X100VI"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  },
+  "menu_style_without_tree": {
+    "sources": [
+      "../../../lib/json/json.c",
+      "menu_style_check.c"
+    ],
+    "includes": [
+      "host",
+      "../..",
+      "../../../include",
+      "../../../lib/json/include",
+      "../../../lib/settings/include",
+      "../../../lib/bindings/include",
+      "../../../../app",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-variable",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-DEXPECTED_STYLE=FOCALIZED_XT3_STYLE_STOCK"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ]
+  }
+}

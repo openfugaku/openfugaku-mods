@@ -1,0 +1,6 @@
+{
+  "prefix": "focalized_ui_input_profile_probe",
+  "generate": [
+    {"script": "../../gen_target_facts.py", "target": true}
+  ]
+}

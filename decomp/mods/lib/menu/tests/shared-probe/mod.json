@@ -1,0 +1,10 @@
+{
+  "name": "menu-shared-card-probe",
+  "description": "Seven openers share a context-sensitive 13-row card, 48-entry catalog, native value and native dialog presentation.",
+  "libs": [
+    "event",
+    "menu-custom-set",
+    "menu/card-pages",
+    "menu-dialog/card-pages"
+  ]
+}

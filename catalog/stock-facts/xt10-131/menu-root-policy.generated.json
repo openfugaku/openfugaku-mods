@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "firmware_id": "xt10-131",
+ "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+ "root_table_address": 12023016,
+ "root_count": 187,
+ "root_table_sha256": "9dfcf28750aa096652b04283b190c25406eff86936d023fa04046978fd72b183",
+ "fn_view_root": 166,
+ "picker_root": 168,
+ "menu_page_roots": [
+  161,
+  162,
+  165,
+  142
+ ]
+}

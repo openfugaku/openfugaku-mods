@@ -1,0 +1,8 @@
+{
+  "attach_fill": {
+    "sources": ["service_fill_check.c", "../service_fill.c"],
+    "includes": ["host", "../../../../include", "../../../..", "../../../../.."],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast",
+              "-D__SOFTFP__", "-include", "mods/targets/xt20-211.h"]
+  }
+}

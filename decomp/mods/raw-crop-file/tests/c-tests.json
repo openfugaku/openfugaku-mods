@@ -1,0 +1,18 @@
+{
+  "path": {
+    "sources": [
+      "path_check.c",
+      "../path.c"
+    ],
+    "includes": [
+      ".."
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

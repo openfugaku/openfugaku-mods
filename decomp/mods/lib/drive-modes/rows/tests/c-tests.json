@@ -1,0 +1,12 @@
+{
+  "declarations": {
+    "sources": ["rows_test.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "choices": {
+    "sources": ["choices_test.c", "../choices.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

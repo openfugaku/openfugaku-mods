@@ -1,0 +1,19 @@
+{
+  "layer": "implementation",
+  "description": "Offers a stock X-Processor Pro or 4 raster to one pass at a time, strip by strip, in the byte order the encoder reads",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target",
+  "events": [
+    "FM_XppFilmTableIsPreparedAsked",
+    "FM_StillReached",
+    "FM_StillSmallReached",
+    "FM_XppStillRunStarting",
+    "FM_XppStillRunFinished",
+    "FM_XppStillPlaneOpening",
+    "FM_XppStillPlaneClosed",
+    "FM_XppStillArenaShareAsked",
+    "FM_StillSavedWindowAsked",
+    "FM_StillConversionAspectAsked",
+    "FM_XppNextLookDrawn"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "gl-display-early-probe",
+  "description": "Open a Focal GL display at screen-on and draw a fill, a rectangle and bitmap-font text",
+  "libs": ["gl-display", "gl", "event", "menu", "bitmap-font"]
+}

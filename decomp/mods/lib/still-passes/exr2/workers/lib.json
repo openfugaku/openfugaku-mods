@@ -1,0 +1,20 @@
+{
+  "layer": "implementation",
+  "configurable": {
+    "FM_CAPTURE_PROGRESS": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  },
+  "description": "Shares a pass's rows between CPU0 and core 1, in bands or in two walks from a split, with the storage core 1 may keep; CLARITY's pass on two cores",
+  "flags": "-O2 -std=gnu99",
+  "stock_package": "target",
+  "events": ["FM_StillColorFoldedAsked"],
+  "target_fields": [
+    "still_plane_max_pitch",
+    "uncached_alias"
+  ]
+}

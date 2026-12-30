@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "SD boot v2 boot health decision: counts the sessions of a release in a row that were never closed, so a confirmed release that keeps crashing is abandoned. No I/O; lib/sd-boot-v2-store reads and writes HEALTH.JSN."
+}

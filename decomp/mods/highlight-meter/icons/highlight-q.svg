@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 48">
+  <title>HIGHLIGHT metering, q: drawn brackets around a six-arm asterisk</title>
+  <path id="plate" fill="white" d="M0 0 L80 0 L80 48 L0 48 Z"/>
+  <path id="subject" fill="black" d="M22 1 L11 1 L11 47 L22 47 L22 43 L16 43 L16 5 L22 5 Z M69 1 L58 1 L58 5 L64 5 L64 43 L58 43 L58 47 L69 47 Z M42.5 28.33 L50.01 32.67 L52.51 28.33 L45.01 24 L52.51 19.67 L50.01 15.33 L42.5 19.67 L42.5 11 L37.5 11 L37.5 19.67 L29.99 15.33 L27.49 19.67 L34.99 24 L27.49 28.33 L29.99 32.67 L37.5 28.33 L37.5 37 L42.5 37 Z"/>
+</svg>

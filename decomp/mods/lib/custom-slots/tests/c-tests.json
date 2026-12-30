@@ -1,0 +1,7 @@
+{
+  "custom_slots_conformance": {
+    "sources": ["../slots.c", "../host/tests/custom_slots_host.c", "conformance.c"],
+    "includes": ["../include", "../host/include", "../../stock-settings/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

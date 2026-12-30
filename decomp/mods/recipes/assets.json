@@ -1,0 +1,42 @@
+{
+  "prefix": "recipes",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    },
+    {
+      "script": "icon.py",
+      "ninja_plan": "icon_inputs.py"
+    },
+    {
+      "script": "v3_icon.py",
+      "ninja_plan": "v3_icon_inputs.py"
+    }
+  ],
+  "icons": {
+    "recipes_root_by_author.menu.icon": {
+      "svg": "icons/author.svg"
+    },
+    "recipes_root_mine.menu.icon": {
+      "svg": "icons/mine.svg"
+    },
+    "recipes_root_owner.menu.icon": {
+      "svg": "icons/mine.svg"
+    },
+    "recipes_root_hidden.menu.icon": {
+      "library": "hidden"
+    },
+    "recipes_root_uses_custom.menu.icon": {
+      "svg": "icons/custom_film.svg"
+    },
+    "recipes_setting_rename.menu.icon": {
+      "svg": "icons/rename.svg"
+    }
+  },
+  "actions": {
+    "select_recipe.menu.icon": {
+      "svg": "icons/select_custom.svg"
+    }
+  }
+}

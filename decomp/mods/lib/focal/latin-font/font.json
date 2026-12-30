@@ -1,0 +1,9 @@
+{
+  "sizes": [24, 35],
+  "faces": [
+    {
+      "font": "usermanual/assets/fonts/SourceSans3-Regular.ttf",
+      "codes": ["U+0020-007E"]
+    }
+  ]
+}

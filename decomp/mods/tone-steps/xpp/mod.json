@@ -1,0 +1,40 @@
+{
+  "name": "tone-steps-xpp",
+  "description": "X100F 2.12 port of tone-steps: HIGHLIGHT TONE and SHADOW TONE in half steps (-1.5..+3.5) for TONE CURVE and recipes. Stock keeps the whole value next to it toward zero; the Highlight/Shadow shape curve (highlight_shadow_curve_merge 0x14db454, normal path only) is the average of stock's curves at the two neighbours. The half step lives in FUJIMOD/SETTINGS.JSN (x100f_tone_steps), never in stock storage",
+  "targets": [
+    "x100f-212",
+    "xt20-211"
+  ],
+  "libs": [
+    "menu",
+    "settings",
+    "xpp-settings",
+    "lifetime"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": ["menu", "settings", "xpp-settings", "lifetime", "makernote", "still-passes", "films/picker"]
+    },
+    "x100f-212": {
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0"
+        ]
+      }
+    }
+  }
+}

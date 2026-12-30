@@ -1,0 +1,6 @@
+{
+  "description": "Canvas text styles for lib/menu/canvas: the stock film-picker packet table (X70 1.10 status_panel_01b04024:sprite_table, 72 packets of 92 bytes); alias only.",
+  "aliases": {
+    "x70_canvas_picker_packets": "status_panel_01b04024:sprite_table"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Stock choice actions from the selected firmware menu, resource and observed control contracts.",
+  "sources": [
+    "stock_actions.c",
+    "drive_actions.c"
+  ],
+  "flags": "-Os",
+  "libs": [
+    "event",
+    "actions",
+    "menu",
+    "resources",
+    "stock-display",
+    "resources/native-state",
+    "stock-settings/exr2"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "layout_fields": [
+    "INPUT_RECORD_MODE"
+  ]
+}

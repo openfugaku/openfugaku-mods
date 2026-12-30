@@ -1,0 +1,2728 @@
+{
+ "format_version": 2,
+ "firmware_id": "xa3-222",
+ "firmware_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+ "facts": {
+  "app80": {
+   "value": {
+    "schema": 1,
+    "mailbox": {
+     "page": 0,
+     "offset": 128,
+     "configuration_limit": 256
+    },
+    "source": {
+     "format": "declarations12",
+     "table": 12225064,
+     "dispatcher": 1641048,
+     "records": 144,
+     "table_sha256": "0bf4a411c8f6f50fcf3fbf09fc3f566036e839b54d81f1e99ee1df5163073ab8"
+    },
+    "entries": [
+     {
+      "code": 0,
+      "label": "unreviewed command 0x00",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 1,
+      "label": "unreviewed command 0x01",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 2,
+      "label": "unreviewed command 0x02",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 3,
+      "label": "unreviewed command 0x03",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 4,
+      "label": "unreviewed command 0x04",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 5,
+      "label": "unreviewed command 0x05",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 6,
+      "label": "unreviewed command 0x06",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 7,
+      "label": "unreviewed command 0x07",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 8,
+      "label": "unreviewed command 0x08",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 9,
+      "label": "unreviewed command 0x09",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 10,
+      "label": "unreviewed command 0x0a",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 11,
+      "label": "unreviewed command 0x0b",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 12,
+      "label": "unreviewed command 0x0c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 13,
+      "label": "unreviewed command 0x0d",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 14,
+      "label": "unreviewed command 0x0e",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 16,
+      "label": "unreviewed command 0x10",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 17,
+      "label": "unreviewed command 0x11",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 18,
+      "label": "unreviewed command 0x12",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 19,
+      "label": "unreviewed command 0x13",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 20,
+      "label": "unreviewed command 0x14",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 21,
+      "label": "unreviewed command 0x15",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 22,
+      "label": "unreviewed command 0x16",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 23,
+      "label": "unreviewed command 0x17",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 24,
+      "label": "unreviewed command 0x18",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 32,
+      "label": "unreviewed command 0x20",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 33,
+      "label": "unreviewed command 0x21",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 34,
+      "label": "unreviewed command 0x22",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 35,
+      "label": "unreviewed command 0x23",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 36,
+      "label": "unreviewed command 0x24",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 40,
+      "label": "unreviewed command 0x28",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 48,
+      "label": "unreviewed command 0x30",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 49,
+      "label": "unreviewed command 0x31",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 50,
+      "label": "unreviewed command 0x32",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 51,
+      "label": "unreviewed command 0x33",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 52,
+      "label": "unreviewed command 0x34",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 53,
+      "label": "unreviewed command 0x35",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 54,
+      "label": "unreviewed command 0x36",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 64,
+      "label": "unreviewed command 0x40",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 66,
+      "label": "unreviewed command 0x42",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 67,
+      "label": "unreviewed command 0x43",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 68,
+      "label": "unreviewed command 0x44",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 69,
+      "label": "unreviewed command 0x45",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 70,
+      "label": "unreviewed command 0x46",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 71,
+      "label": "unreviewed command 0x47",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 72,
+      "label": "unreviewed command 0x48",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 73,
+      "label": "unreviewed command 0x49",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 80,
+      "label": "unreviewed command 0x50",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 81,
+      "label": "unreviewed command 0x51",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 82,
+      "label": "unreviewed command 0x52",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 83,
+      "label": "unreviewed command 0x53",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 84,
+      "label": "unreviewed command 0x54",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 85,
+      "label": "unreviewed command 0x55",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 86,
+      "label": "unreviewed command 0x56",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 96,
+      "label": "unreviewed command 0x60",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 97,
+      "label": "unreviewed command 0x61",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 98,
+      "label": "unreviewed command 0x62",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 99,
+      "label": "unreviewed command 0x63",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 100,
+      "label": "unreviewed command 0x64",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 101,
+      "label": "unreviewed command 0x65",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 102,
+      "label": "unreviewed command 0x66",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 103,
+      "label": "unreviewed command 0x67",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 103,
+      "label": "unreviewed command 0x67",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 104,
+      "label": "unreviewed command 0x68",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 106,
+      "label": "unreviewed command 0x6a",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 107,
+      "label": "unreviewed command 0x6b",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 108,
+      "label": "unreviewed command 0x6c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 109,
+      "label": "unreviewed command 0x6d",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 110,
+      "label": "unreviewed command 0x6e",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 112,
+      "label": "unreviewed command 0x70",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 113,
+      "label": "unreviewed command 0x71",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 114,
+      "label": "unreviewed command 0x72",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 115,
+      "label": "unreviewed command 0x73",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 116,
+      "label": "unreviewed command 0x74",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 122,
+      "label": "unreviewed command 0x7a",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 123,
+      "label": "unreviewed command 0x7b",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 128,
+      "label": "unreviewed command 0x80",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 129,
+      "label": "unreviewed command 0x81",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 130,
+      "label": "unreviewed command 0x82",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 131,
+      "label": "unreviewed command 0x83",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 132,
+      "label": "unreviewed command 0x84",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 133,
+      "label": "unreviewed command 0x85",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 134,
+      "label": "unreviewed command 0x86",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 135,
+      "label": "unreviewed command 0x87",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 136,
+      "label": "unreviewed command 0x88",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 137,
+      "label": "unreviewed command 0x89",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 138,
+      "label": "unreviewed command 0x8a",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 139,
+      "label": "unreviewed command 0x8b",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 140,
+      "label": "unreviewed command 0x8c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 141,
+      "label": "unreviewed command 0x8d",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 144,
+      "label": "unreviewed command 0x90",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 145,
+      "label": "unreviewed command 0x91",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 146,
+      "label": "unreviewed command 0x92",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 147,
+      "label": "unreviewed command 0x93",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 160,
+      "label": "unreviewed command 0xa0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 161,
+      "label": "unreviewed command 0xa1",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 162,
+      "label": "unreviewed command 0xa2",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 163,
+      "label": "unreviewed command 0xa3",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 164,
+      "label": "unreviewed command 0xa4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 165,
+      "label": "unreviewed command 0xa5",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 166,
+      "label": "unreviewed command 0xa6",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 167,
+      "label": "unreviewed command 0xa7",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 168,
+      "label": "unreviewed command 0xa8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 169,
+      "label": "unreviewed command 0xa9",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 170,
+      "label": "unreviewed command 0xaa",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 172,
+      "label": "unreviewed command 0xac",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 176,
+      "label": "unreviewed command 0xb0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 177,
+      "label": "unreviewed command 0xb1",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 178,
+      "label": "unreviewed command 0xb2",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 192,
+      "label": "unreviewed command 0xc0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 193,
+      "label": "unreviewed command 0xc1",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 194,
+      "label": "unreviewed command 0xc2",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 195,
+      "label": "unreviewed command 0xc3",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 196,
+      "label": "unreviewed command 0xc4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 197,
+      "label": "unreviewed command 0xc5",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 198,
+      "label": "unreviewed command 0xc6",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 200,
+      "label": "unreviewed command 0xc8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 201,
+      "label": "unreviewed command 0xc9",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 202,
+      "label": "unreviewed command 0xca",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 203,
+      "label": "unreviewed command 0xcb",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 204,
+      "label": "unreviewed command 0xcc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 208,
+      "label": "unreviewed command 0xd0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 209,
+      "label": "unreviewed command 0xd1",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 210,
+      "label": "unreviewed command 0xd2",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 211,
+      "label": "unreviewed command 0xd3",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 212,
+      "label": "unreviewed command 0xd4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 213,
+      "label": "unreviewed command 0xd5",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 214,
+      "label": "unreviewed command 0xd6",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 215,
+      "label": "unreviewed command 0xd7",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 216,
+      "label": "unreviewed command 0xd8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 218,
+      "label": "unreviewed command 0xda",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 219,
+      "label": "unreviewed command 0xdb",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 220,
+      "label": "unreviewed command 0xdc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 221,
+      "label": "unreviewed command 0xdd",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 222,
+      "label": "unreviewed command 0xde",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 224,
+      "label": "unreviewed command 0xe0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 225,
+      "label": "unreviewed command 0xe1",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 226,
+      "label": "unreviewed command 0xe2",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 227,
+      "label": "unreviewed command 0xe3",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 228,
+      "label": "unreviewed command 0xe4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 232,
+      "label": "unreviewed command 0xe8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 233,
+      "label": "unreviewed command 0xe9",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 234,
+      "label": "unreviewed command 0xea",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 235,
+      "label": "unreviewed command 0xeb",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     },
+     {
+      "code": 240,
+      "label": "unreviewed command 0xf0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": null,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 0,
+      "parameter_table": 0
+     }
+    ],
+    "unit": "main"
+   },
+   "locator": "app80.locate",
+   "emulator_confirmed": false
+  },
+  "cfgdata_location": {
+   "value": {
+    "kind": "direct",
+    "address": 3240099916
+   },
+   "locator": "remote_menu.cfgdata_location",
+   "emulator_confirmed": false
+  },
+  "cfgdata_reader": {
+   "value": 69464,
+   "locator": "remote_menu.cfgdata_reader",
+   "emulator_confirmed": false
+  },
+  "debug_gate": {
+   "value": 888,
+   "locator": "remote_menu.debug_gate",
+   "emulator_confirmed": false
+  },
+  "debug_keys": {
+   "value": [
+    {
+     "name": "EXE_M",
+     "event": 52041
+    },
+    {
+     "name": "DISP_B",
+     "event": 52042
+    },
+    {
+     "name": "UP",
+     "event": 52101
+    },
+    {
+     "name": "DOWN",
+     "event": 52102
+    },
+    {
+     "name": "LEFT",
+     "event": 52103
+    },
+    {
+     "name": "RIGHT",
+     "event": 52104
+    }
+   ],
+   "locator": "remote_menu.debug_keys",
+   "emulator_confirmed": false
+  },
+  "ff80_limits": {
+   "value": {
+    "memory_read": 248,
+    "memory_write": 1,
+    "configuration": 1,
+    "console": 256
+   },
+   "locator": "remote_runtime.dispatcher_limit",
+   "emulator_confirmed": false
+  },
+  "flash": {
+   "value": {
+    "schema": "flash-backup-v1",
+    "firmware_id": "xa3-222",
+    "device": {
+     "kind": "serial-nor"
+    },
+    "window": {
+     "address": "0x10000000",
+     "size": "0x2000000"
+    },
+    "e1_window": {
+     "address": 268435456,
+     "size": 33554432
+    },
+    "update_image": {
+     "dat_offset": "0x100",
+     "xor": "0x0"
+    },
+    "transport": null,
+    "code_ranges": [],
+    "state_checks": [],
+    "control": {
+     "offset": "0x0",
+     "size": 32768,
+     "sha256": "e54a97c543e4fa94884f251bc0e0924d2488f6a6d35aaf9914af383c66fc7935"
+    }
+   },
+   "locator": "rust:flash",
+   "emulator_confirmed": false
+  },
+  "framebuffer": {
+   "value": {
+    "address": 3221225472,
+    "width": 640,
+    "height": 480,
+    "pixel_format": "bgra8888",
+    "stride_bytes": 2560,
+    "instance": 0,
+    "layer": 0,
+    "channel": 0
+   },
+   "locator": "menu_probe.scanout_facts",
+   "emulator_confirmed": "strict"
+  },
+  "identity_checks": {
+   "value": [
+    {
+     "address": 69464,
+     "size": 256,
+     "sha256": "fa6ac4df8ec1731ae60bfa70e4355b7170cfc575cb93e642575b4cba85d4e45e"
+    },
+    {
+     "address": 226088,
+     "size": 180,
+     "sha256": "374d372e2055843c97e5e434ad138dfe9b319807dabe84a529ce9af49f4b8bca"
+    }
+   ],
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": "strict"
+  },
+  "internal_version": {
+   "value": "C5931-v98",
+   "locator": "identity.internal_version",
+   "emulator_confirmed": false
+  },
+  "menu_cursor": {
+   "value": 3240161100,
+   "locator": "state_hints.cursor",
+   "emulator_confirmed": "strict"
+  },
+  "menu_data_graph": {
+   "value": null,
+   "locator": "menu_data.graph",
+   "emulator_confirmed": false
+  },
+  "menu_resources": {
+   "value": null,
+   "locator": "menu_layout.resources",
+   "emulator_confirmed": false
+  },
+  "menu_roots": {
+   "value": null,
+   "locator": "menu_layout.roots",
+   "emulator_confirmed": false
+  },
+  "menu_routes": {
+   "value": null,
+   "locator": "menu_layout.routes",
+   "emulator_confirmed": false
+  },
+  "menu_setting_names": {
+   "value": null,
+   "locator": "menu_data.setting_names",
+   "emulator_confirmed": false
+  },
+  "menu_supplementary_resources": {
+   "value": null,
+   "locator": "supplementary_resources.locate",
+   "emulator_confirmed": false
+  },
+  "menu_symbol_tables": {
+   "value": {
+    "code": {},
+    "flags": {}
+   },
+   "locator": "menu_data.tables",
+   "emulator_confirmed": false
+  },
+  "menu_tree": {
+   "value": null,
+   "locator": "menu_layout.tree",
+   "emulator_confirmed": false
+  },
+  "mod_layouts": {
+   "value": {
+    "fields": {
+     "CPU_WORKER_SEMAPHORES": {
+      "name": "CPU_WORKER_SEMAPHORES",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "INPUT_RECORD_MODE": {
+      "name": "INPUT_RECORD_MODE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_CALLBACK_ICONS": {
+      "name": "MENU_CALLBACK_ICONS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_CURSOR_CLASSIFIER": {
+      "name": "MENU_CURSOR_CLASSIFIER",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_INTEGER_DIVISION": {
+      "name": "MENU_INTEGER_DIVISION",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_OBJECT": {
+      "name": "MENU_OBJECT",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_OBJECT_POOL": {
+      "name": "MENU_OBJECT_POOL",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_PALETTE": {
+      "name": "MENU_PALETTE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000298": {
+      "name": "MENU_RESOURCE_000298",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000299": {
+      "name": "MENU_RESOURCE_000299",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00029A": {
+      "name": "MENU_RESOURCE_00029A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002D4": {
+      "name": "MENU_RESOURCE_0002D4",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002D6": {
+      "name": "MENU_RESOURCE_0002D6",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002E9": {
+      "name": "MENU_RESOURCE_0002E9",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002EA": {
+      "name": "MENU_RESOURCE_0002EA",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002EB": {
+      "name": "MENU_RESOURCE_0002EB",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002EC": {
+      "name": "MENU_RESOURCE_0002EC",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002ED": {
+      "name": "MENU_RESOURCE_0002ED",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002EE": {
+      "name": "MENU_RESOURCE_0002EE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002EF": {
+      "name": "MENU_RESOURCE_0002EF",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002F0": {
+      "name": "MENU_RESOURCE_0002F0",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002F5": {
+      "name": "MENU_RESOURCE_0002F5",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002F8": {
+      "name": "MENU_RESOURCE_0002F8",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002FA": {
+      "name": "MENU_RESOURCE_0002FA",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002FC": {
+      "name": "MENU_RESOURCE_0002FC",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0002FE": {
+      "name": "MENU_RESOURCE_0002FE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000301": {
+      "name": "MENU_RESOURCE_000301",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000302": {
+      "name": "MENU_RESOURCE_000302",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000304": {
+      "name": "MENU_RESOURCE_000304",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000305": {
+      "name": "MENU_RESOURCE_000305",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000306": {
+      "name": "MENU_RESOURCE_000306",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000307": {
+      "name": "MENU_RESOURCE_000307",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000308": {
+      "name": "MENU_RESOURCE_000308",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030A": {
+      "name": "MENU_RESOURCE_00030A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030B": {
+      "name": "MENU_RESOURCE_00030B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030C": {
+      "name": "MENU_RESOURCE_00030C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030D": {
+      "name": "MENU_RESOURCE_00030D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030E": {
+      "name": "MENU_RESOURCE_00030E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00030F": {
+      "name": "MENU_RESOURCE_00030F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000310": {
+      "name": "MENU_RESOURCE_000310",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000311": {
+      "name": "MENU_RESOURCE_000311",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000313": {
+      "name": "MENU_RESOURCE_000313",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00031B": {
+      "name": "MENU_RESOURCE_00031B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00031C": {
+      "name": "MENU_RESOURCE_00031C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00031D": {
+      "name": "MENU_RESOURCE_00031D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00031E": {
+      "name": "MENU_RESOURCE_00031E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00031F": {
+      "name": "MENU_RESOURCE_00031F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000320": {
+      "name": "MENU_RESOURCE_000320",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000321": {
+      "name": "MENU_RESOURCE_000321",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000322": {
+      "name": "MENU_RESOURCE_000322",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000323": {
+      "name": "MENU_RESOURCE_000323",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000324": {
+      "name": "MENU_RESOURCE_000324",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000325": {
+      "name": "MENU_RESOURCE_000325",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000326": {
+      "name": "MENU_RESOURCE_000326",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000327": {
+      "name": "MENU_RESOURCE_000327",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000328": {
+      "name": "MENU_RESOURCE_000328",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000329": {
+      "name": "MENU_RESOURCE_000329",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032A": {
+      "name": "MENU_RESOURCE_00032A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032B": {
+      "name": "MENU_RESOURCE_00032B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032C": {
+      "name": "MENU_RESOURCE_00032C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032D": {
+      "name": "MENU_RESOURCE_00032D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032E": {
+      "name": "MENU_RESOURCE_00032E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00032F": {
+      "name": "MENU_RESOURCE_00032F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000330": {
+      "name": "MENU_RESOURCE_000330",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000331": {
+      "name": "MENU_RESOURCE_000331",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000332": {
+      "name": "MENU_RESOURCE_000332",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000333": {
+      "name": "MENU_RESOURCE_000333",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000334": {
+      "name": "MENU_RESOURCE_000334",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000335": {
+      "name": "MENU_RESOURCE_000335",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000336": {
+      "name": "MENU_RESOURCE_000336",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000337": {
+      "name": "MENU_RESOURCE_000337",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000338": {
+      "name": "MENU_RESOURCE_000338",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000339": {
+      "name": "MENU_RESOURCE_000339",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033A": {
+      "name": "MENU_RESOURCE_00033A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033B": {
+      "name": "MENU_RESOURCE_00033B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033C": {
+      "name": "MENU_RESOURCE_00033C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033D": {
+      "name": "MENU_RESOURCE_00033D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033E": {
+      "name": "MENU_RESOURCE_00033E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00033F": {
+      "name": "MENU_RESOURCE_00033F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000340": {
+      "name": "MENU_RESOURCE_000340",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000341": {
+      "name": "MENU_RESOURCE_000341",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000342": {
+      "name": "MENU_RESOURCE_000342",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000343": {
+      "name": "MENU_RESOURCE_000343",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000344": {
+      "name": "MENU_RESOURCE_000344",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000345": {
+      "name": "MENU_RESOURCE_000345",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000346": {
+      "name": "MENU_RESOURCE_000346",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000347": {
+      "name": "MENU_RESOURCE_000347",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000348": {
+      "name": "MENU_RESOURCE_000348",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000349": {
+      "name": "MENU_RESOURCE_000349",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034A": {
+      "name": "MENU_RESOURCE_00034A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034B": {
+      "name": "MENU_RESOURCE_00034B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034C": {
+      "name": "MENU_RESOURCE_00034C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034D": {
+      "name": "MENU_RESOURCE_00034D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034E": {
+      "name": "MENU_RESOURCE_00034E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00034F": {
+      "name": "MENU_RESOURCE_00034F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000350": {
+      "name": "MENU_RESOURCE_000350",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000351": {
+      "name": "MENU_RESOURCE_000351",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000352": {
+      "name": "MENU_RESOURCE_000352",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000353": {
+      "name": "MENU_RESOURCE_000353",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000354": {
+      "name": "MENU_RESOURCE_000354",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000355": {
+      "name": "MENU_RESOURCE_000355",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000356": {
+      "name": "MENU_RESOURCE_000356",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000357": {
+      "name": "MENU_RESOURCE_000357",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000358": {
+      "name": "MENU_RESOURCE_000358",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000359": {
+      "name": "MENU_RESOURCE_000359",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035A": {
+      "name": "MENU_RESOURCE_00035A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035B": {
+      "name": "MENU_RESOURCE_00035B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035C": {
+      "name": "MENU_RESOURCE_00035C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035D": {
+      "name": "MENU_RESOURCE_00035D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035E": {
+      "name": "MENU_RESOURCE_00035E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00035F": {
+      "name": "MENU_RESOURCE_00035F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000360": {
+      "name": "MENU_RESOURCE_000360",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000361": {
+      "name": "MENU_RESOURCE_000361",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000362": {
+      "name": "MENU_RESOURCE_000362",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000363": {
+      "name": "MENU_RESOURCE_000363",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000364": {
+      "name": "MENU_RESOURCE_000364",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000365": {
+      "name": "MENU_RESOURCE_000365",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000366": {
+      "name": "MENU_RESOURCE_000366",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000367": {
+      "name": "MENU_RESOURCE_000367",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000368": {
+      "name": "MENU_RESOURCE_000368",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000369": {
+      "name": "MENU_RESOURCE_000369",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036A": {
+      "name": "MENU_RESOURCE_00036A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036B": {
+      "name": "MENU_RESOURCE_00036B",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036C": {
+      "name": "MENU_RESOURCE_00036C",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036D": {
+      "name": "MENU_RESOURCE_00036D",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036E": {
+      "name": "MENU_RESOURCE_00036E",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00036F": {
+      "name": "MENU_RESOURCE_00036F",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000370": {
+      "name": "MENU_RESOURCE_000370",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000371": {
+      "name": "MENU_RESOURCE_000371",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000372": {
+      "name": "MENU_RESOURCE_000372",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000373": {
+      "name": "MENU_RESOURCE_000373",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000374": {
+      "name": "MENU_RESOURCE_000374",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000375": {
+      "name": "MENU_RESOURCE_000375",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000376": {
+      "name": "MENU_RESOURCE_000376",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000377": {
+      "name": "MENU_RESOURCE_000377",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000378": {
+      "name": "MENU_RESOURCE_000378",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000379": {
+      "name": "MENU_RESOURCE_000379",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_00037A": {
+      "name": "MENU_RESOURCE_00037A",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0003D7": {
+      "name": "MENU_RESOURCE_0003D7",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0003D9": {
+      "name": "MENU_RESOURCE_0003D9",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0003E0": {
+      "name": "MENU_RESOURCE_0003E0",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0003E1": {
+      "name": "MENU_RESOURCE_0003E1",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004E4": {
+      "name": "MENU_RESOURCE_0004E4",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004E7": {
+      "name": "MENU_RESOURCE_0004E7",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004E8": {
+      "name": "MENU_RESOURCE_0004E8",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004EF": {
+      "name": "MENU_RESOURCE_0004EF",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004F0": {
+      "name": "MENU_RESOURCE_0004F0",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004F1": {
+      "name": "MENU_RESOURCE_0004F1",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004F2": {
+      "name": "MENU_RESOURCE_0004F2",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004F3": {
+      "name": "MENU_RESOURCE_0004F3",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004F4": {
+      "name": "MENU_RESOURCE_0004F4",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_0004FB": {
+      "name": "MENU_RESOURCE_0004FB",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_RESOURCE_000639": {
+      "name": "MENU_RESOURCE_000639",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_SETUP_CHILDREN": {
+      "name": "MENU_SETUP_CHILDREN",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_SETUP_NODE": {
+      "name": "MENU_SETUP_NODE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_SETUP_RECORDS": {
+      "name": "MENU_SETUP_RECORDS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_TEXT_ROLES": {
+      "name": "MENU_TEXT_ROLES",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_TREE_FOOTER_ICON_ROWS": {
+      "name": "MENU_TREE_FOOTER_ICON_ROWS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_TREE_PRIMARY_ICONS": {
+      "name": "MENU_TREE_PRIMARY_ICONS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_TREE_SECONDARY_ICONS": {
+      "name": "MENU_TREE_SECONDARY_ICONS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_TREE_STATE": {
+      "name": "MENU_TREE_STATE",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_VGC": {
+      "name": "MENU_VGC",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_VGLIB_OBJECT": {
+      "name": "MENU_VGLIB_OBJECT",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "MENU_VGLIB_PARAMETERS": {
+      "name": "MENU_VGLIB_PARAMETERS",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "RAW_TELECONVERTER_COMPATIBILITY": {
+      "name": "RAW_TELECONVERTER_COMPATIBILITY",
+      "constants": {},
+      "status": "incomplete"
+     },
+     "RECORD_TRANSITION_STATE": {
+      "name": "RECORD_TRANSITION_STATE",
+      "constants": {},
+      "status": "incomplete"
+     }
+    }
+   },
+   "locator": "mod_target.layouts",
+   "emulator_confirmed": false
+  },
+  "mod_memory": {
+   "value": {
+    "regions": [],
+    "bss_clears": []
+   },
+   "locator": "mod_target.static_memory",
+   "emulator_confirmed": false
+  },
+  "mod_symbols": {
+   "value": {
+    "symbols": {}
+   },
+   "locator": "mod_target.symbols",
+   "emulator_confirmed": false
+  },
+  "mod_units": {
+   "value": {
+    "selected": [
+     "main"
+    ],
+    "excluded": {}
+   },
+   "locator": "mod_target.stock_units",
+   "emulator_confirmed": false
+  },
+  "product_names": {
+   "value": {
+    "configuration_defaults": [
+     "X-A3"
+    ],
+    "console": []
+   },
+   "locator": "identity.product_names",
+   "emulator_confirmed": false
+  },
+  "remote_menu": {
+   "value": {
+    "uncached_alias": 3221225472,
+    "menu_node_address": 3240160836,
+    "menu_active_address": 3240164836,
+    "pending_mode_address": 3240724338,
+    "keys": {
+     "menu": "EXE_M",
+     "back": "DISP_B",
+     "up": "UP",
+     "down": "DOWN"
+    },
+    "mode_size": 1
+   },
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "ui_mode": {
+   "value": 3240100257,
+   "locator": "state_hints.ui_mode",
+   "emulator_confirmed": "strict"
+  },
+  "ui_modes": {
+   "value": {
+    "rec": 3,
+    "play": 4,
+    "setup_rec": 5,
+    "setup_play": 6
+   },
+   "locator": "ui_modes.locate",
+   "emulator_confirmed": "strict"
+  },
+  "usb_identity_configuration": {
+   "value": {
+    "vendor": [
+     256,
+     257
+    ],
+    "product": [
+     318,
+     319
+    ],
+    "reader": 69464
+   },
+   "locator": "identity.usb_identity_configuration",
+   "emulator_confirmed": false
+  },
+  "usb_normal_ids": {
+   "value": {
+    "vendor_id": 1227,
+    "product_id": 718
+   },
+   "locator": "usb_normal_identity.locate",
+   "emulator_confirmed": false
+  },
+  "usb_service_ids": {
+   "value": {
+    "vendor_id": 1227,
+    "product_id": 65408
+   },
+   "locator": "identity.usb_service_ids",
+   "emulator_confirmed": false
+  },
+  "wireless_menu": {
+   "value": {
+    "wifi": false
+   },
+   "locator": "wireless_menu.locate",
+   "emulator_confirmed": false
+  }
+ }
+}

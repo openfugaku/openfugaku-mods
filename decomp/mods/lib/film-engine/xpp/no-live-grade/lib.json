@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "For a body whose live profile is not known: a look being edited is not shown by its own stages",
+  "prefix": "FM_FilmXpp",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

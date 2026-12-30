@@ -1,0 +1,8 @@
+{
+  "name": "hdmi-rec",
+  "layer": "feature",
+  "description": "HDMI OUTPUT in SET-UP: HDMI shows what the rear screen shows in shooting, menus and playback, or stock's playback alone.",
+  "feature": {
+    "key": 130
+  }
+}

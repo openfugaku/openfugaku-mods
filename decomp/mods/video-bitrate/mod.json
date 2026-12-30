@@ -1,0 +1,7 @@
+{
+  "name": "video-bitrate",
+  "layer": "feature",
+  "description": "FHD BIT RATE and 4K BIT RATE in MOVIE SET-UP: choose the movie bitrate (STANDARD or 12 to 100 Mbps for FHD, 130 to 200 Mbps for 4K)",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "feature": {"key": 4189}
+}

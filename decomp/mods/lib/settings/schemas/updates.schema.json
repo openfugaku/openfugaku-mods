@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_updates",
+  "x-output-basename": "updates.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "host": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 253,
+      "default": "fujimod.com"
+    },
+    "port": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 65535,
+      "default": 443
+    },
+    "last_checked": {
+      "description": "UTC seconds of the last completed update check; 0 when never checked",
+      "type": "integer",
+      "minimum": 0,
+      "default": 0
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

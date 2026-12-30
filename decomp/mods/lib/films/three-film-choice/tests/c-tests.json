@@ -1,0 +1,21 @@
+{
+  "film_rec_icon_xs10": {
+    "sources": ["rec_icon_check.c"],
+    "includes": ["../include", "../include/xs10-311", "../../../film-engine/xp4/profile-latches/include", "../../../film-engine/xp4/include", "../../../stock-display/include", "../../../film-engine/include", "../../../event/include",
+                 "../../../menu-stock-choices/include", "../../../menu/xpp/include",
+                 "../../picker/xpp/tests/host"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Wno-int-to-pointer-cast"]
+  },
+  "film_menu_reset_xs10": {
+    "sources": ["menu_reset_check.c", "../rows.c", "../../films.c", "../../movie.c", "../../names.c", "../../../film-groups/film_groups.c",
+                "../../../film-engine/film_engine.c", "../../../film-engine/host/film_engine_host.c", "../../../event/dispatch.c"],
+    "includes": ["menu_reset_host", "../include/xs10-311", "../include", "../../xt4/include", "../../include", "../../live-policy/include",
+                 "../../picker/include", "../../../film-engine/xp4/profile-latches/include", "../../../film-engine/xp4/include",
+                 "../../../film-engine/include", "../../../film-engine/host/include", "../../../film-look-xpp/include", "../../../film-groups/include",
+                 "../../../still-passes/include",
+                 "../../../stock-display/include", "../../../menu-stock-choices/include", "../../../menu/xpp/include",
+                 "../../../resources/include", "../../../event/include", "../../../lifetime/include", "../../../settings/include",
+                 "../../../../include", "../../picker/xpp/tests/host", "../../../../../app"],
+    "flags": ["-std=gnu11", "-include", "fm_event_host.h", "-Wall", "-Wextra", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast"]
+  }
+}

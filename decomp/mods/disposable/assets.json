@@ -1,0 +1,4 @@
+{
+  "prefix": "disp",
+  "icons": {"disposable_item.menu.icon": {"svg": "icons/disposable.svg"}}
+}

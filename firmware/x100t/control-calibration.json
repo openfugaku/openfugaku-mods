@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "nand_configuration": {
+    "x100t-111": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "e77531c6d3d21d509b1704d26884d408138f5d36fdca1ba8959f731dc1d3080c"
+    }
+  },
+  "basis": "No camera capture holds this body's configuration words. The stock firmware loads its configuration from NAND byte 0xe0000 of the NAND base the graph presents (the registry DAT payload at byte 0xe025c, inverted). The rear-key ladder windows at configuration offsets 0x37da-0x37f8 (886/666 ... 43/0 on ADC 8) equal the values an emulator boot of X100T 1.11 read from configuration RAM. The declared bytes are the update image's configuration image, checked by SHA-256; they are update-image values, not a measured unit calibration."
+}

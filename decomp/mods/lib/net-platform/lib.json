@@ -1,0 +1,23 @@
+{
+  "description": "X70 bindings for the network libraries: TLS allocation, entropy and time, the UTC clock, DNS nameservers, and the NuttX task and socket services.",
+  "sources": [
+    "heap_platform.c",
+    "tls_platform.c",
+    "time_platform.c",
+    "dns_platform.c",
+    "nuttx_services.c",
+    "errno.c"
+  ],
+  "flags": "-std=gnu99 -O2 -Imodinc/../lib/nuttx-net/include -Imodinc/../lib/nuttx-net/private -Imodinc/../lib/nuttx-net/private/arm -Imodinc/../lib/mbedtls/include -Imodinc/../lib/corehttp/include",
+  "libs": [
+    "lifetime",
+    "net-worker",
+    "libc",
+    "stack-budget"
+  ],
+  "local_symbols": ["time"],
+  "xpp": {"libs": ["tasks", "lifetime/tasks", "net-worker", "libc", "stack-budget"]},
+  "architectures": [
+    "arm32"
+  ]
+}

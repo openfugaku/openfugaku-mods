@@ -1,0 +1,10 @@
+{
+  "description": "EXR II lens provider: the 35 mm-equivalent focal length of the zoom step the lens reports, or the MOUNT ADAPTOR SETTING focal length without lens data",
+  "layer": "implementation",
+  "prefix": "FM_LensProvider",
+  "allow_raw": true,
+  "target_fields": [
+    "lens_zoom_step_address"
+  ],
+  "stock_package": "target"
+}

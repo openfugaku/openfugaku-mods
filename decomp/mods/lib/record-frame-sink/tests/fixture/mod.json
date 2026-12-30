@@ -1,0 +1,4 @@
+{
+  "name": "record-frame-sink-fixture",
+  "libs": ["record-frame-sink", "record-memory"]
+}

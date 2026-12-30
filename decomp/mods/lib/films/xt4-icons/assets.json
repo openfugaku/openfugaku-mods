@@ -1,0 +1,4 @@
+{
+  "prefix": "film_xt4_icons",
+  "generate": [{"script": "generate.py", "target": true}]
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "The tone curves of a look, where film_curve_select is bound",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

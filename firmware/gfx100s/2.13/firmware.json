@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "gfx100s-213",
+  "configuration_id": "gfx100s-213-cpu-entry",
+  "model": "GFX100S",
+  "model_slug": "gfx100s",
+  "version": "2.13",
+  "boot_reference": "x100v-301",
+  "generation": {
+    "sensor": "GFX 102MP CMOS",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state; Cortex-A7 identified by the kernel banner",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/gfx100s/2.13/original/GXUP0004.DAT.zst",
+    "filename": "GXUP0004.DAT.zst",
+    "size": 16274210,
+    "sha256": "4e72fc544b1cdd1ad4197bec224e0f3b2f47e6eec13d5669a24b90c39b9ed1f1",
+    "compression": "zstd",
+    "original": {
+      "filename": "GXUP0004.DAT",
+      "size": 50197040,
+      "sha256": "ea997915ac5accc79699392b47909bb29506f66ec8d571e5804dd1fb0408fd12"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/gfx100s-213-tgp2bs27/GXUP0004.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/gfx100s/",
+    "downloaded_at": "2026-11-04",
+    "release_date": "2025-02-27",
+    "outer_type": 6
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "flash_dat_bias": 628,
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "packed_size": 3813052,
+        "decoded_size": 8389100,
+        "sha256": "eb5372dfda41009b969ccf148f031b3976230a6a9d249d0ea3d0588e6feab157",
+        "header_word_bits": 32,
+        "base": "0x1021000",
+        "initialized_size": "0x801000",
+        "executable": true
+      },
+      {
+        "name": "stream-00620274",
+        "dat_offset": "0x620274",
+        "packed_size": 5466316,
+        "decoded_size": 10248192,
+        "sha256": "cf6c76fde4415ba452b7f5ad350f0b8f30ac39e888b5889e1289bd9d4078b9f2",
+        "header_word_bits": 32,
+        "base": "0x1f28000",
+        "initialized_size": "0x9c6000",
+        "executable": true
+      },
+      {
+        "name": "stream-00b60274",
+        "dat_offset": "0xb60274",
+        "packed_size": 4965509,
+        "decoded_size": 10981376,
+        "sha256": "45a0aad4051571b8b7b7790470bddd6ab7489e45b258dc7ab0f122620c82f217",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x3bf3000",
+          "descriptor": "0xe201f0",
+          "basis": "Load-map unit 7 (role overlay-arena), decoded whole. The resident directory window (resident-descriptors at 0xe20000) holds the second-table header at 0xe201ec: entries pointer 0xe201f8, then the pair (0x3bf3000, 0xa79000) at 0xe201f0, where 0xa79000 (10,981,376 bytes) is the complete decoded size and equals the sum of consecutive banks 0, 2 and 3 in update-load-map.json."
+        }
+      },
+      {
+        "name": "stream-01900274",
+        "dat_offset": "0x1900274",
+        "packed_size": 3493331,
+        "decoded_size": 6797480,
+        "sha256": "8ed6e7215a101961e2fd87401a8fafcf6f6f86a1db63fa589adf695ee710044d"
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x140274",
+        "base": "0xe20000",
+        "size": "0x400",
+        "sha256": "4afe9459c5ce3172338304efe12b6a76bb0a229fa695fb88e62bd217d0e741fa",
+        "executable": false,
+        "basis": "The stock loader copies the directory window from flash 0x140000 (DAT 0x140274) to RAM 0xe20000 (xp4_preloaded.normal_table_copy in update-load-map.json); its second table at 0xe201ec holds the overlay-arena descriptor (0x3bf3000, 0xa79000) at 0xe201f0."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x160274",
+        "base": "0xe20400",
+        "size": "0x24980",
+        "sha256": "87b32511a0da3024888e6bbc37116f22aaa3b530e36de5c13aadc95081a992ec",
+        "executable": true,
+        "basis": "Load-map unit 3 (role resident-module): flash 0x160000 (DAT 0x160274), load 0xe20400, size 0x24980 (149,888 bytes), uncompressed, verified in update-load-map.json."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1e0274",
+        "base": "0xf20400",
+        "size": "0x24980",
+        "sha256": "c57f7c9656700f67b1f2813ece4222babefd0afb3be20e01efe29b22c075b6e3",
+        "executable": true,
+        "basis": "Load-map unit 4 (role resident-module): flash 0x1e0000 (DAT 0x1e0274), load 0xf20400, size 0x24980 (149,888 bytes), uncompressed, verified in update-load-map.json."
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1b660",
+        "entry_point": "0x57950",
+        "sha256": "584d41523762a1565f49b8852543dc81ec49dbbedc9078f3d3ce1e447fe36219",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "extent",
+        "dat_offset": "0x20274",
+        "base": "0x0",
+        "initialized_size": "0x40000",
+        "entry_point": "0x0",
+        "sha256": "e067903cb047a9e8d1e9d3b88518cefdcf655e5ed4d7b810c58eb4696d9befa8",
+        "executable": true,
+        "basis": "stock load map"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/gfx100s-213"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null
+}

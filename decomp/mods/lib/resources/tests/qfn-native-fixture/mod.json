@@ -1,0 +1,9 @@
+{
+  "name": "resource-qfn-native-fixture",
+  "libs": [
+    "event",
+    "resources/qfn-native",
+    "menu-shooting"
+  ],
+  "allow_raw": true
+}

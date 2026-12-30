@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II MakerNote writer and parser bindings for X70",
+  "prefix": "FM_PictureMetadata",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "stock_package": "target"
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="60" viewBox="0 0 64 60">
+  <title>Infinity: two joined ribbon loops, drawn for the count picker</title>
+  <path fill-rule="evenodd" d="M32 26 C25 18 20 16.5 14 16.5 C6 16.5 2 22 2 30 C2 38 7 43.5 14 43.5 C21 43.5 26 36 32 32 C38 36 43 43.5 50 43.5 C58 43.5 62 38 62 30 C62 22 57 16.5 50 16.5 C43 16.5 37 22 32 26 Z M27 29 C21 23 18 22.5 14 22.5 C10 22.5 8 25 8 30 C8 34 10 37.5 14 37.5 C18 37.5 23 32 27 29 Z M37 29 C43 23 46 22.5 50 22.5 C54 22.5 56 25 56 30 C56 34 54 37.5 50 37.5 C46 37.5 41 32 37 29 Z"/>
+</svg>

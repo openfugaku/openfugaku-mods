@@ -1,0 +1,117 @@
+{
+  "description": "The stock setting (UI_SETP name) behind each setting-id macro of recipes/xp4/fields.c, and where each body's ids come from. generate.py writes recipes_xp4_ids.generated.h from this table for the body being built. A body takes its ids from its firmware's menu_setting_names fact; a body whose firmware has no such fact names pinned ids, with the evidence for them. Every other X-Processor 4 body is in recipes' \"unported\", so recipes is unavailable there.",
+  "fields": {
+    "FILM_PROPERTY": "UI_SETP_FILM_SIM",
+    "ACROS_PROPERTY": "UI_SETP_FILM_SIM_ACROS",
+    "MONO_PROPERTY": "UI_SETP_FILM_SIM_MONO",
+    "P_WB": "UI_SETP_WB",
+    "P_KELVIN": "UI_SETP_WB_KELVIN",
+    "P_NR": "UI_SETP_NR",
+    "P_DR": "UI_SETP_DRANGE",
+    "P_COLOR": "UI_SETP_STILLCOLOR",
+    "P_SHARPNESS": "UI_SETP_SHARPNESS",
+    "P_HIGHLIGHT": "UI_SETP_HIGHLIGHT",
+    "P_SHADOW": "UI_SETP_SHADOW",
+    "P_SHIFT_R": "UI_SETP_WB_TUNING_R",
+    "P_SHIFT_B": "UI_SETP_WB_TUNING_B",
+    "P_GRAIN": "UI_SETP_GRAIN",
+    "P_CHROME": "UI_SETP_SHADOWING"
+  },
+  "targets": {
+    "xt30ii-204": {
+      "fields": {
+        "P_GRAIN_SIZE": "UI_SETP_GRAIN_SIZE",
+        "P_CHROME_BLUE": "UI_SETP_BLUE_EFFECT",
+        "P_CLARITY": "UI_SETP_CLARITY",
+        "P_DR_PRIORITY": "UI_SETP_WIDEDRANGE"
+      },
+      "defines": {
+        "RECIPES_XP4_NATIVE_SETTINGS": 1,
+        "RECIPES_XP4_TONE_SCALE": 2,
+        "RECIPES_XP4_FILM_ACROS_PROPERTY": "FILM_PROPERTY",
+        "RECIPES_XP4_FILM_MONO_PROPERTY": "FILM_PROPERTY",
+        "RX_KELVIN_RAW": 1,
+        "RX_STOCK_GRAIN_SIZE": 1,
+        "RX_GRAIN_SIZE_LARGE_KEY": "0u",
+        "RX_GRAIN_SIZE_SMALL_KEY": "1u"
+      },
+      "evidence": "Ids from the menu_setting_names fact of xt30ii-204. The X-T30 II 2.04's FILM SIMULATION table (setp_conv_tables[0x409]) holds the same Fujifilm film codes as the other XP4 bodies; its rows 8..11 and 19..22 are MONOCHROME and ACROS filters, and its parent FILM_PROPERTY dispatches both itself, so the ids header maps the ACROS and MONO properties to FILM_PROPERTY. P_KELVIN has no conversion table: its handler takes the temperature directly (RX_KELVIN_RAW). GRAIN EFFECT > SIZE reads back: setp_conv_tables[0xe9] has no value column (c3); its c2 is 1 LARGE in row 0 and 0 SMALL in row 1, the rows of the X-S10 3.11, X-E4 2.01 and X-T4 2.12 (RX_GRAIN_SIZE_*_KEY).",
+      "added_films": {
+        "order": [
+          "nostalgic_neg",
+          "reala_ace",
+          "neutral"
+        ],
+        "evidence": "The film-sims mod's added films on the X-T30 II 2.04 are lib/films's choice keys from FILM_BODY_FIRST 0x20 in FILM_BODY_NAMES order (nostalgic_neg, reala_ace, neutral; decomp/mods/lib/films/picker/include/xt30ii-204/film_body_xt30ii.h). Classic Neg. and Eterna Bleach Bypass are stock films here."
+      }
+    },
+    "xt3-511": {
+      "evidence": "The X-T3 5.11 menu_setting_names fact supplies the same 15 ids previously taken from setp_conv_tables and setp_apply_row. The locator test checks the names against the firmware image.",
+      "added_films": {
+        "order": [
+          "classic_neg",
+          "bleach_bypass",
+          "nostalgic_neg",
+          "reala_ace",
+          "neutral"
+        ],
+        "evidence": "The film-sims mod's added films on the X-T3 5.11 are lib/films/xt3-choice's choice keys from FILM_BODY_FIRST 0x20 in FILM_BODY_NAMES order (classic_neg, bleach_bypass, nostalgic_neg, reala_ace, neutral; decomp/mods/lib/films/xt3-choice/include/film_body.h)."
+      }
+    },
+    "xe4-201": {
+      "evidence": "Ids from the menu_setting_names fact of xe4-201 (the menu_data.setting_names locator, 2001 names). Values: every value fields.c applies to a field has a row of the X-E4 2.01's conversion table for it (test_xp4_fields ConvTableTests, over the image); its FILM SIMULATION rows hold the X-S10 3.11's film codes in the X-S10's order (CLASSIC Neg. row 15, ETERNA BLEACH BYPASS row 17, ACROS rows 19-22). Not yet read back on the camera or in the emulator. GRAIN EFFECT > SIZE (UI_SETP_GRAIN_SIZE, menu table 0x150a10c) has rows without a value column: key 0 is LARGE and key 1 SMALL, by the texts of their records (0xb49, 0xb4a) in the English language table (RX_GRAIN_SIZE_*_KEY).",
+      "skip": {
+        "P_KELVIN": "the X-E4 2.01's WB_KELVIN (0x3b5) has no conversion table (setp_conv_tables[0x3b5] is NULL), so no row index is known for a Kelvin value: a Kelvin recipe sets WB K and keeps the camera's Kelvin."
+      },
+      "fields": {
+        "P_GRAIN_SIZE": "UI_SETP_GRAIN_SIZE"
+      },
+      "defines": {
+        "RX_STOCK_GRAIN_SIZE": 1,
+        "RX_GRAIN_SIZE_LARGE_KEY": "0u",
+        "RX_GRAIN_SIZE_SMALL_KEY": "1u"
+      }
+    },
+    "xt4-212": {
+      "evidence": "Ids from the menu_setting_names fact of xt4-212. Values: every value fields.c applies to a field has a row of the X-T4 2.12's conversion table for it (test_xp4_fields ConvTableTests, over the image), except Kelvin (UI_SETP_WB_KELVIN 0x3b1), which has no table: its setp_apply_row case takes the temperature itself and setp_effective_get answers it (RX_KELVIN_RAW). Each setting was placed by its name, its conversion table in setp_conv_tables (0x01700694) and the setp_apply_row / setp_effective_get cases that handle it: film 0x42e (ACROS 0x42f and MONO 0x430 share its table 0x014c2bb0, as the X-T3's 0x2fc..0x2fe do), dynamic range 0x443 (table 0x014c1e80: AUTO, 100, 200, 400, 800), white balance 0x3af (0x014d4680), noise reduction 0x3bd (0x014ccab0), highlight 0x456 and shadow 0x458 (13 rows, 40..-20 in steps of 5), the white balance shift 0x45c (red) and 0x47a (blue) (the cases that follow the current white balance mode, the X-T3's 0x324 and 0x33e), grain 0xd0 and color chrome effect 0xd3 (both tables equal the X-T3's 0x31 and 0x32), FX Blue 0xd4 (the same rows) and clarity 0x3bf (-50..50 in tenths). The grain size (0xd1) rows have no value column; key 0 is LARGE and key 1 SMALL (RX_GRAIN_SIZE_*_KEY). CLASSIC Neg. and ETERNA BLEACH BYPASS are stock films here.",
+      "added_films": {
+        "order": [
+          "nostalgic_neg",
+          "reala_ace",
+          "neutral",
+          "positive_film"
+        ],
+        "evidence": "The X-T4 2.12 choice keys start at FILM_BODY_FIRST 0x20 in FILM_BODY_NAMES order (decomp/mods/lib/films/three-film-choice/include/film_body_xt4.h)."
+      },
+      "fields": {
+        "P_BLUE": "UI_SETP_BLUE_EFFECT",
+        "P_CLARITY": "UI_SETP_CLARITY",
+        "P_GRAIN_SIZE": "UI_SETP_GRAIN_SIZE"
+      },
+      "defines": {
+        "RX_KELVIN_RAW": 1,
+        "RX_STOCK_BLUE": 1,
+        "RX_STOCK_CLARITY": 1,
+        "RX_STOCK_GRAIN_SIZE": 1,
+        "RX_GRAIN_SIZE_LARGE_KEY": "0u",
+        "RX_GRAIN_SIZE_SMALL_KEY": "1u"
+      }
+    },
+    "xs10-311": {
+      "evidence": "Ids from the menu_setting_names fact of xs10-311. Values: every value fields.c applies to a field has a row of the X-S10 3.11's conversion table for it (test_xp4_fields ConvTableTests, over the image); the film codes are its FILM SIMULATION rows' c3. Readback: the recipes xs10 guide apply_readback applies a CLASSIC Neg. recipe and reads every field back from the stock I.Q. rows. RX_UNREAD and RX_UNREAD_KELVIN are settings of a recipe that fields.c neither applies nor reads here: UI_SETP_BLUE_EFFECT and UI_SETP_CLARITY, and UI_SETP_WB_KELVIN while the white balance is K. A change of one means that the settings are no longer the recipe's (RecipesXp4_nameOfSettings). setp_effective_get answers the first two (cases 0x210a6f0, 0x210a5f8) from the state COLOR CHROME EFFECT is read from (0x210a6cc), and the temperature itself for the last (0x2109e6c). GRAIN EFFECT > SIZE (UI_SETP_GRAIN_SIZE, menu table 0x153cd08) has rows without a value column: key 0 is LARGE and key 1 SMALL, by the texts of their records (0xb76, 0xb77) in the English language table (RX_GRAIN_SIZE_*_KEY).",
+      "skip": {
+        "P_KELVIN": "the X-S10 3.11's WB_KELVIN (0x3c7) has no conversion table (setp_conv_tables[0x3c7] is NULL), so no row index is known for a Kelvin value: a Kelvin recipe sets WB K and keeps the camera's Kelvin."
+      },
+      "defines": {
+        "RX_UNREAD": "0xd7u, 0x3d5u",
+        "RX_UNREAD_KELVIN": "0x3c7u",
+        "RX_STOCK_GRAIN_SIZE": 1,
+        "RX_GRAIN_SIZE_LARGE_KEY": "0u",
+        "RX_GRAIN_SIZE_SMALL_KEY": "1u"
+      },
+      "fields": {
+        "P_GRAIN_SIZE": "UI_SETP_GRAIN_SIZE"
+      }
+    }
+  }
+}

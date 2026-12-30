@@ -1,0 +1,42 @@
+{
+  "name": "gfx100rf-114",
+  "firmware": "gfx100rf-114",
+  "firmware_sha256": "414a5ddec3c858c24e0193f0a1c0e7720b95dc6f7d47422b60030c06a165db84",
+  "log_ring_capacity": 256,
+  "arch": "aarch64",
+  "library_wiring": "xp5",
+  "abi": "aapcs64-lp64-le",
+  "restart_sender": "0x02f56738",
+  "restart_power_off": "0x030b427c",
+  "restart_power_off_parameters": "0x04370b98",
+  "hook_record_version": 2,
+  "region": {
+    "name": "low-ram-probe",
+    "address": "0x00200000",
+    "size": "0x10000"
+  },
+  "runtime_region": {
+    "address": "0x200000",
+    "size": "0x10000"
+  },
+  "island": {
+    "address": "0x00210000",
+    "size": "0x0"
+  },
+  "settings_processor": "xprocessor5",
+  "osd_linear_abgr": 0,
+  "shared_session_bytes": 16384,
+  "movie_preview_lcd_selector": "0x2d2c",
+  "movie_preview_translation_root_cell": "0xeee98",
+  "movie_preview_source_base": "0x18599000",
+  "movie_preview_source_stride": "0x3a9800",
+  "movie_preview_source_count": "4",
+  "movie_preview_pool_lock": "0x77",
+  "movie_preview_frame_bytes": "0x2bf200",
+  "movie_preview_width": 1600,
+  "movie_preview_height": 900,
+  "movie_preview_pitch": 3200,
+  "movie_preview_shooting_ui_mode": 3,
+  "movie_preview_ui_task_entry_offset": "0x178",
+  "movie_preview_cacheable_alias": 8
+}

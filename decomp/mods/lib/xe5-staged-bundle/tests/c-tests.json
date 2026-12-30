@@ -1,0 +1,9 @@
+{
+  "xe5-staged-bundle": {
+    "sources": ["staged_bundle_test.c", "../staged_bundle.c", "../../xe5-card-bundle/bundle.c",
+                "../../xp5-staged-file/staged_file.c", "../../checksum/crc32.c"],
+    "includes": ["../include", "../../xe5-card-bundle/include", "../../xp5-staged-file/include",
+                 "../../checksum/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

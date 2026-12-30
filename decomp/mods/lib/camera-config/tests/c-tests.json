@@ -1,0 +1,7 @@
+{
+  "camera-config-apply": {
+    "sources": ["apply_check.c", "../apply.c", "../applied.c", "../../usb-debug-setting/config.c", "../../usb-debug-setting/read.c"],
+    "includes": ["../include", "../../usb-debug-setting/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

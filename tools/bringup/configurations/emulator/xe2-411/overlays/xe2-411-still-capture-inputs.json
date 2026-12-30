@@ -1,0 +1,15 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "xe2-411-still-capture-inputs",
+  "configuration_id": "xe2-411-driver",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "sensor_frame_clock": "periodic",
+        "face_result_profile": "empty"
+      }
+    }
+  }
+}

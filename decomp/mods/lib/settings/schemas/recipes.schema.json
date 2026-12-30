@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_recipes",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "active": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 7,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "current": {
+      "description": "Filename of CURRENT; empty when none is selected.",
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "auto_update": {
+      "description": "AUTO-UPDATE CURRENT.",
+      "type": "boolean",
+      "default": false
+    },
+    "c1": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c2": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c3": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c4": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c5": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c6": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "c7": {
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "stock_imported": {
+      "type": "boolean",
+      "default": false,
+      "description": "The SD card's first complete catalog read has copied the camera's non-default C slots into CSETTING."
+    },
+    "names": {
+      "description": "Verified display names of the pinned files and CURRENT; labels only until the files are read again.",
+      "type": "array",
+      "maxItems": 8,
+      "default": [],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "string",
+            "maxLength": 12,
+            "default": ""
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 64,
+            "default": ""
+          }
+        }
+      }
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

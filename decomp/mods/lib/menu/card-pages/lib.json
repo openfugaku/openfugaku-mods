@@ -1,0 +1,16 @@
+{
+  "description": "Opt-in stock card screen hooks for lib/menu list pages; preserves existing mods' verified hook sets.",
+  "libs": [
+    "menu",
+    "resources/menu-scenes"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "xpp": {
+    "sources": [],
+    "libs": [
+      "menu"
+    ]
+  }
+}

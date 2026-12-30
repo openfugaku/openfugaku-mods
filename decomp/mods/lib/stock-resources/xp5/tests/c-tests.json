@@ -1,0 +1,19 @@
+{
+  "stock_resources_xp5": {
+    "sources": [
+      "check.c",
+      "../provider.c",
+      "../../stock_resources.c"
+    ],
+    "includes": [
+      "../../include",
+      "stub"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "shape-state-xt20-test",
+  "description": "Test mod for lib/shape-state and the framing over live view on the X-T20 2.11: one SHAPE & ASPECT row",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "event",
+    "framing",
+    "menu",
+    "shape-state",
+    "stock-display"
+  ]
+}

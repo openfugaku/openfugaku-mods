@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: hold stock's shooting display items and focus frame until the first settings read.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the saved picture's frame and guides over live view, as OSD rectangles.",
+  "prefix": "FM_XppFraming",
+  "stock_package": "target"
+}

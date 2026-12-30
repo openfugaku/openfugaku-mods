@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Detile premultiplied ABGR into straight RGBA and resolve damaged rectangles in place.",
+  "flags": "-O2 -std=gnu99"
+}

@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Host cardio provider over files in memory for contract tests: each request waits until the test lets it be answered."
+}

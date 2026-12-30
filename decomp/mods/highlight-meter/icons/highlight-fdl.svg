@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>HIGHLIGHT metering, fdl: drawn brackets around a six-arm asterisk</title>
+  <path id="brackets" fill="white" d="M21 21 L39 21 L39 184 L21 184 Z M21 21 L62 21 L62 37 L21 37 Z M21 168 L62 168 L62 184 L21 184 Z M217 21 L235 21 L235 184 L217 184 Z M194 21 L235 21 L235 37 L194 37 Z M194 168 L235 168 L235 184 L194 184 Z"/>
+  <path id="asterisk" fill="white" d="M119 56 L119 149 L137 149 L137 56 Z M83.23 87.04 L163.77 133.54 L172.77 117.96 L92.23 71.46 Z M92.23 133.54 L172.77 87.04 L163.77 71.46 L83.23 117.96 Z"/>
+</svg>

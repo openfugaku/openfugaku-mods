@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "firmware_id": "xt2-441",
+  "firmware_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+  "body_id": "xt2",
+  "implementations": {
+    "camera": "emulator.viewer.xpp.walkthrough:XppCamera",
+    "stock_menus": "emulator.viewer.xpp.stock_menus:stock_menus"
+  },
+  "guides": {
+    "clarity": "decomp/mods/clarity/walkthroughs/bodies/xpp_capture.py",
+    "disposable": "decomp/mods/disposable/walkthroughs/bodies/xt2_film_camera.py",
+    "monochromatic-color": "decomp/mods/monochromatic-color/walkthroughs/bodies/xpp_toning.py",
+    "sd-autostart": "decomp/mods/sd-autostart/xpp/walkthroughs",
+    "tone-curve": "decomp/mods/tone-curve/walkthroughs/bodies/xpp"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xt2-441",
+    "overlays": []
+  },
+  "inputs": {
+    "roles": {
+      "quick": "q_button"
+    },
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "menu_ok": "EXE_M",
+      "up": "UP",
+      "down": "DOWN",
+      "right": "RIGHT"
+    },
+    "gpio": {
+      "shutter_half": [
+        0,
+        0
+      ],
+      "shutter_full": [
+        0,
+        1
+      ],
+      "playback": [
+        7,
+        6
+      ],
+      "focus": {
+        "mf": [
+          [
+            10,
+            9,
+            false
+          ],
+          [
+            10,
+            10,
+            true
+          ]
+        ],
+        "afs": [
+          [
+            10,
+            9,
+            true
+          ],
+          [
+            10,
+            10,
+            false
+          ]
+        ],
+        "afc": [
+          [
+            10,
+            9,
+            true
+          ],
+          [
+            10,
+            10,
+            true
+          ]
+        ]
+      }
+    },
+    "gpio_basis": "reviewed"
+  },
+  "execution": {
+    "walkthrough_cpu_seconds": 900,
+    "max_render_instructions": 400000000,
+    "tab_press_instructions": 20000000,
+    "tab_press_basis": "reviewed"
+  },
+  "boot": {
+    "budget": 600000000
+  },
+  "modes": {
+    "record": 3
+  },
+  "observation": {
+    "marker_log": 17491920,
+    "live_view_marker": 33620992,
+    "shot_markers": [
+      318767104,
+      335544320
+    ],
+    "shutter_error": 31411517,
+    "notes": "reviewed",
+    "playback": {
+      "screen": {
+        "address": 36598628,
+        "width": 1
+      },
+      "page": {
+        "address": 36598656,
+        "width": 1
+      },
+      "info_screens": {
+        "UILIB_SUB_SCR_PLAYINFO": 211,
+        "UILIB_SUB_SCR_PLAYINFO2": 212
+      },
+      "basis": "reviewed",
+      "info_off_screen": 201,
+      "info_off_drawn": 203
+    },
+    "key_event": {
+      "address": 13209256,
+      "basis": "reviewed"
+    }
+  },
+  "camera_settings": {
+    "setup": "done",
+    "language": "en"
+  },
+  "native_menu": {
+    "settings": {
+      "36": {
+        "root_kind": 48,
+        "row_keys": [
+          125
+        ],
+        "table_id": 214
+      },
+      "42": {
+        "root_kind": 47,
+        "row_keys": [
+          206
+        ],
+        "table_id": 189
+      },
+      "49": {
+        "root_kind": 52,
+        "row_keys": [
+          114,
+          118
+        ],
+        "table_id": 331
+      },
+      "334": {
+        "root_kind": 52,
+        "row_keys": [
+          115,
+          238
+        ],
+        "table_id": 348
+      },
+      "463": {
+        "root_kind": 47,
+        "row_keys": [
+          34
+        ],
+        "table_id": 191
+      },
+      "491": {
+        "root_kind": 51,
+        "row_keys": [
+          141
+        ],
+        "table_id": 241
+      },
+      "497": {
+        "root_kind": 47,
+        "row_keys": [
+          66
+        ],
+        "table_id": 186
+      },
+      "508": {
+        "root_kind": 47,
+        "row_keys": [
+          27
+        ],
+        "table_id": 188
+      },
+      "520": {
+        "root_kind": 47,
+        "row_keys": [
+          28
+        ],
+        "table_id": 190
+      },
+      "606": {
+        "root_kind": 49,
+        "row_keys": [
+          48
+        ],
+        "table_id": 220
+      },
+      "612": {
+        "root_kind": 49,
+        "row_keys": [
+          0
+        ],
+        "table_id": 225
+      },
+      "1100": {
+        "root_kind": 50,
+        "row_keys": [
+          216
+        ],
+        "table_id": 229
+      }
+    },
+    "routes_basis": "reviewed",
+    "labels": {
+      "catalog_pointer": 44158324,
+      "basis": "reviewed"
+    },
+    "raw_conversion": {
+      "playback_table": 54,
+      "conversion_row": 169,
+      "conversion_table": 267,
+      "film_row": 2,
+      "film_table": 390,
+      "preview_screen": 126,
+      "metadata_prepare_tables": 44184808
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 120,
+    "host_cpu_seconds": 600,
+    "basis": "reviewed"
+  },
+  "addresses": {
+    "ui_shooting_menu_node": 15422396,
+    "ui_setup_menu_node": 15392492,
+    "ui_button_dial_menu_node": 15428844,
+    "ui_save_data_menu_node": 15631124
+  }
+}

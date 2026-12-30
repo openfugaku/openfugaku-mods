@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "A body whose RAW CONVERSION develops the camera's own films only",
+  "flags": "-Os -std=gnu99"
+}

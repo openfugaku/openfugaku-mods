@@ -1,0 +1,6 @@
+{
+  "tone-range": {
+    "sources": ["tone_range_check.c", "../tone_range.c"],
+    "includes": ["../include", "../../stock-settings/include", "../../stock-display/include", "../../development/include"]
+  }
+}

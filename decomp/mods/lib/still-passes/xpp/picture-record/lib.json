@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Records in a photo's MakerNote which drawn effects it has, or had left off as one of a series",
+  "prefix": "FM_Still"
+}

@@ -1,0 +1,11 @@
+{
+  "prefix": "highlight",
+  "generate": [
+    {
+      "script": "photometry_tables.py",
+      "ninja_plan": "photometry_inputs.py",
+      "selection": ["raw-exposure"],
+      "target": true
+    }
+  ]
+}

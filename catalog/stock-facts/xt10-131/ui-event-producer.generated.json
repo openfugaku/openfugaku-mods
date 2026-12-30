@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "xt10-131",
+ "registration": {
+  "address": "0x9d81b0",
+  "size": 44,
+  "sha256": "19aa81f78e981e524ea77c8193bd65523b6902597790b6c63ccf8202c329a75a"
+ },
+ "producer": {
+  "address": "0x9d7cbc",
+  "size": 264,
+  "sha256": "a10679acd701e5df69d1308111ba0a953745de97266af933f8d0a48c21ae7415"
+ },
+ "wrapper": {
+  "address": "0x9d8144",
+  "size": 28,
+  "sha256": "b219ceebdfdf6e95b6874b35c7fc954cb97233481710ac6520617afa947357b6"
+ }
+}

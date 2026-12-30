@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "Request changes to the camera's own image processing for live view and still capture."
+}

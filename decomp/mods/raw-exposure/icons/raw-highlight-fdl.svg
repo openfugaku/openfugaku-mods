@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>RAW HIGHLIGHT metering, fdl: drawn brackets around a right arrow</title>
+  <path id="brackets" fill="white" d="M21 21 L39 21 L39 184 L21 184 Z M21 21 L62 21 L62 37 L21 37 Z M21 168 L62 168 L62 184 L21 184 Z M217 21 L235 21 L235 184 L217 184 Z M194 21 L235 21 L235 37 L194 37 Z M194 168 L235 168 L235 184 L194 184 Z"/>
+  <path id="arrow" fill="white" d="M75.27 90.42 L138.74 90.42 L138.74 114.58 L75.27 114.58 Z M107 70.76 L124.09 53.67 L172.92 102.5 L138.74 102.5 Z M107 134.24 L138.74 102.5 L172.92 102.5 L124.09 151.32 Z"/>
+</svg>

@@ -1,0 +1,34 @@
+manual_page = 'boot-setup'
+
+[[feature]]
+id = 'autostart'
+menu = 'xt20_autostart_menu'
+targets = ['xt20-211']
+group = 'system'
+order = 92
+icon = 'boot-setup'
+summary = 'Choose how the camera starts: AUTOMATIC boots from a flash-loader SD card when present, MANUAL starts with the SD boot buttons.'
+[[feature.controls]]
+menu = 'xt20_autostart_menu'
+primary = true
+actions = ['MANUAL', 'AUTOMATIC']
+
+[[card]]
+menu = 'xt20_autostart_menu'
+targets = ['xt20-211']
+summary = 'Choose MANUAL or AUTOMATIC, or check the current boot mode. AUTOMATIC checks the SD card boot files and backs up internal data before it changes the setting.'
+
+[[card]]
+menu = 'xt20_autostart_manual'
+targets = ['xt20-211']
+summary = 'Restore the stock boot branch while keeping the installed loader. The camera starts stock at power-on and loads from the SD card only with the SD boot buttons.'
+
+[[card]]
+menu = 'xt20_autostart_automatic'
+targets = ['xt20-211']
+summary = 'Install the SD autostart loader after checking FFAUTO.BIN and FFBOOT.BIN on the SD card and backing up internal data. A normal power-on loads the SD card loader when present.'
+
+[[card]]
+menu = 'xt20_autostart_status'
+targets = ['xt20-211']
+summary = 'Shows CURRENT: AUTOMATIC or CURRENT: MANUAL, and the progress or result of a boot setting change.'

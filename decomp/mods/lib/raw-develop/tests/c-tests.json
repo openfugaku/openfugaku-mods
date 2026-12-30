@@ -1,0 +1,36 @@
+{
+  "raw-develop-sm": {
+    "sources": [
+      "raw_develop_check.c",
+      "../raw_develop_sm.c"
+    ],
+    "includes": [
+      "../include",
+      "../geometry/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "raw-develop-lut": {
+    "sources": [
+      "raw_develop_lut_check.c",
+      "../raw_develop_sm.c"
+    ],
+    "includes": [
+      "../include",
+      "../geometry/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

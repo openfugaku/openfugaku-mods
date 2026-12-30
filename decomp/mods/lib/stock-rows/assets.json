@@ -1,0 +1,4 @@
+{
+  "prefix": "stock_rows",
+  "generate": [{"script": "generate.py", "target": true}]
+}

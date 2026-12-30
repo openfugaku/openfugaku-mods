@@ -1,0 +1,12 @@
+{
+  "prefix": "controls",
+  "backends": ["arm32"],
+  "actions": {
+    "quick_menu.menu.icon": {
+      "svg": "icons/quick_menu.svg"
+    },
+    "next_photometry.menu.icon": {
+      "svg": "icons/next_photometry.svg"
+    }
+  }
+}

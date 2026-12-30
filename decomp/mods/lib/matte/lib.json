@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_geometry.py"],
+  "description": "Solid matte canvas geometry and packed-raster colors for still images"
+}

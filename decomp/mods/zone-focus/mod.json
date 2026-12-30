@@ -1,0 +1,11 @@
+{
+  "name": "zone-focus",
+  "layer": "feature",
+  "description": "ZONE FOCUS: focus distance, near and far depth-of-field limits and a hyperfocal marker on the shooting display, and a SET HYPERFOCAL button action",
+  "feature": {
+    "key": 310
+  },
+  "requires_mods": [
+    "snap-focus"
+  ]
+}

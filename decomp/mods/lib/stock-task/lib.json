@@ -1,0 +1,8 @@
+{
+  "description": "Runs a mod thread as a stock task: the firmware's task layer registers it, so stock file, allocator and wait calls accept it (X-E5 1.12). Ids come from the target's checked range.",
+  "target_fields": [
+    "first_task_id",
+    "last_task_id",
+    "task_core_mask"
+  ]
+}

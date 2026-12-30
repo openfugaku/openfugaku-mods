@@ -1,0 +1,67 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'tone_effects'
+menu = 'tone_vignette_item'
+targets = ['xt20-211']
+group = 'recipes'
+order = 88
+icon = 'tone-curve'
+summary = 'Add vignetting, highlight rolloff and split toning to JPEG photographs.'
+[[feature.controls]]
+menu = 'tone_vignette_item'
+primary = true
+choices = ['OFF', 'WEAK', 'MEDIUM', 'STRONG']
+[[feature.controls]]
+menu = 'tone_rolloff_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+[[feature.controls]]
+menu = 'tone_shadow_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+[[feature.controls]]
+menu = 'tone_shadow_hue_item'
+choices = ['RED', 'ORANGE', 'YELLOW', 'GREEN', 'CYAN', 'BLUE', 'PURPLE', 'MAGENTA']
+[[feature.controls]]
+menu = 'tone_highlight_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+[[feature.controls]]
+menu = 'tone_highlight_hue_item'
+choices = ['RED', 'ORANGE', 'YELLOW', 'GREEN', 'CYAN', 'BLUE', 'PURPLE', 'MAGENTA']
+[[feature.controls]]
+menu = 'tone_balance_item'
+choices = ['-2', '-1', '0', '+1', '+2']
+
+[[card]]
+menu = 'tone_vignette_item'
+targets = ['xt20-211']
+summary = "Darken the corners like a lens's natural falloff. Stronger wide open and weaker as the lens is stopped down."
+
+[[card]]
+menu = 'tone_rolloff_item'
+targets = ['xt20-211']
+summary = 'Compress bright highlights toward white, easing color to neutral so they fade instead of clipping.'
+
+[[card]]
+menu = 'tone_shadow_item'
+targets = ['xt20-211']
+summary = 'Tint the shadows toward SHADOW HUE.'
+
+[[card]]
+menu = 'tone_shadow_hue_item'
+targets = ['xt20-211']
+summary = 'Choose the color the shadows take when SHADOWS is on.'
+
+[[card]]
+menu = 'tone_highlight_item'
+targets = ['xt20-211']
+summary = 'Tint the highlights toward HIGHLIGHT HUE.'
+
+[[card]]
+menu = 'tone_highlight_hue_item'
+targets = ['xt20-211']
+summary = 'Choose the color the highlights take when HIGHLIGHTS is on.'
+
+[[card]]
+menu = 'tone_balance_item'
+targets = ['xt20-211']
+summary = 'Move the split between shadow and highlight tints. Positive values give HIGHLIGHTS more of the range; negative values give SHADOWS more.'

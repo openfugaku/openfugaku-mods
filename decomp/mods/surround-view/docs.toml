@@ -1,0 +1,21 @@
+manual_page = 'shape-aspect'
+
+[[feature]]
+id = 'surround_view'
+menu = 'shape_surround_item'
+group = 'photography'
+order = 40
+summary = 'Choose how the area outside the frame is shown.'
+where = 'shape_item'
+[[feature.controls]]
+menu = 'shape_surround_item'
+primary = true
+choices = ['BLACK', 'SEMI-TRANSPARENT', 'LINE']
+
+[[card]]
+menu = 'shape_surround_item'
+summary = 'Choose how the area outside the frame is shown.'
+[card.choices]
+BLACK = 'The area outside the frame is black.'
+'SEMI-TRANSPARENT' = 'The area outside the frame is darkened.'
+LINE = 'A white line marks the frame.'

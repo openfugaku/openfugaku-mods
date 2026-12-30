@@ -1,0 +1,7 @@
+{
+  "name": "quick-edit-adapter-probe",
+  "description": "Emulator probe: Q slot nodes rebound to registered assignment IDs",
+  "targets": ["x70-110"],
+  "libs": ["event", "menu", "menu-tree", "resources/qfn-stock", "resources/qfn-native", "clay", "focal/layer-layout", "vectors", "icons", "focal/ui", "focal-host", "focal/components"],
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16"
+}

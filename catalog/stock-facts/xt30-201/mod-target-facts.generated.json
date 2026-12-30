@@ -1,0 +1,519 @@
+{
+ "format_version": 2,
+ "firmware_id": "xt30-201",
+ "firmware_sha256": "68388ed62e4900955d0b617b90396262f01c32e3ea08ff1412025ae285435914",
+ "facts": {
+  "mod_symbols": {
+   "value": {
+    "symbols": {
+     "software_timer_start": {
+      "address": 17855508,
+      "unit": "main",
+      "reference_address": 9688252,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "software_timer_cancel": {
+      "address": 17856132,
+      "unit": "main",
+      "reference_address": 9688756,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_get_milliseconds": {
+      "address": 17966784,
+      "unit": "main",
+      "reference_address": 10237316,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_commit_pending_frame_mode": {
+      "address": 16845856,
+      "unit": "main",
+      "reference_address": 9455208,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_set_execution": {
+      "address": 16735584,
+      "unit": "main",
+      "reference_address": 9411924,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_bitset_word_index": {
+      "address": 16736028,
+      "unit": "main",
+      "reference_address": 9412352,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_bitset_bit_mask": {
+      "address": 16736048,
+      "unit": "main",
+      "reference_address": 9412372,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_mode_flag_is_set": {
+      "address": 16736076,
+      "unit": "main",
+      "reference_address": 9412400,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_mode_flag_clear": {
+      "address": 16736216,
+      "unit": "main",
+      "reference_address": 9412560,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "frame_policy": {
+      "address": 25602088,
+      "unit": "main",
+      "reference_address": 13305304,
+      "kind": "data",
+      "grade": "reference-verified"
+     },
+     "dispatch_current_task": {
+      "address": 17962396,
+      "unit": "main",
+      "reference_address": 10230240,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_context_slot": {
+      "address": 14196908,
+      "unit": "kernel",
+      "reference_address": 12943100,
+      "kind": "data",
+      "grade": "reference-verified"
+     },
+     "storage_request_delete_path": {
+      "address": 13849920,
+      "unit": "main",
+      "reference_address": 10054652,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_set_disp_mode": {
+      "address": 16760724,
+      "unit": "main",
+      "reference_address": 9425672,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_set_focus_mode": {
+      "address": 16750204,
+      "unit": "main",
+      "reference_address": 9418968,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_set_shutter_speed": {
+      "address": 16758544,
+      "unit": "main",
+      "reference_address": 9424108,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_settings": {
+      "address": 25051916,
+      "unit": "main",
+      "reference_address": 13266160,
+      "kind": "data",
+      "grade": "reference-verified"
+     },
+     "ui_map_direction_notification_code": {
+      "address": 16736276,
+      "unit": "main",
+      "reference_address": 17045772,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_current_value": {
+      "address": 30291108,
+      "unit": "main",
+      "reference_address": 17359312,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53c_logarithm32": {
+      "address": 32349944,
+      "unit": "main",
+      "reference_address": 18910340,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_copy_template": {
+      "address": 32387088,
+      "unit": "main",
+      "reference_address": 18964248,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53c_sort_profile_halfwords": {
+      "address": 32394944,
+      "unit": "main",
+      "reference_address": 18970148,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "app_fill_bytes": {
+      "address": 17977904,
+      "unit": "main",
+      "reference_address": 10221684,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "cpu_driver_initialize_subsystems": {
+      "address": 18043428,
+      "unit": "main",
+      "reference_address": 9691352,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_set_fsim": {
+      "address": 16766720,
+      "unit": "main",
+      "reference_address": 9430004,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "read_cfgdata_byte": {
+      "address": 17877656,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 9720600
+     },
+     "record_transition_state": {
+      "address": 39535856,
+      "unit": "main",
+      "kind": "data",
+      "grade": "reference-verified",
+      "reference_address": 22957756
+     },
+     "supplicant_events:wpa_supplicant_event_disassoc": {
+      "address": 60848064,
+      "unit": "overlay5e",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 31692692,
+      "other_ranges": [
+       [
+        60848064,
+        60849176
+       ]
+      ],
+      "other_sha256": "8e30b28b5e4d46d60d4d6c28a0f90ba9531575c3ccef0dce2d653da23cadb9af"
+     },
+     "touch_panel_task": {
+      "address": 17601140,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 9821328
+     },
+     "ui_setting_code_tables": {
+      "address": 21521712,
+      "unit": "main",
+      "kind": "data",
+      "grade": "reference-verified",
+      "reference_address": 11883904
+     },
+     "wpa_msg": {
+      "address": 60463036,
+      "unit": "overlay5e",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 31119004,
+      "other_ranges": [
+       [
+        60463036,
+        60463052
+       ]
+      ],
+      "other_sha256": "3c07dc409389bb9dd870a0faeb7ebdfc7add7ee222ef157728bab2b73b8b9956"
+     },
+     "write_cfgdata_byte_ram": {
+      "address": 17878092,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 9721024
+     },
+     "kernel_task_blocks": {
+      "address": 415076,
+      "unit": "kernel",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 415588,
+      "locator": "xp4_kernel_names",
+      "reference_unit": "kernel"
+     },
+     "icon_data": {
+      "address": 57559192,
+      "unit": "overlay5b",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_address": 57478432,
+      "other_ranges": [
+       [
+        57559192,
+        57559208
+       ]
+      ],
+      "other_sha256": "0b63f0d2554f18c2417ef60e074fb8f065932548863161fac850d26b57f765eb",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_height": {
+      "address": 57559016,
+      "unit": "overlay5b",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_address": 57478248,
+      "other_ranges": [
+       [
+        57559016,
+        57559032
+       ]
+      ],
+      "other_sha256": "0b63f0d2554f18c2417ef60e074fb8f065932548863161fac850d26b57f765eb",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_33b11fc": {
+      "address": 54436352,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 54202876,
+      "other_ranges": [
+       [
+        54436352,
+        54436360
+       ]
+      ],
+      "other_sha256": "4691cd4f44a371ed28c0b0b682833479efe081d02192574e583accf500eb2cfa",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_33b2d80": {
+      "address": 54443396,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 54209920,
+      "other_ranges": [
+       [
+        54443396,
+        54443404
+       ]
+      ],
+      "other_sha256": "b112f4064b0b4986d686913a80dae1303dc7e0b9430e531c93977a53d50676f6",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_33b30bc": {
+      "address": 54444224,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 54210748,
+      "other_ranges": [
+       [
+        54444224,
+        54444232
+       ]
+      ],
+      "other_sha256": "8a677309b4234fa43c61171f16a843c06647c160f123ab8b6a230b3dfd08a83f",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_33b3320": {
+      "address": 54444836,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 54211360,
+      "other_ranges": [
+       [
+        54444836,
+        54444844
+       ]
+      ],
+      "other_sha256": "1d7f13e6264a057e060b98f77287cd9ba5d9c0d323f04d010056f3b691e56240",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_33b3a78": {
+      "address": 54446720,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 54213240,
+      "other_ranges": [
+       [
+        54446720,
+        54446728
+       ]
+      ],
+      "other_sha256": "dc6f7929087dafe782dd047009cd5cbb05c8df7dc4775daaca6d901b211b21b0",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_36cbe00": {
+      "address": 57538896,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 57458176,
+      "other_ranges": [
+       [
+        57538896,
+        57538904
+       ]
+      ],
+      "other_sha256": "c54ea16b63cb18d4ea7362c555f9df5c7900962f0f7c478134ee262676e8bb98",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_36cbe7c": {
+      "address": 57539020,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 57458300,
+      "other_ranges": [
+       [
+        57539020,
+        57539028
+       ]
+      ],
+      "other_sha256": "15ba4c9fd0564ffb0024395fdb0b4e9ada4cd0dcd11ea222d470be037bcb2e27",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_36d09b4": {
+      "address": 57558324,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 57477556,
+      "other_ranges": [
+       [
+        57558324,
+        57558332
+       ]
+      ],
+      "other_sha256": "aeb75614b9c819a5f4bcc4fcaab6529c691cdd8c0e37f9d1800ed9c7165de68b",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_36d0e7c": {
+      "address": 57559540,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 57478780,
+      "other_ranges": [
+       [
+        57559540,
+        57559548
+       ]
+      ],
+      "other_sha256": "79639448a6624d8be6356efc6ad754733fb66550198ae3c89d368e27d1314676",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_id_bound_36d0f68": {
+      "address": 57559776,
+      "unit": "overlay5b",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 57479016,
+      "other_ranges": [
+       [
+        57559776,
+        57559784
+       ]
+      ],
+      "other_sha256": "a58009a25c058d3c0fc5c32004e2cbd9fb4df30e2ce00ab1b3390b86a41bef23",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_kind": {
+      "address": 57559104,
+      "unit": "overlay5b",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_address": 57478340,
+      "other_ranges": [
+       [
+        57559104,
+        57559120
+       ]
+      ],
+      "other_sha256": "0b63f0d2554f18c2417ef60e074fb8f065932548863161fac850d26b57f765eb",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_last_gvff": {
+      "address": 6833096,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_address": 6956544,
+      "reference_firmware": "xt3-511",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "icon_width": {
+      "address": 57558928,
+      "unit": "overlay5b",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_address": 57478156,
+      "other_ranges": [
+       [
+        57558928,
+        57558944
+       ]
+      ],
+      "other_sha256": "0b63f0d2554f18c2417ef60e074fb8f065932548863161fac850d26b57f765eb",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "overlay-arena",
+      "locator": "xt30_201_mod_symbols"
+     },
+     "storage_media_queue": {
+      "address": 14196934,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 14189786,
+      "locator": "xp4_media_rows"
+     }
+    }
+   },
+   "locator": "mod_target.symbols",
+   "emulator_confirmed": false
+  }
+ }
+}

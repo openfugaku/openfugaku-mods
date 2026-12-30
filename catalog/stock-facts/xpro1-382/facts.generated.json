@@ -1,0 +1,2414 @@
+{
+ "format_version": 2,
+ "firmware_id": "xpro1-382",
+ "firmware_sha256": "709e26f6dd77e922660010628fb20937b269be871b188b8810eb2cb4d5d33236",
+ "facts": {
+  "app80": {
+   "value": null,
+   "locator": "app80.locate",
+   "emulator_confirmed": false
+  },
+  "cfgdata_location": {
+   "value": {
+    "kind": "direct",
+    "address": 1087616384
+   },
+   "locator": "remote_menu.cfgdata_location",
+   "emulator_confirmed": false
+  },
+  "cfgdata_reader": {
+   "value": 8748000,
+   "locator": "remote_menu.cfgdata_reader",
+   "emulator_confirmed": false
+  },
+  "debug_gate": {
+   "value": 247,
+   "locator": "remote_menu.debug_gate",
+   "emulator_confirmed": false
+  },
+  "debug_keys": {
+   "value": [
+    {
+     "name": "EXE_M",
+     "event": 1
+    },
+    {
+     "name": "UP",
+     "event": 2
+    },
+    {
+     "name": "DOWN",
+     "event": 3
+    },
+    {
+     "name": "LEFT",
+     "event": 4
+    },
+    {
+     "name": "RIGHT",
+     "event": 5
+    },
+    {
+     "name": "POWER",
+     "event": 6
+    },
+    {
+     "name": "S1",
+     "event": 7
+    },
+    {
+     "name": "S2",
+     "event": 8
+    },
+    {
+     "name": "BARR_OP",
+     "event": 524
+    },
+    {
+     "name": "BARR_CL",
+     "event": 525
+    },
+    {
+     "name": "BARRIER",
+     "event": 523
+    },
+    {
+     "name": "CRADLE",
+     "event": 519
+    },
+    {
+     "name": "ADAPTER",
+     "event": 9
+    },
+    {
+     "name": "USB",
+     "event": 10
+    },
+    {
+     "name": "DOOR",
+     "event": 522
+    },
+    {
+     "name": "CARD",
+     "event": 11
+    },
+    {
+     "name": "FMODE",
+     "event": 12
+    },
+    {
+     "name": "EXP",
+     "event": 13
+    },
+    {
+     "name": "METER",
+     "event": 56
+    },
+    {
+     "name": "TELE2",
+     "event": 514
+    },
+    {
+     "name": "WIDE2",
+     "event": 515
+    },
+    {
+     "name": "TELE",
+     "event": 512
+    },
+    {
+     "name": "WIDE",
+     "event": 513
+    },
+    {
+     "name": "AF",
+     "event": 14
+    },
+    {
+     "name": "VIDEO",
+     "event": 15
+    },
+    {
+     "name": "HDTV",
+     "event": 16
+    },
+    {
+     "name": "CONT",
+     "event": 52
+    },
+    {
+     "name": "AS_MODE",
+     "event": 785
+    },
+    {
+     "name": "DISP_B",
+     "event": 29
+    },
+    {
+     "name": "K_HOME",
+     "event": 518
+    },
+    {
+     "name": "K_PLAY",
+     "event": 30
+    },
+    {
+     "name": "FACE",
+     "event": 54
+    },
+    {
+     "name": "CRD_P",
+     "event": 520
+    },
+    {
+     "name": "CRD_U",
+     "event": 521
+    },
+    {
+     "name": "MET_SP",
+     "event": 57
+    },
+    {
+     "name": "MET_AV",
+     "event": 59
+    },
+    {
+     "name": "MET_MU",
+     "event": 58
+    },
+    {
+     "name": "HVS_0",
+     "event": 32
+    },
+    {
+     "name": "HVS_90",
+     "event": 33
+    },
+    {
+     "name": "HVS_180",
+     "event": 34
+    },
+    {
+     "name": "HVS_270",
+     "event": 35
+    },
+    {
+     "name": "POP",
+     "event": 17
+    },
+    {
+     "name": "C_DIAL+",
+     "event": 18
+    },
+    {
+     "name": "C_DIAL-",
+     "event": 19
+    },
+    {
+     "name": "W_DIAL+",
+     "event": 20
+    },
+    {
+     "name": "W_DIAL-",
+     "event": 21
+    },
+    {
+     "name": "MF_AF_A",
+     "event": 22
+    },
+    {
+     "name": "MF_AF_C",
+     "event": 23
+    },
+    {
+     "name": "MF_AF_M",
+     "event": 24
+    },
+    {
+     "name": "1P_AF+",
+     "event": 25
+    },
+    {
+     "name": "F_RING+",
+     "event": 50
+    },
+    {
+     "name": "F_RING-",
+     "event": 51
+    },
+    {
+     "name": "Z_RING+",
+     "event": 516
+    },
+    {
+     "name": "Z_RING-",
+     "event": 517
+    },
+    {
+     "name": "AE-LOCK",
+     "event": 26
+    },
+    {
+     "name": "EVF_LCD",
+     "event": 27
+    },
+    {
+     "name": "INFO",
+     "event": 28
+    },
+    {
+     "name": "K_PS",
+     "event": 55
+    },
+    {
+     "name": "AE",
+     "event": 36
+    },
+    {
+     "name": "VIEW",
+     "event": 37
+    },
+    {
+     "name": "RAW",
+     "event": 38
+    },
+    {
+     "name": "EVF_OVF",
+     "event": 39
+    },
+    {
+     "name": "MACRO",
+     "event": 40
+    },
+    {
+     "name": "CMD_PUSH",
+     "event": 41
+    },
+    {
+     "name": "CMD_LEFT",
+     "event": 42
+    },
+    {
+     "name": "CMD_RIGHT",
+     "event": 43
+    },
+    {
+     "name": "MOVIE_REC",
+     "event": 53
+    },
+    {
+     "name": "EYE_SEN",
+     "event": 44
+    },
+    {
+     "name": "DRIVE",
+     "event": 46
+    },
+    {
+     "name": "D_QUICK",
+     "event": 47
+    },
+    {
+     "name": "PLAY",
+     "event": 768
+    },
+    {
+     "name": "REC",
+     "event": 769
+    },
+    {
+     "name": "AUTO",
+     "event": 770
+    },
+    {
+     "name": "QUICK",
+     "event": 771
+    },
+    {
+     "name": "SP",
+     "event": 772
+    },
+    {
+     "name": "SP2",
+     "event": 773
+    },
+    {
+     "name": "SR",
+     "event": 774
+    },
+    {
+     "name": "PORTRAIT",
+     "event": 775
+    },
+    {
+     "name": "LANDSCAPE",
+     "event": 776
+    },
+    {
+     "name": "SPORTS",
+     "event": 777
+    },
+    {
+     "name": "NIGHT",
+     "event": 778
+    },
+    {
+     "name": "BLURRE",
+     "event": 780
+    },
+    {
+     "name": "NATURAL",
+     "event": 779
+    },
+    {
+     "name": "PROGRAM",
+     "event": 782
+    },
+    {
+     "name": "SHUTTER",
+     "event": 783
+    },
+    {
+     "name": "APERTURE",
+     "event": 784
+    },
+    {
+     "name": "MANUAL",
+     "event": 786
+    },
+    {
+     "name": "N_FLASH",
+     "event": 781
+    },
+    {
+     "name": "C1",
+     "event": 791
+    },
+    {
+     "name": "C2",
+     "event": 792
+    },
+    {
+     "name": "FSB",
+     "event": 793
+    },
+    {
+     "name": "ISO",
+     "event": 31
+    },
+    {
+     "name": "ADVANCE",
+     "event": 795
+    },
+    {
+     "name": "S-A",
+     "event": 796
+    },
+    {
+     "name": "S-1/4000",
+     "event": 797
+    },
+    {
+     "name": "S-1/2000",
+     "event": 798
+    },
+    {
+     "name": "S-1/1000",
+     "event": 799
+    },
+    {
+     "name": "S-1/500",
+     "event": 800
+    },
+    {
+     "name": "S-1/250",
+     "event": 801
+    },
+    {
+     "name": "S-1/125",
+     "event": 802
+    },
+    {
+     "name": "S-1/60",
+     "event": 803
+    },
+    {
+     "name": "S-1/30",
+     "event": 804
+    },
+    {
+     "name": "S-1/15",
+     "event": 805
+    },
+    {
+     "name": "S-1/8",
+     "event": 806
+    },
+    {
+     "name": "S-1/4",
+     "event": 807
+    },
+    {
+     "name": "S-1/2",
+     "event": 808
+    },
+    {
+     "name": "S-1/1",
+     "event": 809
+    },
+    {
+     "name": "S-T",
+     "event": 810
+    },
+    {
+     "name": "S-B",
+     "event": 811
+    },
+    {
+     "name": "E-D+2.0",
+     "event": 812
+    },
+    {
+     "name": "E-D+1.7",
+     "event": 813
+    },
+    {
+     "name": "E-D+1.3",
+     "event": 813
+    },
+    {
+     "name": "E-D+1.0",
+     "event": 815
+    },
+    {
+     "name": "E-D+0.7",
+     "event": 816
+    },
+    {
+     "name": "E-D+0.3",
+     "event": 817
+    },
+    {
+     "name": "E-D=0",
+     "event": 818
+    },
+    {
+     "name": "E-D-0.3",
+     "event": 819
+    },
+    {
+     "name": "E-D-0.7",
+     "event": 820
+    },
+    {
+     "name": "E-D-1.0",
+     "event": 821
+    },
+    {
+     "name": "E-D-1.3",
+     "event": 823
+    },
+    {
+     "name": "E-D-1.7",
+     "event": 823
+    },
+    {
+     "name": "E-D-2.0",
+     "event": 824
+    },
+    {
+     "name": "I-M_A",
+     "event": 1024
+    },
+    {
+     "name": "I-M_F16",
+     "event": 1280
+    },
+    {
+     "name": "I-M_F11",
+     "event": 1281
+    },
+    {
+     "name": "I-M_F8.0",
+     "event": 1282
+    },
+    {
+     "name": "I-M_F5.6",
+     "event": 1283
+    },
+    {
+     "name": "I-M_F4.0",
+     "event": 1284
+    },
+    {
+     "name": "I-M_F2.8",
+     "event": 1285
+    },
+    {
+     "name": "I-M_F2.0",
+     "event": 1286
+    },
+    {
+     "name": "I-M_POS30",
+     "event": 1055
+    },
+    {
+     "name": "I-M_POS29",
+     "event": 1054
+    },
+    {
+     "name": "I-M_POS28",
+     "event": 1053
+    },
+    {
+     "name": "I-M_POS27",
+     "event": 1052
+    },
+    {
+     "name": "I-M_POS26",
+     "event": 1051
+    },
+    {
+     "name": "I-M_POS25",
+     "event": 1050
+    },
+    {
+     "name": "I-M_POS24",
+     "event": 1049
+    },
+    {
+     "name": "I-M_POS23",
+     "event": 1048
+    },
+    {
+     "name": "I-M_POS22",
+     "event": 1047
+    },
+    {
+     "name": "I-M_POS21",
+     "event": 1046
+    },
+    {
+     "name": "I-M_POS20",
+     "event": 1045
+    },
+    {
+     "name": "I-M_POS19",
+     "event": 1044
+    },
+    {
+     "name": "I-M_POS18",
+     "event": 1043
+    },
+    {
+     "name": "I-M_POS17",
+     "event": 1042
+    },
+    {
+     "name": "I-M_POS16",
+     "event": 1041
+    },
+    {
+     "name": "I-M_POS15",
+     "event": 1040
+    },
+    {
+     "name": "I-M_POS14",
+     "event": 1039
+    },
+    {
+     "name": "I-M_POS13",
+     "event": 1038
+    },
+    {
+     "name": "I-M_POS12",
+     "event": 1037
+    },
+    {
+     "name": "I-M_POS11",
+     "event": 1036
+    },
+    {
+     "name": "I-M_POS10",
+     "event": 1035
+    },
+    {
+     "name": "I-M_POS9",
+     "event": 1034
+    },
+    {
+     "name": "I-M_POS8",
+     "event": 1033
+    },
+    {
+     "name": "I-M_POS7",
+     "event": 1032
+    },
+    {
+     "name": "I-M_POS6",
+     "event": 1031
+    },
+    {
+     "name": "I-M_POS5",
+     "event": 1030
+    },
+    {
+     "name": "I-M_POS4",
+     "event": 1029
+    },
+    {
+     "name": "I-M_POS3",
+     "event": 1028
+    },
+    {
+     "name": "I-M_POS2",
+     "event": 1027
+    },
+    {
+     "name": "I-M_POS1",
+     "event": 1026
+    },
+    {
+     "name": "I-M_POS0",
+     "event": 1025
+    },
+    {
+     "name": "F_R_+4",
+     "event": 257
+    },
+    {
+     "name": "F_R_+3",
+     "event": 258
+    },
+    {
+     "name": "F_R_+2",
+     "event": 259
+    },
+    {
+     "name": "F_R_+1",
+     "event": 260
+    },
+    {
+     "name": "F_R_STOP",
+     "event": 261
+    },
+    {
+     "name": "F_R_-1",
+     "event": 262
+    },
+    {
+     "name": "F_R_-2",
+     "event": 263
+    },
+    {
+     "name": "F_R_-3",
+     "event": 264
+    },
+    {
+     "name": "F_R_-4",
+     "event": 265
+    },
+    {
+     "name": "SETUP",
+     "event": 789
+    },
+    {
+     "name": "M_SEL",
+     "event": 786
+    },
+    {
+     "name": "VOICE",
+     "event": 787
+    },
+    {
+     "name": "MOVIE",
+     "event": 788
+    },
+    {
+     "name": "JIG",
+     "event": 825
+    },
+    {
+     "name": "EXR",
+     "event": 794
+    },
+    {
+     "name": "VREC",
+     "event": 787
+    },
+    {
+     "name": "MJPEG",
+     "event": 788
+    },
+    {
+     "name": "SCEN_P",
+     "event": 772
+    },
+    {
+     "name": "SCEN_S",
+     "event": 772
+    },
+    {
+     "name": "MMOD_P",
+     "event": 782
+    },
+    {
+     "name": "MMOD_S",
+     "event": 783
+    },
+    {
+     "name": "MMOD_A",
+     "event": 784
+    },
+    {
+     "name": "MMOD_M",
+     "event": 786
+    },
+    {
+     "name": "APERT",
+     "event": 13
+    }
+   ],
+   "locator": "remote_menu.debug_keys",
+   "emulator_confirmed": false
+  },
+  "ff80_limits": {
+   "value": {
+    "memory_read": 248,
+    "memory_write": 1,
+    "configuration": 1,
+    "console": 256
+   },
+   "locator": "remote_runtime.dispatcher_limit",
+   "emulator_confirmed": false
+  },
+  "framebuffer": {
+   "value": null,
+   "locator": "menu_probe.scanout_facts",
+   "emulator_confirmed": false
+  },
+  "identity_checks": {
+   "value": [
+    {
+     "address": 8748000,
+     "size": 36,
+     "sha256": "34cc94a4b4f1131ea5673da41d02dca51f015c40f520eb8978f5bf612fe660d4"
+    },
+    {
+     "address": 17519328,
+     "size": 180,
+     "sha256": "1b57738a8fcb8ea814971d5002f5673d73e40bbeea90873ebb16ad2f9c6e9032"
+    }
+   ],
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "internal_version": {
+   "value": "3.64",
+   "locator": "identity.internal_version",
+   "emulator_confirmed": false
+  },
+  "menu_cursor": {
+   "value": null,
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "mod_symbols": {
+   "value": {
+    "symbols": {
+     "capture_sample_state": {
+      "address": 20873928,
+      "unit": "main",
+      "reference_address": 23208952,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "dcf_change_flags": {
+      "address": 20580904,
+      "unit": "main",
+      "reference_address": 23036996,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "frame_policy": {
+      "address": 10272832,
+      "unit": "main",
+      "reference_address": 13305304,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "fs_controller_state": {
+      "address": 10909028,
+      "unit": "main",
+      "reference_address": 12947928,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "g_015e4ebc": {
+      "address": 18820020,
+      "unit": "main",
+      "reference_address": 22957756,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "hdmi_runtime": {
+      "address": 10768016,
+      "unit": "main",
+      "reference_address": 13419988,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "ov48b_command_cache_view": {
+      "address": 10348652,
+      "unit": "main",
+      "reference_address": 25476504,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "ov48b_resource_selection": {
+      "address": 10312236,
+      "unit": "main",
+      "reference_address": 13235648,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "ov48b_updates": {
+      "address": 10312236,
+      "unit": "main",
+      "reference_address": 13235648,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "profile_resource_records": {
+      "address": 11014720,
+      "unit": "main",
+      "reference_address": 13006520,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "record_controller_state": {
+      "address": 18991952,
+      "unit": "main",
+      "reference_address": 22914416,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "record_primary_halfword_source": {
+      "address": 19040452,
+      "unit": "main",
+      "reference_address": 23216704,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "record_transition_state": {
+      "address": 18820020,
+      "unit": "main",
+      "reference_address": 22957756,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "render_state": {
+      "address": 10768188,
+      "unit": "main",
+      "reference_address": 12754064,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "s54_s1_focus_drive": {
+      "address": 20603956,
+      "unit": "main",
+      "reference_address": 24737232,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "s54_s1_hybrid_state": {
+      "address": 20703552,
+      "unit": "main",
+      "reference_address": 23255756,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "sample_status_state": {
+      "address": 20786884,
+      "unit": "main",
+      "reference_address": 24809128,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "sdhc_initialization_state": {
+      "address": 10900108,
+      "unit": "main",
+      "reference_address": 12947976,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "storage_context_slot": {
+      "address": 10989556,
+      "unit": "main",
+      "reference_address": 12943100,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "storage_file_context_slot": {
+      "address": 10989556,
+      "unit": "main",
+      "reference_address": 12943100,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "ui_current_operation_status": {
+      "address": 18820020,
+      "unit": "main",
+      "reference_address": 22957756,
+      "kind": "data",
+      "grade": "literal-identical"
+     },
+     "app_copy_bytes": {
+      "address": 9858952,
+      "unit": "main",
+      "reference_address": 10221196,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "app_find_overlay_record_by_id": {
+      "address": 8306204,
+      "unit": "main",
+      "reference_address": 9558916,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "avout_read_calendar": {
+      "address": 16229520,
+      "unit": "main",
+      "reference_address": 17686592,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "avout_write_calendar": {
+      "address": 16229156,
+      "unit": "main",
+      "reference_address": 17686928,
+      "kind": "function",
+      "grade": "same-code"
+     },
+     "builder_profile_get_resource_byte56": {
+      "address": 10019772,
+      "unit": "main",
+      "reference_address": 10404144,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "calendar_read_selected": {
+      "address": 8824060,
+      "unit": "main",
+      "reference_address": 9782512,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "calendar_read_wrapper": {
+      "address": 8740948,
+      "unit": "main",
+      "reference_address": 9777832,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "capture_apply_sample_request": {
+      "address": 18434268,
+      "unit": "main",
+      "reference_address": 19888260,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "capture_processing_complete_average": {
+      "address": 18506972,
+      "unit": "main",
+      "reference_address": 19914052,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "capture_sample_read_statistics": {
+      "address": 18446980,
+      "unit": "main",
+      "reference_address": 19910516,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "category_message_copy_payload": {
+      "address": 9927736,
+      "unit": "main",
+      "reference_address": 10355476,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "configuration_adjust_direction_word": {
+      "address": 9947176,
+      "unit": "main",
+      "reference_address": 10373252,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "configuration_read_i8": {
+      "address": 8748332,
+      "unit": "main",
+      "reference_address": 9721408,
+      "kind": "function",
+      "grade": "same-code"
+     },
+     "conversion_lookup_alternate_value": {
+      "address": 10185556,
+      "unit": "main",
+      "reference_address": 10298212,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "conversion_lookup_value": {
+      "address": 10185304,
+      "unit": "main",
+      "reference_address": 10297860,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dcf_stop_channel2": {
+      "address": 17544156,
+      "unit": "main",
+      "reference_address": 18841316,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dcf_transition_state2_to1": {
+      "address": 17555468,
+      "unit": "main",
+      "reference_address": 18834580,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dcfu_snapshot_channels": {
+      "address": 20578216,
+      "unit": "main",
+      "reference_address": 23028644,
+      "kind": "data",
+      "grade": "reference-verified"
+     },
+     "dcfu_start_rectangle_channels": {
+      "address": 17547952,
+      "unit": "main",
+      "reference_address": 18840176,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dcfu_stop_profile_channels": {
+      "address": 17554288,
+      "unit": "main",
+      "reference_address": 18847760,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_configure_task_checked": {
+      "address": 9879840,
+      "unit": "main",
+      "reference_address": 10229564,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_current_task": {
+      "address": 9871564,
+      "unit": "main",
+      "reference_address": 10230240,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_delay_ticks": {
+      "address": 9879376,
+      "unit": "main",
+      "reference_address": 10230288,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_enter_nested_critical": {
+      "address": 9870372,
+      "unit": "main",
+      "reference_address": 10228480,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_error": {
+      "address": 9872720,
+      "unit": "main",
+      "reference_address": 10227896,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_get_ticks": {
+      "address": 9872104,
+      "unit": "main",
+      "reference_address": 10237136,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_leave_nested_critical": {
+      "address": 9870592,
+      "unit": "main",
+      "reference_address": 10228696,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_poll_message": {
+      "address": 9874164,
+      "unit": "main",
+      "reference_address": 10235708,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_poll_reserved_wait": {
+      "address": 9875648,
+      "unit": "main",
+      "reference_address": 10233856,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_receive_message": {
+      "address": 9874164,
+      "unit": "main",
+      "reference_address": 10235968,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_send_message": {
+      "address": 9874708,
+      "unit": "main",
+      "reference_address": 10235236,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_signal_reserved_wait": {
+      "address": 9875252,
+      "unit": "main",
+      "reference_address": 10234152,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_terminate_task": {
+      "address": 9881380,
+      "unit": "main",
+      "reference_address": 10239700,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_wait_current_all": {
+      "address": 9877504,
+      "unit": "main",
+      "reference_address": 10232016,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_wait_reserved_timed": {
+      "address": 9875492,
+      "unit": "main",
+      "reference_address": 10234000,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_apply_scale_layout": {
+      "address": 8980392,
+      "unit": "main",
+      "reference_address": 9864024,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_build_hardware_configuration": {
+      "address": 16449428,
+      "unit": "main",
+      "reference_address": 9858632,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_clear_pending": {
+      "address": 18750540,
+      "unit": "main",
+      "reference_address": 9849528,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_copy_engine_context": {
+      "address": 7989232,
+      "unit": "main",
+      "reference_address": 9837008,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_engine1_configuration_word": {
+      "address": 18342032,
+      "unit": "main",
+      "reference_address": 9835024,
+      "kind": "function",
+      "grade": "weak"
+     },
+     "display_queue_secondary_callbacks": {
+      "address": 8961508,
+      "unit": "main",
+      "reference_address": 9836884,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_set_range_enabled": {
+      "address": 8955444,
+      "unit": "main",
+      "reference_address": 9840624,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_store_configuration": {
+      "address": 8978548,
+      "unit": "main",
+      "reference_address": 9858284,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "display_write_scale_registers": {
+      "address": 8955124,
+      "unit": "main",
+      "reference_address": 9839784,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fill_bytes": {
+      "address": 9859376,
+      "unit": "main",
+      "reference_address": 10221684,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "flashloader_overlay_for_address": {
+      "address": 9899636,
+      "unit": "main",
+      "reference_address": 10327948,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_catalog_create_directory": {
+      "address": 9802360,
+      "unit": "main",
+      "reference_address": 10028036,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_catalog_rebuild": {
+      "address": 9827596,
+      "unit": "main",
+      "reference_address": 10043488,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_find_exfat_path": {
+      "address": 9730232,
+      "unit": "main",
+      "reference_address": 10107276,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_find_fat_path": {
+      "address": 9731660,
+      "unit": "main",
+      "reference_address": 10088976,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_get_volume_write_state": {
+      "address": 9718084,
+      "unit": "main",
+      "reference_address": 10097412,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_open_or_create_directory": {
+      "address": 9705176,
+      "unit": "main",
+      "reference_address": 10082924,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_parse_directory_path": {
+      "address": 9740196,
+      "unit": "main",
+      "reference_address": 10084604,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_query_directory_path": {
+      "address": 9707292,
+      "unit": "main",
+      "reference_address": 10077428,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_scan_exfat_directory": {
+      "address": 9727672,
+      "unit": "main",
+      "reference_address": 10105532,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_scan_fat_directory": {
+      "address": 9729368,
+      "unit": "main",
+      "reference_address": 10092912,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "fs_write_device_pages": {
+      "address": 9743748,
+      "unit": "main",
+      "reference_address": 10115776,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "g_00cbd3e0": {
+      "address": 10286256,
+      "unit": "main",
+      "reference_address": 13358048,
+      "kind": "data",
+      "grade": "reference-verified"
+     },
+     "graphics_release_heap_address": {
+      "address": 8386728,
+      "unit": "main",
+      "reference_address": 12361224,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "image_registers_read": {
+      "address": 9070672,
+      "unit": "main",
+      "reference_address": 9938760,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "image_service_send_0204": {
+      "address": 16224896,
+      "unit": "main",
+      "reference_address": 17684284,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "image_service_send_020c": {
+      "address": 16225296,
+      "unit": "main",
+      "reference_address": 17684132,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "interface_copy_memory": {
+      "address": 9927736,
+      "unit": "main",
+      "reference_address": 10355476,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "interface_fill_memory": {
+      "address": 9927464,
+      "unit": "main",
+      "reference_address": 10355500,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "interface_unregister_channel": {
+      "address": 9925132,
+      "unit": "main",
+      "reference_address": 10351256,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "key_run_timed_callback": {
+      "address": 8766448,
+      "unit": "main",
+      "reference_address": 9701236,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "lens_control_copy_selected_resource_bank": {
+      "address": 10044136,
+      "unit": "main",
+      "reference_address": 10471912,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "lens_control_get_multi_resource_bank": {
+      "address": 10044180,
+      "unit": "main",
+      "reference_address": 10471784,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "lens_control_get_selected_resource_bank": {
+      "address": 10043480,
+      "unit": "main",
+      "reference_address": 10470724,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "lens_control_lookup_mode_table_index": {
+      "address": 10092668,
+      "unit": "main",
+      "reference_address": 10520944,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "lens_control_query_117b4": {
+      "address": 10092756,
+      "unit": "main",
+      "reference_address": 10520880,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "lens_control_send_420b": {
+      "address": 10088820,
+      "unit": "main",
+      "reference_address": 10522500,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "operation_clear_engine_buffers": {
+      "address": 18070980,
+      "unit": "main",
+      "reference_address": 20226120,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "operation_start_extended_stage_4004": {
+      "address": 18726632,
+      "unit": "main",
+      "reference_address": 20083356,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "output_route_set_requested_level": {
+      "address": 8000652,
+      "unit": "main",
+      "reference_address": 9532604,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ov48b_object_text_size": {
+      "address": 16673140,
+      "unit": "main",
+      "reference_address": 28542328,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "overlay_draw_pixel_resource": {
+      "address": 9695848,
+      "unit": "main",
+      "reference_address": 27044420,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "overlay_draw_resource_item": {
+      "address": 18776876,
+      "unit": "main",
+      "reference_address": 27047688,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "overlay_fill_grid_cell_box": {
+      "address": 8796104,
+      "unit": "main",
+      "reference_address": 27039728,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "overlay_set_palette_x": {
+      "address": 9858952,
+      "unit": "main",
+      "reference_address": 27038732,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "peak_gate_select_index_bounds": {
+      "address": 10092340,
+      "unit": "main",
+      "reference_address": 20254260,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "peripheral_configuration_read_threshold": {
+      "address": 10152324,
+      "unit": "main",
+      "reference_address": 10571808,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_apply_resource_header": {
+      "address": 10025044,
+      "unit": "main",
+      "reference_address": 10447772,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_can_read_field": {
+      "address": 10028940,
+      "unit": "main",
+      "reference_address": 10455024,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_can_write_field": {
+      "address": 10029008,
+      "unit": "main",
+      "reference_address": 10454944,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_copy_header_without_flags": {
+      "address": 10030424,
+      "unit": "main",
+      "reference_address": 10456224,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_copy_resource_record": {
+      "address": 10024892,
+      "unit": "main",
+      "reference_address": 10398648,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "profile_get_descriptor_word0": {
+      "address": 10013884,
+      "unit": "main",
+      "reference_address": 10417688,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_get_extension_word0": {
+      "address": 10008336,
+      "unit": "main",
+      "reference_address": 10414716,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_get_resource_byte56": {
+      "address": 10019772,
+      "unit": "main",
+      "reference_address": 10404144,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_header_set_byte56": {
+      "address": 10032508,
+      "unit": "main",
+      "reference_address": 10458460,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_read_counter": {
+      "address": 8780820,
+      "unit": "main",
+      "reference_address": 9738144,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "profile_set_resource_byte56": {
+      "address": 10019704,
+      "unit": "main",
+      "reference_address": 10404212,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "record_append_group_object_record": {
+      "address": 18749480,
+      "unit": "main",
+      "reference_address": 18240904,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_current_capture": {
+      "address": 17202544,
+      "unit": "main",
+      "reference_address": 18549344,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_current_save_multiple_exposure": {
+      "address": 16951880,
+      "unit": "main",
+      "reference_address": 18365476,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_current_selected_capture_index": {
+      "address": 17198080,
+      "unit": "main",
+      "reference_address": 18539784,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_mode_read_position": {
+      "address": 10092756,
+      "unit": "main",
+      "reference_address": 10520880,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_post_notification": {
+      "address": 16401912,
+      "unit": "main",
+      "reference_address": 18057360,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_prepare_capture_planes": {
+      "address": 17260276,
+      "unit": "main",
+      "reference_address": 18255912,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_prepare_direct_capture_compression": {
+      "address": 16244828,
+      "unit": "main",
+      "reference_address": 18274284,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_save_capture_request": {
+      "address": 16367196,
+      "unit": "main",
+      "reference_address": 18106940,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_status_clear_timing_flags_status1": {
+      "address": 17753264,
+      "unit": "main",
+      "reference_address": 19032884,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "record_transition_prepare_mode": {
+      "address": 16733896,
+      "unit": "main",
+      "reference_address": 17842448,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "runtime_double_to_signed_integer": {
+      "address": 10237804,
+      "unit": "main",
+      "reference_address": 12414260,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "s53c_apply_display_buffers": {
+      "address": 17624060,
+      "unit": "main",
+      "reference_address": 18916344,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53c_apply_record_saved_resource": {
+      "address": 17777068,
+      "unit": "main",
+      "reference_address": 19095412,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53c_complete_sibling_parameter_request": {
+      "address": 17761888,
+      "unit": "main",
+      "reference_address": 19019296,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53c_dispatch_record_packet": {
+      "address": 17683236,
+      "unit": "main",
+      "reference_address": 18981036,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s53cx_payload_begin_mapper": {
+      "address": 17724400,
+      "unit": "main",
+      "reference_address": 19066528,
+      "kind": "function",
+      "grade": "weak"
+     },
+     "s54_capture_s1_pdaf_result": {
+      "address": 17830252,
+      "unit": "main",
+      "reference_address": 19175996,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s54_clear_timing_flags": {
+      "address": 17790540,
+      "unit": "main",
+      "reference_address": 19118040,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "s54_configure_auxiliary_profile_mode": {
+      "address": 17891708,
+      "unit": "main",
+      "reference_address": 19274776,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s54_refresh_item_if_pending": {
+      "address": 17826944,
+      "unit": "main",
+      "reference_address": 19154712,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s54u_build_default_profile_adjustment": {
+      "address": 17896956,
+      "unit": "main",
+      "reference_address": 19306888,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "s54u_forward_default_profile_adjustment": {
+      "address": 17898636,
+      "unit": "main",
+      "reference_address": 19308992,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "storage_acquire_completion_token": {
+      "address": 9842336,
+      "unit": "main",
+      "reference_address": 10064268,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_check_media_ready": {
+      "address": 9842528,
+      "unit": "main",
+      "reference_address": 10059876,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_current_drive_wrapper": {
+      "address": 9849996,
+      "unit": "main",
+      "reference_address": 10066300,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "storage_entry_async": {
+      "address": 9839568,
+      "unit": "main",
+      "reference_address": 10054224,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_execute_file_open": {
+      "address": 9846032,
+      "unit": "main",
+      "reference_address": 10065180,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_file_complete_create_named": {
+      "address": 9795196,
+      "unit": "main",
+      "reference_address": 10008600,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_file_drive_prefix": {
+      "address": 9795524,
+      "unit": "main",
+      "reference_address": 10014608,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_get_drive_presence": {
+      "address": 9850012,
+      "unit": "main",
+      "reference_address": 10066208,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_open_file_async": {
+      "address": 9841148,
+      "unit": "main",
+      "reference_address": 10053852,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_read_async_wrapper": {
+      "address": 9840536,
+      "unit": "main",
+      "reference_address": 10054032,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_rebuild_directory_catalog": {
+      "address": 9803408,
+      "unit": "main",
+      "reference_address": 10017564,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_release_completion_token": {
+      "address": 8783044,
+      "unit": "main",
+      "reference_address": 10064488,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_request_delete_path": {
+      "address": 9837688,
+      "unit": "main",
+      "reference_address": 10054652,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_request_flush": {
+      "address": 9842512,
+      "unit": "main",
+      "reference_address": 10060180,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "storage_seek_async": {
+      "address": 9839116,
+      "unit": "main",
+      "reference_address": 10054508,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_send_request_packet": {
+      "address": 9851840,
+      "unit": "main",
+      "reference_address": 10070304,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_submit_handle": {
+      "address": 9838576,
+      "unit": "main",
+      "reference_address": 10054604,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "storage_translate_file_status": {
+      "address": 9842748,
+      "unit": "main",
+      "reference_address": 10057412,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_write_file_async": {
+      "address": 9840040,
+      "unit": "main",
+      "reference_address": 10054128,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "string_append": {
+      "address": 9857840,
+      "unit": "main",
+      "reference_address": 10219604,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "string_copy_end": {
+      "address": 9857676,
+      "unit": "main",
+      "reference_address": 10219436,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "string_length": {
+      "address": 9858676,
+      "unit": "main",
+      "reference_address": 10220504,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "submit_image_processor_value": {
+      "address": 9039340,
+      "unit": "main",
+      "reference_address": 21342248,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "system_get_properties17_18": {
+      "address": 17534424,
+      "unit": "main",
+      "reference_address": 18805084,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "system_get_property9": {
+      "address": 17531052,
+      "unit": "main",
+      "reference_address": 18801460,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "ui_allocate_event_token": {
+      "address": 7874532,
+      "unit": "main",
+      "reference_address": 17202724,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_apply_record_params_after_avout": {
+      "address": 15687404,
+      "unit": "main",
+      "reference_address": 17068620,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_current_custom_profile_index": {
+      "address": 7942116,
+      "unit": "main",
+      "reference_address": 9509448,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_enqueue_priority_record_event": {
+      "address": 15766520,
+      "unit": "main",
+      "reference_address": 17228540,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_handle_menu_execution_event": {
+      "address": 15836172,
+      "unit": "main",
+      "reference_address": 17237536,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_hdmi_allowed_in_current_mode": {
+      "address": 7848356,
+      "unit": "main",
+      "reference_address": 9411820,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_input_set_shutter_speed": {
+      "address": 7853684,
+      "unit": "main",
+      "reference_address": 9424108,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_key_is_function_assigned": {
+      "address": 15778440,
+      "unit": "main",
+      "reference_address": 17133332,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_machine_76_event_dispatch": {
+      "address": 14845084,
+      "unit": "main",
+      "reference_address": 16181708,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_playback_protect_cancel_30": {
+      "address": 15759712,
+      "unit": "main",
+      "reference_address": 16307236,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_playback_protect_cancel_32": {
+      "address": 15759712,
+      "unit": "main",
+      "reference_address": 16307672,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_profile_setting_write": {
+      "address": 7944212,
+      "unit": "main",
+      "reference_address": 9087924,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_record_avout_dispatch_candidate": {
+      "address": 14861740,
+      "unit": "main",
+      "reference_address": 16130032,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_request_execution1f_kind1_value": {
+      "address": 15778440,
+      "unit": "main",
+      "reference_address": 17237180,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_request_execution_1cd": {
+      "address": 15735892,
+      "unit": "main",
+      "reference_address": 17164288,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_request_system_beep": {
+      "address": 15776760,
+      "unit": "main",
+      "reference_address": 17217336,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_save_electronic_zoom_setting2c6_and_snapshot888": {
+      "address": 15647876,
+      "unit": "main",
+      "reference_address": 17034140,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_send_event": {
+      "address": 7875436,
+      "unit": "main",
+      "reference_address": 9416588,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_set_execution": {
+      "address": 7848408,
+      "unit": "main",
+      "reference_address": 9411924,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_bitset_bit_mask": {
+      "address": 7848736,
+      "unit": "main",
+      "reference_address": 9412372,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "ui_setting_bitset_word_index": {
+      "address": 7848716,
+      "unit": "main",
+      "reference_address": 9412352,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "ui_setting_get_code_lookup_status": {
+      "address": 7908148,
+      "unit": "main",
+      "reference_address": 9136636,
+      "kind": "function",
+      "grade": "same-code"
+     },
+     "ui_setting_mode_flag_is_set": {
+      "address": 7848764,
+      "unit": "main",
+      "reference_address": 9412400,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_set_current_profile_value": {
+      "address": 7973984,
+      "unit": "main",
+      "reference_address": 9133148,
+      "kind": "function",
+      "grade": "identical"
+     },
+     "ui_setting_set_current_profile_value_forward": {
+      "address": 7973984,
+      "unit": "main",
+      "reference_address": 9046284,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_submit_record_event": {
+      "address": 15778440,
+      "unit": "main",
+      "reference_address": 17216816,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_sys_start_timer": {
+      "address": 15622832,
+      "unit": "main",
+      "reference_address": 17025184,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_sys_stop_timer": {
+      "address": 15622336,
+      "unit": "main",
+      "reference_address": 17025380,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_update_record_release_eligibility": {
+      "address": 15730076,
+      "unit": "main",
+      "reference_address": 17034584,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "uicom_map_setting_code": {
+      "address": 7907820,
+      "unit": "main",
+      "reference_address": 9049656,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "usb_debug_event_name_callback": {
+      "address": 17519328,
+      "unit": "main",
+      "reference_address": 18790788,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vgc_create_paint": {
+      "address": 9572964,
+      "unit": "main",
+      "reference_address": 12150288,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vglib_apply_object_parameters": {
+      "address": 9061788,
+      "unit": "main",
+      "reference_address": 9928588,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vglib_configure_display": {
+      "address": 17624060,
+      "unit": "main",
+      "reference_address": 9908660,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vglib_lock": {
+      "address": 9044324,
+      "unit": "main",
+      "reference_address": 9916252,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vglib_send_parameters": {
+      "address": 9039300,
+      "unit": "main",
+      "reference_address": 9911300,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "vglib_unlock": {
+      "address": 17233128,
+      "unit": "main",
+      "reference_address": 9916280,
+      "kind": "function",
+      "grade": "same-code"
+     },
+     "write_cfgdata_byte_ram": {
+      "address": 8748032,
+      "unit": "main",
+      "reference_address": 9721024,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_setting_current_value": {
+      "address": 15852104,
+      "unit": "main",
+      "reference_address": 17359312,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "ui_apply_setting": {
+      "unit": "main",
+      "address": 15871488,
+      "reference_address": 17311744,
+      "kind": "function",
+      "grade": "weak",
+      "evidence": {
+       "source": {
+        "pin": {
+         "address": 17311744,
+         "firmware": "x70-110",
+         "unit": "main",
+         "ranges": [
+          [
+           17311744,
+           17311868
+          ],
+          [
+           17315344,
+           17320500
+          ],
+          [
+           17320564,
+           17321796
+          ],
+          [
+           17321828,
+           17322816
+          ],
+          [
+           17322836,
+           17324068
+          ],
+          [
+           17324096,
+           17325444
+          ],
+          [
+           17325464,
+           17328208
+          ]
+         ],
+         "sha256": "8643fb8ad699d5800c1ab90103ada64ef2ee4054062273cd97aa5a44240d1fe8"
+        },
+        "contract": {
+         "entry": 17311744,
+         "ranges": [
+          [
+           17311744,
+           17311868
+          ],
+          [
+           17315344,
+           17320500
+          ],
+          [
+           17320564,
+           17321796
+          ],
+          [
+           17321828,
+           17322816
+          ],
+          [
+           17322836,
+           17324068
+          ],
+          [
+           17324096,
+           17325444
+          ],
+          [
+           17325464,
+           17328208
+          ]
+         ],
+         "frame_push": 3912060400
+        }
+       },
+       "target": {
+        "pin": {
+         "address": 15871488,
+         "firmware": "xpro1-382",
+         "unit": "main",
+         "ranges": [
+          [
+           15871488,
+           15871564
+          ],
+          [
+           15873324,
+           15877760
+          ],
+          [
+           15877796,
+           15879100
+          ]
+         ],
+         "sha256": "46e249fb7545bf0a1560e430a87cd9e4eea032fff6fe9ac1c5e1d81c738c8aad"
+        },
+        "contract": {
+         "entry": 15871488,
+         "ranges": [
+          [
+           15871488,
+           15871564
+          ],
+          [
+           15873324,
+           15877760
+          ],
+          [
+           15877796,
+           15879100
+          ]
+         ],
+         "frame_push": 3912059376
+        }
+       },
+       "locator": "setting_apply.structural",
+       "hook_abi": {
+        "x70_expected_entry_word": 3912060400,
+        "target_entry_word": 3912059376,
+        "compatible": false,
+        "frame_setup_word": 3800936472,
+        "limitation": "The X70 hook verifier rejects the changed entry instruction; the frame-setup instruction at +4 is recorded separately."
+       }
+      }
+     }
+    }
+   },
+   "locator": "mod_target.symbols",
+   "emulator_confirmed": false
+  },
+  "product_names": {
+   "value": null,
+   "locator": "identity.product_names",
+   "emulator_confirmed": false
+  },
+  "remote_menu": {
+   "value": null,
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "ui_mode": {
+   "value": 10286256,
+   "locator": "state_hints.ui_mode",
+   "emulator_confirmed": false
+  },
+  "ui_modes": {
+   "value": {
+    "rec": 3,
+    "play": 4,
+    "setup_rec": 5,
+    "setup_play": 6
+   },
+   "locator": "ui_modes.locate",
+   "emulator_confirmed": false
+  },
+  "usb_identity_configuration": {
+   "value": {
+    "vendor": [
+     256,
+     257
+    ],
+    "product": [
+     318,
+     319
+    ],
+    "reader": 8748000
+   },
+   "locator": "identity.usb_identity_configuration",
+   "emulator_confirmed": false
+  },
+  "usb_normal_ids": {
+   "value": null,
+   "locator": "identity.usb_normal_ids",
+   "emulator_confirmed": false
+  },
+  "usb_service_ids": {
+   "value": {
+    "vendor_id": 1227,
+    "product_id": 65408
+   },
+   "locator": "identity.usb_service_ids",
+   "emulator_confirmed": false
+  }
+ }
+}

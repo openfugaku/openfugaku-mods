@@ -1,0 +1,7 @@
+{
+  "observation": {
+    "sources": ["observation_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

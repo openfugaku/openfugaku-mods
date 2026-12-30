@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The drive stock records to: an external USB mass-storage disk in place of the SD slot.",
+  "prefix": "FM_RecordingDrive"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "menu-post-probe",
+  "description": "UI callback publication and UILIB scheduling boundary"
+}

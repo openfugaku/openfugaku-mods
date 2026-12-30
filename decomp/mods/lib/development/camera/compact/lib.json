@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Hook the compact Auto WB request and blend selector on Cortex-A7.",
+  "prefix": "FM_Development",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mlong-calls"
+}

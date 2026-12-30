@@ -1,0 +1,7 @@
+{
+  "xp5_stock_aspect_saved": {
+    "sources": ["../saved.c", "../stock_aspect.c", "../../../../event/dispatch.c", "copy.c"],
+    "includes": ["stub", "../../../include", "../../../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

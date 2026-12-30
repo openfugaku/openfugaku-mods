@@ -1,0 +1,10 @@
+manual_page = 'performance'
+
+[[feature]]
+id = 'live_view_speedups'
+name = 'LIVE VIEW OPTIMIZATION'
+group = 'system'
+order = 96
+icon = 'live-view'
+path = ['SYSTEM CHANGES']
+summary = 'Do repeated profile work with fewer instructions to cut live-view CPU time.'

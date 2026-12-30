@@ -1,0 +1,31 @@
+manual_page = 'edit-save-custom-setting'
+
+[[feature]]
+id = 'recipe_qr_import'
+name = 'QR CODE SCANNER'
+group = 'recipes'
+order = 12
+icon = 'recipes'
+path = ['DRIVE']
+where = 'recipe_qr_scan_item'
+summary = 'Scan a QR code to add a recipe to the library or apply FujiMod settings.'
+
+[[feature.controls]]
+menu = 'recipe_qr_detect_when_item'
+choices = ['FOCUS LOCK', 'FULL PRESS', 'CONTINUOUS']
+
+[[card]]
+menu = 'recipe_qr_detect_when_item'
+summary = 'Choose when to scan in QR CODE SCANNER drive mode.'
+[card.choices]
+'FOCUS LOCK' = 'Scan when you press the shutter button halfway and focus locks.'
+'FULL PRESS' = 'Scan the picture taken when you press the shutter button all the way down.'
+'CONTINUOUS' = 'Scan continuously as you frame the QR code.'
+
+[[hide]]
+menu = 'recipe_qr_scan_item'
+
+# This control is documented on the scanner feature. The ordinary SHOOTING
+# MENU outline is observed while the camera is outside QR CODE SCANNER.
+[[hide]]
+menu = 'recipe_qr_detect_when_item'

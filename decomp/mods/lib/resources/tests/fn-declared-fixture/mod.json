@@ -1,0 +1,5 @@
+{
+  "name": "resource-fn-declared-fixture",
+  "description": "Declared commands and adjustable Fn settings without menu records",
+  "libs": ["event", "resources/qfn-native"]
+}

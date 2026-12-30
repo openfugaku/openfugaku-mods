@@ -1,0 +1,47 @@
+{
+  "snapshots": {
+    "decomp/mods/lib/allocators/upstream/tlsf": {
+      "repository": "https://github.com/espressif/tlsf",
+      "revision": "19d937a530d60c605078402a318501a411904741"
+    },
+    "decomp/mods/lib/fatfs/upstream": {
+      "name": "FatFs",
+      "source": "https://elm-chan.org/fsw/ff/arc/ff16.zip",
+      "version": "R0.16",
+      "license_file": "../LICENSE.txt"
+    },
+    "decomp/mods/lib/lz4/upstream": {
+      "repository": "https://github.com/lz4/lz4",
+      "revision": "v1.10.0",
+      "license_file": "../LICENSE",
+      "extra_files": [
+        "decomp/mods/lib/lz4/include/lz4.h"
+      ]
+    },
+    "decomp/mods/lib/nuttx-net/upstream": {
+      "repository": "https://github.com/apache/nuttx",
+      "revision": "2b5c0de5e933281c209f954a63b99cf10c132346",
+      "license_file": "../LICENSE"
+    },
+    "decomp/mods/lib/nuttx-net/upstream/apps": {
+      "repository": "https://github.com/apache/nuttx-apps",
+      "revision": "3c772ea35b9245972e18999828f7b533e6fc57cc",
+      "license_file": "../../LICENSE"
+    },
+    "decomp/mods/lib/corehttp/src/transport_mbedtls.c": {
+      "repository": "https://github.com/FreeRTOS/FreeRTOS",
+      "revision": "48d4714c71da903b39baa4615b623525a0c0e2a3",
+      "license_file": "LICENSE-FreeRTOS"
+    }
+  },
+  "copies": {
+    "decomp/mods/lib/clay/include/clay.h": "repos/clay/clay.h",
+    "decomp/mods/lib/libssh2/include/libssh2.h": "repos/libssh2/include/libssh2.h",
+    "decomp/mods/lib/libssh2/include/libssh2_publickey.h": "repos/libssh2/include/libssh2_publickey.h",
+    "decomp/mods/lib/libssh2/include/libssh2_sftp.h": "repos/libssh2/include/libssh2_sftp.h",
+    "decomp/mods/lib/libssh2/private/ed25519.c": "repos/openssh-portable/ed25519.c"
+  },
+  "generated_copies": {
+    "jsmn.h": "repos/json-schema-to-c/jsmn/jsmn.h"
+  }
+}

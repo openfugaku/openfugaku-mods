@@ -1,0 +1,7 @@
+{
+  "instax_print": {
+    "sources": ["check.c", "../instax_print.c", "../../instax-share/instax_share.c", "../../event/dispatch.c"],
+    "includes": ["../include", "../../instax-share/include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

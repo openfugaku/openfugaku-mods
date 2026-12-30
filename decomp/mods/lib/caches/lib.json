@@ -1,0 +1,17 @@
+{
+  "configurable": {"FM_CAPTURE_PROGRESS": {"values": [0, 1], "default": 0}},
+  "layer": "interface",
+  "description": "Cache ownership transfers between this core, other cores and devices, and instruction-cache invalidation.",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "soc_libs": {
+    "exr": ["caches/exr2"],
+    "exr2": ["caches/exr2"],
+    "exrpro": ["caches/exr2"],
+    "xpp": ["caches/xpp"],
+    "xp4": ["caches/xpp"],
+    "xp5": ["caches/xp5"]
+  }
+}

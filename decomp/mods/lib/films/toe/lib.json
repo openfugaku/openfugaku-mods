@@ -1,0 +1,67 @@
+{
+  "description": "The X100VI gain row at its own 40 controls, as a luma lookup on a ported film's developed still (include/film_toe.h): the lookup builder and its still pass, on bodies whose lib/films carries the rows.",
+  "sources": [],
+  "libs": [
+    "film-engine"
+  ],
+  "target_sources": {
+    "x70-110": [
+      "toe.c",
+      "toe_pairs.S",
+      "toe_pass.c"
+    ],
+    "xe2-411": [
+      "toe.c",
+      "toe_pairs.S",
+      "toe_pass.c"
+    ],
+    "xe2s-111": [
+      "toe.c",
+      "toe_pairs.S",
+      "toe_pass.c"
+    ],
+    "xt10-131": [
+      "toe.c",
+      "toe_pairs.S",
+      "toe_pass.c"
+    ]
+  },
+  "target_libs": {
+    "x100s-121": [],
+    "x100t-111": [],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": [],
+    "x70-110": [
+      "event",
+      "still-passes"
+    ],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xe2-411": [
+      "event",
+      "still-passes"
+    ],
+    "xe2s-111": [
+      "event",
+      "still-passes"
+    ],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xt1-552": [],
+    "xt1-552-usb-select": [],
+    "xt10-131": [
+      "event",
+      "still-passes"
+    ]
+  },
+  "flags": "-O2",
+  "xpp": {
+    "libs": []
+  },
+  "xp4": {
+    "libs": []
+  }
+}

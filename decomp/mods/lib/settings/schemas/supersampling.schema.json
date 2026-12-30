@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_supersampling",
+  "x-output-basename": "supersampling.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "on": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

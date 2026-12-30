@@ -1,0 +1,18 @@
+{
+  "development_xp4_film_bracket": {
+    "sources": ["bracket_check.c"],
+    "includes": ["host"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "development_xp4_film_bracket_converted_films": {
+    "sources": ["bracket_check.c"],
+    "includes": ["host"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DXPP_BKT_FILM_CONVERT=1",
+              "-DXPP_BKT_OTHER_FILM_MODES(X)=X(1,1) X(8,13)"]
+  },
+  "development_xp4_film_bracket_dynamic": {
+    "sources": ["dynamic_bracket_check.c"],
+    "includes": ["host"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

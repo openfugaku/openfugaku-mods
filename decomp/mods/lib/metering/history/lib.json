@@ -1,0 +1,12 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_average.py"],
+  "xpp": {
+    "arm_fast_path": true
+  },
+  "description": "Processor-independent checked 64-row metering grid averaging",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

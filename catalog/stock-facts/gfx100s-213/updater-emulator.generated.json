@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "firmware_id": "gfx100s-213",
+ "mapped_read_states": [
+  {
+   "control": [
+    "0xffffffff",
+    "0x800000c9"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x1"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0xffffffff",
+    "0x800080c9"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x1"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0x00780071",
+    "0x00080041"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x5",
+    "0x7",
+    "0x9",
+    "0xb",
+    "0xd",
+    "0xf",
+    "0x11",
+    "0x13"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0xffffffff",
+    "0x800800c1"
+   ],
+   "clock": "0x0a0228ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x5"
+   ],
+   "pad": true
+  }
+ ]
+}

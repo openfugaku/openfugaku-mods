@@ -1,0 +1,6 @@
+{
+  "prefix": "film_editor",
+  "actions": {
+    "film_editor.menu.icon": {"library": "film-editor.generated"}
+  }
+}

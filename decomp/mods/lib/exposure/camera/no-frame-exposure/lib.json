@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose record snapshot is not located: every frame keeps the owner's shutter speed."
+}

@@ -1,0 +1,18 @@
+{
+  "film-effects-form-xp5": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

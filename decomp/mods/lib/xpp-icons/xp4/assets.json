@@ -1,0 +1,4 @@
+{
+  "prefix": "xpp_icons_xp4",
+  "generate": [{"script": "head.py", "target": true}]
+}

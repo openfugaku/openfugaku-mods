@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "ULTRAFINE pictures keep stock's quality name.",
+  "prefix": "FM_PictureMetadata",
+  "stock_package": "target"
+}

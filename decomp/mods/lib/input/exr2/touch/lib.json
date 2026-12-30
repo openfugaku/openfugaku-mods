@@ -1,0 +1,6 @@
+{
+  "description": "X70 1.10 touch panel: normalized contact records and the stock-contact decision queue",
+  "layer": "implementation",
+  "stock_package": "target",
+  "flags": "-Os"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "menu-stock-choices-test",
+  "description": "X-T20 test mod for lib/menu-stock-choices: ULTRAFINE and ULTRAFINE+RAW as extra IMAGE QUALITY keys 6 and 7 over FINE and FINE+RAW, enrolled at FM_BootSettings as jpeg-max declares them, without the capture side",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "event",
+    "menu-stock-choices",
+    "menu-stock-choices/quality",
+    "xpp-settings"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ],
+    "stock_reads": [
+      {
+        "data": "xpp_stock_quality_menu_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_quality_fn_rows",
+        "reader": "menu_table_boot_row_read"
+      },
+      {
+        "data": "xpp_stock_quality_quick_rows",
+        "reader": "menu_table_boot_row_read"
+      }
+    ]
+  }
+}

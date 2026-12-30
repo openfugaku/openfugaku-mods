@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II quality profile lookup for shaped JPEGs, including a larger composed canvas.",
+  "stock_package": "target"
+}

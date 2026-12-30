@@ -1,0 +1,6 @@
+{
+  "description": "Film picker (36x36), Q (80x48) and badge (150x42) icons for X-T20, X-T2, X100F and X-E3, and the CLASSIC Neg. Q vector for X-Pro2. generate.py compiles our own SVG drawings in lib/films/icons at build time and reads no firmware.",
+  "targets": ["xt20-211", "xt2-441", "x100f-212", "xe3-132", "xpro2-511"],
+  "xpp_targets": {"xpro2-511": {"libs": []}},
+  "assets": true
+}

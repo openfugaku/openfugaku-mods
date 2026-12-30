@@ -1,0 +1,16 @@
+{
+  "description": "The X-Processor Pro bodies' added films: the seven recipes (films.generated.c) and the shared film_sims.h binding.",
+  "targets": [
+    "x100f-212",
+    "xt20-211",
+    "xt2-441",
+    "xe3-132",
+    "xpro2-511"
+  ],
+  "sources": [
+    "films.generated.c"
+  ],
+  "libs": [
+    "film-engine"
+  ]
+}

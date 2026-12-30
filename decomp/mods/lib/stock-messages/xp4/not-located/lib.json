@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose requests between stock's tasks are not located: no request waits, and the receiver counts as keeping up."
+}

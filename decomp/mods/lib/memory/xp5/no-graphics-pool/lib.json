@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 bodies whose ledger does not locate graphics pool 0: no leases",
+  "prefix": "FM_Xp5GraphicsPool"
+}

@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "EXR II phase detection: repeats a measurement with more exposures, and evaluates the first one again with the X-E2's arithmetic.",
+  "events": [
+    "FM_FocusPhaseExposed",
+    "FM_FocusPhaseStarting",
+    "FM_FocusPhaseGroupRead",
+    "FM_FocusPhaseCombined"
+  ],
+  "prefix": "FM_FocusExr2",
+  "stock_package": "target"
+}

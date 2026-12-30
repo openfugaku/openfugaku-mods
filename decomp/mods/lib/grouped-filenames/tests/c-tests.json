@@ -1,0 +1,7 @@
+{
+  "grouped_filenames_pure": {
+    "sources": ["grouped_names_pure_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

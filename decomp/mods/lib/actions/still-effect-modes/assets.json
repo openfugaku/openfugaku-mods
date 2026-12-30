@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_still_effect_modes",
+  "generate": [{"script": "generate.py", "target": true}]
+}

@@ -1,0 +1,37 @@
+[submodule "fujimod"]
+	path = fujimod
+	url = https://github.com/openfugaku/openfugaku-tools.git
+[submodule "repos/json-schema-to-c"]
+	path = repos/json-schema-to-c
+	url = https://github.com/badicsalex/json_schema_to_c.git
+[submodule "repos/microtar"]
+	path = repos/microtar
+	url = https://github.com/rxi/microtar.git
+[submodule "repos/qr-code-generator"]
+	path = repos/qr-code-generator
+	url = https://github.com/nayuki/QR-Code-generator.git
+[submodule "repos/clay"]
+	path = repos/clay
+	url = https://github.com/openfugaku/clay.git
+	branch = compositor
+[submodule "repos/utest.h"]
+	path = repos/utest.h
+	url = https://github.com/sheredom/utest.h.git
+[submodule "repos/mbedtls"]
+	path = repos/mbedtls
+	url = https://github.com/Mbed-TLS/mbedtls.git
+[submodule "repos/corehttp"]
+	path = repos/corehttp
+	url = https://github.com/FreeRTOS/coreHTTP.git
+[submodule "repos/llhttp"]
+	path = repos/llhttp
+	url = https://github.com/nodejs/llhttp.git
+[submodule "repos/OffsetAllocator"]
+	path = repos/OffsetAllocator
+	url = https://github.com/openfugaku/OffsetAllocator.git
+[submodule "repos/heatshrink"]
+	path = repos/heatshrink
+	url = https://github.com/atomicobject/heatshrink.git
+[submodule "repos/quirc"]
+	path = repos/quirc
+	url = https://github.com/dlbeer/quirc.git

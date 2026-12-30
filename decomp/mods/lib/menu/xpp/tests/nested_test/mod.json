@@ -1,0 +1,25 @@
+{
+  "name": "nested-menu-test",
+  "targets": [
+    "xt20-211",
+    "xt2-441"
+  ],
+  "libs": [
+    "menu-setup",
+    "menu/card-pages",
+    "settings"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ],
+    "stock_reads": []
+  }
+}

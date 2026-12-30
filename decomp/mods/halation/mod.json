@@ -1,0 +1,13 @@
+{
+  "name": "halation",
+  "layer": "feature",
+  "description": "HALATION (STRENGTH, COLOR, SIZE) among the film effects: a red-orange glow around light sources on still JPEGs, after Color Chrome and grain; and MIST FILTER (TYPE, GRADE), a diffusion filter after it, on the cameras with memory for one",
+  "flags": "-std=gnu99 -Os",
+  "feature": {"key": 120},
+  "configurable": {
+    "FM_HALO_STRENGTH": {"values": [0, 1, 2, 3, 4, 5, 6, 7], "default": 0},
+    "FM_HALO_COLOR": {"values": [0, 1, 2], "default": 0},
+    "FM_HALO_SIZE": {"values": [0, 1, 2], "default": 0},
+    "FM_HALATION_HALF": {"values": [0, 1], "default": 0}
+  }
+}

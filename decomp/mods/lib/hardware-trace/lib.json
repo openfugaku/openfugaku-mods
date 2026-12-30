@@ -1,0 +1,5 @@
+{
+  "description": "Timestamped observations in independent CPU rings for camera benchmarks",
+  "layer": "interface",
+  "prefix": "FM_Trace"
+}

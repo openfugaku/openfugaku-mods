@@ -1,0 +1,423 @@
+{
+  "live-mesh-disabled": {
+    "sources": [
+      "gles_stub.c",
+      "live_mesh_check.c",
+      "../payloads.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "../../geometry/rim_mask.generated.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../../rect/rect.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/draw_resources.c",
+      "../../gl-renderer/workload.c"
+    ],
+    "includes": [
+      "../../gl-renderer/tests/draw-api",
+      "../include",
+      "../../geometry/include",
+      "../../display-list/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../rect/include",
+      "../../layer/include",
+      "../../gl-renderer/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O2",
+      "-DFOCAL_FLUID_LIVE_BACKDROP=0"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "live-mesh-enabled": {
+    "sources": [
+      "gles_stub.c",
+      "live_mesh_check.c",
+      "../payloads.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "../../geometry/rim_mask.generated.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../../rect/rect.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/draw_resources.c",
+      "../../gl-renderer/workload.c"
+    ],
+    "includes": [
+      "../../gl-renderer/tests/draw-api",
+      "../include",
+      "../../geometry/include",
+      "../../display-list/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../rect/include",
+      "../../layer/include",
+      "../../gl-renderer/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O2",
+      "-DFOCAL_FLUID_LIVE_BACKDROP=1"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "effect-draw": {
+    "sources": [
+      "../../geometry/rim_mask.generated.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "draw_check.c",
+      "../../gl-renderer/draw.c",
+      "../../../rect/rect.c",
+      "../effects.c",
+      "../payloads.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/occlusion.c",
+      "../../gl-renderer/workload.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/draw_resources.c"
+    ],
+    "includes": [
+      "../../geometry/include",
+      "../../display-list/include",
+      "../include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../../include",
+      "../../../log/include",
+      "../../../critical-sections/include",
+      "../../gl-renderer/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "layer-filters": {
+    "sources": [
+      "gles_stub.c",
+      "layer_filters_check.c",
+      "../payloads.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "../filters.c",
+      "../../gl-renderer/batch.c",
+      "../../../rect/rect.c",
+      "../../../glyphs/wants.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../effects.c",
+      "../../geometry/rim_mask.generated.c",
+      "../../gl-renderer/draw_resources.c",
+      "../../gl-renderer/workload.c"
+    ],
+    "includes": [
+      "../../gl-renderer/tests/draw-api",
+      "../../gl-renderer/include",
+      "../../../rect/include",
+      "../include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include",
+      "../../geometry/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "software": {
+    "sources": [
+      "gles_stub.c",
+      "../../geometry/rim_mask.generated.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "software_check.c",
+      "../../gl-renderer/batch.c",
+      "../../../rect/rect.c",
+      "../../../glyphs/wants.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../software-renderer/software.c",
+      "../preview/software_effects.c",
+      "../payloads.c",
+      "../filters.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../effects.c",
+      "../../gl-renderer/draw_resources.c",
+      "../../gl-renderer/workload.c"
+    ],
+    "includes": [
+      "../../gl-renderer/tests/draw-api",
+      "../../geometry/include",
+      "../include",
+      "../../software-renderer/include",
+      "../../gl-renderer/include",
+      "../../../rect/include",
+      "..",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../gl-renderer/tests",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": []
+  },
+  "layout": {
+    "sources": [
+      "layout_check.c",
+      "../../layer-layout/tests/glyph_stubs.c",
+      "../../layer-layout/layer_layout.c",
+      "../../layer-layout/measure.c",
+      "../../components/Custom.c",
+      "../layout/layout.c",
+      "../payloads.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "../../geometry/rim_mask.generated.c",
+      "../filters.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/capacity.c",
+      "../../layer/layer_tree.c",
+      "../../../rect/rect.c",
+      "../../display-list/display_list.c",
+      "../../../clay/clay.c"
+    ],
+    "includes": [
+      "../../gl-renderer/tests/draw-api",
+      "../../layer-layout/include",
+      "../../components/include",
+      "../../display-list/include",
+      "../include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../clay/include",
+      "../../gl-renderer/include",
+      "../../geometry/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/clay",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": [
+      "m"
+    ],
+    "source_flags": {
+      "../../../clay/clay.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-missing-braces",
+        "-Wno-unused-variable",
+        "-Wno-unknown-pragmas"
+      ]
+    }
+  },
+  "live-provider": {
+    "sources": [
+      "../../geometry/rim_mask.generated.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "live_provider_check.c",
+      "../../gl-renderer/draw.c",
+      "../../../rect/rect.c",
+      "../effects.c",
+      "../payloads.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/occlusion.c",
+      "../../gl-renderer/workload.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/draw_resources.c"
+    ],
+    "includes": [
+      "../../geometry/include",
+      "../../display-list/include",
+      "../include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../../include",
+      "../../../log/include",
+      "../../gl-renderer/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include",
+      "../../../critical-sections/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers",
+      "-DFOCAL_FLUID_LIVE_BACKDROP=1",
+      "-O2",
+      "-Wframe-larger-than=8192"
+    ],
+    "libraries": []
+  },
+  "live-provider-absent": {
+    "sources": [
+      "../../geometry/rim_mask.generated.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "draw_check.c",
+      "../../gl-renderer/draw.c",
+      "../../../rect/rect.c",
+      "../effects.c",
+      "../payloads.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/occlusion.c",
+      "../../gl-renderer/workload.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/draw_resources.c"
+    ],
+    "includes": [
+      "../../geometry/include",
+      "../../display-list/include",
+      "../include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../../include",
+      "../../../log/include",
+      "../../gl-renderer/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include",
+      "../../../critical-sections/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers",
+      "-DFOCAL_FLUID_LIVE_BACKDROP=1",
+      "-O2",
+      "-Wframe-larger-than=8192"
+    ],
+    "libraries": [],
+    "platforms": [
+      "linux"
+    ]
+  },
+  "live-provider-absent-macho": {
+    "sources": [
+      "../../geometry/rim_mask.generated.c",
+      "../../geometry/corner_raster.c",
+      "../../geometry/corner_analytic.c",
+      "draw_check.c",
+      "../../gl-renderer/draw.c",
+      "../../../rect/rect.c",
+      "../effects.c",
+      "../payloads.c",
+      "../filters.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c",
+      "../../gl-renderer/occlusion.c",
+      "../../gl-renderer/workload.c",
+      "../../gl-renderer/capacity.c",
+      "../../gl-renderer/custom.c",
+      "../../gl-renderer/draw_resources.c"
+    ],
+    "includes": [
+      "../../geometry/include",
+      "../../display-list/include",
+      "../include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../../include",
+      "../../../log/include",
+      "../../gl-renderer/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/utest.h",
+      "../../../gl-display/include",
+      "../../../critical-sections/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers",
+      "-DFOCAL_FLUID_LIVE_BACKDROP=1",
+      "-O2",
+      "-Wframe-larger-than=8192",
+      "-Wl,-U,_Focal_FluidLive_sample",
+      "-Wl,-U,_Focal_FluidLive_revision",
+      "-Wno-unused-command-line-argument"
+    ],
+    "libraries": [],
+    "platforms": [
+      "darwin"
+    ]
+  }
+}

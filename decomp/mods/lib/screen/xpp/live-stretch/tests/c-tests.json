@@ -1,0 +1,7 @@
+{
+  "stretch": {
+    "sources": ["stretch_check.c"],
+    "includes": ["host"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-unknown-pragmas"]
+  }
+}

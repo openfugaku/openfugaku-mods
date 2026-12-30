@@ -1,0 +1,7 @@
+{
+  "fatfs": {
+    "sources": ["fatfs_test.c", "../fatfs.c", "../diskio.c", "../upstream/ff.c"],
+    "includes": ["../include", "../private"],
+    "flags": ["-std=c99"]
+  }
+}

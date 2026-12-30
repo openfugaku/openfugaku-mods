@@ -1,0 +1,19 @@
+manual_page = 'button-dial-setting'
+
+[[feature]]
+id = 'raw_view'
+name = 'RAW VIEW'
+group = 'photography'
+order = 60
+icon = 'raw-tele'
+where = 'raw_view'
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'FUNCTION (Fn) SETTING', '{button}']
+summary = 'Assign RAW VIEW to a function button to see how close the brightest areas are to losing detail in the RAW file.'
+
+[[card]]
+id = 'raw_view'
+stock_menu = 0x2a
+stock_key = 5
+outline = false
+manual = 'menu_setup/button_dial_setting'
+changes = 'Assign RAW VIEW to see how close the brightest areas are to losing RAW detail. Press the assigned button again to return to the normal live view.'

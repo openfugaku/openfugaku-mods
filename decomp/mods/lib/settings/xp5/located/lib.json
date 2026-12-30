@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: documents run in REC while the operation status is one the body reads in plain idle REC.",
+  "target_fields": [
+    "settings_idle_statuses",
+    "settings_worker_at_start"
+  ]
+}

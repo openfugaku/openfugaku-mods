@@ -1,0 +1,628 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_recipe",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "stock_choices": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "v": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1,
+      "default": 1,
+      "js2cType": "int32_t"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 63,
+      "default": "Recipe"
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 127,
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 511,
+      "default": ""
+    },
+    "protected": {
+      "description": "The file cannot be changed or erased; the preset set ships protected.",
+      "type": "boolean",
+      "default": false
+    },
+    "source_url": {
+      "type": "string",
+      "maxLength": 255,
+      "default": ""
+    },
+    "source_attribution": {
+      "type": "string",
+      "maxLength": 127,
+      "default": ""
+    },
+    "based_on": {
+      "description": "Filename of the credited recipe this one was saved from: RECIPES saves an edit of a credited recipe as a copy, which is the user's own.",
+      "type": "string",
+      "maxLength": 12,
+      "default": ""
+    },
+    "author_url": {
+      "description": "The author's web address.",
+      "type": "string",
+      "maxLength": 255,
+      "default": ""
+    },
+    "remixed_by_url": {
+      "description": "The remixer's web address.",
+      "type": "string",
+      "maxLength": 255,
+      "default": ""
+    },
+    "remixed_by": {
+      "description": "Owner name of the camera that saved this recipe from another one (a copy, or the current settings saved while it was selected).",
+      "type": "string",
+      "maxLength": 63,
+      "default": ""
+    },
+    "film_simulation": {
+      "type": "string",
+      "maxLength": 63,
+      "default": "Provia"
+    },
+    "dynamic_range": {
+      "type": "string",
+      "enum": [
+        "dr100",
+        "dr200",
+        "dr400",
+        "dr_auto"
+      ],
+      "default": "dr100"
+    },
+    "white_balance": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "daylight",
+        "shade",
+        "fluorescent_1",
+        "fluorescent_2",
+        "fluorescent_3",
+        "incandescent",
+        "underwater",
+        "custom_1",
+        "custom_2",
+        "kelvin",
+        "auto_white_priority",
+        "auto_ambience_priority",
+        "custom_3"
+      ],
+      "default": "auto"
+    },
+    "wb_kelvin": {
+      "type": "integer",
+      "minimum": 2500,
+      "maximum": 10000,
+      "default": 5600,
+      "js2cType": "int32_t"
+    },
+    "white_balance_red": {
+      "type": "integer",
+      "minimum": -9,
+      "maximum": 9,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "white_balance_blue": {
+      "type": "integer",
+      "minimum": -9,
+      "maximum": 9,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "color": {
+      "type": "integer",
+      "minimum": -4,
+      "maximum": 4,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "sharpness": {
+      "type": "integer",
+      "minimum": -4,
+      "maximum": 4,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "high_iso_nr": {
+      "type": "integer",
+      "minimum": -4,
+      "maximum": 4,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "iso": {
+      "type": "integer",
+      "minimum": -3,
+      "maximum": 51200,
+      "default": 200,
+      "js2cType": "int32_t"
+    },
+    "exposure_compensation_thirds": {
+      "type": "integer",
+      "minimum": -9,
+      "maximum": 9,
+      "default": 0,
+      "js2cType": "int32_t"
+    },
+    "highlight": {
+      "type": "number",
+      "minimum": -2,
+      "maximum": 4,
+      "default": 0,
+      "multipleOf": 0.5
+    },
+    "shadow": {
+      "type": "number",
+      "minimum": -2,
+      "maximum": 4,
+      "default": 0,
+      "multipleOf": 0.5
+    },
+    "auto_iso1": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 6400,
+          "default": 200,
+          "js2cType": "int32_t"
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 6400,
+          "default": 800,
+          "js2cType": "int32_t"
+        },
+        "min_shutter_denominator": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 500,
+          "default": 60,
+          "js2cType": "int32_t"
+        }
+      }
+    },
+    "auto_iso2": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 6400,
+          "default": 200,
+          "js2cType": "int32_t"
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 6400,
+          "default": 800,
+          "js2cType": "int32_t"
+        },
+        "min_shutter_denominator": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 500,
+          "default": 60,
+          "js2cType": "int32_t"
+        }
+      }
+    },
+    "auto_iso3": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 6400,
+          "default": 200,
+          "js2cType": "int32_t"
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 6400,
+          "default": 800,
+          "js2cType": "int32_t"
+        },
+        "min_shutter_denominator": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 500,
+          "default": 60,
+          "js2cType": "int32_t"
+        }
+      }
+    },
+    "d_range_priority": {
+      "type": "string",
+      "enum": [
+        "off",
+        "auto",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "d_range_priority"
+    },
+    "grain_roughness": {
+      "type": "string",
+      "enum": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "grain_effect"
+    },
+    "grain_size": {
+      "type": "string",
+      "enum": [
+        "small",
+        "large"
+      ],
+      "default": "small",
+      "x-custom-setting": "grain_effect"
+    },
+    "color_chrome_effect": {
+      "type": "string",
+      "enum": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "color_chrome"
+    },
+    "color_chrome_fx_blue": {
+      "type": "string",
+      "enum": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "color_chrome"
+    },
+    "clarity": {
+      "type": "integer",
+      "minimum": -5,
+      "maximum": 5,
+      "default": 0,
+      "js2cType": "int32_t",
+      "x-custom-setting": "clarity"
+    },
+    "monochromatic_color": {
+      "description": "MONOCHROMATIC COLOR as Fuji and recipe sites write it, e.g. \"WC +2 MG -1\" (-9..+9 each; monochrome films only). Needs the tone-effects mod unless empty or 0.",
+      "type": "string",
+      "maxLength": 40,
+      "default": ""
+    },
+    "tone_effects": {
+      "description": "Tone effects, e.g. \"vignette weak, rolloff strong, shadows cyan weak, highlights orange strong, balance +1\". Empty means all effects are off.",
+      "type": "string",
+      "maxLength": 96,
+      "default": ""
+    },
+    "photometry": {
+      "type": "string",
+      "enum": [
+        "multi",
+        "spot",
+        "average",
+        "center_weighted",
+        "highlight",
+        "raw_highlight"
+      ],
+      "default": "multi",
+      "x-custom-setting": "photometry"
+    },
+    "smooth_skin": {
+      "type": "string",
+      "enum": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "smooth_skin"
+    },
+    "halation_strength": {
+      "type": "string",
+      "enum": [
+        "off",
+        "weak",
+        "medium",
+        "strong",
+        "ultra"
+      ],
+      "default": "off",
+      "x-custom-setting": "halation"
+    },
+    "halation_color": {
+      "type": "string",
+      "enum": [
+        "warm",
+        "neutral",
+        "red"
+      ],
+      "default": "warm",
+      "x-custom-setting": "halation"
+    },
+    "halation_size": {
+      "type": "string",
+      "enum": [
+        "realistic",
+        "medium",
+        "large"
+      ],
+      "default": "realistic",
+      "x-custom-setting": "halation"
+    },
+    "light_leaks": {
+      "type": "string",
+      "enum": [
+        "off",
+        "subtle",
+        "strong"
+      ],
+      "default": "off",
+      "x-custom-setting": "light_leaks"
+    },
+    "light_leaks_color": {
+      "type": "string",
+      "enum": [
+        "warm",
+        "red",
+        "rainbow"
+      ],
+      "default": "warm",
+      "x-custom-setting": "light_leaks"
+    },
+    "light_leaks_expired": {
+      "type": "string",
+      "enum": [
+        "off",
+        "on"
+      ],
+      "default": "off",
+      "x-custom-setting": "light_leaks"
+    },
+    "film_borders": {
+      "type": "string",
+      "enum": [
+        "off",
+        "on"
+      ],
+      "default": "off",
+      "x-custom-setting": "film_borders"
+    },
+    "film_borders_style": {
+      "type": "string",
+      "enum": [
+        "negative",
+        "slide",
+        "instant",
+        "thin",
+        "conversion"
+      ],
+      "default": "negative",
+      "x-custom-setting": "film_borders"
+    },
+    "negative": {
+      "type": "string",
+      "enum": [
+        "off",
+        "on"
+      ],
+      "default": "off",
+      "x-custom-setting": "negative"
+    },
+    "date_stamp": {
+      "type": "string",
+      "enum": [
+        "off",
+        "on"
+      ],
+      "default": "off",
+      "x-custom-setting": "date_stamp"
+    },
+    "date_stamp_style": {
+      "type": "string",
+      "enum": [
+        "orange",
+        "white",
+        "yellow"
+      ],
+      "default": "orange",
+      "x-custom-setting": "date_stamp"
+    },
+    "date_stamp_format": {
+      "type": "string",
+      "enum": [
+        "year_month_day",
+        "day_month_year",
+        "month_day_year",
+        "time"
+      ],
+      "default": "year_month_day",
+      "x-custom-setting": "date_stamp"
+    },
+    "date_stamp_corner": {
+      "type": "string",
+      "enum": [
+        "right",
+        "left"
+      ],
+      "default": "right",
+      "x-custom-setting": "date_stamp"
+    },
+    "matte_enabled": {
+      "type": "string",
+      "enum": ["inherit", "off", "on"],
+      "default": "inherit",
+      "x-custom-missing": "inherit",
+      "x-custom-setting": "matte"
+    },
+    "matte_color": {
+      "type": "string",
+      "enum": ["white", "black", "gray_50"],
+      "default": "white",
+      "x-custom-setting": "matte"
+    },
+    "matte_border": {
+      "type": "string",
+      "enum": ["8_px", "64_px", "128_px", "5_percent", "10_percent", "25_percent"],
+      "default": "5_percent",
+      "x-custom-setting": "matte"
+    },
+    "matte_shrink": {
+      "type": "string",
+      "enum": ["off", "on"],
+      "default": "off",
+      "x-custom-setting": "matte"
+    },
+    "matte_ratio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "width": {"type": "integer", "minimum": 0, "maximum": 65535, "default": 0},
+        "height": {"type": "integer", "minimum": 0, "maximum": 65535, "default": 0}
+      },
+      "x-custom-setting": "matte",
+      "x-custom-ratio": true
+    },
+    "mist": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "black",
+            "white",
+            "warm"
+          ],
+          "default": "black",
+          "x-custom-setting": "mist"
+        },
+        "grade": {
+          "type": "string",
+          "enum": [
+            "off",
+            "1/8",
+            "1/4",
+            "1/2",
+            "1"
+          ],
+          "default": "off",
+          "x-custom-setting": "mist"
+        }
+      }
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "x-custom-settings": [
+    {
+      "id": "grain_effect",
+      "title": "GRAIN EFFECT",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "color_chrome",
+      "title": "COLOR CHROME",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "halation",
+      "title": "HALATION",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "clarity",
+      "title": "CLARITY",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "smooth_skin",
+      "title": "SMOOTH SKIN EFFECT",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "light_leaks",
+      "title": "LIGHT LEAKS",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "d_range_priority",
+      "title": "D RANGE PRIORITY",
+      "control": "from_custom_setting",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "film_borders",
+      "title": "FILM BORDERS",
+      "control": "global",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "negative",
+      "title": "NEGATIVE",
+      "control": "global",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "date_stamp",
+      "title": "DATE STAMP",
+      "control": "global",
+      "processors": ["exr2", "xp4", "xp5", "xpp"]
+    },
+    {
+      "id": "matte",
+      "title": "MATTE",
+      "control": "from_custom_setting",
+      "preserve_if_missing": true,
+      "processors": ["exr2"]
+    },
+    {
+      "id": "photometry",
+      "title": "PHOTOMETRY",
+      "control": "from_custom_setting",
+      "processors": ["xpp"]
+    },
+    {
+      "id": "mist",
+      "title": "MIST FILTER",
+      "control": "from_custom_setting",
+      "processors": ["xpp"]
+    }
+  ]
+}

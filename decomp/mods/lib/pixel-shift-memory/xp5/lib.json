@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 (X-E5 1.12): what a merge of pixel-shift frames needs of the camera's memory. Stock's bank manager keeps a mask of the powered banks; lib/memory-map is asked before a page outside the always-mapped memory is touched; a page range is switched between cached and uncached with stock's own switch of its raw stages and cleaned with stock's cache clean before it goes back. Plus the small text builder and reader of the parts' files. The big buffers of pixel shift (the DSP's program copy and row buffers, the calibration's context, the merge's worker stacks: about 2 MiB) lie beside the mod image (staged.c): in the SD boot v2 loader's staging memory at the target's sd_boot_staged_pixel_shift, which nothing reads once the bundle is installed, right below the 256 KiB kept free for the Wi-Fi agent of pull request 5073; a part is handed out only when every page is mapped for writing at its own address as the same kind of memory, cached the same way, as the mod image, zeroed when first taken.",
+  "prefix": "FM_PixelShiftMemory",
+  "stock_package": "target",
+  "flags": "-Os -mgeneral-regs-only",
+  "target_fields": [
+    "pixel_shift_merge_bank_mask",
+    "pixel_shift_merge_cache_mode",
+    "pixel_shift_merge_cache_clean",
+    "sd_boot_staged_bundle",
+    "sd_boot_staged_bundle_bytes",
+    "sd_boot_staged_pixel_shift",
+    "sd_boot_staged_pixel_shift_bytes"
+  ]
+}

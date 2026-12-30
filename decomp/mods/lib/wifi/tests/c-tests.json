@@ -1,0 +1,12 @@
+{
+  "defaults": {
+    "sources": ["../field.c", "check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  },
+  "heap": {
+    "sources": ["heap_check.c", "../heap.c"],
+    "includes": ["../include", "../../event/include"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "xp4_framing_redraw": {
+    "sources": [
+      "redraw_check.c",
+      "../redraw.c",
+      "../../../framing.c",
+      "../../../../event/dispatch.c"
+    ],
+    "includes": [
+      "host",
+      "../../../include",
+      "../../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h",
+      "-DXP4_OSD_OVERLAY_REDRAW=1",
+      "-DXP4_OVF_BRIGHT_FRAME=1"
+    ]
+  }
+}

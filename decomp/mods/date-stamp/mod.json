@@ -1,0 +1,165 @@
+{
+  "name": "date-stamp",
+  "description": "DATE STAMP (ON, STYLE, FORMAT, CORNER) on the FILM EFFECTS page: a seven-segment date or time from the camera clock imprinted in a corner of still JPEGs, last in the still-pass chain, never in RAW",
+  "feature": {
+    "key": 50
+  },
+  "architectures": ["arm32", "aarch64"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only"},
+  "aarch64": {
+    "sources": ["arch/aarch64/capture.c", "arch/aarch64/settings.c", "stamp.c"],
+    "libs": [
+      "event", "features", "seven-segment", "color", "still-passes",
+      "actions",
+      "actions/still-effect-modes", "menu-tree", "menu-projection/xp5", "settings", "json"
+    ]
+  },
+  "targets": [
+    "x100f-212",
+    "xe5-112",
+    "x70-110",
+    "xe2s-111",
+    "xe2-411",
+    "x30-103",
+    "xt10-131",
+    "xs10-311",
+    "xt3-511",
+    "xt4-212"
+  ],
+  "sources": [
+    "date_stamp.c",
+    "stamp.c",
+    "pass.c"
+  ],
+  "libs": [
+    "seven-segment",
+    "custom-settings",
+    "event",
+    "still-passes",
+    "film-effects",
+    "actions",
+    "actions/still-effect-modes",
+    "menu-tree",
+    "settings",
+    "features",
+    "color",
+    "picture-effects"
+  ],
+  "flags": "-Os",
+  "xpp_targets": {
+    "xt20-211": {
+      "sources": [
+        "xpp/date_stamp.c",
+        "stamp.c",
+        "pass.c",
+        "pass_a7.c"
+      ],
+      "libs": [
+        "color",
+        "custom-settings",
+        "seven-segment",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "still-passes",
+        "xpp-icons/stock-feel",
+        "picture-effects"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ]
+      }
+    },
+    "xt2-441": {
+      "sources": [
+        "xpp/date_stamp.c",
+        "stamp.c",
+        "pass.c",
+        "pass_a7.c"
+      ],
+      "libs": [
+        "color",
+        "custom-settings",
+        "seven-segment",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "still-passes",
+        "xpp-icons/stock-feel",
+        "picture-effects"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ]
+      }
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xp4/date_stamp.c",
+      "xp4/menu.c",
+      "stamp.c",
+      "pass.c",
+      "pass_a7.c"
+    ],
+    "libs": [
+      "color",
+      "seven-segment",
+      "film-effects",
+      "libc",
+      "menu",
+      "menu-shooting",
+      "xpp-settings",
+      "still-passes",
+      "picture-effects"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "SETUP_REC"
+      ],
+      "persistent_writes": []
+    }
+  },
+  "target_requires_mods": {
+    "xt3-511": [
+      "focalized-ui"
+    ]
+  },
+  "xp4_targets": {
+    "xt3-511": {
+      "libs": [
+        "color",
+        "seven-segment",
+        "film-effects",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "xpp-settings",
+        "still-passes",
+        "custom-setting-extras",
+        "picture-effects"
+      ]
+    }
+  }
+}

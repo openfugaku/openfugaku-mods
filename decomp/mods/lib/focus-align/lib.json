@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "How much one shot of a focus series is enlarged, turned and shifted against its neighbor, and the warp that puts it on the farthest shot's places.",
+  "prefix": "FM_FocusAlign",
+  "flags": "-O2 -std=gnu99 -fno-tree-loop-distribute-patterns -ffreestanding -mfloat-abi=softfp -mfpu=vfpv3-d16"
+}

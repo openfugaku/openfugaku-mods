@@ -1,0 +1,44 @@
+{
+  "smooth-skin-xp4-full-width": {
+    "sources": [
+      "full_width_check.c",
+      "../still_pass.c",
+      "../../lib/smooth-skin/smooth_skin.c",
+      "../../lib/still-passes/fm_still_passes.c",
+      "../../lib/still-passes/xpp/picture.c"
+    ],
+    "includes": [
+      "../../lib/xpp-gl/tests/include",
+      "../../lib/smooth-skin/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/xpp/include",
+      "../../lib/still-passes",
+      "../../lib/still-passes/include",
+      "../../lib/event/include",
+      "../../lib/lifetime/include",
+      "../../lib/memory/xp4/pool-heap/include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-O2", "-DXP4_TARGET", "-DX70_SHARED=", "-DA7_CARD_TARGET", "-DFM_LIFETIME_HOST_TEST"]
+  },
+  "smooth-skin-xpp-full-width": {
+    "sources": [
+      "full_width_check.c",
+      "../still_pass.c",
+      "../../lib/smooth-skin/smooth_skin.c",
+      "../../lib/still-passes/fm_still_passes.c",
+      "../../lib/still-passes/xpp/picture.c"
+    ],
+    "includes": [
+      "../../lib/xpp-gl/tests/include",
+      "../../lib/smooth-skin/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/xpp/include",
+      "../../lib/still-passes",
+      "../../lib/still-passes/include",
+      "../../lib/event/include",
+      "../../lib/lifetime/include",
+      "../../lib/memory/xp4/pool-heap/include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-O2", "-DXPP_TARGET", "-DX70_SHARED=", "-DA7_CARD_TARGET", "-DFM_LIFETIME_HOST_TEST"]
+  }
+}

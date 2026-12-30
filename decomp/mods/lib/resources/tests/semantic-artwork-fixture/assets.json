@@ -1,0 +1,41 @@
+{
+  "prefix": "artwork_test",
+  "icons": {
+    "artwork_setting.menu.icon": {
+      "rectangles": [
+        [
+          2,
+          2,
+          30,
+          2
+        ],
+        [
+          2,
+          30,
+          30,
+          2
+        ]
+      ]
+    },
+    "artwork_setting.qtile.icon": {
+      "reuse": "artwork_setting.menu.icon"
+    },
+    "artwork_setting.on.menu.icon": {
+      "rectangles": [
+        [
+          4,
+          4,
+          24,
+          24
+        ]
+      ]
+    },
+    "artwork_setting.on.qtile.icon": {
+      "text": "ON"
+    },
+    "artwork_setting.off.qtile.icon": {
+      "text": "OFF"
+    },
+    "artwork_setting.off.menu.icon": null
+  }
+}

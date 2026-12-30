@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Attach to the EXR II capture and live Auto WB pipelines.",
+  "prefix": "FM_Development",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mlong-calls"
+}

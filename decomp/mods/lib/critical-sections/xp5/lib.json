@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 DAIF mask and four-core count binding",
+  "prefix": "FM_CriticalProvider"
+}

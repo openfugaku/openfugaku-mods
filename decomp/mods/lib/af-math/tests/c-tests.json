@@ -1,0 +1,7 @@
+{
+  "af_math": {
+    "sources": ["af_math_test.c", "../drive.c", "../pd_quality.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

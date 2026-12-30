@@ -1,0 +1,43 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "close_selection": {
+    "sources": [
+      "close_selection_check.c"
+    ],
+    "includes": [
+      "../../../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../settings/include",
+      "../../json/include",
+      "$settings",
+      "../../resources/include",
+      "../../bindings/include",
+      "../../event/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-parameter",
+      "-Wno-missing-field-initializers",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

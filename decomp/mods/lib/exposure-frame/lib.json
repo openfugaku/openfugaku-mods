@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "A frame interval's overlap with a crop as a 1/256 share, for the 16x16 metering grid."
+}

@@ -1,0 +1,20 @@
+{
+  "description": "Unclipped AE history, policy selection, report replacement, queued mode markers and session recording",
+  "sources": [
+    "metering.c",
+    "state_readers.c",
+    "policy.c"
+  ],
+  "target_sources": {
+    "x70-110": ["x70-110/stock_snapshot.c"],
+    "xe2-411": ["stock_snapshot_unavailable.c"],
+    "xe2s-111": ["stock_snapshot_unavailable.c"],
+    "xt10-131": ["stock_snapshot_unavailable.c"]
+  },
+  "flags": "-g2",
+  "target_fields": ["uncached_alias"],
+  "xpp": {
+    "arm_fast_path": true,
+    "sources": ["policy.c"]
+  }
+}

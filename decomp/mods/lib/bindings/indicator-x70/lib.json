@@ -1,0 +1,3 @@
+{
+  "description": "Header-only selection of the original indicator body for non-X30 targets, preserving its translation unit and object order."
+}

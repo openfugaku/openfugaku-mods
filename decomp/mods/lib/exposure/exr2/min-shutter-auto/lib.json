@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: AUTO in stock's ISO AUTO minimum shutter speed list, and the value automatic exposure reads for it.",
+  "prefix": "FM_Exposure",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

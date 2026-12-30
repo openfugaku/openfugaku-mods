@@ -1,0 +1,8 @@
+{
+  "name": "f-log",
+  "layer": "feature",
+  "description": "F-Log recording in MOVIE SET-UP",
+  "feature": {
+    "key": 85
+  }
+}

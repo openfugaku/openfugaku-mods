@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "xe5-112",
+  "model": "X-E5",
+  "model_slug": "x-e5",
+  "version": "1.12",
+  "generation": {
+    "sensor": "X-Trans CMOS 5 HR",
+    "sensor_id": "x-trans-5-hr",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "AArch64; checked initialized streams",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-e5/1.12/original/FWUP0036.DAT.zst",
+    "filename": "FWUP0036.DAT.zst",
+    "size": 49070481,
+    "sha256": "63320eb404ce29caf9c2c9d63a38aa4ab12b03e38a08e9f735b2382a7432072c",
+    "compression": "zstd",
+    "original": {
+      "filename": "FWUP0036.DAT",
+      "size": 110561552,
+      "sha256": "0982ffa51332e148134df378ecd3e485e798eeb4ce91738509bfa0b6629e1e52"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-e5-112-0g6d04mn/FWUP0036.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-e5/",
+    "downloaded_at": "2026-10-25",
+    "release_date": "2026-06-04",
+    "outer_type": 8
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-001402bc",
+        "dat_offset": "0x1402bc",
+        "packed_size": 1163349,
+        "decoded_size": 2121808,
+        "sha256": "04537ca068bde0e863c8828e4b3272e3b6eeee9385c2dc02088632914d9cdfa9",
+        "header_word_bits": 64,
+        "base": "0x881000",
+        "initialized_size": "0x207000",
+        "executable": true
+      },
+      {
+        "name": "stream-004402bc",
+        "dat_offset": "0x4402bc",
+        "packed_size": 452548,
+        "decoded_size": 599493,
+        "sha256": "ca95789cdf2c7097985e3f3ae0e4feab05ca4df797919d0d1b4e4b5962613ba9",
+        "executable": false
+      },
+      {
+        "name": "stream-009c02bc",
+        "dat_offset": "0x9c02bc",
+        "packed_size": 8192618,
+        "decoded_size": 29141040,
+        "sha256": "eb627807dbca12cb156a5cbcb049277e1a93632f120a930a6a549a5ba7e331e2",
+        "header_word_bits": 64,
+        "base": "0x11c1000",
+        "initialized_size": "0xc5d000",
+        "executable": true
+      },
+      {
+        "name": "stream-011a02bc",
+        "dat_offset": "0x11a02bc",
+        "packed_size": 9819027,
+        "decoded_size": 23044096,
+        "sha256": "367659ef25e14edd8d8abd2cdd96ad458093765d030953be5bece8dbbf5f913f",
+        "header_word_bits": 64,
+        "base": "0x2d80000",
+        "initialized_size": "0x15fa000",
+        "executable": true
+      },
+      {
+        "name": "stream-01b002bc",
+        "dat_offset": "0x1b002bc",
+        "packed_size": 7948417,
+        "decoded_size": 15835136,
+        "sha256": "730dfeaa6aa0ed54d10f52bb424c8abce3f0d26594ccff04c0d94b370e9dfd21",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x6091000",
+          "descriptor": "0x4308138",
+          "basis": "Resident stream-011a02bc holds the 64-bit pair (0x6091000, 0xf1a000) at 0x4308138; 0xf1a000 is the complete decoded size, and the X-S20 3.30, X-T5 4.31 and X-H2S 7.30 descriptors sit at the same page offset. Independently, eight absolute FONT_*.FDL filename pointers in 0x28-byte records at stream offsets 0x4a33e0..0x4a34f8 resolve to the strings at stream offsets 0x4a32b8..0x4a3328 only at this base among 4 KiB-aligned bases within 256 MiB. The update load map's first overlay bank starts at the same address. Static only; no camera read."
+        }
+      },
+      {
+        "name": "stream-02b602bc",
+        "dat_offset": "0x2b602bc",
+        "packed_size": 4858311,
+        "decoded_size": 9091032,
+        "sha256": "47e73ae58661b8d76a5978f98529143ac006ac131ed1d8124c76688643dd66de",
+        "executable": false
+      },
+      {
+        "name": "stream-066a02bc",
+        "dat_offset": "0x66a02bc",
+        "packed_size": 500378,
+        "decoded_size": 2073600,
+        "sha256": "c1d24530880f3ce12bf3c8f11dec51d347a858ec48a1fb16ca5c51d1cc4a8fca",
+        "executable": false
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "reset-stage",
+        "method": "extent",
+        "dat_offset": "0x402bc",
+        "size": "0x20000",
+        "base": "0x0",
+        "sha256": "64b490d8313dacdd52a1a25066d8e8bc5d25e14e7a25c364ee06ae268e0bc44b",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "inner-header",
+        "dat_offset": "0xc02bc",
+        "size": "0x1e2c0",
+        "base": "0x81000",
+        "sha256": "f6fd863952976e96a6ffa4cb90663164e41a79bbe00806a5fbf9fee32c9e0ef5",
+        "executable": true,
+        "header_word_bits": 64,
+        "entry_point": "0x99260"
+      },
+      {
+        "name": "boot-setup",
+        "method": "extent",
+        "dat_offset": "0xabc",
+        "size": "0x2c000",
+        "base": "0xff800000",
+        "sha256": "d65899f242562666e9986e5fc5b7b23136c1b06fc224e7db6511b5ebe8d36426",
+        "executable": true
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xe5-112"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-e5/1.12/walkthrough.json",
+    "sha256": "ae00e80ad4e57c9fcac6b423f1a2a7243aa3a596def1b405893bf4abc8d82478"
+  }
+}

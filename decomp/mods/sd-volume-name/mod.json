@@ -1,0 +1,17 @@
+{
+  "name": "sd-volume-name",
+  "description": "Name cards formatted in the camera after the camera date (2026-10-22)",
+  "libs": [
+    "save-data",
+    "menu-save-data",
+    "actions",
+    "menu-tree",
+    "features"
+  ],
+  "symbols": [
+    "calendar_context"
+  ],
+  "feature": {
+    "key": 113
+  }
+}

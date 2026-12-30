@@ -1,0 +1,17 @@
+{
+  "caches_exr2": {
+    "sources": ["../caches.c", "fake.c", "check.c"],
+    "includes": ["../include", "../include/target", "../exr2/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DEXPECT_PARTIAL_LINES=0"]
+  },
+  "caches_xpp": {
+    "sources": ["../caches.c", "fake.c", "check.c"],
+    "includes": ["../include", "../include/target", "../xpp/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DEXPECT_PARTIAL_LINES=1"]
+  },
+  "caches_xp5": {
+    "sources": ["../caches.c", "fake.c", "check.c"],
+    "includes": ["../include", "../include/target", "../xp5/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DEXPECT_PARTIAL_LINES=1"]
+  }
+}

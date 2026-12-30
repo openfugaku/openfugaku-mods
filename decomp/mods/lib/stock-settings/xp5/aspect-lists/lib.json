@@ -1,0 +1,35 @@
+{
+  "layer": "implementation",
+  "description": "Extend XP5 stock aspect and IMAGE SIZE lists with 65:24 and 7:6.",
+  "prefix": "FM_Xp5AspectLists",
+  "stock_package": "target",
+  "events": [
+    "FM_StockRowStatus"
+  ],
+  "target_fields": [
+    "aspect_fn_node",
+    "aspect_fn_node_index",
+    "aspect_fn_node_setting",
+    "aspect_fn_node_rows",
+    "aspect_fn_node_artwork_word",
+    "image_size_value_node",
+    "image_size_value_node_index",
+    "image_size_value_node_setting",
+    "image_size_value_node_rows",
+    "image_size_value_node_artwork_word",
+    "image_size_parent_node",
+    "image_size_parent_node_key",
+    "image_size_parent_node_rows",
+    "image_size_popup_node",
+    "image_size_popup_node_index",
+    "image_size_popup_node_setting",
+    "image_size_popup_node_rows",
+    "image_size_popup_node_artwork_word",
+    "image_size_tile_node",
+    "image_size_tile_node_index",
+    "image_size_tile_node_setting",
+    "image_size_tile_node_rows",
+    "image_size_tile_node_artwork_word"
+  ],
+  "flags": "-Os -std=gnu11 -mgeneral-regs-only"
+}

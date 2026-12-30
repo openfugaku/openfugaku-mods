@@ -1,0 +1,28 @@
+manual_page = 'grain-effect-and-clarity'
+
+[[feature]]
+id = 'clarity'
+name = 'Clarity'
+group = 'recipes'
+order = 87
+summary = 'Add or soften local midtone contrast in JPEG photographs, as the X100VI does.'
+where = 'clarity_item'
+[[feature.controls]]
+menu = 'clarity_item'
+choices = ['+5', '+4', '+3', '+2', '+1', '0', '-1', '-2', '-3', '-4', '-5']
+
+
+[[card]]
+menu = 'clarity_item'
+summary = 'Positive values deepen and brighten broad local structure in the midtones; negative values soften it. Highlights and shadows are protected. 0 skips it. Bursts in continuous drive are recorded without it.'
+related = [['setting_control', 'keep CLARITY the same for every custom setting, or give each its own']]
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION']
+page = 'raw-conversion'
+summary = "Create a JPEG from a RAW photograph."
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION', 'CLARITY']
+page = 'raw-conversion'
+summary = "Adjust fine contrast in the converted image."

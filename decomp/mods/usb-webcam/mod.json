@@ -1,0 +1,5 @@
+{
+  "name": "usb-webcam",
+  "layer": "feature",
+  "description": "USB WEBCAM row (OFF/ON, not saved): with it ON, plugging the USB cable in presents the camera as a standard UVC webcam that streams the camera's own live-view JPEG frames (MJPEG, 1024x768 / 640x480 / 320x240), whatever connection mode is set; that setting is neither changed nor saved differently. OFF leaves every USB connection stock's."
+}

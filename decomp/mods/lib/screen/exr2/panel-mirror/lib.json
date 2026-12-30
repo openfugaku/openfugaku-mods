@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: HDMI output beside the rear screen at 480p, in place of stock's switch from one to the other. Port of the validated RAM follow patch.",
+  "stock_package": "target"
+}

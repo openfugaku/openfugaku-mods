@@ -1,0 +1,6 @@
+{
+  "prefix": "dev_tools",
+  "icons": {
+    "dev_tools_item.menu.icon": {"library": "dev-tools"}
+  }
+}

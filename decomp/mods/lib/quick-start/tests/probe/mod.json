@@ -1,0 +1,6 @@
+{
+  "name": "quick-start-probe",
+  "description": "Link QUICK START for its decision tests",
+  "libs": ["quick-start"],
+  "flags": "-O2"
+}

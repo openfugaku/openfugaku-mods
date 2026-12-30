@@ -1,0 +1,73 @@
+{
+  "xp5_film_rows_pure": {
+    "sources": [
+      "../film_rows.c",
+      "pure.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xp5_film_rows_chain": {
+    "sources": [
+      "../film_rows.c",
+      "../../../../event/dispatch.c",
+      "../arch/aarch64/hook.c",
+      "../../runtime.c",
+      "../../film.c",
+      "../../film-picker/picker.c",
+      "chain.c"
+    ],
+    "includes": [
+      "stub",
+      "../include",
+      "../../include",
+      "../../../include",
+      "../../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "xp5_film_shadow": {
+    "sources": [
+      "../film_rows.c",
+      "../../../../event/dispatch.c",
+      "../arch/aarch64/hook.c",
+      "../../runtime.c",
+      "../../film.c",
+      "../../film-picker/picker.c",
+      "../../../../menu/xp5-tree/tree.c",
+      "../../../../menu-row-order/menu_row_order.c",
+      "shadow.c"
+    ],
+    "includes": [
+      "stub",
+      "../include",
+      "../../include",
+      "../../../include",
+      "../../../../menu/xp5-tree/include",
+      "../../../../menu-row-order/include",
+      "../../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

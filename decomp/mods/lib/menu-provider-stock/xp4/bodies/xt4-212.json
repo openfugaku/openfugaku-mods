@@ -1,0 +1,257 @@
+{
+  "firmware": "xt4-212",
+  "page_anchors": {
+    "shooting": ["SHOOTING"],
+    "setup": ["SET UP"],
+    "playback": ["PLAYBACK"],
+    "my_menu": ["MY MENU"],
+    "af_mf": ["AF/MF"],
+    "movie": ["MOVIE"],
+    "screen_setup": ["SET UP", "SCREEN SET-UP"],
+    "save_data": ["SET UP", "SAVE DATA SET-UP"],
+    "power_management": ["SET UP", "POWER MANAGEMENT"],
+    "button_dial": ["SET UP", "BUTTON/DIAL SETTING"],
+    "edit_custom_setting": ["I.Q.", "EDIT/SAVE CUSTOM SETTING"],
+    "movie_mode": ["MOVIE", "MOVIE MODE"]
+  },
+  "row_anchors": {
+    "shooting_film_simulation": ["I.Q.", "FILM SIMULATION"],
+    "noise_reduction": ["I.Q.", "HIGH ISO NR"],
+    "dynamic_range": ["I.Q.", "DYNAMIC RANGE"],
+    "image_size": ["I.Q.", "IMAGE SIZE"],
+    "image_quality": ["I.Q.", "IMAGE QUALITY"],
+    "long_exposure_nr": ["I.Q.", "LONG EXPOSURE NR"],
+    "white_balance": ["I.Q.", "WHITE BALANCE"],
+    "color": ["I.Q.", "COLOR"],
+    "sharpness": ["I.Q.", "SHARPNESS"],
+    "interlock_spot_ae_focus_area": ["AF/MF", "INTERLOCK SPOT AE & FOCUS AREA"],
+    "touch_screen_mode": ["AF/MF", "TOUCH SCREEN MODE"],
+    "self_timer": ["SHOOTING", "SELF-TIMER"],
+    "shutter_type": ["SHOOTING", "SHUTTER TYPE"],
+    "ae_af_lock_mode": ["SET UP", "BUTTON/DIAL SETTING", "AE/AF-LOCK MODE"]
+  },
+  "sections": [
+    {
+      "title": "IMAGE QUALITY",
+      "tab": "I.Q.",
+      "rows": ["IMAGE SIZE", "IMAGE QUALITY", "RAW RECORDING", "COLOR SPACE", "LONG EXPOSURE NR", "LENS MODULATION OPTIMIZER", "PIXEL MAPPING"],
+      "remaining": false
+    },
+    {
+      "title": "IMAGE PROCESSING",
+      "tab": "I.Q.",
+      "rows": ["FILM SIMULATION", "MONOCHROMATIC COLOR", "GRAIN EFFECT", "COLOR CHROME EFFECT", "COLOR CHROME FX BLUE", "WHITE BALANCE", "DYNAMIC RANGE", "D RANGE PRIORITY", "TONE CURVE", "COLOR", "SHARPNESS", "HIGH ISO NR", "CLARITY", "SELECT CUSTOM SETTING", "EDIT/SAVE CUSTOM SETTING"],
+      "remaining": true
+    },
+    {
+      "title": "AF/MF SETTING",
+      "tab": "AF/MF",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "title": "SHOOTING SETTING",
+      "tab": "SHOOTING",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "title": "FLASH SETTING",
+      "tab": "FLASH",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "tab_key": "0x5e",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "tab_key": "0x5f",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "tab_key": "0x60",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "tab_key": "0x61",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "tab_key": "0x62",
+      "rows": [],
+      "remaining": true
+    }
+  ],
+  "display_adjustments": [
+    {"property": "0xec", "row": ["SET UP", "SCREEN SET-UP", "LCD BRIGHTNESS"]},
+    {"property": "0xed", "row": ["SET UP", "SCREEN SET-UP", "EVF BRIGHTNESS", "MANUAL"]},
+    {"property": "0xf6", "row": ["SET UP", "SCREEN SET-UP", "LCD COLOR"]},
+    {"property": "0xf7", "row": ["SET UP", "SCREEN SET-UP", "EVF COLOR"]}
+  ],
+  "quick_menu_slots": [],
+  "stock_lists": [
+    {"property": "0x126", "row": ["SET UP", "USER SETTING", "BATTERY AGE"]},
+    {"property": "0x1a8", "row": ["SET UP", "CONNECTION SETTING", "INFORMATION"]},
+    {"property": "0x249", "row": ["SET UP", "CONNECTION SETTING", "RESET WIRELESS SETTING"]},
+    {"property": "0x1bb", "row": ["SET UP", "CONNECTION SETTING", "NETWORK SETTING", "WIRELESS IP ADDRESS SETTING"]},
+    {"property": "0x1ce", "row": ["SET UP", "CONNECTION SETTING", "PC AUTO SAVE"]},
+    {"property": "0x71d", "row": ["SET UP", "CONNECTION SETTING", "Bluetooth/SMARTPHONE SETTING", "NAME"]},
+    {"property": "0x151", "setting": "MOUNT ADAPTOR's COLOR SHADING CORRECTION"},
+    {"property": "0x18c", "setting": "MOUNT ADAPTOR's PERIPHERAL ILLUMINATION CORRECTION"},
+    {"property": "0x4cd", "setting": "MOUNT ADAPTOR's EDIT LENS NAME"}
+  ],
+  "row_choice_lists": [],
+  "hidden_rows": [
+    {"property": "0x562", "row": ["AF/MF", "AF RANGE LIMITER", "CUSTOM"], "key": 0},
+    {"property": "0x1d", "row": ["SET UP", "BUTTON/DIAL SETTING", "FUNCTION (Fn) SETTING"], "key": 0},
+    {"property": "0x1d", "row": ["SET UP", "BUTTON/DIAL SETTING", "FUNCTION (Fn) SETTING"], "key": 8}
+  ],
+  "back_restores": [
+    {"property": "0xd3", "row": ["I.Q.", "COLOR CHROME EFFECT"]},
+    {"property": "0xd4", "row": ["I.Q.", "COLOR CHROME FX BLUE"]},
+    {"property": "0x3a6", "row": ["SHOOTING", "DRIVE SETTING", "ADV. FILTER SETTING"]},
+    {"property": "0x3e7", "row": ["MOVIE", "ZEBRA SETTING"]}
+  ],
+  "shift_grids": [
+    {"property": "0x3af", "row": ["I.Q.", "WHITE BALANCE"], "red": "0x45c", "blue": "0x47a"},
+    {"property": "0x3b0", "setting": "UI_SETP_WB_MOVIE, the movie menu's", "red": "0x46b", "blue": "0x489"}
+  ],
+  "tone_editors": [
+    {"property": "0x454", "row": ["I.Q.", "TONE CURVE"]}
+  ],
+  "grouped_lists": [
+    {"property": "0x4e7", "setting": "UI_SETP_MULTI_EXPOSURE"},
+    {"property": "0x3d2", "setting": "UI_SETP_FACEDETECT"},
+    {"property": "0x3d3", "setting": "UI_SETP_FACEDETECT_MOVIE"},
+    {"property": "0x535", "setting": "UI_SETP_MF_ASSIST"},
+    {"property": "0x536", "setting": "UI_SETP_MF_ASSIST_MOVIE"},
+    {"property": "0xf4", "setting": "UI_SETP_EVF_CONTROL"},
+    {"property": "0x3f2", "setting": "UI_SETP_MIC_LEVEL_SETTING"},
+    {"property": "0x3f3", "setting": "UI_SETP_EXT_MIC_LEVEL_SETTING"}
+  ],
+  "check_boxes": [
+    {"property": "0x37c", "setting": "MY MENU SETTING's mark of an item"},
+    {"property": "0x57d", "setting": "UI_SETP_LCD_CUSTOM_GUIDE"},
+    {"property": "0x57f", "setting": "UI_SETP_LCD_CUSTOM_LEVEL"},
+    {"property": "0x58d", "setting": "UI_SETP_LCD_CUSTOM_TARGET"},
+    {"property": "0x582", "setting": "UI_SETP_LCD_CUSTOM_RANGEFINDER"},
+    {"property": "0x583", "setting": "UI_SETP_LCD_CUSTOM_MF_RANGEFINDER"},
+    {"property": "0x580", "setting": "UI_SETP_LCD_CUSTOM_HISTOGRAM"},
+    {"property": "0x599", "setting": "UI_SETP_LCD_CUSTOM_HIGHLIGHT"},
+    {"property": "0x58f", "setting": "UI_SETP_LCD_CUSTOM_RECMODE"},
+    {"property": "0x57e", "setting": "UI_SETP_LCD_CUSTOM_ICON"},
+    {"property": "0x590", "setting": "UI_SETP_LCD_CUSTOM_BASE"},
+    {"property": "0x58b", "setting": "UI_SETP_LCD_CUSTOM_EXPOSURE_NUM"},
+    {"property": "0x58a", "setting": "UI_SETP_LCD_CUSTOM_EXPOSURE"},
+    {"property": "0x58e", "setting": "UI_SETP_LCD_CUSTOM_FOCUS"},
+    {"property": "0x586", "setting": "UI_SETP_LCD_CUSTOM_PHOTOMETRY"},
+    {"property": "0x592", "setting": "UI_SETP_LCD_CUSTOM_SHUTTER_TYPE"},
+    {"property": "0x587", "setting": "UI_SETP_LCD_CUSTOM_FLASH"},
+    {"property": "0x591", "setting": "UI_SETP_LCD_CUSTOM_CONT"},
+    {"property": "0x593", "setting": "UI_SETP_LCD_CUSTOM_BLURRING_CORRECT"},
+    {"property": "0x597", "setting": "UI_SETP_LCD_CUSTOM_TOUCH_PANEL_ICON"},
+    {"property": "0x581", "setting": "UI_SETP_LCD_CUSTOM_WB"},
+    {"property": "0x588", "setting": "UI_SETP_LCD_CUSTOM_FSIM"},
+    {"property": "0x589", "setting": "UI_SETP_LCD_CUSTOM_DRANGE"},
+    {"property": "0x596", "setting": "UI_SETP_LCD_CUSTOM_BOOST"},
+    {"property": "0x579", "setting": "UI_SETP_LCD_CUSTOM_NUMBER"},
+    {"property": "0x57a", "setting": "UI_SETP_LCD_CUSTOM_PXL"},
+    {"property": "0x58c", "setting": "UI_SETP_LCD_CUSTOM_MOVIE"},
+    {"property": "0x598", "setting": "UI_SETP_LCD_CUSTOM_SEND_RESERV"},
+    {"property": "0x594", "setting": "UI_SETP_LCD_CUSTOM_MIC_LEVEL"},
+    {"property": "0x584", "setting": "UI_SETP_LCD_CUSTOM_MESSAGE"},
+    {"property": "0x585", "setting": "UI_SETP_LCD_CUSTOM_BATTERY"},
+    {"property": "0x595", "setting": "UI_SETP_LCD_CUSTOM_FRAME"},
+    {"property": "0x362", "setting": "UI_SETP_INF_BENEATH_SHUTTER"},
+    {"property": "0x363", "setting": "UI_SETP_INF_BENEATH_FNUMBER"},
+    {"property": "0x364", "setting": "UI_SETP_INF_BENEATH_EXPOSURE"},
+    {"property": "0x365", "setting": "UI_SETP_INF_BENEATH_ISO"},
+    {"property": "0x2b5", "row": ["SET UP", "BUTTON/DIAL SETTING", "LOCK", "FUNCTION SELECTION"], "children": true}
+  ],
+  "unchecked_lists": [
+    {"property": "0x37c", "setting": "MY MENU SETTING's mark of an item"},
+    {"property": "0x37d", "setting": "MY MENU SETTING's REMOVE or CANCEL"},
+    {"property": "0x119", "setting": "UI_SETP_AREA_HOME"},
+    {"property": "0x11a", "setting": "UI_SETP_AREA_LOCAL"}
+  ],
+  "immediate_commands": [
+    {"property": "0x264", "row": ["SET UP", "USER SETTING", "SENSOR CLEANING"], "key": 0}
+  ],
+  "opening_lists": [
+    {"property": "0x35a", "row": ["SET UP", "BUTTON/DIAL SETTING", "EDIT/SAVE QUICK MENU"]},
+    {"property": "0x35b", "row": ["SET UP", "BUTTON/DIAL SETTING", "EDIT/SAVE QUICK MENU"]}
+  ],
+  "command_pages": [
+    {"property": "0x380", "setting": "MY MENU SETTING's items for the still pictures"},
+    {"property": "0x390", "setting": "MY MENU SETTING's items for the movies"},
+    {"property": "0x37e", "setting": "MY MENU SETTING's list for the still pictures"},
+    {"property": "0x37f", "setting": "MY MENU SETTING's list for the movies"},
+    {"property": "0x562", "row": ["AF/MF", "AF RANGE LIMITER", "CUSTOM"]},
+    {"property": "0x264", "row": ["SET UP", "USER SETTING", "SENSOR CLEANING"]},
+    {"property": "0x102", "row": ["SET UP", "USER SETTING", "FORMAT"]},
+    {"property": "0x135", "row": ["SET UP", "USER SETTING", "RESET"]},
+    {"property": "0x1d6", "setting": "UI_SETP_PAIRING_DELETE"}
+  ],
+  "movie_lists": [
+    {"property": "0x3db", "setting": "UI_SETP_MOVIE_MODE_MENU"},
+    {"property": "0x3e9", "setting": "UI_SETP_HS_MOVIE_MODE"},
+    {"property": "0x3ea", "setting": "UI_SETP_HS_MOVIE_MENU"},
+    {"property": "0x3f2", "setting": "UI_SETP_MIC_LEVEL_SETTING"},
+    {"property": "0x3f3", "setting": "UI_SETP_EXT_MIC_LEVEL_SETTING"}
+  ],
+  "captions": [
+    {"property": "0x3dd", "setting": "UI_SETP_MOVIE_PIXEL", "caption": "FRAME SIZE"},
+    {"property": "0x3df", "setting": "UI_SETP_MOVIE_FPS", "caption": "FRAME RATE"},
+    {"property": "0x3e2", "setting": "UI_SETP_MOVIE_BITRATE", "caption": "BIT RATE"},
+    {"property": "0x3ea", "setting": "UI_SETP_HS_MOVIE_MENU", "caption": "FULL HD HIGH SPEED REC"},
+    {"property": "0x3eb", "setting": "UI_SETP_HS_MOVIE_FPS_REC", "caption": "RECORDING RATE"},
+    {"property": "0x3ec", "setting": "UI_SETP_HS_MOVIE_FPS_PLAY", "caption": "PLAYBACK RATE"},
+    {"property": "0x4d2", "setting": "UI_SETP_AE_BKT_IMAGENUMBER", "caption": "FRAMES"},
+    {"property": "0x4d3", "setting": "UI_SETP_BRACKET", "caption": "STEP"},
+    {"property": "0x4ab", "setting": "UI_SETP_AFC_SET", "caption": "SET 6 CUSTOM"},
+    {"property": "0x4ad", "setting": "UI_SETP_TARGET_CHASE1", "caption": "TRACKING SENSITIVITY"},
+    {"property": "0x4b4", "setting": "UI_SETP_TARGET_SPEED1", "caption": "SPEED TRACKING SENSITIVITY"},
+    {"property": "0x4bb", "setting": "UI_SETP_TARGET_PRIORITY1", "caption": "ZONE AREA SWITCHING"},
+    {"property": "0xfd", "setting": "UI_SETP_EVF_WHITE_TUNE_B", "caption": "B (BLUE)"},
+    {"property": "0xfe", "setting": "UI_SETP_EVF_WHITE_TUNE_R", "caption": "R (RED)"},
+    {"property": "0xff", "setting": "UI_SETP_LCD_WHITE_TUNE_B", "caption": "B (BLUE)"},
+    {"property": "0x100", "setting": "UI_SETP_LCD_WHITE_TUNE_R", "caption": "R (RED)"},
+    {"property": "0x43f", "setting": "UI_SETP_BLACK_TONE", "caption": "WC (WARM/COOL)"},
+    {"property": "0x441", "setting": "UI_SETP_BLACK_TONE_RG", "caption": "MG (MAGENTA/GREEN)"},
+    {"property": "0x440", "setting": "UI_SETP_BLACK_TONE_MOVIE", "caption": "WC (WARM/COOL)"},
+    {"property": "0x442", "setting": "UI_SETP_BLACK_TONE_RG_MOVIE", "caption": "MG (MAGENTA/GREEN)"}
+  ],
+  "option_names": [
+    {"property": "0xf4", "key": 1, "name": ""},
+    {"property": "0x3f2", "key": 1, "name": ""},
+    {"property": "0x3f3", "key": 1, "name": ""},
+    {"property": "0x3d2", "key": 0, "name": "FACE ON"},
+    {"property": "0x3d3", "key": 0, "name": "FACE ON"},
+    {"property": "0x4aa", "key": 0, "name": "SET 1"},
+    {"property": "0x4aa", "key": 1, "name": "SET 2"},
+    {"property": "0x4aa", "key": 2, "name": "SET 3"},
+    {"property": "0x4aa", "key": 3, "name": "SET 4"},
+    {"property": "0x4aa", "key": 4, "name": "SET 5"},
+    {"property": "0x4aa", "key": 5, "name": "SET 6 CUSTOM"},
+    {"property": "0x4ad", "key": 0, "name": "4"},
+    {"property": "0x4ad", "key": 1, "name": "3"},
+    {"property": "0x4ad", "key": 2, "name": "2"},
+    {"property": "0x4ad", "key": 3, "name": "1"},
+    {"property": "0x4ad", "key": 4, "name": "0"},
+    {"property": "0x4b4", "key": 0, "name": "2"},
+    {"property": "0x4b4", "key": 1, "name": "1"},
+    {"property": "0x4b4", "key": 2, "name": "0"}
+  ],
+  "paged_lists": [
+    {"property": "0x111", "row": ["SET UP", "USER SETTING", "TIME DIFFERENCE"], "key": 1, "page": "0x117"},
+    {"property": "0x561", "row": ["AF/MF", "AF RANGE LIMITER"], "key": 1, "page": "0x562"},
+    {"property": "0x3e9", "setting": "UI_SETP_HS_MOVIE_MODE", "key": 0, "page": "0x3ea"},
+    {"property": "0x4aa", "setting": "UI_SETP_AFC_SET_CALL", "key": 5, "page": "0x4ab"},
+    {"property": "0x13b", "row": ["I.Q.", "MOUNT ADAPTOR SETTING"]}
+  ]
+}

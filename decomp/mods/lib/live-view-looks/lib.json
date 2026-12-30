@@ -1,0 +1,8 @@
+{
+  "description": "A look rendered in software over live view: start it, and the provider processes each completed live-view frame onto its own planes. The X-Processor Pro provider is xpp/.",
+  "layer": "interface",
+  "events": [
+    "FM_LiveViewLookChanged",
+    "FM_LiveViewLookAsked"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "A synthetic camera for the shared contract check: a clock, a work queue, a display and a shooting mode the check sets",
+  "prefix": "FM_FocalFixture",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

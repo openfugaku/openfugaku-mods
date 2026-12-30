@@ -1,0 +1,47 @@
+{
+  "runtime-pictures-gpu-presenter": {
+    "sources": [
+      "presenter_check.c",
+      "../gpu.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../gl-renderer/include",
+      "../../../../focal-host/include",
+      "../../../../focal-host/exr2/include",
+      "../../../../gpu/include",
+      "../../../../gpu-session/include",
+      "../../../../stock-display/include",
+      "../../../../tasks/include",
+      "../../../../screen/include",
+      "../../../../rect/include",
+      "../../../../glyphs/include",
+      "../../../../vectors/include",
+      "../../../../../include",
+      "../../../ui/include",
+      "../../../ui",
+      "../../../components/include",
+      "../../../components",
+      "../../../motion/include",
+      "../../../layer-layout/include",
+      "../../../display-list/include",
+      "../../../layer/include",
+      "../../../../clay/include",
+      "../../../../lifetime/include",
+      "../../../../input/include",
+      "../../../../icons/include",
+      "../../../../../../../repos/clay",
+      "../../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces"
+    ],
+    "libraries": []
+  }
+}

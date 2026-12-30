@@ -1,0 +1,7 @@
+{
+  "look-events": {
+    "sources": ["../look_events.c", "../../event/dispatch.c", "look_events_check.c"],
+    "includes": ["../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

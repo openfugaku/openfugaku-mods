@@ -1,0 +1,17 @@
+{
+  "firmware": "x100vi-131",
+  "firmware_sha256": "0d48d2ae26ac7ebab9b0e4cac56324807ec1ea8ae30df06b0b9e79066dc0a14a",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "x100vi-131": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/x100vi-131/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/x100vi-131/symbols.generated.tsv"
+      }
+    }
+  }
+}

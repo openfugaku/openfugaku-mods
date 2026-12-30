@@ -1,0 +1,7 @@
+{
+  "writer": {
+    "sources": ["microtar_test.c", "../microtar.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

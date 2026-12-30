@@ -1,0 +1,9 @@
+{
+  "contract": {
+    "sources": ["../../event/dispatch.c", "../../film-engine/film_engine.c", "../../film-engine/host/film_engine_host.c",
+                "../films.c", "../movie.c", "../names.c", "contract_check.c"],
+    "includes": ["../include", "../../film-engine/include", "../../film-engine/host/include", "../../event/include",
+                 "../../still-passes/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

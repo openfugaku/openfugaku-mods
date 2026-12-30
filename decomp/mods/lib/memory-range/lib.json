@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_memory_range.py"],
+  "description": "Checked pointer ranges and overlap tests for caller-owned storage.",
+  "architectures": ["arm32", "aarch64"]
+}

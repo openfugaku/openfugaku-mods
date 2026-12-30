@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "The X100VI's WB SHIFT factor words for its films",
+  "prefix": "FM_FilmExr2",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

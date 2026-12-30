@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The camera's own ALL-I H.265 codecs and higher bit rates in movie recording, with their pictures and recording screen mark.",
+  "prefix": "FM_MovieAllIntra"
+}

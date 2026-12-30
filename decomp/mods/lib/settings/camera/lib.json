@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "The settings documents on every camera: shared storage, files over lib/cardio, and the background start.",
+  "boot_files": [
+    {
+      "path": "FUJIMOD/SETTINGS.JSN",
+      "max_bytes": 8192
+    }
+  ]
+}

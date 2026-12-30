@@ -1,0 +1,93 @@
+{
+ "format_version": 2,
+ "firmware_id": "xe3-132",
+ "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+ "facts": {
+  "debug_keys": {
+   "value": [
+    {
+     "event": 1,
+     "name": "EXE_M"
+    },
+    {
+     "event": 2,
+     "name": "UP"
+    },
+    {
+     "event": 3,
+     "name": "DOWN"
+    },
+    {
+     "event": 4,
+     "name": "LEFT"
+    },
+    {
+     "event": 5,
+     "name": "RIGHT"
+    },
+    {
+     "event": 9,
+     "name": "DISP_B"
+    }
+   ],
+   "locator": "remote_menu.stock_key_table",
+   "emulator_confirmed": "strict"
+  },
+  "ff80_limits": {
+   "value": {
+    "memory_read": 256,
+    "memory_write": 1,
+    "configuration": 1,
+    "console": 256
+   },
+   "locator": "remote_runtime.dispatcher_limit",
+   "emulator_confirmed": "strict"
+  },
+  "identity_checks": {
+   "value": [
+    {
+     "address": 12769612,
+     "size": 64,
+     "sha256": "3d2f4b41497729f164dc61a173b4a074c739322fbcbb0cf04bd2dc66ef35eb60"
+    },
+    {
+     "address": 12605400,
+     "size": 256,
+     "sha256": "2849b98b1717690beda501e6bf331d524e4f6118c5b5b37ae31c4e1e1c3b5b39"
+    }
+   ],
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": "strict"
+  },
+  "menu_cursor": {
+   "value": 18553160,
+   "locator": "remote_menu.menu_cursor",
+   "emulator_confirmed": "strict"
+  },
+  "remote_menu": {
+   "value": {
+    "uncached_alias": 0,
+    "menu_node_address": 18553152,
+    "menu_active_address": 18555336,
+    "pending_mode_address": 19164055,
+    "mode_size": 1,
+    "menu_active_size": 1,
+    "keys": {
+     "menu": "EXE_M",
+     "back": "DISP_B",
+     "up": "UP",
+     "down": "DOWN",
+     "left": "LEFT",
+     "right": "RIGHT"
+    }
+   },
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": "strict"
+  },
+  "ui_mode": {
+   "value": 19164052,
+   "locator": "remote_menu.ui_mode",
+   "emulator_confirmed": "strict"
+  }
+ }
+}

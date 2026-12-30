@@ -1,0 +1,9 @@
+{
+  "prefix": "menu_raw_conversion",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+[
+  {
+    "group": 0,
+    "id": 3,
+    "site": "0x000589d4",
+    "expected": "0xe92d4800",
+    "name": "g0_kernel_init",
+    "meaning": "kernel init, caches on"
+  },
+  {
+    "group": 0,
+    "id": 4,
+    "site": "0x011474f0",
+    "expected": "0xe92d4810",
+    "name": "g0_sec5_entry",
+    "meaning": "Section 5 entry"
+  },
+  {
+    "group": 0,
+    "id": 8,
+    "site": "0x00041fb4",
+    "expected": "0xe30b1794",
+    "name": "g0_kernel_init_ret",
+    "meaning": "kernel init returned"
+  },
+  {
+    "group": 0,
+    "id": 9,
+    "site": "0x000400c8",
+    "expected": "0xf1080080",
+    "name": "g0_sched_loop",
+    "meaning": "scheduler loop"
+  },
+  {
+    "group": 0,
+    "id": 10,
+    "site": "0x01147a4c",
+    "expected": "0xe92d48f0",
+    "name": "g0_root_entry",
+    "meaning": "root thread entry"
+  },
+  {
+    "group": 0,
+    "id": 11,
+    "site": "0x01147a64",
+    "expected": "0xe3a0309d",
+    "name": "g0_root_pin0",
+    "meaning": "root: core-0 pin call returned"
+  },
+  {
+    "group": 0,
+    "id": 12,
+    "site": "0x01147b28",
+    "expected": "0xe3a04001",
+    "name": "g0_root_idle_created",
+    "meaning": "root: idle tasks created"
+  },
+  {
+    "group": 0,
+    "id": 13,
+    "site": "0x01147b5c",
+    "expected": "0xe3a00000",
+    "name": "g0_root_early_dev_ret",
+    "meaning": "root: early device inits returned"
+  },
+  {
+    "group": 0,
+    "id": 14,
+    "site": "0x01147b9c",
+    "expected": "0xe3a02005",
+    "name": "g0_root_remap1_ret",
+    "meaning": "root: first memory-attribute remap returned 0"
+  },
+  {
+    "group": 0,
+    "id": 15,
+    "site": "0x01147c2c",
+    "expected": "0xe3a02003",
+    "name": "g0_root_remap6_done",
+    "meaning": "root: 6 of 7 remaps done"
+  },
+  {
+    "group": 0,
+    "id": 16,
+    "site": "0x01147c64",
+    "expected": "0xe3500000",
+    "name": "g0_root_execcpu_ret",
+    "meaning": "root: execcpu task creation through 0x111f6f4 returned"
+  },
+  {
+    "group": 0,
+    "id": 17,
+    "site": "0x01147c80",
+    "expected": "0xe3a00c02",
+    "name": "g0_root_0x1122354_passed",
+    "meaning": "root: 0x1122354 passed"
+  },
+  {
+    "group": 0,
+    "id": 18,
+    "site": "0x01147ca8",
+    "expected": "0xe3050e7c",
+    "name": "g0_root_0x111f050_ret",
+    "meaning": "root: 0x111f050..0x1145cc0 returned"
+  },
+  {
+    "group": 0,
+    "id": 19,
+    "site": "0x01147cbc",
+    "expected": "0xe3081d4c",
+    "name": "g0_root_i2c_ret",
+    "meaning": "root: I2C writes 0x10a51ac returned"
+  },
+  {
+    "group": 0,
+    "id": 20,
+    "site": "0x01147d9c",
+    "expected": "0xe1500004",
+    "name": "g0_root_power_decision",
+    "meaning": "root: power-on decision 0x1147750 returned"
+  },
+  {
+    "group": 0,
+    "id": 21,
+    "site": "0x01147dd0",
+    "expected": "0xe3a01902",
+    "name": "g0_root_normal_path",
+    "meaning": "root: normal (not power-off) path taken"
+  },
+  {
+    "group": 0,
+    "id": 22,
+    "site": "0x01147f90",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init1_ret",
+    "meaning": "task chain: 1st init returned"
+  },
+  {
+    "group": 0,
+    "id": 23,
+    "site": "0x01147fa8",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init2_ret",
+    "meaning": "task chain: 2nd init returned"
+  },
+  {
+    "group": 0,
+    "id": 24,
+    "site": "0x01147fb8",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init3_ret",
+    "meaning": "task chain: 3rd init returned"
+  },
+  {
+    "group": 0,
+    "id": 25,
+    "site": "0x01147fc8",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init4_ret",
+    "meaning": "task chain: 4th init returned"
+  },
+  {
+    "group": 0,
+    "id": 26,
+    "site": "0x01147fd8",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init5_ret",
+    "meaning": "task chain: 5th init returned"
+  },
+  {
+    "group": 0,
+    "id": 27,
+    "site": "0x01147fe8",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init6_ret",
+    "meaning": "task chain: 6th init returned"
+  },
+  {
+    "group": 0,
+    "id": 28,
+    "site": "0x01148000",
+    "expected": "0xe3500000",
+    "name": "g0_task_chain_init7_ret",
+    "meaning": "task chain: 7th init returned"
+  },
+  {
+    "group": 0,
+    "id": 29,
+    "site": "0x01147e08",
+    "expected": "0xe30b3758",
+    "name": "g0_task_chain_ret",
+    "meaning": "task-creation chain returned completely"
+  },
+  {
+    "group": 0,
+    "id": 30,
+    "site": "0x01147e6c",
+    "expected": "0xe1a00004",
+    "name": "g0_root_about_exit",
+    "meaning": "root about to exit"
+  },
+  {
+    "group": 2,
+    "id": 1,
+    "site": "0x01147da4",
+    "expected": "0xe3083360",
+    "name": "g2_root_power_off_path",
+    "meaning": "root took the power-off path"
+  },
+  {
+    "group": 2,
+    "id": 2,
+    "site": "0x00058d2c",
+    "expected": "0xef0000ff",
+    "name": "g2_stack_bounds_trap",
+    "meaning": "stack-bounds-check failure trap"
+  },
+  {
+    "group": 1,
+    "id": 1,
+    "site": "0x0111f3bc",
+    "expected": "0xe92d48f0",
+    "name": "g1_flash_gate_passed",
+    "meaning": "0x111f39c gate passed (read path live)"
+  },
+  {
+    "group": 1,
+    "id": 2,
+    "site": "0x011371e0",
+    "expected": "0xe92d4800",
+    "name": "g1_flash_barrier_enter",
+    "meaning": "cross-core barrier wrapper 0x11371e0 entered"
+  },
+  {
+    "group": 1,
+    "id": 3,
+    "site": "0x0111f3d8",
+    "expected": "0xe0870884",
+    "name": "g1_flash_barrier_ret",
+    "meaning": "barrier wrapper returned to 0x111f3d8"
+  },
+  {
+    "group": 1,
+    "id": 4,
+    "site": "0x0107536c",
+    "expected": "0xe92d4ff0",
+    "name": "g1_flash_drv_enter",
+    "meaning": "flash read driver 0x107536c entered"
+  },
+  {
+    "group": 1,
+    "id": 5,
+    "site": "0x010753d4",
+    "expected": "0xe30a369c",
+    "name": "g1_flash_sem82_ret",
+    "meaning": "wai_sem(0x82) returned"
+  },
+  {
+    "group": 1,
+    "id": 6,
+    "site": "0x010753f0",
+    "expected": "0xe3a01000",
+    "name": "g1_flash_magic_ok",
+    "meaning": "driver magic 0x77666555 ok"
+  },
+  {
+    "group": 1,
+    "id": 7,
+    "site": "0x010754c8",
+    "expected": "0xe58da000",
+    "name": "g1_flash_large_read",
+    "meaning": "large read path, about to call 0x1074df8"
+  },
+  {
+    "group": 1,
+    "id": 8,
+    "site": "0x010741cc",
+    "expected": "0xe92d4ff0",
+    "name": "g1_dma_enter",
+    "meaning": "DMA transfer 0x10741cc entered"
+  },
+  {
+    "group": 1,
+    "id": 9,
+    "site": "0x010742e8",
+    "expected": "0xe24b1048",
+    "name": "g1_dma_busy_poll",
+    "meaning": "DMA busy-poll loop top"
+  },
+  {
+    "group": 1,
+    "id": 10,
+    "site": "0x010743c4",
+    "expected": "0xe3a00b01",
+    "name": "g1_dma_event_wait",
+    "meaning": "about to wait forever on event flag 0x400"
+  },
+  {
+    "group": 1,
+    "id": 11,
+    "site": "0x010743cc",
+    "expected": "0xe3500000",
+    "name": "g1_dma_event_ret",
+    "meaning": "event flag wait returned"
+  },
+  {
+    "group": 1,
+    "id": 12,
+    "site": "0x01074308",
+    "expected": "0xe1a00006",
+    "name": "g1_dma_done",
+    "meaning": "DMA transfer complete (poll or event)"
+  },
+  {
+    "group": 1,
+    "id": 13,
+    "site": "0x010747d0",
+    "expected": "0xe3e02000",
+    "name": "g1_flash_timer_wait",
+    "meaning": "0x107462c about to wait forever on timer flag 0x100 (0x10747dc)"
+  },
+  {
+    "group": 1,
+    "id": 14,
+    "site": "0x010747e0",
+    "expected": "0xe3500000",
+    "name": "g1_flash_timer_wait_ret",
+    "meaning": "timer flag 0x100 wait returned"
+  },
+  {
+    "group": 1,
+    "id": 15,
+    "site": "0x01074744",
+    "expected": "0xe1a00005",
+    "name": "g1_flash_status_poll",
+    "meaning": "flash status poll loop 0x1074744"
+  },
+  {
+    "group": 1,
+    "id": 16,
+    "site": "0x01074730",
+    "expected": "0xe24bd010",
+    "name": "g1_flash_post_exit",
+    "meaning": "0x107462c returned (post-transfer wait done)"
+  },
+  {
+    "group": 3,
+    "id": 1,
+    "site": "0x0111f050",
+    "expected": "0xe92d4800",
+    "name": "g3_111f050_enter",
+    "meaning": "0x111f050 entered"
+  },
+  {
+    "group": 3,
+    "id": 2,
+    "site": "0x011201d4",
+    "expected": "0xe92d4ff8",
+    "name": "g3_bulk_read_enter",
+    "meaning": "flash bulk read 0x11201d4 entered"
+  },
+  {
+    "group": 3,
+    "id": 3,
+    "site": "0x0111f078",
+    "expected": "0xe3a00711",
+    "name": "g3_bulk_read_ret",
+    "meaning": "flash bulk read returned"
+  },
+  {
+    "group": 3,
+    "id": 4,
+    "site": "0x0111f090",
+    "expected": "0xe24b0006",
+    "name": "g3_111ffb0_ret",
+    "meaning": "0x111ffb0 copy returned"
+  },
+  {
+    "group": 3,
+    "id": 5,
+    "site": "0x0111f108",
+    "expected": "0xe3a01002",
+    "name": "g3_tag_ok",
+    "meaning": "0xaa55 tag ok path"
+  },
+  {
+    "group": 3,
+    "id": 6,
+    "site": "0x0111f1e4",
+    "expected": "0xe24bd004",
+    "name": "g3_111f050_exit",
+    "meaning": "0x111f050 common exit"
+  },
+  {
+    "group": 3,
+    "id": 7,
+    "site": "0x01147c90",
+    "expected": "0xe3a00c02",
+    "name": "g3_root_111f050_ret",
+    "meaning": "0x111f050 returned to root"
+  },
+  {
+    "group": 3,
+    "id": 8,
+    "site": "0x0108b708",
+    "expected": "0xe92d4810",
+    "name": "g3_timer_test_enter",
+    "meaning": "timer test 0x108b708 entered"
+  },
+  {
+    "group": 3,
+    "id": 9,
+    "site": "0x0108b728",
+    "expected": "0xe3500000",
+    "name": "g3_timer_sem84_ret",
+    "meaning": "wai_sem(0x84) returned"
+  },
+  {
+    "group": 3,
+    "id": 10,
+    "site": "0x0108b7a8",
+    "expected": "0xe3a00001",
+    "name": "g3_timer_started",
+    "meaning": "timer configured and started"
+  },
+  {
+    "group": 3,
+    "id": 11,
+    "site": "0x0108b7b0",
+    "expected": "0xe24b000e",
+    "name": "g3_timer_poll1_top",
+    "meaning": "timer poll 1 loop top"
+  },
+  {
+    "group": 3,
+    "id": 12,
+    "site": "0x0108b7c8",
+    "expected": "0xe3000aaa",
+    "name": "g3_timer_poll1_exit",
+    "meaning": "timer poll 1 exited"
+  },
+  {
+    "group": 3,
+    "id": 13,
+    "site": "0x0108b7dc",
+    "expected": "0xe24b000e",
+    "name": "g3_timer_poll2_top",
+    "meaning": "timer poll 2 loop top"
+  },
+  {
+    "group": 3,
+    "id": 14,
+    "site": "0x0108b7f4",
+    "expected": "0xe30a39c8",
+    "name": "g3_timer_poll2_exit",
+    "meaning": "timer poll 2 exited"
+  },
+  {
+    "group": 3,
+    "id": 15,
+    "site": "0x0108b834",
+    "expected": "0xe24bd008",
+    "name": "g3_timer_test_exit",
+    "meaning": "timer test exit"
+  },
+  {
+    "group": 3,
+    "id": 16,
+    "site": "0x01070c94",
+    "expected": "0xe92d4bf0",
+    "name": "g3_1070c94_enter",
+    "meaning": "0x1070c94 entered"
+  },
+  {
+    "group": 3,
+    "id": 17,
+    "site": "0x01145cc0",
+    "expected": "0xe92d4830",
+    "name": "g3_1145cc0_enter",
+    "meaning": "0x1145cc0 entered"
+  },
+  {
+    "group": 3,
+    "id": 18,
+    "site": "0x01145d04",
+    "expected": "0xe5953000",
+    "name": "g3_1145cc0_memset_ret",
+    "meaning": "0x1145cc0 memset returned"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "conformance": {
+    "sources": ["../screen.c", "../../event/dispatch.c", "conformance.c"],
+    "includes": [".", "../include", "../../../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror",
+      "-include", "fm_event_host.h"]
+  }
+}

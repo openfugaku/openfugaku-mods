@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_ui",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "plugin": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 31,
+      "default": "list"
+    },
+    "grouped_shooting_menu": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

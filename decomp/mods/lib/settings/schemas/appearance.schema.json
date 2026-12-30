@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_appearance",
+  "x-output-basename": "appearance.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rec": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 11,
+      "default": 0
+    },
+    "setup": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 11,
+      "default": 5
+    },
+    "play": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 11,
+      "default": 3
+    },
+    "background": {
+      "type": "integer",
+      "minimum": -2,
+      "maximum": 47,
+      "default": -1
+    },
+    "theme": {
+      "description": "THEME: the whole look of the Focal menus",
+      "type": "string",
+      "enum": ["default", "fuji_dark"],
+      "default": "default"
+    },
+    "text_size": {
+      "description": "TEXT SIZE of the Focal menus, playback and the RAW editor",
+      "type": "string",
+      "enum": ["small", "normal", "large"],
+      "default": "normal"
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

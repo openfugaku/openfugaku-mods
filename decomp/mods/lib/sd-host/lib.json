@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "Polled block access before stock storage services start."
+}

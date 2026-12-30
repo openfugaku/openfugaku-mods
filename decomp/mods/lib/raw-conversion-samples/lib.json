@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The RAW samples a playback RAW CONVERSION develops from, before the camera develops them, and when the camera enters the conversion's list.",
+  "prefix": "FM_RawConversionSamples"
+}

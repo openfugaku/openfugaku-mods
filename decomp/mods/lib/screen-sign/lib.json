@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "A small one-color sign for an overlay painted in rows of spans: a bitmap of cells, enlarged, with an edge of a second color one cell wide around it, one sorted span list per row",
+  "flags": "-std=gnu99"
+}

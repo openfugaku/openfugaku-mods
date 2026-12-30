@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro (Cortex-A7 MPCore) data-cache maintenance",
+  "prefix": "FM_Caches",
+  "stock_package": "target"
+}

@@ -1,0 +1,2 @@
+enum { FM_CAMERA_STATE_OTHER, FM_CAMERA_STATE_REC, FM_CAMERA_STATE_PLAYBACK };
+int FM_CameraState_mode(void);

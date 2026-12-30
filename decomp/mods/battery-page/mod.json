@@ -1,0 +1,5 @@
+{
+  "name": "battery-page",
+  "layer": "feature",
+  "description": "Capacity at full, battery health and time left on stock's BATTERY AGE page."
+}

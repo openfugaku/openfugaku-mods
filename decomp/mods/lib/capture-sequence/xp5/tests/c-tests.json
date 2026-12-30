@@ -1,0 +1,7 @@
+{
+  "capture_sequence_xp5_burst": {
+    "sources": ["burst_check.c"],
+    "includes": ["../../include", ".."],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

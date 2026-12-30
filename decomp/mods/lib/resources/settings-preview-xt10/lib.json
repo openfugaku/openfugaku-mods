@@ -1,0 +1,6 @@
+{
+  "description": "X-T10 1.31 native stock-choice preview context from its menu cursor ABI.",
+  "architectures": [
+    "arm32"
+  ]
+}

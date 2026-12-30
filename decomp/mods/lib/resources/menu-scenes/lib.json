@@ -1,0 +1,6 @@
+{
+  "description": "Native overlay scene identities from checked selected-firmware enum returns.",
+  "architectures": [
+    "arm32"
+  ]
+}

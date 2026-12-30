@@ -1,0 +1,26 @@
+{
+  "libs": {
+    "picture-metadata": ["event", "picture-metadata/camera/no-user-comment"],
+    "settings/camera": ["event", "critical-sections", "cardio", "boot-files"],
+    "settings": ["json", "libc", "event", "critical-sections", "safe-files", "stack-budget", "compiler-runtime", "settings/camera", "settings/camera/timer", "settings/xpp", "settings/xpp/workspace-static"],
+    "critical-sections": ["critical-sections/exr2"],
+    "menu-tree": ["actions", "event", "elapsed", "libc", "menu-kind", "stock-menu", "menu-tree/xpp"],
+    "menu-tree/xpp": ["actions", "libc", "menu", "menu-kind", "stock-menu", "xpp-icons/stock-feel"],
+    "screen": ["event", "rect"],
+    "capture-sequence": ["capture-sequence/xpp/single-frame"],
+    "capture-sequence/xpp/single-frame": ["event"],
+    "input": ["libc", "input/xpp", "input/xp5/keys-only", "critical-sections", "input/xpp/keys"],
+    "input/xpp/keys": [],
+    "picture-shape": ["event", "capture-crop", "picture-shape/camera", "picture-shape/xpp/aspect"],
+    "cardio": ["libc", "cardio-job-engine", "event", "cardio/xpp", "cardio/xpp/device-presence", "cardio/xpp/no-drive-gate"],
+    "cardio/xpp": ["libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/xpp/device-presence": ["cardio/xpp", "libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/xpp/no-drive-gate": ["cardio/xpp", "libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/pace": ["cardio"]
+  },
+  "sources": {
+    "capture-sequence": [],
+    "screen": ["live_stretch.c"],
+    "cardio/pace": []
+  }
+}

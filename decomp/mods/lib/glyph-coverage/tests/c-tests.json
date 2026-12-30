@@ -1,0 +1,7 @@
+{
+  "glyph-coverage": {
+    "sources": ["coverage_check.c", "../coverage.c"],
+    "includes": ["../include", "../../glyphs/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

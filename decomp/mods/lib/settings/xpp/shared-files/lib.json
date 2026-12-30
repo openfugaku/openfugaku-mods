@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "lib/settings' JSON file buffers in the SD card target's bulk region, which stock may reuse between two files; header only."
+}

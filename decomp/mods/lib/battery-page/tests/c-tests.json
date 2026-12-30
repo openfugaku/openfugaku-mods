@@ -1,0 +1,7 @@
+{
+  "battery_page": {
+    "sources": ["battery_page_check.c", "../battery_page.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

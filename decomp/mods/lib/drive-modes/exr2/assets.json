@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_drive_layout",
+  "generate": [{"script": "generate.py", "target": true}]
+}

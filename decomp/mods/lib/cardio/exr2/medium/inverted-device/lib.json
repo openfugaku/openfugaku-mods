@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "What stock's storage device word means: 0 for an SD card that is in, 1 for one that is out (X-E2 4.11)",
+  "flags": "-Os",
+  "stock_package": "target"
+}

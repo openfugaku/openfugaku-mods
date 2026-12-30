@@ -1,0 +1,14 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: hand the still aspect stock takes into use to subscribers, and keep a code stock does not offer out of the settings it saves to flash.",
+  "prefix": "FM_StockAspectApply",
+  "stock_package": "target",
+  "events": [
+    "FM_StockAspectApply"
+  ],
+  "target_fields": [
+    "aspect_journal_offsets",
+    "aspect_custom_offsets"
+  ],
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

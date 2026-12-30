@@ -1,0 +1,12 @@
+{
+  "name": "registry-test",
+  "description": "X-T20 test mod for resources/settings' registry: one X70_MENU_ITEM on the SET-UP section list, one registration at late start, and a key filter that records the registry's answers on each UP press",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu-setup",
+    "resources/settings",
+    "xpp-settings"
+  ]
+}

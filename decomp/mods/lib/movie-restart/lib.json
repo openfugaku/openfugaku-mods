@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Restart the movie live view after a menu that is not the camera's own has changed what it reads.",
+  "prefix": "FM_MovieRestart"
+}

@@ -1,0 +1,10 @@
+{
+  "layer": "interface",
+  "description": "Nonblocking global event ring and per-task active mod callback diagnostics.",
+  "sources": ["log.c"],
+  "flags": "-Os",
+  "architectures": ["arm32", "aarch64"],
+  "libs": ["libc", "memory", "tasks", "timer-clock", "critical-sections"],
+  "target_fields": ["log_ring_capacity"],
+  "tests": ["tests/test_recorder.py", "tests/test_decode.py", "tests/test_native.py", "tests/test_session_arena.py", "tests/test_aarch64_build.py"]
+}

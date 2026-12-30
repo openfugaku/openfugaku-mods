@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "firmware_id": "xe2s-111",
+ "replacements": [
+  {
+   "stock": "0xff0001a9",
+   "artwork": "jpeg_ultra_fine_size_s"
+  },
+  {
+   "stock": "0xff0001aa",
+   "artwork": "jpeg_ultra_fine_size_m"
+  },
+  {
+   "stock": "0xff0001ab",
+   "artwork": "jpeg_ultra_fine_size_l"
+  },
+  {
+   "stock": "0x335",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff00040d",
+   "artwork": "jpeg_ultra_fine_sidebar"
+  },
+  {
+   "stock": "0xff0005d2",
+   "artwork": "jpeg_ultra_fine_q"
+  },
+  {
+   "stock": "0xff00002c",
+   "artwork": "jpeg_ultra_fine_message"
+  },
+  {
+   "stock": "0xff000560",
+   "artwork": "jpeg_ultra_fine_quality"
+  },
+  {
+   "stock": "0xff00009c",
+   "artwork": "jpeg_ultra_fine_letter",
+   "box": "artwork"
+  }
+ ],
+ "info_plate": "0xff00019b",
+ "fn_captions": {
+  "fine": "0xc91",
+  "fine_raw": "0xc93"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "schema": 1,
+ "firmware_id": "x70-110",
+ "function_sha256": {
+  "peak_gate_position_valid": "5b979bc84ec593e252914f4f68b7b9728a3453be00ca35072bc7862ad4a8e3c4",
+  "select_work_scale": "34412c26b5a6fc40a3e37793a6dddf52b08a1e3ed639a6f5732c8d6fc28cb92c",
+  "profile_get_descriptor_word0": "55ea8c722bc1b2f12641be2785ec181f2ab70f3186c8818942215811b1065458",
+  "operation_remap_mode_index": "3eebafa153ccf1391cafe891293503b28df4974fdbf9ca155ec03fa205414269"
+ }
+}

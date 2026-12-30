@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "x70-110",
+  "model": "X70",
+  "model_slug": "x70",
+  "version": "1.10",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state; Cortex-R4 (emulated as Cortex-R5F)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 53085736,
+    "sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x70mivua0pf/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x70/",
+    "outer_type": 4
+  },
+  "boot_rom": {
+    "address": 2147483648,
+    "content": {
+      "size": 16384,
+      "sha256": "4ecedfbfc1910bde488d36abe4380621f8845e6afcfc6cf54a49a33ec0abf9be"
+    }
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0",
+        "paths": {
+          "mapped": ".tools/firmware/x70-110/raw/kernel0",
+          "corpus": ".tools/corpus/x70-110/raw/kernel0"
+        }
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128",
+        "paths": {
+          "mapped": ".tools/firmware/x70-110/raw/kernel1",
+          "corpus": ".tools/corpus/x70-110/raw/kernel1"
+        }
+      }
+    ],
+    "method": "x70-flash-map",
+    "tools": [
+      "tools/extract_firmware.py",
+      "tools/unpack_x70.py",
+      "tools/make_elf.py"
+    ]
+  },
+  "paths": {
+    "mapped": "firmware/mapped",
+    "menu_parity": "firmware/x70/1.10/menu-parity.json"
+  },
+  "mods": {
+    "target": "x70-110"
+  },
+  "configuration_id": "x70-110-rec",
+  "service": {
+    "app80": "firmware/x70/1.10/app80.json"
+  },
+  "catalog_facts": "x70-110",
+  "walkthrough": {
+    "path": "firmware/x70/1.10/walkthrough.json",
+    "sha256": "20f7f2183084d3c78497e1ec82055cbf749f737273d857cf58cdbcad31ffe084"
+  },
+  "browser_usb": {
+    "configuration_id": "x70-110-rec",
+    "private_overlays": [
+      "x70-110-browser-usb-inputs"
+    ]
+  },
+  "browser_model_asset": "x70",
+  "browser_maturity": "supported",
+  "browser_run": {
+    "configuration_id": "x70-110-rec",
+    "private_overlays": [
+      "x70-110-browser-camera-inputs"
+    ]
+  },
+  "browser_hdmi": {
+    "configuration_id": "x70-110-rec",
+    "private_overlays": [
+      "x70-110-connected-hdmi-inputs"
+    ]
+  },
+  "decomp": {
+    "matching": true
+  }
+}

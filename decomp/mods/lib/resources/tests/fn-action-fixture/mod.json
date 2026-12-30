@@ -1,0 +1,5 @@
+{
+  "name": "resource-fn-action-fixture",
+  "description": "Fn-only arbitrary actions and Q choices with independent Fn actions",
+  "libs": ["event", "resources/qfn-native", "menu-shooting"]
+}

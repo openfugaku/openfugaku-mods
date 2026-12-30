@@ -1,0 +1,17 @@
+{
+  "firmware": "xh2s-730",
+  "firmware_sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xh2s-730": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xh2s-730/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xh2s-730/symbols.generated.tsv"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "rows": {
+    "sources": [
+      "sign_test.c",
+      "../sign.c"
+    ],
+    "includes": [
+      "../include",
+      "../../osd-rle/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

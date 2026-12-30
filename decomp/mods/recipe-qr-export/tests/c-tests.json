@@ -1,0 +1,29 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "xp4_document": {
+    "sources": [
+      "xp4_document_check.c",
+      "../xp4/document.c",
+      "../../recipes/xp4/fields.c",
+      "../../lib/recipe-codes/recipe_codes.c",
+      "$settings/recipe.c",
+      "$settings/stock_choices.generated.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/recipe-codes/include",
+      "../../lib/settings/tests/host",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/lifetime/include"
+    ],
+    "generated": [{"script": "../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xs10-311"}],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Wno-unused-function", "-DRECIPES_XP4_HOST"]
+  }
+}

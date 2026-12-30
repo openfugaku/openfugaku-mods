@@ -1,0 +1,12 @@
+{
+  "name": "menu-refusal-test",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu-shooting",
+    "menu-setup",
+    "menu-save-data",
+    "menu-buttons"
+  ]
+}

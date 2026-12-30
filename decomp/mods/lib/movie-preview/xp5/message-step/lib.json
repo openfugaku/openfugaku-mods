@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5, UI tick variant: the UI message step's only call of ui_receive_event (X-E5) runs the tick a feature attached through FM_MoviePreview_attach first.",
+  "prefix": "FM_MoviePreview",
+  "stock_package": "target"
+}

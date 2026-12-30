@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "Use an accepted lens observation as the X-Processor Pro metering aperture.",
+  "prefix": "FM_ExposureXpp",
+  "stock_package": "target",
+  "target_fields": [
+    "lens_aperture_cache_offset",
+    "lens_aperture_encoding_mode_offset"
+  ],
+  "flags": "-mgeneral-regs-only"
+}

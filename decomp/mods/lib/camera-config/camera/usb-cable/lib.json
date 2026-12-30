@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "prefix": "FM_CameraConfig",
+  "description": "A body whose stock USB cable handler is located and whose configuration lasts until power-off: USB debugging applied with a cable in waits for the unplug, so stock ends the connection it started.",
+  "stock_package": "target"
+}

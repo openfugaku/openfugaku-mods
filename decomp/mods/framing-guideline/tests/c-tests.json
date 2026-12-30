@@ -1,0 +1,97 @@
+{
+  "framing-guideline-choices": {
+    "sources": [
+      "choice_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../lib/guide-choice/include",
+      "../../lib/stock-settings/include",
+      "../../lib/actions/include",
+      "../../lib/menu-tree/include",
+      "../../lib/menu-kind/include",
+      "../../lib/stock-menu/include",
+      "../../lib/osd-rle/include",
+      "../../lib/screen/include",
+      "../../lib/stock-display/include",
+      "../../lib/shape-state/include",
+      "../../lib/framing/include",
+      "../../lib/settings/include",
+      "../../lib/event/include",
+      "../../lib/json/include",
+      "../../lib/capture-formats/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-unused-const-variable"
+    ]
+  },
+  "framing-guideline-choices-exr2": {
+    "sources": [
+      "choice_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../lib/stock-settings/exr2/framing-guide/include",
+      "../../lib/guide-choice/include",
+      "../../lib/stock-settings/include",
+      "../../lib/actions/include",
+      "../../lib/menu-tree/include",
+      "../../lib/menu-kind/include",
+      "../../lib/stock-menu/include",
+      "../../lib/osd-rle/include",
+      "../../lib/screen/include",
+      "../../lib/stock-display/include",
+      "../../lib/shape-state/include",
+      "../../lib/framing/include",
+      "../../lib/settings/include",
+      "../../lib/event/include",
+      "../../lib/json/include",
+      "../../lib/capture-formats/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-unused-const-variable"
+    ]
+  },
+  "framing-guideline-choices-xpp": {
+    "sources": [
+      "choice_check.c"
+    ],
+    "includes": [
+      "host",
+      "../../lib/stock-settings/xpp/framing-guide/include",
+      "../../lib/guide-choice/include",
+      "../../lib/stock-settings/include",
+      "../../lib/actions/include",
+      "../../lib/menu-tree/include",
+      "../../lib/menu-kind/include",
+      "../../lib/stock-menu/include",
+      "../../lib/osd-rle/include",
+      "../../lib/screen/include",
+      "../../lib/stock-display/include",
+      "../../lib/shape-state/include",
+      "../../lib/framing/include",
+      "../../lib/settings/include",
+      "../../lib/event/include",
+      "../../lib/json/include",
+      "../../lib/capture-formats/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-unused-const-variable"
+    ]
+  }
+}

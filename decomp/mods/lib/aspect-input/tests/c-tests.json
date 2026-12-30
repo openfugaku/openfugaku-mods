@@ -1,0 +1,18 @@
+{
+  "aspect_input_xe5_requests": {
+    "sources": [
+      "../request.c",
+      "request_check.c"
+    ],
+    "includes": [
+      "..",
+      "../../picture-shape/xp5/stock-aspect/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

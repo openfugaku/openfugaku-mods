@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_movie",
+  "x-output-basename": "movie.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "film_simulation": {"type": "string", "minLength": 1, "maxLength": 63, "default": "same_as_stills"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

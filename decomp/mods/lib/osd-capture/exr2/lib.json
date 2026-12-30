@@ -1,0 +1,4 @@
+{
+  "description": "EXR II adapter: overlay48's retained scene, its display update and redraw",
+  "flags": "-O2 -std=gnu99"
+}

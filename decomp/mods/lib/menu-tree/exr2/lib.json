@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The menu tree in EXR II stock menus: the lib/menu records the build writes for declared nodes, generated from the selected firmware's menu facts. include/fm_projection.h.",
+  "declaration_tables": true,
+  "stock_package": "target"
+}

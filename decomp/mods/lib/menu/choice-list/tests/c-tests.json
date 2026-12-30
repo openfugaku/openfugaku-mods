@@ -1,0 +1,7 @@
+{
+  "append_groups": {
+    "sources": ["append_groups.c", "../arch/aarch64/list.c", "../../edit-shadow/choices.c", "../../xp5-tree/tree.c", "../../../menu-row-order/menu_row_order.c"],
+    "includes": ["../include", "../../edit-shadow/include", "../../xp5-registry/include", "../../xp5-tree/include", "../../../menu-row-order/include", "../../../fujimod-page/include", "../../../resources/xp5-text/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

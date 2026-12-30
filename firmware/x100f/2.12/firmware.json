@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "x100f-212",
+  "model": "X100F",
+  "model_slug": "x100f",
+  "version": "2.12",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7-A Cortex-A7; instruction state not assessed",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x100f/2.12/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 53544672,
+    "sha256": "c0d4c31985aaf793e060924fbfdfbd7cf205a27986cda43c1806688e01523f89",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x100f-212-c11o28bm/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x100f/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2024-11-28",
+    "outer_type": 4
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0023025c",
+        "dat_offset": "0x23025c",
+        "packed_size": 2012789,
+        "decoded_size": 4267284,
+        "sha256": "4ec64967516c2a7cb92f13e4ef6c69c3636c55ae7d71afcbeb3f8ca9d70ad1a0",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x412000",
+        "executable": true
+      },
+      {
+        "name": "stream-0042025c",
+        "dat_offset": "0x42025c",
+        "packed_size": 3805149,
+        "decoded_size": 6746112,
+        "sha256": "54def9a1e4bfa2f58df117119fab46ea8e45d0ea24a473243cb59441e9ce088c",
+        "header_word_bits": 32,
+        "base": "0x135c000",
+        "initialized_size": "0x66f000",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x12025c",
+        "base": "0x950000",
+        "size": "0x400",
+        "sha256": "9582fa79f9c05261750725caf1f26e02441cae5550fdab949f25c619f13d56ef",
+        "executable": false,
+        "basis": "Section table at flash 0x120000, RAM 0x950000: 9-word rows, then the extended-region table that places section 7. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x13025c",
+        "base": "0x950400",
+        "size": "0x39a80",
+        "sha256": "502356c9c66f2b7bcd14aded608cf86b23dedfe02f5487f782e4c2bc3d16d862",
+        "executable": true,
+        "basis": "Section-table row 3: load 0x950400, size 0x39a80, flash 0x130000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1b025c",
+        "base": "0xa50400",
+        "size": "0x39a80",
+        "sha256": "d1e692ef8eb97154863251e5a4861d650f9adcda7c2edb1759243332a7c94a4e",
+        "executable": true,
+        "basis": "Section-table row 4: load 0xa50400, size 0x39a80, flash 0x1b0000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x127025c",
+        "base": "0x1e0000",
+        "size": "0x433c90",
+        "sha256": "86162b5f00cb8651e9b99846e97a544961f5b2d662ab681c4007fdc51c0ff46f",
+        "executable": false,
+        "basis": "Section-table row 1: load 0x1e0000, size 0x433c90, flash 0x1270000, uncompressed. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x183025c",
+        "base": "0x6f0000",
+        "size": "0x90330",
+        "sha256": "1767b5a2896fb32b294c1252b99ac302cb886d71a4c8ae4951114ec45d0af294",
+        "executable": false,
+        "basis": "Section-table row 2: load 0x6f0000, size 0x90330, flash 0x1830000, uncompressed. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-0",
+        "method": "extent",
+        "dat_offset": "0x7d025c",
+        "base": "0x22fa000",
+        "size": "0x5b8000",
+        "sha256": "7bb3188f86534f26aa7d11bac85eae28acac1810f0d77a773d496649ccd3e748",
+        "executable": true,
+        "basis": "Section-table row 7 (flash 0x7d0000, uncompressed) placed by the extended-region table: entry 0 (tag 0x50) at RAM 0x22fa000, size 0x5b8000, at flash 0x7d0000 + (ram - 0x22fa000). UI/OSD code. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-2",
+        "method": "extent",
+        "dat_offset": "0xd8825c",
+        "base": "0x28b2000",
+        "size": "0x7000",
+        "sha256": "7bec199d15161e387f8d3af964878bf2ea3968520baec1caa31c488db60a0457",
+        "executable": true,
+        "basis": "Extended-region entry 2 (tag 0x52): RAM 0x28b2000, size 0x7000, flash 0xd88000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-3",
+        "method": "extent",
+        "dat_offset": "0xd8f25c",
+        "base": "0x28b9000",
+        "size": "0x22a000",
+        "sha256": "4b3fe3b3ebd7e4b7fb4522625865046e9f7f27b121577ad8e69849ecc3d6e09e",
+        "executable": true,
+        "basis": "Extended-region entry 3 (tag 0x53): RAM 0x28b9000, size 0x22a000, flash 0xd8f000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x6025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1bb00",
+        "entry_point": "0x57980",
+        "sha256": "3721aa21d38ef44caefc320e8c251ff4be12e36258e54dc2b3bae1c95f2af03f",
+        "executable": true
+      }
+    ],
+    "flash_dat_bias": "0x25c"
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x100f-212"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+    }
+  }
+}

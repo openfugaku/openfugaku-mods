@@ -1,0 +1,19 @@
+# Static buffers of 16 KB or more in a release body's image
+# (decomp/tools/mod_footprint.py RESIDENT_BYTES, checked at every image link
+# of a body in tools/release/bodies.json). One line each:
+#   owner symbol bytes reason
+# A buffer needed only while a feature or operation runs is reserved from
+# spare-memory instead. This list only shrinks.
+focalized-ui Focalized_frameRecords 54272 debug-only frame telemetry; leased while an observer is attached
+bug-report worker_stack 32768 pending: leased from the long press to dismiss
+lib-metering raw_history 32768 pending: leased when a metering policy registers
+lib-resources/qfn-stock-menu popup_adapters 31212 filled on first lookup; only images that look a popup binding up keep it (stock-actions test fixture)
+recipes recipes_documents 21456 decoded recipe per file, read by every recipe page
+recipes recipes_files 21420 recipe file catalog, 255 entries
+lib-resources/catalog x70_native_supplementary_resources 18018 native supplementary text and icon records stock reads
+lib-menu/canvas texts 17152 pending: leased while the view is open
+lib-resources/settings candidate 16960 pending: parsed into the caller's storage
+lib-resources/settings storage 16960 stock choice records that settings save and restore
+bug-report x70_file_buf 16384 SD card read destination for USB file requests
+lib-settings/camera document_text 16384 SD card read destination; saving settings never fails for memory
+lib-settings document_tokens 16384 pending: leased through document_workspace_ready

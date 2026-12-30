@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "EXR II stock menu catalog: the checked node and root facts, page and row reads, named places, and the body's Q and function-button layouts.",
+  "prefix": "FM_StockMenuExr2_",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target",
+  "weak_calls": {
+    "FM_StockMenuExr2_driveAeBkt": "the DRIVE root and AE BKT key are located body facts (drive-ae-bkt), not a library; a body without them names no AE BKT DRIVE row"
+  }
+}

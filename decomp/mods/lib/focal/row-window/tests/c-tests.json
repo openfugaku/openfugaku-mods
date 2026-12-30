@@ -1,0 +1,19 @@
+{
+  "row_window": {
+    "sources": [
+      "row_window_check.c",
+      "../row_window.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": []
+  }
+}

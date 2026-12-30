@@ -1,0 +1,10 @@
+{
+  "name": "resource-fn-declaration-fixture",
+  "description": "Fn uses the native popup built from a MOD declaration; settings leaf gates are linked once.",
+  "libs": [
+    "event",
+    "resources/qfn-native",
+    "menu-shooting"
+  ],
+  "allow_raw": true
+}

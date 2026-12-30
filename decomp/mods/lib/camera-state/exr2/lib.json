@@ -1,0 +1,15 @@
+{
+  "layer": "implementation",
+  "description": "EXR II camera state: the mode word at frame_policy + camera_mode_offset, counted from camera_rec_mode, and, where camera_record_transition is set, the record transition machine's halfword at record_transition_state + camera_record_transition_offset, published after each stock store (NOTES.md).",
+  "prefix": "FM_CameraStateExr2",
+  "stock_package": "target",
+  "events": ["FM_CameraStateExr2ControllerAsked"],
+  "target_fields": [
+    "camera_mode_offset",
+    "camera_previous_mode_offset",
+    "camera_mode_store_coverage",
+    "camera_record_transition_offset",
+    "camera_rec_mode",
+    "camera_record_transition"
+  ]
+}

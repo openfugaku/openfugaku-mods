@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "The 0x70-byte canvas packet without a type word (resource id +0); header only."
+}

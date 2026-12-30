@@ -1,0 +1,93 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt10-131",
+ "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+ "controls": {
+  "auto_mode_selector_lever": {
+   "input": "auto_mode_selector_lever",
+   "start": "KEY_RECL_MANUAL",
+   "notches": {
+    "KEY_RECL_AUTO": {
+     "written": {
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0,
+      "UI_SETP_PSHIFT": 127,
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_REC_MODE_SP1": 0
+     },
+     "applied": [],
+     "applied_values": {}
+    },
+    "KEY_RECL_MANUAL": {
+     "written": {
+      "UI_SETP_PSHIFT": 127,
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [],
+     "applied_values": {}
+    }
+   }
+  },
+  "focus_mode_selector": {
+   "input": "focus_mode_selector",
+   "start": "KEY_FOCUS_MF",
+   "notches": {
+    "KEY_FOCUS_AF": {
+     "written": {
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0,
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 3
+     }
+    },
+    "KEY_FOCUS_CAF": {
+     "written": {
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 0
+     }
+    },
+    "KEY_FOCUS_MF": {
+     "written": {
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 5
+     }
+    }
+   }
+  }
+ },
+ "assignment_settings": {}
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Existing X70-compatible USB-debug menu frontend.",
+  "libs": ["dev-tools", "usb-debug-setting", "actions", "menu-tree"],
+  "architectures": ["arm32"],
+  "xpp": {
+    "libs": ["dev-tools", "usb-debug-setting"]
+  },
+  "xp4": {
+    "libs": ["dev-tools", "usb-debug-setting"]
+  }
+}

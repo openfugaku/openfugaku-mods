@@ -1,0 +1,10 @@
+manual_page = 'performance'
+
+[[feature]]
+id = 'hardware_divide'
+name = 'FASTER CALCULATIONS'
+group = 'system'
+order = 95
+icon = 'divide'
+path = ['SYSTEM CHANGES']
+summary = "Divide values with the camera's hardware divider to cut live-view CPU time."

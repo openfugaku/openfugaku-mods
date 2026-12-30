@@ -1,0 +1,127 @@
+{
+  "name": "tone-curve",
+  "description": "TONE CURVE: HIGHLIGHT TONE and SHADOW TONE on one SHOOTING MENU screen, HIGHLIGHTS left and SHADOWS right",
+  "sources": [
+    "tone_curve.c",
+    "values.c"
+  ],
+  "libs": [
+    "menu-shooting",
+    "menu-text",
+    "session-ui",
+    "actions",
+    "menu-tree",
+    "features"
+  ],
+  "xpp": {
+    "libs": [
+      "menu-shooting",
+      "menu-text",
+      "session-ui",
+      "menu",
+      "xpp-settings"
+    ],
+    "sources": [
+      "xpp/tone_curve.c",
+      "xpp/values.c"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ]
+    },
+    "include": [
+      "../film-sims-x100f"
+    ]
+  },
+  "xp4": {
+    "libs": [
+      "menu-shooting",
+      "session-ui",
+      "menu",
+      "xpp-settings"
+    ],
+    "sources": [
+      "xp4/tone_curve.c",
+      "xpp/values.c"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ]
+    },
+    "include": [
+      "../film-sims-x100f"
+    ]
+  },
+  "feature": {
+    "key": 292
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "libs": ["menu-shooting", "session-ui", "menu", "xpp-settings"],
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+        "persistent_writes": ["settings_bank0", "settings_bank_slots", "settings_bank0_mirror"]
+      }
+    },
+    "xt20-211": {
+      "libs": [
+        "still-passes",
+        "menu-shooting",
+        "menu/screen-overlays",
+        "session-ui",
+        "menu",
+        "xpp-settings",
+        "xpp-icons/stock-feel"
+      ]
+    },
+    "xt2-441": {
+      "libs": [
+        "still-passes",
+        "menu-shooting",
+        "menu/screen-overlays",
+        "session-ui",
+        "menu",
+        "xpp-settings",
+        "xpp-icons/stock-feel"
+      ]
+    },
+    "x100f-212": {
+      "libs": [
+        "cardio",
+        "menu",
+        "menu/screen-overlays",
+        "menu-shooting",
+        "session-ui",
+        "xpp-settings"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ]
+      }
+    }
+  }
+}

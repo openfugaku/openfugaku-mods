@@ -1,0 +1,3 @@
+{
+  "observers": {"sources": ["observers_check.c", "../metadata.c"], "includes": ["stub"]}
+}

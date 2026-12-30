@@ -1,0 +1,15 @@
+{
+  "prefix": "film_effects",
+  "backends": ["arm32"],
+  "generate": [
+    {
+      "script": "icons.py",
+      "ninja_plan": "icons_inputs.py"
+    }
+  ],
+  "icons": {
+    "film_effects_item.menu.icon": {
+      "resource": "film_borders_icon"
+    }
+  }
+}

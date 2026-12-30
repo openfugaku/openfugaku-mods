@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "Expose a boot SD host as one caller-owned FatFs block device.",
+  "flags": "-std=gnu99 -O2"
+}

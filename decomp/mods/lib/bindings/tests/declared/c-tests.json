@@ -1,0 +1,12 @@
+{
+  "steps": {
+    "sources": ["steps_check.c"],
+    "includes": ["host", "../../include", "../../../actions/include", "../../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "none": {
+    "sources": ["none_check.c"],
+    "includes": ["host", "../../include", "../../../actions/include", "../../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DNO_CONTROL_ACTIONS=1"]
+  }
+}

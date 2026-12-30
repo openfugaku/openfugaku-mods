@@ -1,0 +1,10 @@
+{
+  "description": "Stock RESET confirmation and NO CARD notice frames with copied mod ASCII text; native card/popup presentation and cooperative input API.",
+  "aliases": {
+    "ui_menu_cache": "g_018d0c98"
+  },
+  "libs": ["menu", "menu-text"],
+  "weak_calls": {
+    "x70_dialog_card_backend": "lib/menu-dialog/card-pages is a body page over this library and links it, so naming it in \"libs\" would be a cycle; the weak flag lets a card page opt into the native RESET presentation."
+  }
+}

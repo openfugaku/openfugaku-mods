@@ -1,0 +1,44 @@
+manual_page = 'shape-aspect'
+
+[[feature]]
+id = 'framing_guideline'
+menu = 'shape_guideline_item'
+group = 'photography'
+order = 70
+icon = 'golden-ratio'
+summary = 'Choose a guide to display in the shooting view, including Golden Ratio, four Golden Spiral focal points and Dynamic Symmetry.'
+[[feature.controls]]
+menu = 'shape_guideline_item'
+primary = true
+choices = ['NONE', 'GRID 9', 'GRID 24', 'HD FRAMING', 'GOLDEN RATIO', 'GOLDEN SPIRAL - BOTTOM LEFT', 'GOLDEN SPIRAL - BOTTOM RIGHT', 'GOLDEN SPIRAL - TOP LEFT', 'GOLDEN SPIRAL - TOP RIGHT', 'DYNAMIC SYMMETRY']
+stock = ['GRID 9', 'GRID 24', 'HD FRAMING']
+
+
+[[card]]
+menu = 'shape_guideline_item'
+summary = 'Choose a framing guide, including Golden Ratio, Golden Spiral and Dynamic Symmetry. Guides follow the selected image bounds and aspect ratio.'
+[card.choices]
+'NONE' = 'Hide the guide while keeping its selected type.'
+'GOLDEN RATIO' = 'Lines that divide the frame at the golden ratio.'
+'GOLDEN SPIRAL - BOTTOM LEFT' = 'A golden logarithmic spiral with its focal point at the lower-left golden-section intersection.'
+'GOLDEN SPIRAL - BOTTOM RIGHT' = 'A golden logarithmic spiral with its focal point at the lower-right golden-section intersection.'
+'GOLDEN SPIRAL - TOP LEFT' = 'A golden logarithmic spiral with its focal point at the upper-left golden-section intersection.'
+'GOLDEN SPIRAL - TOP RIGHT' = 'A golden logarithmic spiral with its focal point at the upper-right golden-section intersection.'
+'DYNAMIC SYMMETRY' = 'Both diagonals, plus a line from each corner that meets the opposite diagonal at a right angle.'
+[card.choice_credits.'GOLDEN RATIO']
+[card.choice_credits.'GOLDEN SPIRAL - BOTTOM LEFT']
+[card.choice_credits.'GOLDEN SPIRAL - BOTTOM RIGHT']
+[card.choice_credits.'GOLDEN SPIRAL - TOP LEFT']
+[card.choice_credits.'GOLDEN SPIRAL - TOP RIGHT']
+
+# Stock's own row lists the added guides too.
+[[row]]
+path = ['SET-UP', 'SCREEN SET-UP']
+title = 'FRAMING GUIDELINE'
+kind = 'value'
+targets = ['x70-110', 'xe2-411', 'xe2s-111']
+summary = 'The same guides as in SHAPE & ASPECT.'
+
+[[manual_row]]
+path = ['SET-UP', 'SCREEN SET-UP', 'FRAMING GUIDELINE']
+alias_for = ['SHOOTING MENU', 'SHAPE & ASPECT', 'FRAMING GUIDELINE']

@@ -1,0 +1,7 @@
+{
+  "stock_diagnostics_xp4": {
+    "sources": ["check.c", "../provider.c"],
+    "includes": ["stub"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

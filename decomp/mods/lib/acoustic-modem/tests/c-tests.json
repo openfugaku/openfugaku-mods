@@ -1,0 +1,200 @@
+{
+  "crc": {
+    "sources": [
+      "crc_check.c",
+      "../am_crc.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "rs": {
+    "sources": [
+      "rs_check.c",
+      "frame_source.c",
+      "../am_rs.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "tlv": {
+    "sources": [
+      "tlv_check.c",
+      "../am_tlv.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "compact": {
+    "sources": [
+      "compact_check.c",
+      "../am_tlv.c",
+      "../am_compact.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "frame": {
+    "sources": [
+      "frame_check.c",
+      "frame_source.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "rx": {
+    "sources": [
+      "rx_check.c",
+      "frame_source.c",
+      "../acoustic_modem.c",
+      "../am_rs.c",
+      "../am_crc.c",
+      "../am_tlv.c",
+      "../am_compact.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "perf": {
+    "sources": [
+      "perf_check.c",
+      "frame_source.c",
+      "../acoustic_modem.c",
+      "../am_rs.c",
+      "../am_crc.c",
+      "../am_tlv.c",
+      "../am_compact.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "hints": {
+    "sources": [
+      "hints_check.c",
+      "frame_source.c",
+      "../acoustic_modem.c",
+      "../am_rs.c",
+      "../am_crc.c",
+      "../am_tlv.c",
+      "../am_compact.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  },
+  "song": {
+    "sources": [
+      "song_check.c",
+      "../am_song.c",
+      "../am_compact.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": [
+      "m"
+    ]
+  }
+}

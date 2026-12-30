@@ -1,0 +1,11 @@
+{
+  "prefix": "fm_build_info",
+  "generate": [
+    {
+      "script": "build_info.py",
+      "ninja_plan": "build_info_inputs.py",
+      "target": true,
+      "selection": true
+    }
+  ]
+}

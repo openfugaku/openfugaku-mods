@@ -1,0 +1,281 @@
+{
+  "reference_firmware": "x70-110",
+  "text_symbol": "ov48b_supplementary_resources",
+  "bitmap_symbol": "ov48b_final_bitmap_resource",
+  "text_last_id": 3558,
+  "bitmap_last_index": 1790,
+  "hooks": [
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_pixel_resource",
+      "offset": 164
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_get_resource_advance_columns",
+      "offset": 8
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_scaled_resource",
+      "offset": 168
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_grid_resource_with_mode",
+      "offset": 360
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_resource_pixels",
+      "offset": 184
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_aligned_pixel_resource",
+      "offset": 56
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_classify_resource",
+      "offset": 8
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_maximum_text_width",
+      "offset": 124
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_extents",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_any_resource_variants",
+      "offset": 8
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_variants",
+      "offset": 12
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_height",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_scales",
+      "offset": 20
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_lookup_resource_attributes",
+      "offset": 20
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_prepare_text",
+      "offset": 76
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_style",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_cell_height",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_cell_width",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_catalog_text",
+      "offset": 16
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_width",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_text",
+      "offset": 8
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_metric",
+      "offset": 12
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_advance",
+      "offset": 44
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_create_resource",
+      "offset": 428
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_create_resource",
+      "offset": 2616
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_resource_variant_widths",
+      "offset": 48
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_choice_list",
+      "offset": 452
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "overlay_draw_choice_list",
+      "offset": 992
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_measure_resource_split",
+      "offset": 100,
+      "adjust": -1
+    },
+    {
+      "kind": "text_bound",
+      "symbol": "ov48b_lookup_resource_pair",
+      "offset": 24,
+      "adjust": -1
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_resource_width",
+      "offset": 68
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_resource_height",
+      "offset": 68
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_resource_cell_width",
+      "offset": 68
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_resource_cell_height",
+      "offset": 68
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_resource_style",
+      "offset": 68
+    },
+    {
+      "kind": "text_pointer",
+      "symbol": "ov48b_catalog_text",
+      "offset": 48
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_classify_resource",
+      "offset": 48
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_resource_text",
+      "offset": 68
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_any_resource_variants",
+      "offset": 52
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_bitmap_width",
+      "offset": 12
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_bitmap_height",
+      "offset": 12
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_bitmap_kind",
+      "offset": 12
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_bitmap_data",
+      "offset": 12
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_resource_extents",
+      "offset": 256
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "ov48b_resource_variant_widths",
+      "offset": 204
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "overlay_draw_resource_fitted_to_grid",
+      "offset": 144
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "overlay_draw_pixel_resource",
+      "offset": 268
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "overlay_draw_grid_resource_with_mode",
+      "offset": 128
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "overlay_draw_scaled_resource",
+      "offset": 276
+    },
+    {
+      "kind": "bitmap_bound",
+      "symbol": "overlay_draw_resource_pixels",
+      "offset": 292
+    },
+    {
+      "kind": "bitmap_pointer",
+      "symbol": "ov48b_bitmap_width",
+      "offset": 40
+    },
+    {
+      "kind": "bitmap_pointer",
+      "symbol": "ov48b_bitmap_height",
+      "offset": 40
+    },
+    {
+      "kind": "bitmap_pointer",
+      "symbol": "ov48b_bitmap_kind",
+      "offset": 40
+    },
+    {
+      "kind": "bitmap_pointer",
+      "symbol": "ov48b_bitmap_data",
+      "offset": 40
+    }
+  ]
+}

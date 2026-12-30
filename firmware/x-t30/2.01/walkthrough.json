@@ -1,0 +1,1525 @@
+{
+  "schema": 1,
+  "firmware_id": "xt30-201",
+  "firmware_sha256": "68388ed62e4900955d0b617b90396262f01c32e3ea08ff1412025ae285435914",
+  "body_id": "xt30",
+  "implementations": {
+    "camera": "emulator.viewer.xt30_201.walkthrough:XT30Camera",
+    "inventory": "emulator.viewer.xt3_511.card:CardBuild"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xt30-201-boot",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "up": "8DIR_U",
+      "down": "8DIR_D",
+      "left": "8DIR_L",
+      "right": "8DIR_R",
+      "menu": "EXE_M",
+      "ok": "EXE_M",
+      "menu_ok": "EXE_M",
+      "back": "DISP_B",
+      "q": "K_Q",
+      "quick": "K_Q",
+      "focus_press": "8DIR_PUSH",
+      "fn": "FUNCTION",
+      "ae_lock": "AE-LOCK",
+      "af_lock": "AF-LOCK",
+      "front_dial_press": "CMD2_PUSH",
+      "rear_dial_press": "CMD_PUSH",
+      "play": "K_PLAY",
+      "playback": "K_PLAY",
+      "view": "VIEW",
+      "delete": "DELETE",
+      "shutter_half": "S1",
+      "shutter_full": "S2"
+    },
+    "adc": {
+      "channels": {
+        "1": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 2418,
+          "levels": {
+            "DRV-PANO": 3990,
+            "DRV-MULTI": 3671,
+            "DRV-ADV2": 3246,
+            "DRV-ADV": 2829,
+            "DRV-ONE": 2418,
+            "DRV-C_L": 2012,
+            "DRV-C_H": 1609,
+            "DRV-BKT": 1208,
+            "DRV-BKT2": 806,
+            "DRV-MOV": 302
+          },
+          "bands": {
+            "DRV-PANO": [
+              3886,
+              4095
+            ],
+            "DRV-MULTI": [
+              3457,
+              3885
+            ],
+            "DRV-ADV2": [
+              3036,
+              3456
+            ],
+            "DRV-ADV": [
+              2623,
+              3035
+            ],
+            "DRV-ONE": [
+              2215,
+              2622
+            ],
+            "DRV-C_L": [
+              1811,
+              2214
+            ],
+            "DRV-C_H": [
+              1409,
+              1810
+            ],
+            "DRV-BKT": [
+              1008,
+              1408
+            ],
+            "DRV-BKT2": [
+              605,
+              1007
+            ],
+            "DRV-MOV": [
+              0,
+              604
+            ]
+          }
+        },
+        "6": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 2149,
+          "levels": {
+            "S-B": 4035,
+            "S-T": 3851,
+            "S-1/1": 3603,
+            "S-1/2": 3358,
+            "S-1/4": 3114,
+            "S-1/8": 2871,
+            "S-1/15": 2629,
+            "S-1/30": 2389,
+            "S-1/60": 2149,
+            "S-1/125": 1910,
+            "180X": 1671,
+            "S-1/250": 1433,
+            "S-1/500": 1194,
+            "S-1/1000": 955,
+            "S-1/2000": 716,
+            "S-1/4000": 477,
+            "S-A": 178
+          },
+          "bands": {
+            "S-B": [
+              3976,
+              4095
+            ],
+            "S-T": [
+              3727,
+              3975
+            ],
+            "S-1/1": [
+              3481,
+              3726
+            ],
+            "S-1/2": [
+              3236,
+              3480
+            ],
+            "S-1/4": [
+              2993,
+              3235
+            ],
+            "S-1/8": [
+              2750,
+              2992
+            ],
+            "S-1/15": [
+              2510,
+              2749
+            ],
+            "S-1/30": [
+              2270,
+              2509
+            ],
+            "S-1/60": [
+              2030,
+              2269
+            ],
+            "S-1/125": [
+              1791,
+              2029
+            ],
+            "180X": [
+              1553,
+              1790
+            ],
+            "S-1/250": [
+              1314,
+              1552
+            ],
+            "S-1/500": [
+              1075,
+              1313
+            ],
+            "S-1/1000": [
+              836,
+              1074
+            ],
+            "S-1/2000": [
+              597,
+              835
+            ],
+            "S-1/4000": [
+              358,
+              596
+            ],
+            "S-A": [
+              0,
+              357
+            ]
+          }
+        },
+        "7": {
+          "kind": "dial",
+          "rest": null,
+          "idle": 2229,
+          "levels": {
+            "E-D-3.0": 4043,
+            "E-D-2.7": 3885,
+            "E-D-2.3": 3674,
+            "E-D-2.0": 3465,
+            "E-D-1.7": 3256,
+            "E-D-1.3": 3048,
+            "E-D-1.0": 2842,
+            "E-D-0.7": 2637,
+            "E-D-0.3": 2432,
+            "E-D=0": 2229,
+            "E-D+0.3": 2026,
+            "E-D+0.7": 1823,
+            "E-D+1.0": 1620,
+            "E-D+1.3": 1418,
+            "E-D+1.7": 1216,
+            "E-D+2.0": 1013,
+            "E-D+2.3": 811,
+            "E-D+2.7": 608,
+            "E-D+3.0": 404,
+            "E-D=C": 151
+          },
+          "bands": {
+            "E-D-3.0": [
+              3992,
+              4095
+            ],
+            "E-D-2.7": [
+              3780,
+              3991
+            ],
+            "E-D-2.3": [
+              3570,
+              3779
+            ],
+            "E-D-2.0": [
+              3361,
+              3569
+            ],
+            "E-D-1.7": [
+              3152,
+              3360
+            ],
+            "E-D-1.3": [
+              2946,
+              3151
+            ],
+            "E-D-1.0": [
+              2740,
+              2945
+            ],
+            "E-D-0.7": [
+              2535,
+              2739
+            ],
+            "E-D-0.3": [
+              2331,
+              2534
+            ],
+            "E-D=0": [
+              2128,
+              2330
+            ],
+            "E-D+0.3": [
+              1925,
+              2127
+            ],
+            "E-D+0.7": [
+              1722,
+              1924
+            ],
+            "E-D+1.0": [
+              1520,
+              1721
+            ],
+            "E-D+1.3": [
+              1318,
+              1519
+            ],
+            "E-D+1.7": [
+              1115,
+              1317
+            ],
+            "E-D+2.0": [
+              913,
+              1114
+            ],
+            "E-D+2.3": [
+              710,
+              912
+            ],
+            "E-D+2.7": [
+              507,
+              709
+            ],
+            "E-D+3.0": [
+              303,
+              506
+            ],
+            "E-D=C": [
+              0,
+              302
+            ]
+          }
+        },
+        "5": {
+          "kind": "buttons",
+          "rest": 4095,
+          "levels": {
+            "DISP_B": 2134,
+            "K_Q": 1063,
+            "EXE_M": 232,
+            "8DIR_PUSH": 3064
+          },
+          "bands": {
+            "DISP_B": [
+              1662,
+              2606
+            ],
+            "K_Q": [
+              466,
+              1661
+            ],
+            "EXE_M": [
+              0,
+              465
+            ],
+            "8DIR_PUSH": [
+              2607,
+              3522
+            ]
+          }
+        },
+        "9": {
+          "kind": "stick",
+          "rest": 4095,
+          "levels": {
+            "8DIR_D": 3363,
+            "8DIR_L": 2823,
+            "8DIR_L_D": 2413,
+            "8DIR_R": 2075,
+            "8DIR_R_D": 1810,
+            "8DIR_U": 1569,
+            "8DIR_L_U": 1341,
+            "8DIR_R_U": 616,
+            "8DIR_PUSH": 4043
+          },
+          "bands": {
+            "8DIR_D": [
+              3041,
+              3685
+            ],
+            "8DIR_L": [
+              2606,
+              3040
+            ],
+            "8DIR_L_D": [
+              2221,
+              2605
+            ],
+            "8DIR_R": [
+              1931,
+              2220
+            ],
+            "8DIR_R_D": [
+              1690,
+              1930
+            ],
+            "8DIR_U": [
+              1450,
+              1689
+            ],
+            "8DIR_L_U": [
+              1233,
+              1449
+            ],
+            "8DIR_R_U": [
+              0,
+              1232
+            ],
+            "8DIR_PUSH": [
+              3992,
+              4095
+            ]
+          }
+        },
+        "11": {
+          "kind": "buttons",
+          "rest": 4095,
+          "levels": {
+            "CMD2_PUSH": 3153,
+            "AF-LOCK": 2901,
+            "AE-LOCK": 2528,
+            "FUNCTION": 1943
+          },
+          "bands": {
+            "CMD2_PUSH": [
+              3040,
+              3266
+            ],
+            "AF-LOCK": [
+              2764,
+              3039
+            ],
+            "AE-LOCK": [
+              2293,
+              2763
+            ],
+            "FUNCTION": [
+              1594,
+              2292
+            ]
+          },
+          "alternates": {
+            "CMD2_PUSH": 971,
+            "AF-LOCK": 755,
+            "AE-LOCK": 547,
+            "FUNCTION": 219
+          },
+          "unclaimed": {
+            "key154": [
+              1594,
+              4095
+            ],
+            "key153": [
+              0,
+              1593
+            ]
+          }
+        }
+      },
+      "samples": [
+        0,
+        2418,
+        2048,
+        0,
+        2048,
+        4095,
+        2149,
+        2229,
+        0,
+        4095,
+        2048,
+        4095
+      ],
+      "neutral_window": [
+        3524,
+        4095
+      ],
+      "hold_instructions": 100000000,
+      "basis": "reviewed"
+    },
+    "gpio": {
+      "kind": "xp4_gpio",
+      "base": "0xfff41000",
+      "bank_stride": 64,
+      "data_register": "0x14",
+      "banks": 16,
+      "read": "0x0106b830(5, bank) / 0x0106bb44(port<<16|pin)",
+      "pins": [
+        {
+          "port": 0,
+          "pin": 0,
+          "connection_id": "controls-gpio-0-0",
+          "active_level": false,
+          "idle": 1,
+          "row": 4,
+          "key": 2,
+          "event": 7,
+          "debug_key": "S1",
+          "control": "shutter_button",
+          "action": "half_press"
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "connection_id": "controls-gpio-0-1",
+          "active_level": false,
+          "idle": 1,
+          "row": 5,
+          "key": 3,
+          "event": 8,
+          "debug_key": "S2",
+          "control": "shutter_button",
+          "action": "full_press"
+        },
+        {
+          "port": 0,
+          "pin": 11,
+          "connection_id": "controls-gpio-0-11",
+          "active_level": false,
+          "idle": 1,
+          "row": 0,
+          "key": 15,
+          "event": 49,
+          "debug_key": null,
+          "control": null,
+          "action": null
+        },
+        {
+          "port": 0,
+          "pin": 13,
+          "connection_id": null,
+          "active_level": false,
+          "idle": 1,
+          "row": 77,
+          "key": 34,
+          "event": 35,
+          "debug_key": "CMD_PUSH",
+          "control": "rear_command_dial",
+          "action": "press"
+        },
+        {
+          "port": 0,
+          "pin": 14,
+          "connection_id": "controls-gpio-0-14",
+          "active_level": false,
+          "idle": 1,
+          "row": 80,
+          "key": 24,
+          "event": 8250,
+          "debug_key": "DELETE",
+          "control": "delete_button",
+          "action": "press"
+        },
+        {
+          "port": 8,
+          "pin": 4,
+          "connection_id": "controls-gpio-8-4",
+          "active_level": true,
+          "idle": 0,
+          "row": 6,
+          "key": 63,
+          "event": 20,
+          "debug_key": "POP",
+          "control": null,
+          "action": null
+        },
+        {
+          "port": 8,
+          "pin": 5,
+          "connection_id": "controls-gpio-8-5",
+          "active_level": false,
+          "idle": 1,
+          "row": 78,
+          "key": 32,
+          "event": 8242,
+          "debug_key": "VIEW",
+          "control": "view_mode_button",
+          "action": "press"
+        },
+        {
+          "port": 8,
+          "pin": 6,
+          "connection_id": "controls-gpio-8-6",
+          "active_level": false,
+          "idle": 1,
+          "row": 79,
+          "key": 11,
+          "event": 10,
+          "debug_key": "K_PLAY",
+          "control": "playback_button",
+          "action": "press"
+        },
+        {
+          "port": 10,
+          "pin": 4,
+          "connection_id": "controls-gpio-10-4",
+          "active_level": false,
+          "idle": 1,
+          "row": 2,
+          "key": 13,
+          "event": 13,
+          "debug_key": "CARD",
+          "control": null,
+          "action": null
+        }
+      ],
+      "levels": [
+        26627,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        96,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unbound_rows": [
+        {
+          "row": 3,
+          "key": 14,
+          "event": 14,
+          "kind": 2,
+          "pin_spec": "0xffffffff",
+          "note": "reviewed"
+        }
+      ],
+      "base_notes": "reviewed",
+      "interrupts": {
+        "declared": false,
+        "basis": "reviewed",
+        "state": "unproven for X-T30"
+      },
+      "basis": "reviewed"
+    },
+    "dials": {
+      "command_dials": {
+        "mechanism": "countdown_timer_quadrature",
+        "table": "0x0149df88",
+        "count_cell": "0x013d2d44",
+        "count": 2,
+        "stride": 28,
+        "channel_source": "pin descriptors 0x013b574c + id*0x10, field +0x04",
+        "poll": "0x010bc6d4",
+        "init": "0x010bcaf8",
+        "delta": "0x010bd154 (reads the A channel, subtracts the previous count, re-seeds on a >0x7fff jump)",
+        "emit": "0x010bbd98(key,1)",
+        "max_keys_per_poll": 5,
+        "timer_setup": {
+          "mode": 1,
+          "edge_field": 3,
+          "control": "0x100d",
+          "count": "0x80000000"
+        },
+        "emit_rule": "n = |delta| capped at 5; delta > 0 -> increase_key, delta < 0 -> decrease_key",
+        "dials": [
+          {
+            "control": "rear_command_dial",
+            "id": 1,
+            "descriptor": "0x0149df4c",
+            "channel": 2,
+            "channel_b": 3,
+            "pin_descriptors": [
+              23,
+              24
+            ],
+            "increase_key": 155,
+            "increase_event": 36,
+            "decrease_key": 156,
+            "decrease_event": 37,
+            "press_control_pad": "0.13",
+            "press_event": 35,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          },
+          {
+            "control": "front_command_dial",
+            "id": 2,
+            "descriptor": "0x0149df10",
+            "channel": 4,
+            "channel_b": 5,
+            "pin_descriptors": [
+              25,
+              26
+            ],
+            "increase_key": 157,
+            "increase_event": 61,
+            "decrease_key": 158,
+            "decrease_event": 62,
+            "press_channel": 11,
+            "press_rungs": [
+              [
+                3040,
+                3266
+              ],
+              [
+                855,
+                1087
+              ]
+            ],
+            "press_event": 8222,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          }
+        ],
+        "basis": "reviewed"
+      },
+      "countdown_dials": {
+        "basis": "reviewed",
+        "dials": [
+          {
+            "control": "rear_command_dial",
+            "channel": 2,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          },
+          {
+            "control": "front_command_dial",
+            "channel": 4,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          }
+        ]
+      },
+      "absolute_dials": [
+        {
+          "control": "drive_dial",
+          "transport": "adc",
+          "channel": 1,
+          "positions": 10,
+          "rows": [
+            45,
+            54
+          ],
+          "idle": 2418,
+          "idle_position": "DRV-ONE"
+        },
+        {
+          "control": "shutter_speed_dial",
+          "transport": "adc",
+          "channel": 6,
+          "positions": 17,
+          "rows": [
+            28,
+            44
+          ],
+          "idle": 2149,
+          "idle_position": "S-1/60"
+        },
+        {
+          "control": "exposure_compensation_dial",
+          "transport": "adc",
+          "channel": 7,
+          "positions": 20,
+          "rows": [
+            8,
+            27
+          ],
+          "idle": 2229,
+          "idle_position": "E-D=0"
+        }
+      ],
+      "absent": {
+        "iso_dial": "reviewed",
+        "diopter_adjustment_control": "reviewed",
+        "auto_mode_selector_lever": "reviewed"
+      },
+      "basis": "reviewed"
+    },
+    "still_develop": {
+      "basis": "reviewed",
+      "optical_black": [
+        24,
+        36
+      ],
+      "min_lines": 1024,
+      "file_site": [
+        0,
+        0
+      ],
+      "sensor_daylight": [
+        302,
+        617,
+        486
+      ],
+      "statistics_cell_samples": 756,
+      "still_statistics_cell_samples": 1548,
+      "sensor_exposure": {
+        "gain_register": 48,
+        "shutter_register": 24,
+        "readout_register": 72,
+        "readout_lines": [
+          [
+            7,
+            1547
+          ],
+          [
+            3,
+            1701
+          ]
+        ],
+        "reference_lines": 500,
+        "programmed_register": 2,
+        "still_permille": 150
+      },
+      "optical_black_level": 512
+    },
+    "gpio_interrupts": {
+      "basis": "reviewed",
+      "routes": [
+        {
+          "port": 0,
+          "pin": 0,
+          "line": 167,
+          "active_high": false
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "line": 168,
+          "active_high": false
+        }
+      ]
+    },
+    "unsupported": {}
+  },
+  "stock_budget": {
+    "guest_seconds": 60,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "execution": {
+    "max_render_instructions": 400000000,
+    "step_instructions": 5000000,
+    "quiet_instructions": 60000000,
+    "page_quiet_instructions": 250000000,
+    "scheduling_quantum": 64
+  },
+  "boot": {
+    "budget": 1000000000,
+    "rec_hold_until": 0,
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5
+  },
+  "observation": {
+    "ui_mode": 25606448,
+    "menu_node": 24677380,
+    "menu_cursor_row": 24677388,
+    "menu_open": 24679884,
+    "photos": {
+      "focus": {
+        "address": 25052012,
+        "modes": {
+          "mf": [
+            0
+          ],
+          "afs": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "afc": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "display": {
+        "address": 25052075,
+        "levels": {
+          "standard": [
+            0,
+            8
+          ],
+          "info_off": [
+            2
+          ],
+          "info_panel": [
+            5
+          ]
+        }
+      },
+      "playback": {
+        "record": 14196976,
+        "path": 280,
+        "info": {
+          "pointer": 14196908,
+          "width": 304,
+          "height": 308
+        },
+        "screens": [
+          266,
+          268,
+          269,
+          270,
+          272,
+          273,
+          276,
+          277,
+          280
+        ],
+        "info_screens": {
+          "UILIB_SUB_SCR_PLAYINFO": 276,
+          "UILIB_SUB_SCR_PLAYINFO2": 277
+        }
+      }
+    },
+    "film_simulation": {
+      "value": {
+        "address": 25052027,
+        "width": 1,
+        "encoding": "u8"
+      },
+      "setter": {
+        "entry": 16766720,
+        "store": 16766812,
+        "offset": 111
+      },
+      "display_name": {
+        "entry": 15910120,
+        "values": {
+          "0": "MODE_FSIM_STD",
+          "1": "MODE_FSIM_F1b",
+          "2": "MODE_FSIM_F1c",
+          "3": "MODE_FSIM_F2",
+          "4": "MODE_FSIM_B_AND_W",
+          "5": "MODE_FSIM_SEPIA",
+          "6": "MODE_FSIM_CHROME",
+          "7": "MODE_FSIM_MONO_N_FILTER",
+          "8": "MODE_FSIM_MONO_R_FILTER",
+          "9": "MODE_FSIM_MONO_Y_FILTER",
+          "10": "MODE_FSIM_MONO_G_FILTER",
+          "11": "MODE_FSIM_NEGA_COL_1",
+          "12": "MODE_FSIM_NEGA_COL_2",
+          "13": "MODE_FSIM_CLASSIC_CHROME",
+          "14": "MODE_FSIM_ACROS_N_FILTER",
+          "15": "MODE_FSIM_ACROS_R_FILTER",
+          "16": "MODE_FSIM_ACROS_Y_FILTER",
+          "17": "MODE_FSIM_ACROS_G_FILTER",
+          "18": "MODE_FSIM_ETERNA",
+          "19": "MODE_FSIM_NUM"
+        }
+      },
+      "pickers": [
+        {
+          "name": "still",
+          "table": 20305684,
+          "id": 284,
+          "property": 751,
+          "row_count": 10,
+          "keys": [
+            0,
+            3,
+            1,
+            14,
+            13,
+            12,
+            15,
+            16,
+            7,
+            5
+          ],
+          "children": {
+            "7": 20304972,
+            "16": 20303476
+          }
+        },
+        {
+          "name": "acros",
+          "table": 20303476,
+          "id": 420,
+          "property": 752,
+          "row_count": 4,
+          "keys": [
+            17,
+            19,
+            18,
+            20
+          ]
+        },
+        {
+          "name": "monochrome",
+          "table": 20304972,
+          "id": 421,
+          "property": 753,
+          "row_count": 4,
+          "keys": [
+            8,
+            10,
+            9,
+            11
+          ]
+        },
+        {
+          "name": "movie",
+          "table": 20305620,
+          "id": 340,
+          "property": 754,
+          "row_count": 10,
+          "keys": [
+            0,
+            3,
+            1,
+            14,
+            13,
+            12,
+            15,
+            16,
+            7,
+            5
+          ],
+          "children": {
+            "7": 20304940,
+            "16": 20303444
+          }
+        },
+        {
+          "name": "raw_develop",
+          "table": 20221844,
+          "id": 552,
+          "property": 1257,
+          "row_count": 16,
+          "keys": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            8,
+            10,
+            11,
+            13,
+            12,
+            14,
+            15
+          ]
+        }
+      ],
+      "basis": "reviewed"
+    },
+    "lens": {
+      "focal_length": {
+        "address": 25608532,
+        "width": 2,
+        "encoding": "u16"
+      },
+      "iris_ring_count": {
+        "address": 25608534,
+        "width": 2,
+        "encoding": "s16"
+      },
+      "power": {
+        "address": 25608418,
+        "width": 1
+      },
+      "mount_adapter": {
+        "address": 25608430,
+        "width": 1
+      },
+      "mode_lens": {
+        "address": 25053255,
+        "width": 1
+      },
+      "mode_aperture_ring": {
+        "address": 25053256,
+        "width": 1
+      },
+      "basis": "reviewed"
+    },
+    "movie": {
+      "record_mode": {
+        "address": 25053232,
+        "width": 1
+      },
+      "pixel": {
+        "address": 25053233,
+        "width": 1
+      },
+      "aspect": {
+        "address": 25053234,
+        "width": 1
+      },
+      "record_fps": {
+        "address": 25052016,
+        "width": 1
+      },
+      "play_fps": {
+        "address": 25052017,
+        "width": 1
+      },
+      "flags": {
+        "rec_start": {
+          "address": 25611864,
+          "width": 1
+        },
+        "recording": {
+          "address": 25611865,
+          "width": 1
+        },
+        "saving": {
+          "address": 25611866,
+          "width": 1
+        },
+        "save_over": {
+          "address": 25611867,
+          "width": 1
+        }
+      },
+      "is_movie": {
+        "address": 25616955,
+        "width": 1
+      },
+      "play_state": {
+        "address": 25616994,
+        "width": 1
+      },
+      "screens": {
+        "MOVIEREC": 224,
+        "MOVIEPLAY": 294,
+        "MOVIEPLAYSTOP": 297,
+        "MOVIEREAD": 291,
+        "MOVIESAVE": 243
+      },
+      "mode_tables": [
+        {
+          "table": 20392348,
+          "id": 338,
+          "property": 666,
+          "row_count": 3
+        },
+        {
+          "table": 20392316,
+          "id": 458,
+          "property": 668,
+          "row_count": 4
+        }
+      ],
+      "basis": "reviewed"
+    },
+    "develop_raw": {
+      "request": {
+        "address": 25603292,
+        "width": 1
+      },
+      "parameter_slot": {
+        "address": 25616796,
+        "width": 4
+      },
+      "reply_slot": {
+        "address": 25628168,
+        "width": 4
+      },
+      "handlers": {
+        "get_parameter": 29833292,
+        "develop": 29833720
+      },
+      "setting": {
+        "key": 1250,
+        "kind": 122
+      },
+      "basis": "reviewed"
+    },
+    "exposure_drive_flash": {
+      "exposure_compensation": {
+        "address": 25052030,
+        "width": 1,
+        "encoding": "s8"
+      },
+      "shutter_speed": {
+        "address": 25052036,
+        "width": 4
+      },
+      "iso": {
+        "address": 25052026,
+        "width": 1
+      },
+      "white_balance": {
+        "address": 25052002,
+        "width": 1
+      },
+      "self_timer": {
+        "address": 25052114,
+        "width": 1
+      },
+      "drive": {
+        "address": 25051920,
+        "width": 1
+      },
+      "burst_count": {
+        "address": 25053221,
+        "width": 1
+      },
+      "flash": {
+        "kind": {
+          "address": 25051948,
+          "width": 1
+        },
+        "model": {
+          "address": 25051949,
+          "width": 1
+        },
+        "pop_status": {
+          "address": 25051950,
+          "width": 1
+        },
+        "state": {
+          "address": 25051951,
+          "width": 1
+        },
+        "emission": {
+          "address": 25051956,
+          "width": 2
+        },
+        "external_bias": {
+          "address": 25051972,
+          "width": 4
+        }
+      },
+      "pickers": {
+        "iso": {
+          "table": 20178908,
+          "id": 4,
+          "property": 900,
+          "row_count": 29
+        },
+        "self_timer": {
+          "table": 20181948,
+          "id": 9,
+          "property": 894,
+          "row_count": 3,
+          "keys": [
+            1,
+            0,
+            2
+          ]
+        },
+        "white_balance": {
+          "table": 20185452,
+          "id": 19,
+          "property": 644,
+          "row_count": 12,
+          "kelvin_table": 20151796
+        },
+        "bkt_set": {
+          "table": 20283636,
+          "id": 433,
+          "property": 1010,
+          "row_count": 6,
+          "keys": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        "flash_compensation": {
+          "table": 20136068,
+          "id": 272,
+          "property": 1471,
+          "row_count": 31
+        }
+      },
+      "setting_keys": {
+        "exposure": 1112,
+        "shutter_speed": 1131,
+        "iso": 900,
+        "white_balance": 644,
+        "continuous": 1088,
+        "self_timer": 894,
+        "flash_kind": 1439,
+        "flash_compensation": 1471
+      },
+      "runtime_value_tables": {
+        "shutter": {
+          "table": 21533720,
+          "id": 156,
+          "property": 1087,
+          "rows": 0
+        },
+        "exposure": {
+          "table": 21532952,
+          "id": 159,
+          "property": 1112,
+          "rows": 0
+        }
+      },
+      "basis": "reviewed"
+    },
+    "setup_menu": {
+      "rail": {
+        "table": 20405980,
+        "id": 0,
+        "property": 9,
+        "row_count": 7,
+        "keys": [
+          233,
+          234,
+          235,
+          236,
+          237,
+          239,
+          238
+        ],
+        "tabs": [
+          {
+            "key": 233,
+            "table": 20310204,
+            "id": 73,
+            "name": "IMAGE"
+          },
+          {
+            "key": 234,
+            "table": 20296004,
+            "id": 74,
+            "name": "FOCUS"
+          },
+          {
+            "key": 235,
+            "table": 20400212,
+            "id": 75,
+            "name": "REC"
+          },
+          {
+            "key": 236,
+            "table": 20294604,
+            "id": 76,
+            "name": "FLASH"
+          },
+          {
+            "key": 237,
+            "table": 20392644,
+            "id": 77,
+            "name": "MOVIE"
+          },
+          {
+            "key": 239,
+            "table": 20525236,
+            "id": 78,
+            "name": "SET-UP"
+          },
+          {
+            "key": 238,
+            "table": 21536744,
+            "id": 79,
+            "name": "MY MENU"
+          }
+        ]
+      },
+      "setup": {
+        "table": 20525236,
+        "id": 78,
+        "property": 9,
+        "row_count": 7,
+        "pages": [
+          {
+            "key": 195,
+            "table": 20438268,
+            "id": 370,
+            "row_count": 10,
+            "name": "USER SETTING"
+          },
+          {
+            "key": 137,
+            "table": 20522004,
+            "id": 371,
+            "row_count": 6,
+            "name": "SOUND SET-UP"
+          },
+          {
+            "key": 138,
+            "table": 20517804,
+            "id": 372,
+            "row_count": 20,
+            "name": "SCREEN SET-UP"
+          },
+          {
+            "key": 113,
+            "table": 20439964,
+            "id": 373,
+            "row_count": 16,
+            "name": "BUTTON/DIAL SETTING"
+          },
+          {
+            "key": 139,
+            "table": 20498436,
+            "id": 374,
+            "row_count": 2,
+            "name": "POWER MANAGEMENT"
+          },
+          {
+            "key": 92,
+            "table": 20508028,
+            "id": 375,
+            "row_count": 6,
+            "name": "SAVE DATA SET-UP"
+          },
+          {
+            "key": 20,
+            "table": 20445916,
+            "id": 376,
+            "row_count": 6,
+            "name": "CONNECTION SETTING"
+          }
+        ]
+      },
+      "basis": "reviewed"
+    },
+    "playback_pages": {
+      "page_presses": 4,
+      "histogram_box": [
+        460,
+        50,
+        820,
+        470
+      ],
+      "histogram_share": 0.5,
+      "basis": "reviewed"
+    },
+    "basis": "reviewed"
+  },
+  "scenarios": {
+    "schema": 1,
+    "basis": "reviewed",
+    "entries": {
+      "film-simulations": {
+        "guides": [
+          "tools/walkthroughs/stock/film-simulations.py"
+        ],
+        "reads": [
+          "film_simulation"
+        ],
+        "requires": [
+          "stock_film_simulations",
+          "develop_raw_color_path"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no stock_film_simulations or develop_raw_color_path adapter method",
+          "no observation.film_simulation_references (RAF, raw input, YCbCr output, patches)",
+          "no facts.menu_setting_names or facts.menu_tree; the guide would fall back to its 11-id default, but this body has 10 still rows"
+        ]
+      },
+      "lens": {
+        "guides": [
+          "tools/walkthroughs/stock/lens.py"
+        ],
+        "reads": [
+          "lens"
+        ],
+        "requires": [
+          "observe_lens",
+          "exercise_lens_aperture",
+          "exercise_lens_focus"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no observe_lens, exercise_lens_aperture or exercise_lens_focus adapter method",
+          "no iris, focus or zoom position cell in this image"
+        ]
+      },
+      "movie": {
+        "guides": [
+          "tools/walkthroughs/stock/record-movie.py",
+          "tools/walkthroughs/stock/playback-movie.py"
+        ],
+        "reads": [
+          "movie"
+        ],
+        "requires": [
+          "take_movie",
+          "observe_recorded_movie",
+          "enter_movie_playback",
+          "pause_movie_playback",
+          "stop_movie_playback"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no movie record, save or playback adapter method",
+          "pause and stop are screen transitions; no paused/stopped boolean exists to read"
+        ]
+      },
+      "develop-raw": {
+        "guides": [
+          "tools/walkthroughs/stock/develop-raw.py"
+        ],
+        "reads": [
+          "develop_raw"
+        ],
+        "requires": [
+          "take_raw_photo",
+          "develop_raw_photo"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no take_raw_photo or develop_raw_photo adapter method",
+          "the develop parameter layout and picker table id are not recovered"
+        ]
+      },
+      "exposure-drive-flash": {
+        "guides": [],
+        "reads": [
+          "exposure_drive_flash"
+        ],
+        "requires": [
+          "menus",
+          "set_input"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no stock guide covers exposure, ISO, white balance, drive, self-timer or flash",
+          "no menus block, so the setting pages cannot be driven",
+          "wShutterSpeed stores an unmapped code; aperture has no UI value cell"
+        ]
+      },
+      "setup-menu": {
+        "guides": [],
+        "reads": [
+          "setup_menu"
+        ],
+        "requires": [
+          "menus",
+          "stock_symbols"
+        ],
+        "state": "blocked",
+        "blocked_by": [
+          "no menus block: no layout, cursor, roles/addresses, root routes, page tabs or Q grid",
+          "the catalog refuses menus, symbols and q_grid without decoded menu tables",
+          "no end-to-end menu run on xt30-201"
+        ]
+      }
+    }
+  },
+  "guides": {
+    "eye-sensor-delay": "decomp/mods/eye-sensor-delay/walkthroughs/bodies/xt30_eye_sensor.py"
+  }
+}

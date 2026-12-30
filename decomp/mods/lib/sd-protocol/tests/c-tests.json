@@ -1,0 +1,7 @@
+{
+  "sd-protocol": {
+    "sources": ["protocol.c"],
+    "includes": ["../include", "../../fatfs/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

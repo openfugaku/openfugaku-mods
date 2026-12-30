@@ -1,0 +1,38 @@
+{
+  "layer": "implementation",
+  "configurable": {
+    "FM_CAPTURE_PROGRESS": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  },
+  "description": "Passes over the developed plane of a still's primary JPEG encode: owns the metadata begin handler slot and the compression starts that arm it, runs the image's passes in look order, and keeps each run's times.",
+  "flags": "-Os -std=gnu99",
+  "stock_package": "target",
+  "events": [
+    "FM_StillReached",
+    "FM_StillRunStarting",
+    "FM_StillRunFinished",
+    "FM_StillDevelopmentAsked",
+    "FM_StillPictureWindowAsked",
+    "FM_StillSavedWindowAsked",
+    "FM_StillComposedAsked",
+    "FM_StillEncodeReached",
+    "FM_StillProgressed",
+    "FM_StillCaptureNoteAsked"
+  ],
+  "target_fields": [
+    "still_plane_max_width",
+    "still_plane_max_height",
+    "still_plane_max_pitch",
+    "still_raf_preview_width",
+    "still_timer_reload",
+    "still_encode_semaphore",
+    "still_cont_mode_offset",
+    "still_ccd_raw_offset",
+    "uncached_alias"
+  ]
+}

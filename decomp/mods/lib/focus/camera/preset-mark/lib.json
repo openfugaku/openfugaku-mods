@@ -1,0 +1,25 @@
+{
+  "layer": "implementation",
+  "description": "The focus preset's badge and triangle, drawn with the shooting display through lib/osd-image.",
+  "audit": {
+    "stock_reads": [
+      {"data": "FM_snap_font_pixels", "reader": "stock_copy_forward_read_8"},
+      {"data": "FM_snap_font_pixels", "reader": "stock_copy_forward_read_4"},
+      {"data": "snap_px_icon_cyan", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_icon_ink", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_icon_white", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_row_cyan", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_row_cyan", "reader": "stock_copy_forward_read_byte"},
+      {"data": "snap_px_row_dark", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_row_dark", "reader": "stock_copy_forward_read_byte"},
+      {"data": "snap_px_row_red", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_row_red", "reader": "stock_copy_forward_read_byte"},
+      {"data": "snap_px_tri_filled", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_tri_filled", "reader": "stock_copy_forward_read_byte"},
+      {"data": "snap_px_tri_filled", "reader": "stock_copy_forward_read_4"},
+      {"data": "snap_px_tri_hollow", "reader": "stock_copy_forward_read_8"},
+      {"data": "snap_px_tri_hollow", "reader": "stock_copy_forward_read_byte"},
+      {"data": "snap_px_tri_hollow", "reader": "stock_copy_forward_read_4"}
+    ]
+  }
+}

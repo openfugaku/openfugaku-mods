@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "compositor_render_state_requested_source": {
+      "symbol": "render_state",
+      "value": 124,
+      "kind": "stock-layout"
+    },
+    "compositor_render_state_display_waiters": {
+      "symbol": "render_state",
+      "value": 280,
+      "kind": "stock-layout"
+    },
+    "compositor_render_state_display_waiters_second": {
+      "symbol": "render_state",
+      "value": 284,
+      "kind": "stock-layout"
+    },
+    "compositor_display_context_selection_option": {
+      "symbol": "display_context_selection",
+      "value": 1,
+      "kind": "stock-layout"
+    },
+    "compositor_kernel1_interrupt_nesting": {
+      "symbol": "kernel1_interrupt_nesting",
+      "value": 0,
+      "kind": "stock-address"
+    }
+  }
+}

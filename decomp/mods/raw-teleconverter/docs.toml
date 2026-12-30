@@ -1,0 +1,10 @@
+manual_page = 'the-digital-teleconverter'
+
+[[feature]]
+id = 'raw_teleconverter'
+name = 'RAW Teleconverter'
+group = 'photography'
+order = 46
+icon = 'raw-tele'
+where = 'digital_tele_conv'
+summary = 'Use the digital teleconverter with RAW and RAW+JPEG pictures.'

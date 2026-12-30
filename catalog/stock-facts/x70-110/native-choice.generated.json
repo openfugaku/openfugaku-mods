@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "firmware_id": "x70-110",
+ "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+ "analysis_snapshot_sha256": "88619b64d7a3b77eb338e4cd9eb562cfb46b71b100c9e0f735f7e0b5314361a1",
+ "functions": {
+  "menu_cursor_dispatch_event": {
+   "entry": 16104288,
+   "ranges": [
+    [
+     16104288,
+     16104332
+    ],
+    [
+     16104632,
+     16105844
+    ]
+   ]
+  },
+  "menu_cursor_change_level": {
+   "entry": 16106712,
+   "ranges": [
+    [
+     16106712,
+     16107088
+    ]
+   ]
+  },
+  "ui_menu_update_input_state": {
+   "entry": 17328776,
+   "ranges": [
+    [
+     17328776,
+     17328804
+    ],
+    [
+     17328880,
+     17329360
+    ],
+    [
+     17329632,
+     17329860
+    ]
+   ]
+  },
+  "ui_input_swap_state": {
+   "entry": 9448120,
+   "ranges": [
+    [
+     9448120,
+     9448180
+    ]
+   ]
+  }
+ },
+ "calls": {
+  "menu_cursor_dispatch_event": [
+   16104836,
+   16104940
+  ],
+  "menu_cursor_change_level": [
+   16107052
+  ],
+  "ui_menu_update_input_state": [
+   17328884,
+   17328908,
+   17329072,
+   17329096,
+   17329132,
+   17329156,
+   17329168,
+   17329192,
+   17329336,
+   17329644,
+   17329668,
+   17329696,
+   17329720,
+   17329740,
+   17329768,
+   17329792,
+   17329828,
+   17329852
+  ]
+ }
+}

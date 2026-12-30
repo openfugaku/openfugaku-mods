@@ -1,0 +1,7 @@
+{
+  "photo_send_pieces": {
+    "sources": ["pieces.c", "../photo_send.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

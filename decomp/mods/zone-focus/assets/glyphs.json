@@ -1,0 +1,174 @@
+{
+ "height": 20,
+ "width": 286,
+ "glyphs": [
+  {
+   "ch": "0",
+   "x": 0,
+   "width": 10,
+   "advance": 12
+  },
+  {
+   "ch": "1",
+   "x": 11,
+   "width": 6,
+   "advance": 8
+  },
+  {
+   "ch": "2",
+   "x": 18,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "3",
+   "x": 28,
+   "width": 10,
+   "advance": 12
+  },
+  {
+   "ch": "4",
+   "x": 39,
+   "width": 10,
+   "advance": 12
+  },
+  {
+   "ch": "5",
+   "x": 50,
+   "width": 10,
+   "advance": 12
+  },
+  {
+   "ch": "6",
+   "x": 61,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "7",
+   "x": 71,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "8",
+   "x": 81,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "9",
+   "x": 91,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": ".",
+   "x": 101,
+   "width": 3,
+   "advance": 5
+  },
+  {
+   "ch": "m",
+   "x": 105,
+   "width": 14,
+   "advance": 16
+  },
+  {
+   "ch": "f",
+   "x": 120,
+   "width": 5,
+   "advance": 7
+  },
+  {
+   "ch": "t",
+   "x": 126,
+   "width": 5,
+   "advance": 7
+  },
+  {
+   "ch": "H",
+   "x": 132,
+   "width": 11,
+   "advance": 13
+  },
+  {
+   "ch": "Y",
+   "x": 144,
+   "width": 12,
+   "advance": 14
+  },
+  {
+   "ch": "P",
+   "x": 157,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "E",
+   "x": 167,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "R",
+   "x": 177,
+   "width": 10,
+   "advance": 12
+  },
+  {
+   "ch": "F",
+   "x": 188,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "O",
+   "x": 198,
+   "width": 12,
+   "advance": 14
+  },
+  {
+   "ch": "C",
+   "x": 211,
+   "width": 12,
+   "advance": 14
+  },
+  {
+   "ch": "A",
+   "x": 224,
+   "width": 12,
+   "advance": 14
+  },
+  {
+   "ch": "L",
+   "x": 237,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": ">",
+   "x": 247,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "-",
+   "x": 257,
+   "width": 9,
+   "advance": 11
+  },
+  {
+   "ch": "~",
+   "x": 267,
+   "width": 18,
+   "advance": 20
+  },
+  {
+   "ch": " ",
+   "x": 286,
+   "width": 0,
+   "advance": 6
+  }
+ ]
+}

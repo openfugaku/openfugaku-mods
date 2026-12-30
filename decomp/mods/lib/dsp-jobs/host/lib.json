@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Host dsp-jobs provider for contract tests: runs C references over modeled DSP memory, with a stock lock, a borrowed program slot, a completion signal and the faults a provider must survive.",
+  "prefix": "FM_DspJobs"
+}

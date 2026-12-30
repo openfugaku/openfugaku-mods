@@ -1,0 +1,38 @@
+{
+  "description": "SHOOTING MENU anchor of IMAGE QUALITY, its setting ID and row key on the selected body, and the ULTRAFINE rows of lib/ultrafine in stock's own IMAGE QUALITY lists.",
+  "sources": [
+    "exr2/rows.c"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu-shooting",
+    "resources",
+    "encoder"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/rows.c"
+    ],
+    "libs": [
+      "menu-stock-choices",
+      "menu-stock-choices/quality",
+      "xpp-icons/stock-feel",
+      "encoder",
+      "stock-display"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "xp4/rows.c"
+    ],
+    "libs": [
+      "menu-stock-choices",
+      "menu-stock-choices/quality",
+      "encoder"
+    ]
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

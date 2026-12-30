@@ -1,0 +1,44 @@
+{
+  "description": "Approved X70 color recipes for the four films carried by lib/films. Their shared metered tone is referenced from the independently approved X-E2S rows; by_firmware applies body-specific color overrides. A change to any recipe is a change of look and needs a new review. held_out bounds the ColorChecker dE2000 of the color mapping against each film's native X70 recipe (integer film stage, PROVIA-referenced inputs; measured 2026-11-07). Provenance: decomp/mods/film-sims/NOTES.md.",
+  "tone_reference_firmware": "xe2s-111",
+  "films": [
+    {"slug": "eterna", "value": 14,
+     "matrix": [1219, -100, -95, -28, 1196, -144, -43, -381, 1448], "chroma": [992, 44, 120, 838],
+     "still_pixel_max": 100},
+    {"slug": "bleach-bypass", "value": 16,
+     "matrix": [1125, -123, 22, 16, 1096, -88, -68, -113, 1205], "chroma": [622, 19, 130, 539],
+     "still_pixel_max": 80},
+    {"slug": "nostalgic-neg", "value": 17,
+     "matrix": [1513, -188, -205, -38, 1110, -26, -44, -398, 1464], "chroma": [1412, 140, -176, 1215],
+     "still_pixel_max": 112},
+    {"slug": "reala-ace", "value": 18,
+     "matrix": [1282, -239, -19, -3, 1148, -121, 91, -349, 1282], "chroma": [1202, -19, 167, 1381],
+     "still_pixel_max": 120}
+  ],
+  "held_out": [
+    {"slug": "astia", "value": 1, "colorchecker_de2000": {"mean": 1.3, "max": 4.2}},
+    {"slug": "velvia", "value": 3, "colorchecker_de2000": {"mean": 1.7, "max": 6.5}},
+    {"slug": "pro-neg-std", "value": 11, "colorchecker_de2000": {"mean": 1.7, "max": 4.2}},
+    {"slug": "pro-neg-hi", "value": 12, "colorchecker_de2000": {"mean": 1.2, "max": 3.3}}
+  ],
+  "by_firmware": {
+    "xe2s-111": [
+      {"slug": "eterna",
+       "matrix": [1218, -93, -101, -29, 1197, -144, -44, -376, 1444], "chroma": [993, 44, 120, 839],
+       "segments": [2, 2, 3, 4, 5, 5, 5, 6, 6],
+       "points": [112, 858, 1434, 1689, 2053, 2348, 2596, 3071, 3503, 3942, 4749, 5553, 6291, 7738, 8696, 9581, 10429, 11090, 11648, 12214, 12676, 13092, 13914, 14532, 15067, 15608, 16012, 16383]},
+      {"slug": "bleach-bypass",
+       "matrix": [1125, -118, 17, 15, 1097, -88, -69, -109, 1202], "chroma": [622, 19, 131, 539],
+       "segments": [2, 2, 3, 4, 5, 5, 5, 6, 6],
+       "points": [0, 599, 1010, 1160, 1393, 1592, 1760, 2093, 2493, 2875, 3619, 4822, 5880, 7843, 9160, 10359, 11501, 12332, 12945, 13567, 14010, 14349, 15027, 15387, 15690, 15947, 16290, 16383]},
+      {"slug": "nostalgic-neg",
+       "matrix": [1514, -182, -211, -39, 1111, -26, -46, -393, 1461], "chroma": [1412, 140, -176, 1217],
+       "segments": [2, 2, 3, 4, 5, 5, 5, 6, 6],
+       "points": [0, 302, 263, 696, 1012, 1353, 1894, 2763, 3136, 3695, 4688, 5531, 6222, 7578, 8469, 9436, 10330, 11052, 11589, 12161, 12600, 13016, 13839, 14421, 14987, 15508, 16094, 16383]},
+      {"slug": "reala-ace",
+       "matrix": [1281, -233, -24, -4, 1149, -121, 89, -344, 1279], "chroma": [1202, -19, 167, 1382],
+       "segments": [2, 2, 3, 4, 5, 5, 5, 6, 6],
+       "points": [0, 510, 704, 992, 1288, 1534, 1805, 2340, 2921, 3451, 4452, 5426, 6178, 7721, 8708, 9627, 10513, 11207, 11788, 12386, 12831, 13247, 14045, 14610, 15110, 15604, 16037, 16383]}
+    ]
+  }
+}

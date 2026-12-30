@@ -1,0 +1,7 @@
+{
+  "name": "software-nd",
+  "layer": "feature",
+  "description": "Electronic multi-frame long exposure with native image averaging and capture sequencing",
+  "feature": {"key": 280},
+  "flags": "-O2 -fomit-frame-pointer"
+}

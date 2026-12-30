@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: stock's idle UserComment row of the Exif IFD table, switched on while a feature has a comment.",
+  "stock_package": "target",
+  "events": [
+    "FM_UserCommentQuery"
+  ]
+}

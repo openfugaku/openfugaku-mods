@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "gfx100rf-114",
+  "model": "GFX100RF",
+  "model_slug": "gfx100rf",
+  "version": "1.14",
+  "generation": {
+    "sensor": "GFX 102MP CMOS II",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "ARMv8-A AArch64",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/gfx100rf/1.14/original/GXUP0008.DAT.zst",
+    "filename": "GXUP0008.DAT.zst",
+    "size": 47318054,
+    "sha256": "ea236469371a24b58c297d8f9f12447c2514ad47023c410c545df9bf5bfe9d1f",
+    "compression": "zstd",
+    "original": {
+      "filename": "GXUP0008.DAT",
+      "size": 106613548,
+      "sha256": "414a5ddec3c858c24e0193f0a1c0e7720b95dc6f7d47422b60030c06a165db84"
+    },
+    "url": "https://dl.fujifilm-x.com/support/firmware/gfx100rf-114-vwto1104/GXUP0008.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/gfx100rf/",
+    "downloaded_at": "2026-11-26",
+    "release_date": "2026-11-04",
+    "outer_type": 8
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-001402bc",
+        "dat_offset": "0x1402bc",
+        "packed_size": 1173679,
+        "decoded_size": 2141152,
+        "sha256": "31abf3f6e567bb4bbad4655e9517adeef5e99d6cec48c9deb29e39a8e3041106",
+        "header_word_bits": 64,
+        "base": "0x881000",
+        "initialized_size": "0x20b000",
+        "executable": true
+      },
+      {
+        "name": "stream-004402bc",
+        "dat_offset": "0x4402bc",
+        "packed_size": 4127,
+        "decoded_size": 18866,
+        "sha256": "2345d61291435b1e788dbf43451111af1285e0519553ac6bc4aad752e978b78b"
+      },
+      {
+        "name": "stream-008602bc",
+        "dat_offset": "0x8602bc",
+        "packed_size": 7553206,
+        "decoded_size": 27462872,
+        "sha256": "e2070f5bef7bfe91695457161a0942b67c8b3e9b6926bc4b2ff07a5eba49888a",
+        "header_word_bits": 64,
+        "base": "0x11c1000",
+        "initialized_size": "0xb31000",
+        "executable": true
+      },
+      {
+        "name": "stream-00fa02bc",
+        "dat_offset": "0xfa02bc",
+        "packed_size": 9817438,
+        "decoded_size": 22974464,
+        "sha256": "5663c0b6dc9bf3a5c0842a158677421c24631738c38e2ae92b3bc4faae685d47",
+        "header_word_bits": 64,
+        "base": "0x2be3000",
+        "initialized_size": "0x15e9000",
+        "executable": true
+      },
+      {
+        "name": "stream-019002bc",
+        "dat_offset": "0x19002bc",
+        "packed_size": 8168051,
+        "decoded_size": 16719872,
+        "sha256": "2e65dc8ee65e8a2efb3b172c24fd0cc785c5414f0df437e45c0fd2b91bfd437d",
+        "verification_base": "0x5ea3000"
+      },
+      {
+        "name": "stream-02a002bc",
+        "dat_offset": "0x2a002bc",
+        "packed_size": 4843322,
+        "decoded_size": 8934040,
+        "sha256": "d25035a04c5f167d63ef0f2e9e2671b42b5b576006564cc2d73135c0367b1284"
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "loader-000c02bc",
+        "method": "inner-header",
+        "dat_offset": "0xc02bc",
+        "size": "0x1e2c0",
+        "base": "0x81000",
+        "header_word_bits": 64,
+        "entry_point": "0x99190",
+        "executable": true,
+        "sha256": "5575d75c31a2cb99d9d5d2a004c8469041948732bbac129939f10e836c7bde37"
+      },
+      {
+        "name": "boot-setup",
+        "method": "extent",
+        "dat_offset": "0xabc",
+        "size": "0x12000",
+        "base": "0xff800000",
+        "sha256": "0ea3101c62dbe75e11e789bea4fd700ccd8768d4ca1ed150083d55d46d089ef0",
+        "executable": true
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/gfx100rf-114",
+    "status_lamp": "firmware/gfx100rf/1.14/status-lamp.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null
+}

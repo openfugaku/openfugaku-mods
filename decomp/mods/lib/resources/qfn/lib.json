@@ -1,0 +1,29 @@
+{
+  "description": "Opt-in declaration-owned Q/Fn receiver and stock controller notifications; caller supplies target table binding and stable owner mappings.",
+  "sources": [
+    "../qfn_actions.c",
+    "../qfn_action.c",
+    "../qfn.c",
+    "../qfn_catalog.c",
+    "../qfn_catalog_boot.c",
+    "../qfn_context.c",
+    "function_slots.c"
+  ],
+  "flags": "-Os",
+  "libs": [
+    "event",
+    "resources/settings",
+    "resources/choice-text",
+    "actions",
+    "settings",
+    "resources/qfn-tables",
+    "resources/native-state",
+    "stock-settings/exr2"
+  ],
+  "aliases": {
+    "x70_qfn_stock_profile_mode": "ui_apply_record_profile_mode"
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

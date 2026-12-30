@@ -1,0 +1,15 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "xe2s-111-still-capture-inputs",
+  "configuration_id": "xe2s-111-driver",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "sensor_frame_clock": "sensor",
+        "face_result_profile": "empty"
+      }
+    }
+  }
+}

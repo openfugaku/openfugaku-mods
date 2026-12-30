@@ -1,0 +1,13 @@
+{
+  "description": "Registered stock-choice preference forwarding for checked X70/X-E2/X-E2S/X30 entry ABI (identical 16-byte forwarder).",  "sources": [
+    "preference.c",
+    "gate.S"
+  ],
+  "flags": "-foptimize-sibling-calls",
+  "architectures": [
+    "arm32"
+  ],
+  "symbols": [
+    "ui_setting_get_current_profile_value_forward"
+  ]
+}

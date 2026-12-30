@@ -1,0 +1,36 @@
+{
+  "description": "FUJIMOD SET-UP's BOOT SETUP job over sd-boot-v2-stage1-internal-flash-install's NAND bootloader; that mod links it.",
+  "libs": [
+    "fujimod-setup",
+    "fujimod-setup/backup",
+    "nand-backup",
+    "net-worker",
+    "work",
+    "lifetime",
+    "lifetime/work",
+    "stack-budget"
+  ],
+  "sources": [
+    "boot.c",
+    "worker.c"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": [
+      "boot.c",
+      "timer.c",
+      "no_writer.c"
+    ],
+    "libs": [
+      "fujimod-setup",
+      "fujimod-setup/backup",
+      "nand-backup",
+      "work",
+      "lifetime",
+      "lifetime/work"
+    ]
+  }
+}

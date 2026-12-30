@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: lib/glyphs' rasterizer (x70_glyphs_rasterizer) over stock's resident font, and the owner side of a cache filled from it: pages the owner gives (fewer than lib/glyphs' eight, the others absent), the cache emptied when stock's font changes with the camera's language, missing glyphs drawn in batches per size, and a full cache emptied once and filled again.",
+  "prefix": "FM_StockResources",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

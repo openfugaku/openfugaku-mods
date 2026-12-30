@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "lib/settings' JSON document workspace in the SD card target's bulk data region; header only."
+}

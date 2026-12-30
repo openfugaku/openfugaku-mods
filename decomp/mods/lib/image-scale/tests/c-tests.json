@@ -1,0 +1,1 @@
+{"image_scale_jobs": {"sources": ["jobs.c", "../image_scale.c"], "includes": ["../include"], "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]}}

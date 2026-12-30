@@ -1,0 +1,9 @@
+{
+  "name": "digital-crop",
+  "layer": "feature",
+  "description": "DIGITAL CROP: a centered 1.25x-2.00x JPEG crop at its own resolution, each choice labeled with the attached lens's 35 mm-equivalent focal length",
+  "feature": {"key": 4262},
+  "configurable": {
+    "FM_DIGITAL_CROP": {"values": [0, 1, 2, 3, 4], "default": 0}
+  }
+}

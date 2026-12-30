@@ -1,0 +1,15 @@
+{
+  "layer": "implementation",
+  "description": "XP4 reservation from the stock graphics pool, subdivided by the shared first-fit arena.",
+  "stock_package": "target",
+  "owns_stock": [
+    "graphics_pool_allocate_raw",
+    "graphics_pool_release"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "target_fields": [
+    "pool_base",
+    "pool_semaphore",
+    "pool_reservation"
+  ]
+}

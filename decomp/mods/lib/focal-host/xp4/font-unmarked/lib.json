@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Bodies whose stock font calls are not marked: the glyph job starts at once",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

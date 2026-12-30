@@ -1,0 +1,150 @@
+{
+  "name": "xe2s-111",
+  "firmware": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "camera_mode_offset": "0xbd3c",
+  "camera_previous_mode_offset": "0xbd40",
+  "camera_mode_store_coverage": 1,
+  "camera_record_transition_offset": "0x30",
+  "camera_rec_mode": 3,
+  "camera_record_transition": 1,
+  "sd_card_detect_state_address": "0x00b84a91",
+  "sd_card_identity_address": "0x40d2fd00",
+  "lens_no_scale_key": "0x3e0009",
+  "lens_no_scale_key_loads": [
+    "0x009f6f0c",
+    "0xe3a00009",
+    "0x009f6f10",
+    "0xe340003e"
+  ],
+  "library_wiring": "xe2s-111",
+  "settings_processor": "exr2",
+  "stock_units": [
+    "main",
+    "overlay48",
+    "overlay4a",
+    "overlay4b",
+    "kernel0",
+    "kernel1"
+  ],
+  "symbol_map": "firmware/x-e2s/1.11/facts.json",
+  "layout_map": "firmware/x-e2s/1.11/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x390000",
+      "size": "0x270000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "spill_regions": [
+    {
+      "name": "cache-high",
+      "address": "0x1f60000",
+      "size": "0xa0000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    },
+    {
+      "name": "cache-pre-text",
+      "address": "0x2488000",
+      "size": "0xe0000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    }
+  ],
+  "bss_clears": [
+    {
+      "start": "0xbfc920",
+      "end": "0xf79620"
+    },
+    {
+      "start": "0x1543fc0",
+      "end": "0x19bca40"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x01f60000",
+  "memory_spare_end_0": "0x02000000",
+  "memory_spare_start_1": "0x02488000",
+  "memory_spare_end_1": "0x02568000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "flash_update": {
+    "format": "exr2-type4",
+    "alignment": 131072,
+    "preload_flash_offset": 44171264,
+    "preload_flash_capacity": 8912896,
+    "preload_units": [
+      5
+    ],
+    "preload": {
+      "call": 7556,
+      "expected_call": "0xeb00013b",
+      "section4_reader": 8824,
+      "block_reader": 8548,
+      "scratch": 1134313472
+    }
+  },
+  "interval_count_setting": "0x17e",
+  "interval_times_setting": "0x17b",
+  "custom_slot_live_profile": "7",
+  "custom_slot_current_selector": "8",
+  "kernel_tick_word_address": "0xfff004c4",
+  "lens_zoom_step_address": "0x00c79fb4",
+  "kernel0_irq_return_spsr_write": "0x00040360",
+  "kernel0_dispatch_return_spsr_write": "0x000438f4",
+  "kernel1_irq_return_spsr_write": "0x000d0360",
+  "kernel1_dispatch_return_spsr_write": "0x000d38f4",
+  "cpu_prefetch_abort_resume_return": "0x008a07ec",
+  "cpu_data_abort_resume_return": "0x008a08a0",
+  "cpu_finish_abort_status_write": "0x008a08b4",
+  "ui_timer_oneshot_id": "0x10f",
+  "ui_timer_late_release_table": "0x0",
+  "raf_tag_count": "10",
+  "still_plane_max_width": 4896,
+  "still_plane_max_height": 3264,
+  "still_plane_max_pitch": 9888,
+  "still_raf_preview_width": 1920,
+  "still_timer_reload": 30000,
+  "grain_large_taps": [
+    48,
+    42,
+    10,
+    250,
+    48,
+    48,
+    12,
+    237
+  ],
+  "still_encode_semaphore": 109,
+  "still_cont_mode_offset": 16,
+  "still_ccd_raw_offset": 108,
+  "matte_completion_handles": "0x0185bb08",
+  "matte_completion_notify": "0x011aaa4c",
+  "matte_canvas_max_bytes": "0x08000000",
+  "record_group_count": "0x5e",
+  "record_group_sets": "10",
+  "record_group_reservation_bytes": "26",
+  "record_group_reference_row": "201",
+  "record_dram_end": "0x20000000",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "raw_conversion_save_counter": "0xceca4c",
+  "generated_by": "tools.bringup.mod_target",
+  "af_meter_bucket_adapter": "native-normalized",
+  "drive_setting": "0x265",
+  "drive_ae_bkt_setting": "0x1d0",
+  "drive_iso_bkt_setting": "0x224",
+  "drive_wb_bkt_setting": "0x22b",
+  "drive_adv_setting": "0x272",
+  "drive_menu_root": "0x80"
+}

@@ -1,0 +1,90 @@
+{
+  "name": "clarity",
+  "description": "CLARITY (-5..+5, 0 default) in the SHOOTING MENU after NOISE REDUCTION: local midtone contrast on still JPEGs, after COLOR CHROME and GRAIN EFFECT, before HALATION",
+  "sources": [
+    "clarity.c"
+  ],
+  "flags": "-Os -std=gnu99",
+  "feature": {
+    "key": 35
+  },
+  "libs": [
+    "event",
+    "libc",
+    "settings",
+    "json",
+    "clarity",
+    "still-passes",
+    "actions",
+    "actions/still-effect-modes",
+    "menu-tree",
+    "menu-shooting",
+    "features",
+    "custom-settings",
+    "picture-metadata",
+    "makernote",
+    "menu-raw-conversion",
+    "raw-conversion-events",
+    "menu",
+    "resources",
+    "custom-setting-extras",
+    "custom-setting-extras/clarity"
+  ],
+  "xpp_targets": {
+    "xe3-132": {
+      "libs": [
+        "event",
+        "libc",
+        "settings",
+        "json",
+        "clarity",
+        "still-passes",
+        "actions",
+        "actions/still-effect-modes",
+        "menu",
+        "menu-shooting",
+        "custom-settings",
+        "xpp-settings",
+        "menu-tree",
+        "xpp-icons/stock-feel"
+      ],
+      "audit": {
+        "modes": [
+          "REC"
+        ],
+        "persistent_writes": []
+      }
+    },
+    "xt20-211": {
+      "libs": [
+        "event",
+        "libc",
+        "settings",
+        "json",
+        "clarity",
+        "still-passes",
+        "actions",
+        "actions/still-effect-modes",
+        "menu",
+        "menu-shooting",
+        "menu-tree",
+        "custom-settings",
+        "makernote",
+        "xpp-settings",
+        "xpp-icons/stock-feel"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ]
+      }
+    }
+  }
+}

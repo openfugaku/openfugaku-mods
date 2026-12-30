@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "bodies": {
+    "x70-110": {
+      "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+      "routines": {
+        "ui_restore_menu_setting_context": {
+          "entry": 17300952,
+          "ranges": [
+            [
+              17300952,
+              17300988
+            ],
+            [
+              17301056,
+              17301112
+            ],
+            [
+              17301708,
+              17302440
+            ]
+          ],
+          "sha256": "a3e77ecc8b0f3d23469720b3174c2ad8b37d1d068bec15950130147ae532d8b1"
+        },
+        "ui_input_set_record_mode": {
+          "entry": 9417172,
+          "ranges": [
+            [
+              9417172,
+              9417284
+            ]
+          ],
+          "sha256": "cf18ef0fb76ff51c745255c9fc0493356607e9287d71f3e79508f36c68122f6c"
+        }
+      }
+    },
+    "xe2-411": {
+      "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+      "routines": {
+        "ui_restore_menu_setting_context": {
+          "entry": 17387088,
+          "ranges": [
+            [
+              17387088,
+              17387124
+            ],
+            [
+              17387192,
+              17387248
+            ],
+            [
+              17387844,
+              17388584
+            ]
+          ],
+          "sha256": "68f7aa3853199814f25b3f64fa5ab0c08e1b5174cee2ef2971482eb0a87962d8"
+        },
+        "ui_input_set_record_mode": {
+          "entry": 9413860,
+          "ranges": [
+            [
+              9413860,
+              9413972
+            ]
+          ],
+          "sha256": "5aa7789e2746919e3e37cc4c4cb0abb92cbb97453f4ce93e9006efdd014d066b"
+        }
+      }
+    }
+  }
+}

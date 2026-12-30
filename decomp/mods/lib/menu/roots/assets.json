@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_roots",
+  "generate": [{"script": "generate.py", "target": true}]
+}

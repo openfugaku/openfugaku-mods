@@ -1,0 +1,7 @@
+{
+  "symbol": {
+    "sources": ["qrcode_test.c", "../qrcode.c", "../grid.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

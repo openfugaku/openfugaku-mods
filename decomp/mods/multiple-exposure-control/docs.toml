@@ -1,0 +1,16 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'multiple_exposure_control'
+menu = 'multiple_exposure_control_item'
+group = 'photography'
+order = 63
+icon = 'bracket'
+summary = 'MULTIPLE EXPOSURE of up to nine frames, combined ADDITIVE, AVERAGE, BRIGHT or DARK, as on the newer bodies.'
+[[feature.controls]]
+menu = 'multiple_exposure_control_item'
+choices = ['ADDITIVE', 'AVERAGE', 'BRIGHT', 'DARK']
+
+[[card]]
+menu = 'multiple_exposure_control_item'
+summary = 'Shown in MULTIPLE EXPOSURE drive. ADDITIVE adds the frames, AVERAGE averages them, BRIGHT keeps the brightest pixel and DARK the darkest. MENU/OK takes another frame, up to nine; LEFT (RETRY) retakes the last frame; DISP/BACK ends and saves.'

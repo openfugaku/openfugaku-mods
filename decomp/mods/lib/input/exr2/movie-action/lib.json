@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the resolved movie action in stock's priority queue, which bypasses the key filters.",
+  "prefix": "FM_InputMovieAction",
+  "stock_package": "target"
+}

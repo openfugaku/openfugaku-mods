@@ -1,0 +1,26 @@
+{
+  "layer": "pure",
+  "tests": [
+    "tests/test_allocators.py"
+  ],
+  "description": "Caller-owned device-memory and cached-memory allocator instances: patched OffsetAllocator and Espressif TLSF.",
+  "sources": [
+    "offset_allocator.c",
+    "fm_allocators.c",
+    "tlsf_hooks.c",
+    "upstream/tlsf/tlsf.c"
+  ],
+  "libs": [
+    "libc",
+    "compiler-runtime"
+  ],
+  "flags": "-std=gnu99 -Os",
+  "private_include_dirs": [
+    "private",
+    "upstream/tlsf/include"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

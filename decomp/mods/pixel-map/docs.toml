@@ -1,0 +1,18 @@
+manual_page = 'pixel-mapping'
+
+[[feature]]
+id = 'pixel_map'
+menu = 'pixel_map_item'
+group = 'photography'
+order = 40
+summary = 'Hide hot and stuck pixels in every photo, RAW and JPEG, from a list made with lens-cap test shots.'
+[[feature.controls]]
+menu = 'pixel_map_item'
+choices = ['OFF', 'ON']
+
+[[card]]
+menu = 'pixel_map_item'
+summary = 'Repair the pixels listed in FUJIMOD/HOTPIX.TXT on the memory card in each photo, with the same circuit the camera uses for its factory defect list.'
+[card.choices]
+'OFF' = 'Photos are saved as on an unmodified camera.'
+'ON' = 'Each listed pixel is replaced from its neighbors of the same color before the RAW and JPEG are saved.'

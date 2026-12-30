@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Pure AF Box Priority policy: the subject search box is the AF box itself in single point and zone AF. No firmware address, no I/O",
+  "flags": "-std=gnu99"
+}

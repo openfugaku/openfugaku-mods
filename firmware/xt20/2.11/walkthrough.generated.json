@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "firmware_id": "xt20-211",
+  "firmware_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+  "body_id": "xt20",
+  "implementations": {
+    "camera": "emulator.viewer.xpp.walkthrough:XppCamera",
+    "stock_menus": "emulator.viewer.xpp.stock_menus:stock_menus"
+  },
+  "guides": {
+    "bug-report": [
+      "decomp/mods/bug-report/walkthroughs",
+      "decomp/mods/bug-report/walkthroughs/bodies/xpp_report.py"
+    ],
+    "clarity": "decomp/mods/clarity/walkthroughs/bodies/xpp_capture.py",
+    "controls": "decomp/mods/controls/walkthroughs/dial_page.py",
+    "custom-settings-bkt": [
+      "decomp/mods/custom-settings-bkt/walkthroughs",
+      "decomp/mods/custom-settings-bkt/walkthroughs/bodies/xpp_slots.py"
+    ],
+    "eye-sensor-delay": "decomp/mods/eye-sensor-delay/walkthroughs/bodies/xpp_eye_sensor.py",
+    "focus-bkt": [
+      "decomp/mods/focus-bkt/walkthroughs",
+      "decomp/mods/focus-bkt/walkthroughs/bodies/xpp_setting.py"
+    ],
+    "menu-order-xpp": "decomp/mods/menu-order/xpp/walkthroughs/order.py",
+    "monochromatic-color": "decomp/mods/monochromatic-color/walkthroughs/bodies/xpp_toning.py",
+    "noise-reduction": [
+      "decomp/mods/noise-reduction/walkthroughs",
+      "decomp/mods/noise-reduction/walkthroughs/bodies/xpp_levels.py"
+    ],
+    "sd-autostart": "decomp/mods/sd-autostart/xpp/walkthroughs",
+    "snap-focus": [
+      "decomp/mods/snap-focus/walkthroughs/hero.py",
+      "decomp/mods/snap-focus/walkthroughs/bodies/xpp_distance.py"
+    ],
+    "tone-curve": "decomp/mods/tone-curve/walkthroughs/bodies/xpp"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xt20-211",
+    "overlays": []
+  },
+  "inputs": {
+    "roles": {
+      "fn": "fn1_button"
+    },
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "menu_ok": "EXE_M",
+      "up": "UP",
+      "down": "DOWN",
+      "right": "RIGHT"
+    },
+    "gpio": {
+      "shutter_half": [
+        0,
+        0
+      ],
+      "shutter_full": [
+        0,
+        1
+      ],
+      "playback": [
+        11,
+        5
+      ],
+      "focus": {
+        "mf": [
+          [
+            10,
+            9,
+            false
+          ],
+          [
+            10,
+            10,
+            true
+          ]
+        ],
+        "afs": [
+          [
+            10,
+            9,
+            true
+          ],
+          [
+            10,
+            10,
+            false
+          ]
+        ],
+        "afc": [
+          [
+            10,
+            9,
+            true
+          ],
+          [
+            10,
+            10,
+            true
+          ]
+        ]
+      }
+    },
+    "gpio_basis": "reviewed"
+  },
+  "native_menu": {
+    "raw_conversion": {
+      "playback_table": 53,
+      "conversion_row": 165,
+      "conversion_table": 264,
+      "film_row": 2,
+      "film_table": 371,
+      "preview_screen": 137,
+      "metadata_prepare_tables": 43168488
+    },
+    "settings": {
+      "36": {
+        "root_kind": 47,
+        "row_keys": [
+          123
+        ],
+        "table_id": 212
+      },
+      "50": {
+        "root_kind": 51,
+        "row_keys": [
+          112,
+          116
+        ],
+        "table_id": 326
+      },
+      "42": {
+        "root_kind": 46,
+        "row_keys": [
+          201
+        ],
+        "table_id": 188
+      },
+      "301": {
+        "root_kind": 51,
+        "row_keys": [
+          113,
+          232
+        ],
+        "table_id": 342
+      },
+      "452": {
+        "root_kind": 50,
+        "row_keys": [
+          138
+        ],
+        "table_id": 238
+      },
+      "458": {
+        "root_kind": 46,
+        "row_keys": [
+          63
+        ],
+        "table_id": 185
+      },
+      "468": {
+        "root_kind": 46,
+        "row_keys": [
+          24
+        ],
+        "table_id": 187
+      },
+      "480": {
+        "root_kind": 46,
+        "row_keys": [
+          25
+        ],
+        "table_id": 189
+      },
+      "538": {
+        "root_kind": 48,
+        "row_keys": [
+          45
+        ],
+        "table_id": 220
+      },
+      "544": {
+        "root_kind": 48,
+        "row_keys": [
+          0
+        ],
+        "table_id": 225
+      },
+      "1018": {
+        "root_kind": 49,
+        "row_keys": [
+          211
+        ],
+        "table_id": 229
+      },
+      "428": {
+        "root_kind": 46,
+        "row_keys": [
+          31
+        ],
+        "table_id": 190
+      }
+    },
+    "labels": {
+      "catalog_pointer": 43143096,
+      "basis": "reviewed"
+    }
+  },
+  "execution": {
+    "walkthrough_cpu_seconds": 900,
+    "max_render_instructions": 400000000,
+    "tab_press_instructions": 10000000,
+    "tab_press_basis": "reviewed"
+  },
+  "boot": {
+    "budget": 600000000
+  },
+  "modes": {
+    "record": 3
+  },
+  "observation": {
+    "marker_log": 17319160,
+    "live_view_marker": 33620992,
+    "shot_markers": [
+      318767104,
+      335544320
+    ],
+    "shutter_error": 30633717,
+    "notes": "reviewed",
+    "playback": {
+      "screen": {
+        "address": 35536988,
+        "width": 1
+      },
+      "page": {
+        "address": 35537016,
+        "width": 1
+      },
+      "info_screens": {
+        "UILIB_SUB_SCR_PLAYINFO": 228,
+        "UILIB_SUB_SCR_PLAYINFO2": 229
+      },
+      "basis": "reviewed",
+      "info_off_screen": 218,
+      "info_off_drawn": 220
+    },
+    "key_event": {
+      "address": 13160164,
+      "basis": "reviewed"
+    },
+    "fn_selector": 0
+  },
+  "camera_settings": {
+    "setup": "done",
+    "language": "en",
+    "film_simulation": "provia",
+    "white_balance": "auto"
+  },
+  "stock_budget": {
+    "guest_seconds": 120,
+    "host_cpu_seconds": 600,
+    "basis": "reviewed"
+  },
+  "addresses": {
+    "ui_shooting_menu_node": 15349988,
+    "ui_setup_menu_node": 15407192,
+    "ui_button_dial_menu_node": 15268112,
+    "ui_save_data_menu_node": 15428992,
+    "ui_image_size_fn_picker_node": 15223732,
+    "ui_jpeg_quality_fn_node": 15198212,
+    "ui_photometry_fn_picker_node": 15391248,
+    "ui_qfn_fn_assignment_node": 15399600,
+    "ui_qfn_fn_buttons_node": 15213476
+  }
+}

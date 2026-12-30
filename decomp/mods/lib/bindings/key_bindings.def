@@ -1,0 +1,10 @@
+/* Button choices that make a button act as another button of the body: its
+ * press goes on to stock as that button's key (FM_INPUT_KEY_TO_STOCK), so
+ * stock's own behavior for that key runs, AE/AF-LOCK MODE included. The saved
+ * name is "as_" and the control's catalog id; a body offers a choice only when
+ * its control catalog has that control and stock's own Fn list has no such
+ * function (gen_catalog.py offered_keys). */
+KEY_BINDING(AE_LOCK_BUTTON, "AE LOCK")
+KEY_BINDING(AF_LOCK_BUTTON, "AF LOCK")
+KEY_BINDING(AF_AE_LOCK_BUTTON, "AE/AF LOCK")
+KEY_BINDING(QUICK_MENU_BUTTON, "QUICK MENU")

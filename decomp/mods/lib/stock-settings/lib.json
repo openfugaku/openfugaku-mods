@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Read, apply, and observe stock camera settings through neutral references.",
+  "flags": "-std=gnu99"
+}

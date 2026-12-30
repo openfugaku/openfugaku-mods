@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "EXR II still JPEG encoding mechanisms.",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target",
+  "flags": "-Os",
+  "events": [
+    "FM_JpegScaleProposed"
+  ]
+}

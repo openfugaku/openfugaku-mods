@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_screen",
+  "generate": [{"script": "generate.py", "target": true}]
+}

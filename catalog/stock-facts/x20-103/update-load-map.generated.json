@@ -1,0 +1,815 @@
+{
+ "format_version": 2,
+ "firmware_id": "x20-103",
+ "firmware_sha256": "7e3dd41696b6ffbd02a8d4b6555eba766a4850b18cbc0f69939f6487d8e0914b",
+ "facts": {
+  "load_map": {
+   "value": {
+    "table_dat": 950876,
+    "table_address": 6406144,
+    "flash_dat_bias": 604,
+    "loader_dat": 33372,
+    "loader_size": 262144,
+    "units": [
+     {
+      "id": 0,
+      "descriptor_dat": 950940,
+      "address": 262144,
+      "declared_size": 55200,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "flash_offset": 294912,
+      "flash_size": 65536,
+      "source": {
+       "dat_offset": 295516,
+       "size": 55200,
+       "compression": "raw",
+       "decoded_size": 55200,
+       "sha256": "cba3a8dc5ffa4f11f2b42b454234a46a2421df0a5c55558b38469deef17e6c2c"
+      },
+      "entry": 262176,
+      "role": "kernel"
+     },
+     {
+      "id": 1,
+      "descriptor_dat": 950976,
+      "address": 851968,
+      "declared_size": 55136,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "flash_offset": 360448,
+      "flash_size": 65536,
+      "source": {
+       "dat_offset": 361052,
+       "size": 55136,
+       "compression": "raw",
+       "decoded_size": 55136,
+       "sha256": "157e570148b2d682bf3d7b3c6292a856f04be7ed35e8a5695002a5bc6fe9ef9c"
+      },
+      "entry": 852000,
+      "role": "kernel"
+     },
+     {
+      "id": 2,
+      "descriptor_dat": 951012,
+      "address": 1245184,
+      "declared_size": 2312540,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "flash_offset": 9879552,
+      "flash_size": 2326528,
+      "source": {
+       "dat_offset": 9880156,
+       "size": 2312540,
+       "compression": "raw",
+       "decoded_size": 2312540,
+       "sha256": "7279a04cafc8f2500db38a4063a112acef8f7338547aad24a8fc5c8b2ae59fa3"
+      },
+      "role": "resident-module"
+     },
+     {
+      "id": 3,
+      "descriptor_dat": 951048,
+      "address": 3915776,
+      "declared_size": 490968,
+      "bss": 0,
+      "bss_size": 0,
+      "header_size": 0,
+      "flash_offset": 12419072,
+      "flash_size": 491520,
+      "source": {
+       "dat_offset": 12419676,
+       "size": 490968,
+       "compression": "raw",
+       "decoded_size": 490968,
+       "sha256": "16bfd6b080f699a3db17e7213d24a7f37fd600502dc5430d8feb5eb38eb70df8"
+      },
+      "role": "resident"
+     },
+     {
+      "id": 4,
+      "descriptor_dat": 951084,
+      "address": 6407168,
+      "declared_size": 2729416,
+      "bss": 9136544,
+      "bss_size": 2496640,
+      "header_size": 32,
+      "flash_offset": 966656,
+      "flash_size": 1376256,
+      "source": {
+       "dat_offset": 967260,
+       "size": 1376256,
+       "compression": "method4",
+       "decoded_size": 2729376,
+       "sha256": "113fbe8e40aa799ed4a87b2f4e62ae87c7919d4ffc6a64ba9256b7584b824b07"
+      },
+      "role": "resident",
+      "entry": 6903468
+     },
+     {
+      "id": 5,
+      "descriptor_dat": 951120,
+      "address": 15843872,
+      "declared_size": 4913280,
+      "bss": 22806528,
+      "bss_size": 2306528,
+      "header_size": 32,
+      "flash_offset": 2342912,
+      "flash_size": 2719744,
+      "source": {
+       "dat_offset": 2343516,
+       "size": 2719744,
+       "compression": "method4",
+       "decoded_size": 4913280,
+       "sha256": "532ce953fc16424a94ea4d8b5ac652d6f2f34833abf8346faa1f6eebe0858887"
+      },
+      "role": "resident",
+      "entry": 17500548
+     },
+     {
+      "id": 6,
+      "descriptor_dat": 951156,
+      "address": 20840448,
+      "declared_size": 4913280,
+      "bss": 22806528,
+      "bss_size": 2306528,
+      "header_size": 32,
+      "flash_offset": 5062656,
+      "flash_size": 1966080,
+      "source": {
+       "dat_offset": 5063260,
+       "size": 1966080,
+       "compression": "raw",
+       "decoded_size": 1966080,
+       "sha256": "edb37a149fdf69daa00572025dfdae3be65747348bcb0e893b7bcfe19c0041bf"
+      },
+      "role": "overlay-arena"
+     }
+    ],
+    "overlay_banks": [
+     {
+      "id": 0,
+      "address": 20840448,
+      "size": 704512,
+      "bss": 0,
+      "bss_size": 0,
+      "semaphore": 66,
+      "table_offset": 396,
+      "sha256": "0da0b86c2361bba19e1b920f449aee2fb1e9f80bf72553eb2790226bb0c2d2ed"
+     },
+     {
+      "id": 2,
+      "address": 21626880,
+      "size": 180928,
+      "bss": 0,
+      "bss_size": 0,
+      "semaphore": 68,
+      "table_offset": 420,
+      "sha256": "1a5a0c9040ba78a5aa10ab92d164def9697bcd2cb8319e9af4a1067d00dc11ac"
+     },
+     {
+      "id": 3,
+      "address": 21889024,
+      "size": 904000,
+      "bss": 0,
+      "bss_size": 0,
+      "semaphore": 69,
+      "table_offset": 444,
+      "sha256": "802358e3bb9601e0e261fb17f9df6516b85f43643b8ab30142953a946726edf1"
+     }
+    ]
+   },
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "flash_reads": {
+   "value": {
+    "status": "partial",
+    "reload_edits": [
+     {
+      "address": 6406152,
+      "old": 0,
+      "new": 1,
+      "what": "section table preloaded flag"
+     },
+     {
+      "address": 18284,
+      "old": 3959422872,
+      "new": 3810586624,
+      "what": "section table read 0x45d4"
+     },
+     {
+      "address": 17756,
+      "old": 3942646132,
+      "new": 3810586624,
+      "what": "kernel0 load 0x4b34"
+     },
+     {
+      "address": 17768,
+      "old": 3942646129,
+      "new": 3810586624,
+      "what": "kernel1 load 0x4b34"
+     },
+     {
+      "address": 17772,
+      "old": 3942646076,
+      "new": 3818913792,
+      "what": "section4 stream/decompress 0x4a64 -> mov r0,#0 (success)"
+     }
+    ],
+    "preloaded_readers": [
+     {
+      "entry": 6617052,
+      "load_instruction": 6617068,
+      "address": 6406152,
+      "width": 4,
+      "direct_call_sites": [
+       6903488,
+       6956552,
+       6956840
+      ]
+     }
+    ],
+    "internal_storage_redirect": null
+   },
+   "locator": "sd_boot.locate.exr2_reload_edits",
+   "emulator_confirmed": false
+  },
+  "handoff": {
+   "value": {
+    "status": "partial",
+    "strategy": "retain-stock-loader",
+    "entry": 0,
+    "branch": 16464,
+    "kernel_entry_pointer": 27488,
+    "application_entry_pointer": 27492,
+    "r1": null,
+    "kernels": [
+     {
+      "address": 262144,
+      "entry": 262176
+     },
+     {
+      "address": 851968,
+      "entry": 852000
+     }
+    ],
+    "application_entries": [
+     6903468,
+     17500548
+    ],
+    "boot_info": null,
+    "boot_reason": "computed by stock loader from external/retained inputs",
+    "secondary_release": "stock loader; exact release hardware remains unmodeled",
+    "mmu_cache": "stock loader CP15 setup retained; incoming ROM state unmeasured"
+   },
+   "locator": "sd_boot.locate.handoff_contract",
+   "emulator_confirmed": false
+  },
+  "loader_init": {
+   "value": {
+    "strategy": "retain-stock-loader",
+    "source": {
+     "dat_offset": 33372,
+     "size": 262144,
+     "compression": "raw",
+     "decoded_size": 262144,
+     "sha256": "07f971c7e884ffa63e916d0d519e1fff98c7a15de21b3b7e995f6a7d39d5a8c7"
+    },
+    "completeness": "Non-loading initialization is retained; its dependencies are not fully classified"
+   },
+   "locator": "sd_boot.locate.loader",
+   "emulator_confirmed": false
+  },
+  "integrity": {
+   "value": {
+    "update_sha256": "7e3dd41696b6ffbd02a8d4b6555eba766a4850b18cbc0f69939f6487d8e0914b",
+    "units": "decoded SHA-256 in load_map",
+    "stock_checks": "retained in stock loader",
+    "checks_complete": false
+   },
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "blank_storage": {
+   "value": null,
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "sd_packaging": {
+   "value": {
+    "header_parts": [
+     {
+      "dat_offset": 604,
+      "size": 1024
+     }
+    ],
+    "header_sha256": "e453161c5b9f55096b0a4bf8dbe4312340084e5429d5fb9ec2d5bb04607d8d82",
+    "header_words": [
+     {
+      "offset": 0,
+      "value": 16755285
+     },
+     {
+      "offset": 4,
+      "value": 19088743
+     },
+     {
+      "offset": 8,
+      "value": 2309737967
+     },
+     {
+      "offset": 24,
+      "value": 8
+     }
+    ],
+    "edits": [
+     {
+      "address": 16,
+      "old": 768,
+      "new": 769,
+      "what": "hold power while the ROM loads ffboot.bin"
+     }
+    ],
+    "header_filename": "ffsys.bin",
+    "image_filename": "ffboot.bin",
+    "entry": 0,
+    "load_address": 0
+   },
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "ram_plans": {
+   "value": {
+    "full": {
+     "size": 25113056,
+     "entry": 0,
+     "regions": [
+      {
+       "name": "loader+sync",
+       "address": 0,
+       "source": {
+        "dat_offset": 33372,
+        "size": 262144,
+        "compression": "raw",
+        "decoded_size": 262144,
+        "sha256": "07f971c7e884ffa63e916d0d519e1fff98c7a15de21b3b7e995f6a7d39d5a8c7"
+       }
+      },
+      {
+       "name": "section table",
+       "address": 6406144,
+       "source": {
+        "dat_offset": 950876,
+        "size": 1024,
+        "compression": "raw",
+        "decoded_size": 1024,
+        "sha256": "61b656424d5405075f31621c43964a2ae1a56afd75beab9f1821501fae3ff1b0"
+       }
+      },
+      {
+       "name": "kernel0",
+       "address": 262144,
+       "source": {
+        "dat_offset": 295516,
+        "size": 55200,
+        "compression": "raw",
+        "decoded_size": 55200,
+        "sha256": "cba3a8dc5ffa4f11f2b42b454234a46a2421df0a5c55558b38469deef17e6c2c"
+       }
+      },
+      {
+       "name": "kernel1",
+       "address": 851968,
+       "source": {
+        "dat_offset": 361052,
+        "size": 55136,
+        "compression": "raw",
+        "decoded_size": 55136,
+        "sha256": "157e570148b2d682bf3d7b3c6292a856f04be7ed35e8a5695002a5bc6fe9ef9c"
+       }
+      },
+      {
+       "name": "module2",
+       "address": 1245184,
+       "source": {
+        "dat_offset": 9880156,
+        "size": 2312540,
+        "compression": "raw",
+        "decoded_size": 2312540,
+        "sha256": "7279a04cafc8f2500db38a4063a112acef8f7338547aad24a8fc5c8b2ae59fa3"
+       }
+      },
+      {
+       "name": "resources3",
+       "address": 3915776,
+       "source": {
+        "dat_offset": 12419676,
+        "size": 490968,
+        "compression": "raw",
+        "decoded_size": 490968,
+        "sha256": "16bfd6b080f699a3db17e7213d24a7f37fd600502dc5430d8feb5eb38eb70df8"
+       }
+      },
+      {
+       "name": "section4",
+       "address": 6407168,
+       "source": {
+        "dat_offset": 967260,
+        "size": 1376256,
+        "compression": "method4",
+        "decoded_size": 2729376,
+        "sha256": "113fbe8e40aa799ed4a87b2f4e62ae87c7919d4ffc6a64ba9256b7584b824b07"
+       }
+      },
+      {
+       "name": "section5",
+       "address": 15843872,
+       "source": {
+        "dat_offset": 2343516,
+        "size": 2719744,
+        "compression": "method4",
+        "decoded_size": 4913280,
+        "sha256": "532ce953fc16424a94ea4d8b5ac652d6f2f34833abf8346faa1f6eebe0858887"
+       }
+      },
+      {
+       "name": "overlays",
+       "address": 20840448,
+       "source": {
+        "dat_offset": 5063260,
+        "size": 1966080,
+        "compression": "raw",
+        "decoded_size": 1966080,
+        "sha256": "edb37a149fdf69daa00572025dfdae3be65747348bcb0e893b7bcfe19c0041bf"
+       }
+      }
+     ],
+     "bss": [
+      {
+       "name": "section4",
+       "address": 9136544,
+       "size": 2496640
+      },
+      {
+       "name": "section5",
+       "address": 22806528,
+       "size": 2306528
+      }
+     ],
+     "edits": [
+      {
+       "address": 6406152,
+       "old": 0,
+       "new": 1,
+       "what": "section table preloaded flag"
+      },
+      {
+       "address": 18284,
+       "old": 3959422872,
+       "new": 3810586624,
+       "what": "section table read 0x45d4"
+      },
+      {
+       "address": 17756,
+       "old": 3942646132,
+       "new": 3810586624,
+       "what": "kernel0 load 0x4b34"
+      },
+      {
+       "address": 17768,
+       "old": 3942646129,
+       "new": 3810586624,
+       "what": "kernel1 load 0x4b34"
+      },
+      {
+       "address": 17772,
+       "old": 3942646076,
+       "new": 3818913792,
+       "what": "section4 stream/decompress 0x4a64 -> mov r0,#0 (success)"
+      }
+     ]
+    },
+    "loader": {
+     "size": 262144,
+     "entry": 0,
+     "regions": [
+      {
+       "name": "loader+sync",
+       "address": 0,
+       "source": {
+        "dat_offset": 33372,
+        "size": 262144,
+        "compression": "raw",
+        "decoded_size": 262144,
+        "sha256": "07f971c7e884ffa63e916d0d519e1fff98c7a15de21b3b7e995f6a7d39d5a8c7"
+       }
+      }
+     ],
+     "bss": [],
+     "edits": []
+    }
+   },
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "qualification": {
+   "value": {
+    "accepted": false
+   },
+   "locator": "sd_boot.locate.locate",
+   "emulator_confirmed": false
+  },
+  "storage_redirect": {
+   "value": {
+    "abi": "block-offset",
+    "overrides": [
+     {
+      "address": 18500,
+      "implementation": "ram_loader_initialize",
+      "old": 3912058880
+     },
+     {
+      "address": 18516,
+      "implementation": "ram_ready",
+      "old": 3912058880
+     },
+     {
+      "address": 18536,
+      "implementation": "ram_loader_initialize",
+      "old": 3912058880
+     },
+     {
+      "address": 18764,
+      "implementation": "ram_loader_read",
+      "old": 3912058992
+     },
+     {
+      "address": 6954876,
+      "implementation": "ram_indexed_read",
+      "old": 3912059376,
+      "source_symbol": "storage_read_indexed",
+      "body_sha256": "3153e23021f2d0e23c632cc8befd9b16784010dd6d6e2939374b0329a15c988e"
+     },
+     {
+      "address": 6955332,
+      "implementation": "ram_app_initialize",
+      "old": 3912058928,
+      "source_symbol": "storage_initialize_controller",
+      "body_sha256": "f994724c1992e77f5aa3f04dd6bae9fc6415d4a81b21982d435ec86b5c5a26e8"
+     },
+     {
+      "address": 6954412,
+      "implementation": "ram_erase_blocks",
+      "old": 3912058992,
+      "source_symbol": "storage_erase_blocks",
+      "body_sha256": "12a17fe0bc86ddf8c635c99bb55be3afa1e40936bdd384ca51421f2261f3a909"
+     },
+     {
+      "address": 6954704,
+      "implementation": "ram_managed_write",
+      "old": 3912059376,
+      "source_symbol": "storage_write_bytes",
+      "body_sha256": "4cd4db88bf528c4127a3c441f23644722176a57bd59160871e79936441bd0a73"
+     },
+     {
+      "address": 6954248,
+      "implementation": "ram_write_blocks",
+      "old": 3912059120,
+      "source_symbol": "storage_write_blocks",
+      "body_sha256": "16b63cc66221ce07717e51fff5755913644e688a613531af0958ad259cb6e189"
+     },
+     {
+      "address": 6954096,
+      "implementation": "ram_read_blocks",
+      "old": 3912059120,
+      "source_symbol": "storage_read_blocks",
+      "body_sha256": "d337f81ab48d3d868a072f510ab1b498b21d3ea650e0ecb0f9922c78e243e6bc"
+     },
+     {
+      "address": 6954544,
+      "implementation": "ram_read_blocks",
+      "old": 3912059120,
+      "source_symbol": "storage_dma_blocks",
+      "body_sha256": "727d94f256325152b85fc2c7dcb78ca7864b23751eda763c33a6ce1380dcd798"
+     },
+     {
+      "address": 7251668,
+      "implementation": "ram_request_read",
+      "old": 3912060912,
+      "source_symbol": "nand_read_mapped_bytes_request",
+      "body_sha256": "02f1666f9048c95ad637162e6589d7f1147071948b7b1877511a53347fef7fcb"
+     },
+     {
+      "address": 7251352,
+      "implementation": "ram_request_write",
+      "old": 3912060912,
+      "source_symbol": "nand_write_mapped_bytes_request",
+      "body_sha256": "30096b4ee5f6cf8a32910e87343e392860688c976a63e15891e682ba0fc2621c"
+     },
+     {
+      "address": 7250032,
+      "implementation": "ram_build_map",
+      "old": 3912058992,
+      "source_symbol": "nand_build_block_map_request",
+      "body_sha256": "d54f140e0a9487f91918bbab46af401627b68089a0e34902f9099a3d5c445e06"
+     },
+     {
+      "address": 7249104,
+      "implementation": "ram_begin_request",
+      "old": 3912058880,
+      "source_symbol": "nand_configure_wait",
+      "body_sha256": "5d72e3b756ea1c6fa34c1e3e0352247d93d01972801b2f4470c60e3d204b200a"
+     },
+     {
+      "address": 7250540,
+      "implementation": "ram_request_read_blocks",
+      "old": 3912059120,
+      "source_symbol": "nand_read_mapped_blocks_request",
+      "body_sha256": "00642babf947694c6310c3032a0b9eadbd960da9e24406db1917f354386fee2a"
+     },
+     {
+      "address": 7250268,
+      "implementation": "ram_request_write_blocks",
+      "old": 3912059376,
+      "source_symbol": "nand_write_mapped_blocks_request",
+      "body_sha256": "a9ee97203c956607df479efa03541142acea2cfe54ae0227ab1fb35bc094cf80"
+     },
+     {
+      "address": 7250764,
+      "implementation": "ram_request_erase_blocks",
+      "old": 3912058992,
+      "source_symbol": "nand_erase_mapped_blocks_request",
+      "body_sha256": "5517150e1d47a43fd02693c199d3a7477826089af9484337fc78c231c666e565"
+     },
+     {
+      "address": 7251168,
+      "implementation": "ram_request_read_pages",
+      "old": 3912058928,
+      "source_symbol": "nand_read_mapped_blocks_default_request",
+      "body_sha256": "eedff13868bbc886d7a5a4948d2cef4f72eb5d51c9bd3b661044aa98dcf96647"
+     },
+     {
+      "address": 7250964,
+      "implementation": "ram_request_write_pages",
+      "old": 3912058928,
+      "source_symbol": "nand_write_mapped_blocks_default_request",
+      "body_sha256": "a19a77df6f02f5aa5bc6ff13a6a1e4c0961045a8242699489850b6d9a5232415"
+     },
+     {
+      "address": 7249168,
+      "implementation": "ram_ready",
+      "old": 3912058880,
+      "source_symbol": "nand_shutdown_if_initialized",
+      "body_sha256": "daf622c097cc70baf5766565bdad016278add46835b0eb81768655f0da7ac4fb"
+     },
+     {
+      "address": 7133620,
+      "implementation": "ram_ready",
+      "old": 3844976644,
+      "source_symbol": "nand_clear_trigger",
+      "body_sha256": "4bd75b3ac8e51ca3afe13f941714bda3f308d76fec40336ca52deceb44a8aac7"
+     },
+     {
+      "address": 7196672,
+      "implementation": "ram_ready",
+      "old": 3912058880,
+      "source_symbol": "nand_cancel_register_command",
+      "body_sha256": "7843829b7a5d447cbfad1336851c30372f6e89d75814b96d3fb3d6180fefc700"
+     }
+    ],
+    "bad_blocks_slot": 34868,
+    "bad_blocks_buffer": 27504,
+    "loader_block_bytes": 16384,
+    "loader_read": {
+     "address": 18764,
+     "block_bytes": 16384,
+     "remap": 18604,
+     "bad_block_count": 18728,
+     "submit": 22760,
+     "body_sha256": "44d162859b8b447f6973ee3c75180d4b44b6896f2d1b30ead0c505c7e30ea49c"
+    },
+    "app_state": 8644592,
+    "indexed_limit": 4096,
+    "default_map": {
+     "base": 3546,
+     "limit": 550,
+     "count": 470,
+     "workspace": 9593744
+    },
+    "handle_slots": 9441944,
+    "capture_metadata": {
+     "table": 18458724,
+     "sha256": "82e55f3b26aef4d17b8cfb1779d8e411dd759866f51945e11af3c72d9cc95329",
+     "allocation_stride": 15360,
+     "rows": [
+      {
+       "operation": 0,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 1,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 2,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 3,
+       "count": 96,
+       "captures": 262227936,
+       "work_pool": 263702496
+      },
+      {
+       "operation": 4,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 5,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 6,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 7,
+       "count": 11,
+       "captures": 196713792,
+       "work_pool": 196882752
+      },
+      {
+       "operation": 8,
+       "count": 12,
+       "captures": 203061280,
+       "work_pool": 203245600
+      },
+      {
+       "operation": 9,
+       "count": 31,
+       "captures": 193706496,
+       "work_pool": 194182656
+      },
+      {
+       "operation": 10,
+       "count": 201,
+       "captures": 191248896,
+       "work_pool": 194336256
+      },
+      {
+       "operation": 11,
+       "count": 32,
+       "captures": 263669728,
+       "work_pool": 264161248
+      },
+      {
+       "operation": 255,
+       "count": 12,
+       "captures": 203061280,
+       "work_pool": 203245600
+      }
+     ]
+    },
+    "page_bytes": 512,
+    "page_geometry": {
+     "table": 8652148,
+     "index": 2,
+     "page_bytes": 512,
+     "pages_per_block": 32,
+     "block_bytes": 16384,
+     "record_sha256": "fbc5271b8e2e4debeccc78a63927bb33a7d25575f72a76c9a5102c6b811fdb7f"
+    },
+    "app_block_shift": 14,
+    "managed_address": 402653184,
+    "code_address": 4456448,
+    "code_size": 65536,
+    "firmware_address": 268435456,
+    "firmware_capacity": 134217728,
+    "managed_size": 134217728,
+    "stage": "loader-and-application",
+    "initial_runnable_cores": [
+     0
+    ],
+    "source_aperture": 0
+   },
+   "locator": "sd_boot.storage.locate",
+   "emulator_confirmed": false
+  }
+ }
+}

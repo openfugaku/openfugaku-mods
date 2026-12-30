@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Full-width 3:2 movie readouts stock does not record.",
+  "prefix": "FM_MovieReadout"
+}

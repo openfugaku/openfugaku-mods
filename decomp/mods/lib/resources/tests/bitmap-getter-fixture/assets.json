@@ -1,0 +1,1 @@
+{"prefix":"bitmap_getter_fixture","generate":[{"script":"../bitmap-fixture/generate.py","ninja_plan":"asset_inputs.py"}]}

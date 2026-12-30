@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "No focus preset mark on a body that does not report the lens position."
+}

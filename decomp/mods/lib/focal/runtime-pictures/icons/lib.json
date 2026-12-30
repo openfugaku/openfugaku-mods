@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Artwork for the pictures frames provider from the project's own icons: the icons a layout draws are rasterized on the camera (lib/icons) into one alpha atlas page",
+  "prefix": "Focal_RuntimePicturesIcons",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

@@ -1,0 +1,35 @@
+{
+  "description": "X-E5: a selected proportion taken through stock's own still aspect, in its lists, popup, tables and bright frame. It joins parts of stock-settings, picture-shape, stock-display and stock-resources.",
+  "architectures": [
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only -Oz"
+  },
+  "sources": [],
+  "aarch64": {
+    "sources": [
+      "stock_aspect.c",
+      "request.c"
+    ],
+    "libs": [
+      "stock-settings",
+      "picture-shape",
+      "picture-shape/xp5/stock-aspect",
+      "tasks",
+      "settings",
+      "event",
+      "stock-settings/xp5/aspect-access",
+      "stock-settings/xp5/aspect-lists",
+      "picture-shape/xp5/aspect-tables",
+      "picture-shape/xp5/aspect-popup",
+      "picture-shape/xp5/aspect-bright-frame",
+      "stock-resources/xp5/artwork",
+      "picture-shape/xp5/aspect-artwork",
+      "stock-display/xp5/items",
+      "features",
+      "menu/xp5-registry",
+      "menu/choices-binding"
+    ]
+  }
+}

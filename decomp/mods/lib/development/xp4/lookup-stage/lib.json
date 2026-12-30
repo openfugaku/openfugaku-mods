@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Colour lookup stage fed by a table request (located on the X-Pro3 2.00): a requested 16x16x16 table in place of the bank's identity for stills and live view.",
+  "prefix": "FM_Development",
+  "stock_package": "target"
+}

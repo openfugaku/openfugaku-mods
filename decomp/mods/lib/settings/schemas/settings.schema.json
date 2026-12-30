@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "lut": {"$ref": "lut.schema.json"},
+    "playback_buttons": {"$ref": "playback_buttons.schema.json"},
+    "hide_films": {"$ref": "hide_films.schema.json"},
+    "stock_choices": {
+      "$ref": "stock_choice_storage.schema.json"
+    },
+    "f_log": {
+      "$ref": "f_log.schema.json"
+    },
+    "movie": {
+      "$ref": "movie.schema.json"
+    },
+    "awb_priority": {"$ref": "awb_priority.schema.json"},
+    "subject_zoom": {
+      "$ref": "subject_zoom.schema.json"
+    },
+    "snap_focus": {
+      "$ref": "snap_focus.schema.json"
+    },
+    "hdmi": {
+      "$ref": "hdmi.schema.json"
+    },
+    "controls": {
+      "$ref": "controls.schema.json"
+    },
+    "menu": {
+      "$ref": "menu.schema.json"
+    },
+    "my_menu": {
+      "$ref": "my_menu.schema.json"
+    },
+    "animations": {"$ref": "animations.schema.json"},
+    "recipe_editor": {"$ref": "recipe_editor.schema.json"},
+    "owner": {"$ref": "owner.schema.json"},
+    "ui": {
+      "$ref": "ui.schema.json"
+    },
+    "opacity": {
+      "$ref": "opacity.schema.json"
+    },
+    "grain": {
+      "$ref": "grain.schema.json"
+    },
+    "screen": {
+      "$ref": "screen.schema.json"
+    },
+    "save_data": {
+      "$ref": "save_data.schema.json"
+    },
+    "recipes": {
+      "$ref": "recipes.schema.json"
+    },
+    "custom_settings_bkt": {
+      "$ref": "custom_settings_bkt.schema.json"
+    },
+    "wb_shift_slots": {
+      "$ref": "wb_shift_slots.schema.json"
+    },
+    "recipe_exif": {"$ref": "recipe_exif.schema.json"},
+    "card_activity_lamp": {"$ref": "card_activity_lamp.schema.json"},
+    "film_icons": {"$ref": "film_icons.schema.json"},
+    "dev_tools": {
+      "$ref": "dev_tools.schema.json"
+    },
+    "bug_report": {
+      "$ref": "bug_report.schema.json"
+    },
+    "software_nd": {
+      "$ref": "software_nd.schema.json"
+    },
+    "teleconverter": {
+      "$ref": "teleconverter.schema.json"
+    },
+    "updates": {"$ref": "updates.schema.json"},
+    "selphy": {"$ref": "selphy.schema.json"},
+    "appearance": {"$ref": "appearance.schema.json"}
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

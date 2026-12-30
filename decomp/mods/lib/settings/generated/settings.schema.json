@@ -1,0 +1,4805 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "lut": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "string",
+          "maxLength": 19,
+          "default": ""
+        },
+        "held": {
+          "type": "string",
+          "maxLength": 19,
+          "default": ""
+        },
+        "preview": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "full"
+          ],
+          "default": "full"
+        },
+        "still_max": {
+          "type": "boolean",
+          "default": false
+        },
+        "opacity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 100
+        },
+        "slots": {
+          "type": "array",
+          "maxItems": 7,
+          "items": {
+            "type": "string",
+            "maxLength": 19,
+            "default": ""
+          }
+        },
+        "slot_opacity": {
+          "type": "array",
+          "maxItems": 7,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "default": 100
+          }
+        },
+        "per_lut_opacity": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "maxLength": 22,
+            "default": ""
+          }
+        }
+      }
+    },
+    "playback_buttons": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bluetooth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "default": 255
+        }
+      }
+    },
+    "hide_films": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hidden": {
+          "type": "array",
+          "maxItems": 14,
+          "default": [],
+          "items": {
+            "type": "string",
+            "enum": [
+              "provia",
+              "velvia",
+              "astia",
+              "classic_chrome",
+              "reala_ace",
+              "pro_neg_hi",
+              "pro_neg_std",
+              "classic_neg",
+              "nostalgic_neg",
+              "eterna",
+              "eterna_bleach_bypass",
+              "acros",
+              "monochrome",
+              "sepia"
+            ]
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "stock_choices": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "current": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c1": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c2": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c3": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c4": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c5": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c6": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "c7": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array",
+              "maxItems": 16,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting"
+                ],
+                "properties": {
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 31
+                  },
+                  "value": {
+                    "type": "string",
+                    "maxLength": 31,
+                    "default": ""
+                  },
+                  "stock": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535,
+                    "default": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "f_log": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "recording": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "movie": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "film_simulation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 63,
+          "default": "same_as_stills"
+        }
+      }
+    },
+    "awb_priority": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "white",
+            "ambience"
+          ],
+          "default": "auto"
+        }
+      }
+    },
+    "subject_zoom": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "zoom": {
+          "type": "string",
+          "enum": [
+            "off",
+            "press"
+          ],
+          "default": "press"
+        }
+      }
+    },
+    "snap_focus": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "distance_m": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 1,
+          "description": "Focus distance in meters; zero means infinity."
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "hyperfocal": {
+          "type": "boolean",
+          "default": false,
+          "description": "Snap to the hyperfocal distance of the current aperture instead of distance_m."
+        }
+      }
+    },
+    "hdmi": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "behavior": {
+          "type": "string",
+          "enum": [
+            "stock",
+            "modded"
+          ],
+          "default": "modded"
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "function": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fn1": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn2": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn3": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn4": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn5": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "selector_up": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "selector_left": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "selector_right": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "selector_down": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn6": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn7": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "fn8": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "ae_af_l": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "t_fn1": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "t_fn2": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "t_fn3": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "t_fn4": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "ae_lock_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "af_on_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "q_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "iso_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "wb_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "rec_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "view_mode_button": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            }
+          }
+        },
+        "dial": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "exposure_compensation_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "drive_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 10,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "command_control": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                }
+              }
+            },
+            "control_ring": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                }
+              }
+            },
+            "auto_mode_selector_lever": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "shutter_speed_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 17,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "aperture_ring": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "focus_mode_selector": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "af_ae_lock_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "snap_focus"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "ae_lock_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "af_lock_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "fn1_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "delete_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "selector_up_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "selector_right_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "selector_down_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "selector_left_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "drive_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "quick_menu_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "command_control_press": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "sensitivity_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 23,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "metering_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "positions": {
+                  "type": "array",
+                  "maxItems": 4,
+                  "items": {
+                    "type": "string",
+                    "maxLength": 63,
+                    "default": ""
+                  }
+                }
+              }
+            },
+            "fn2_button": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "focus_stick_press": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "hold_ms": {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 2000,
+              "default": 400
+            },
+            "double_tap_ms": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000,
+              "default": 300
+            },
+            "command_dial": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                }
+              }
+            },
+            "command_dial_press": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "stock",
+                    "af_mode",
+                    "aperture",
+                    "drange",
+                    "drive",
+                    "exposure_compensation",
+                    "facedetect",
+                    "film_simulation",
+                    "flash",
+                    "flash_com",
+                    "focus_mode",
+                    "highlight",
+                    "iso",
+                    "mf_assist_and_peaking",
+                    "nr",
+                    "photometrymode",
+                    "pixel",
+                    "quality",
+                    "rec_adv_mode_filter",
+                    "selftimer",
+                    "shadow",
+                    "sharpness",
+                    "shutter_speed",
+                    "shutter_type",
+                    "stillcolor",
+                    "teleconverter",
+                    "wb_kelvin",
+                    "wb_tuning_b",
+                    "wb_tuning_r",
+                    "white_balance",
+                    "aspect_ratio",
+                    "digital_focal_length",
+                    "select_recipe",
+                    "set_hyperfocal",
+                    "snap_focus",
+                    "snap_focus_distance",
+                    "software_nd",
+                    "surround_view",
+                    "next_photometry",
+                    "next_framing_guideline",
+                    "raw_view",
+                    "as_ae_lock_button",
+                    "as_af_lock_button",
+                    "as_af_ae_lock_button",
+                    "as_quick_menu_button"
+                  ],
+                  "default": "stock"
+                },
+                "action_selected": {
+                  "type": "boolean",
+                  "default": false
+                }
+              }
+            },
+            "version": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3,
+              "default": 0
+            }
+          }
+        },
+        "quick_menu": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "1": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "2": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "3": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "4": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "5": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "6": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "7": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "8": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "9": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "10": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "11": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "12": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "13": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "14": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "15": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            },
+            "16": {
+              "type": "string",
+              "enum": [
+                "unset",
+                "af_mode",
+                "aperture",
+                "drange",
+                "drive",
+                "exposure_compensation",
+                "facedetect",
+                "film_simulation",
+                "flash",
+                "flash_com",
+                "focus_mode",
+                "highlight",
+                "iso",
+                "mf_assist_and_peaking",
+                "nr",
+                "photometrymode",
+                "pixel",
+                "quality",
+                "rec_adv_mode_filter",
+                "selftimer",
+                "shadow",
+                "sharpness",
+                "shutter_speed",
+                "shutter_type",
+                "stillcolor",
+                "teleconverter",
+                "wb_kelvin",
+                "wb_tuning_b",
+                "wb_tuning_r",
+                "white_balance",
+                "aspect_ratio",
+                "digital_focal_length",
+                "framing_guideline",
+                "raw_view",
+                "select_recipe",
+                "set_hyperfocal",
+                "snap_focus",
+                "snap_focus_distance",
+                "software_nd",
+                "surround_view",
+                "next_photometry",
+                "next_framing_guideline",
+                "quick_menu"
+              ],
+              "default": "unset"
+            }
+          }
+        }
+      }
+    },
+    "menu": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "stock",
+            "x100vi",
+            "cupertino",
+            "teenage",
+            "eva01",
+            "fujimod"
+          ],
+          "default": "fujimod"
+        },
+        "quick_start": {
+          "description": "QUICK START sleep window in minutes: 0 (OFF), 10 or 23; other values read as OFF",
+          "type": "integer",
+          "default": 0
+        }
+      }
+    },
+    "my_menu": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "position"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 63
+              },
+              "position": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              }
+            }
+          }
+        }
+      }
+    },
+    "animations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "recipe_editor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "divider": {
+          "type": "boolean",
+          "default": false
+        },
+        "separators": {
+          "type": "boolean",
+          "default": false
+        },
+        "rounded": {
+          "type": "boolean",
+          "default": true
+        },
+        "uppercase": {
+          "type": "boolean",
+          "default": false
+        },
+        "material": {
+          "type": "string",
+          "enum": [
+            "glass",
+            "high-contrast",
+            "fujimod"
+          ],
+          "default": "glass"
+        },
+        "glass_effects": {
+          "type": "boolean",
+          "default": true
+        },
+        "glass_opacity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 35
+        },
+        "glass_contrast": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 150,
+          "default": 60
+        },
+        "glass_lightness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 50
+        }
+      }
+    },
+    "owner": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "description": "The camera owner's name: the author of recipes made on this camera and the remixed_by of its remixes.",
+          "type": "string",
+          "maxLength": 63,
+          "default": ""
+        },
+        "url": {
+          "description": "The owner's web address, saved beside the name in recipes: author_url and remixed_by_url.",
+          "type": "string",
+          "maxLength": 63,
+          "default": ""
+        }
+      }
+    },
+    "ui": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "plugin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 31,
+          "default": "list"
+        },
+        "grouped_shooting_menu": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "opacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "menu": {
+          "type": "string",
+          "enum": [
+            "25%",
+            "50%",
+            "75%",
+            "100%",
+            "80%",
+            "85%",
+            "90%",
+            "95%"
+          ],
+          "default": "100%"
+        },
+        "indicators": {
+          "type": "string",
+          "enum": [
+            "0%",
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "default": "100%"
+        }
+      }
+    },
+    "grain": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "roughness": {
+          "type": "string",
+          "enum": [
+            "off",
+            "weak",
+            "strong",
+            "auto"
+          ],
+          "default": "off"
+        },
+        "size": {
+          "type": "string",
+          "enum": [
+            "small",
+            "large"
+          ],
+          "default": "small"
+        }
+      }
+    },
+    "screen": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "aspect_ratio": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 65535,
+              "default": 3
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 65535,
+              "default": 2
+            }
+          }
+        },
+        "custom_aspect_ratios": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 3
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 2
+              }
+            }
+          }
+        },
+        "disabled_aspect_ratios": {
+          "type": "array",
+          "maxItems": 17,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 3
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 2
+              }
+            }
+          }
+        },
+        "enabled_aspect_ratios": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "width": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 3
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535,
+                "default": 2
+              }
+            }
+          }
+        },
+        "surround": {
+          "type": "string",
+          "enum": [
+            "black",
+            "semi_transparent",
+            "line"
+          ],
+          "default": "black"
+        },
+        "desqueeze": {
+          "type": "string",
+          "enum": [
+            "off",
+            "1.25x",
+            "1.33x",
+            "1.5x",
+            "1.6x",
+            "1.8x",
+            "2x"
+          ],
+          "default": "off"
+        },
+        "desqueeze_jpeg": {
+          "type": "boolean",
+          "default": true
+        },
+        "framing_guideline": {
+          "type": "string",
+          "enum": [
+            "off",
+            "grid_9",
+            "hd",
+            "golden_ratio",
+            "golden_spiral_bottom_left",
+            "golden_spiral_bottom_right",
+            "golden_spiral_top_left",
+            "golden_spiral_top_right",
+            "dynamic_symmetry"
+          ],
+          "default": "off"
+        }
+      }
+    },
+    "save_data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "date_folders": {
+          "type": "boolean",
+          "default": false
+        },
+        "date_card_name": {
+          "type": "boolean",
+          "default": true
+        },
+        "rec_auto_send": {
+          "type": "boolean",
+          "default": true
+        },
+        "raw_crop_file": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "recipes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "active": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7,
+          "default": 0
+        },
+        "current": {
+          "description": "Filename of CURRENT; empty when none is selected.",
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "auto_update": {
+          "description": "AUTO-UPDATE CURRENT.",
+          "type": "boolean",
+          "default": false
+        },
+        "c1": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c2": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c3": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c4": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c5": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c6": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "c7": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "stock_imported": {
+          "type": "boolean",
+          "default": false,
+          "description": "The SD card's first complete catalog read has copied the camera's non-default C slots into CSETTING."
+        },
+        "names": {
+          "description": "Verified display names of the pinned files and CURRENT; labels only until the files are read again.",
+          "type": "array",
+          "maxItems": 8,
+          "default": [],
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "file": {
+                "type": "string",
+                "maxLength": 12,
+                "default": ""
+              },
+              "name": {
+                "type": "string",
+                "maxLength": 64,
+                "default": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    "custom_settings_bkt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "slot1": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        },
+        "slot2": {
+          "type": "string",
+          "maxLength": 12,
+          "default": ""
+        }
+      }
+    },
+    "wb_shift_slots": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "slots": {
+          "type": "array",
+          "maxItems": 7,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slot",
+              "red",
+              "blue"
+            ],
+            "properties": {
+              "slot": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7
+              },
+              "red": {
+                "type": "integer",
+                "minimum": -9,
+                "maximum": 9
+              },
+              "blue": {
+                "type": "integer",
+                "minimum": -9,
+                "maximum": 9
+              }
+            }
+          }
+        }
+      }
+    },
+    "recipe_exif": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "card_activity_lamp": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "film_icons": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "pack": {
+          "type": "string",
+          "enum": [
+            "stock",
+            "tiles",
+            "frames"
+          ],
+          "default": "stock"
+        }
+      }
+    },
+    "dev_tools": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "build_overlay": {
+          "type": "boolean",
+          "default": false
+        },
+        "overlay_rendering": {
+          "type": "string",
+          "enum": [
+            "compositor",
+            "copy",
+            "off"
+          ],
+          "default": "copy"
+        }
+      }
+    },
+    "bug_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "shortcut": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "software_nd": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "strength": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "nd2",
+            "nd4",
+            "nd8",
+            "nd16"
+          ],
+          "default": "auto"
+        },
+        "selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "teleconverter": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "focal_length": {
+          "type": "string",
+          "enum": [
+            "28mm",
+            "35mm",
+            "50mm"
+          ],
+          "default": "28mm"
+        },
+        "remember_zoom": {
+          "type": "boolean",
+          "default": false
+        },
+        "upscale_jpeg": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "updates": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "host": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 253,
+          "default": "fujimod.com"
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "default": 443
+        },
+        "last_checked": {
+          "description": "UTC seconds of the last completed update check; 0 when never checked",
+          "type": "integer",
+          "minimum": 0,
+          "default": 0
+        }
+      }
+    },
+    "selphy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ssid": {
+          "type": "string",
+          "maxLength": 32,
+          "default": ""
+        },
+        "printer_ip": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 15,
+          "default": "192.168.0.1"
+        }
+      }
+    },
+    "appearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rec": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11,
+          "default": 0
+        },
+        "setup": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11,
+          "default": 5
+        },
+        "play": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11,
+          "default": 3
+        },
+        "background": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 47,
+          "default": -1
+        },
+        "theme": {
+          "description": "THEME: the whole look of the Focal menus",
+          "type": "string",
+          "enum": [
+            "default",
+            "fuji_dark"
+          ],
+          "default": "default"
+        },
+        "text_size": {
+          "description": "TEXT SIZE of the Focal menus, playback and the RAW editor",
+          "type": "string",
+          "enum": [
+            "small",
+            "normal",
+            "large"
+          ],
+          "default": "normal"
+        }
+      }
+    }
+  }
+}

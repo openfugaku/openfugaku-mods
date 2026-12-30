@@ -1,0 +1,25 @@
+{
+ "firmware_id": "xe2s-111",
+ "source_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "check": {
+  "address": 9719332,
+  "size": 312,
+  "sha256": "c58d85e07e3583669fd07d87dccdbd9e01760ece380f2182f90f61255c8f5ce5"
+ },
+ "offset_load": 9719492,
+ "read_call": 9719500,
+ "read_target": 9739488,
+ "copy": {
+  "address": 10278492,
+  "size": 408,
+  "sha256": "5b043b04a71be3f2e379046c071b7d0548157e9a6fb2d0ffa0bd22f024ec8297"
+ },
+ "staging": 33030144,
+ "source": {
+  "dat_offset": 918108,
+  "size": 270336,
+  "compression": "raw",
+  "decoded_size": 270336,
+  "sha256": "04f59f9d7e151a28797deb428c8541fc3f6cce6a5d83cb9e1e42ed9f0e90d4ac"
+ }
+}

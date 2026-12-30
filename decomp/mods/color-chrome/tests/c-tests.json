@@ -1,0 +1,122 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "color_chrome_settings": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/color-chrome/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-misleading-indentation",
+        "-Wno-unused-function",
+        "-DA7_CARD_TARGET=1"
+      ]
+    }
+  },
+  "color_chrome_settings_stock_effect": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/color-chrome/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/xpp/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DXP4_TARGET=1"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-misleading-indentation",
+        "-Wno-unused-function",
+        "-DXP4_TARGET=1",
+        "-DA7_CARD_TARGET=1"
+      ]
+    }
+  },
+  "color_chrome_look": {
+    "sources": [
+      "look.c"
+    ],
+    "includes": [
+      "../../lib/event/include",
+      "../../lib/color-chrome/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "color_chrome_look_of_the_film": {
+    "sources": [
+      "look.c"
+    ],
+    "includes": [
+      "../../lib/event/include",
+      "../../lib/color-chrome/include",
+      "../../lib/look-order/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/xpp/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_STILL_FILM_LOOKS=1"
+    ]
+  }
+}

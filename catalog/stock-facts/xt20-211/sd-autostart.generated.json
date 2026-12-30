@@ -1,0 +1,118 @@
+{
+ "kind": "xpp-sd-autostart",
+ "format_version": 1,
+ "firmware_id": "xt20-211",
+ "source_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+ "rom_sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6",
+ "block": {
+  "mapped_address": 4026531840,
+  "size": 131072,
+  "active_size": 2976,
+  "active_sha256": "e85ef029163d61621ead0d28bec0e72b1db041f54c6ce8db6b5ab2734bfab46e",
+  "redirect_offset": 472,
+  "stub_offset": 4096,
+  "stub_max_size": 8192,
+  "redirect_kind": "copy-loop",
+  "stage2_copy": {
+   "source": 4026662912,
+   "destination": 0,
+   "size": 65536
+  },
+  "legacy_redirect": {
+   "offset": 44,
+   "stock_word": 3942645859,
+   "patched_word": 3942646771
+  },
+  "v1_crc32": {
+   "stub_subsector": "0ef7b84f",
+   "uninstalled": "200e056d",
+   "patched": "e0cc8473"
+  },
+  "v2_crc32": {
+   "stub_subsector": "99b0c59c",
+   "uninstalled": "e9ed2d38",
+   "patched": "292fac26"
+  },
+  "v3_crc32": {
+   "stub_subsector": "56a77e62",
+   "uninstalled": "2b1d9b2b",
+   "patched": "ebdf1a35"
+  },
+  "v4_crc32": {
+   "stub_subsector": "d6504999",
+   "uninstalled": "9e392982",
+   "patched": "5efba89c"
+  },
+  "v5_crc32": {
+   "stub_subsector": "7a5846fa",
+   "uninstalled": "6a7cc3f2",
+   "patched": "aabe42ec"
+  },
+  "v6_crc32": {
+   "stub_subsector": "c188ae7b",
+   "uninstalled": "d81b0fd4",
+   "patched": "18d98eca"
+  },
+  "v7_crc32": {
+   "stub_subsector": "e4ea255f",
+   "uninstalled": "1bd3000f",
+   "patched": "db118111"
+  },
+  "v8_crc32": {
+   "stub_subsector": "5cdcf0db",
+   "stub_second_subsector": "c1650462",
+   "uninstalled": "d4982c55",
+   "patched": "145aad4b"
+  }
+ },
+ "rom": {
+  "handoff": 4293919208,
+  "sd_state": 4293975916,
+  "sd_host": 4294516736,
+  "sd_gpio": 4293968524,
+  "sd_gpio_mask": 320,
+  "sd_mux": {
+   "address": 4293959792,
+   "mask": 2728
+  },
+  "sd_gate": {
+   "address": 4293959688,
+   "mask": 524288
+  }
+ },
+ "sram": {
+  "bounce": 4293971968,
+  "stack_top": 4293974016
+ },
+ "sd_card": {
+  "ram_dest": 1073741824,
+  "max_ffboot_bytes": 67108864,
+  "detect": {
+   "input": 4293968532,
+   "mask": 16,
+   "absent": 16
+  }
+ },
+ "stage1": {
+  "cpu_hz": 476190476,
+  "marker_address": 80748544,
+  "pmu_start": 4293926460,
+  "pmu_stop": 4293926480,
+  "pmu_read": 4293926508
+ },
+ "card_program": {
+  "ui_event": 21544140,
+  "ui_event_word": 3912060912,
+  "ui_mode": 18673732,
+  "ui_mode_rec": 3,
+  "nor_flash_write": 12914220,
+  "nor_flash_ready": 16605736,
+  "nor_flash_sector_size": 16605756,
+  "flash_read_wait": 12916292,
+  "progress_lamp": {
+   "port": 4293968512,
+   "green": 4096,
+   "red": 2048
+  }
+ }
+}

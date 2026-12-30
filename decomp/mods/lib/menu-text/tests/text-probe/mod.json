@@ -1,0 +1,4 @@
+{
+  "name": "menu-text-probe",
+  "description": "Retain the standalone text drawing and width APIs for ABI tests."
+}

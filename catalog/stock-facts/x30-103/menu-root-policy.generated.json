@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "firmware_id": "x30-103",
+ "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+ "root_table_address": 12149836,
+ "root_count": 181,
+ "root_table_sha256": "85181924c5beb9b2dc84f0c8acabe863017c9b4ba55eb37286521552d1a57952",
+ "fn_view_root": 145,
+ "picker_root": 156,
+ "menu_page_roots": [
+  135,
+  136,
+  141,
+  157
+ ]
+}

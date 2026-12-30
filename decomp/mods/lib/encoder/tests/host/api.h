@@ -1,0 +1,1 @@
+/* The profile lookup only needs the stock metadata table declaration. */

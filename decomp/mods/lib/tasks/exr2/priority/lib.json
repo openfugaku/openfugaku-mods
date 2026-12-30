@@ -1,0 +1,6 @@
+{
+  "description": "EXR II bodies whose still passes run on a task at the record dispatcher's priority (X70: before resize, lib/still-passes x70-110/capture.c): defer lowers the calling core-0 task one level below its own.",
+  "layer": "implementation",
+  "stock_package": "target",
+  "flags": "-Os"
+}

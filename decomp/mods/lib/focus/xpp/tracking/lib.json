@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro continuous AF tracking values: entry hooks at the three functions that read them from the AF-C custom set in use, and the call of the tracker, for the time before focus goes farther away or after a subject that moves on.",
+  "prefix": "FM_FocusTrackingXpp",
+  "stock_package": "target",
+  "tests": [
+    "tests/test_tracking.py"
+  ]
+}

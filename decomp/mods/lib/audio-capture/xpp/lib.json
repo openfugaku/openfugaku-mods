@@ -1,0 +1,37 @@
+{
+  "description": "X-T20 microphone capture with owned stills and passive movie streams",
+  "flags": "-Os -std=gnu99",
+  "owns_stock": [
+    "sound_capture_open",
+    "sound_capture_submit",
+    "sound_capture_stop",
+    "sound_capture_close"
+  ],
+  "target_fields": [
+    "audio_wave_active",
+    "audio_ring_depth",
+    "audio_descriptor_words",
+    "audio_pcm_frames",
+    "audio_movie_pool_base",
+    "audio_movie_pool_stride",
+    "audio_movie_pool_count",
+    "audio_ui_task",
+    "audio_ui_rec",
+    "audio_ui_setup_rec",
+    "audio_movie_drive"
+  ],
+  "layer": "implementation",
+  "audit": {
+    "stock_reads": [
+      {
+        "data": "FM_capture_wave_callbacks",
+        "reader": "app_copy_bytes_read_1"
+      },
+      {
+        "data": "FM_capture_descriptors",
+        "reader": "wave_capture_descriptor_copy"
+      }
+    ]
+  },
+  "stock_package": "target"
+}

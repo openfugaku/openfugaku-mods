@@ -1,0 +1,3383 @@
+{
+ "format_version": 2,
+ "firmware_id": "x100vi-131",
+ "firmware_sha256": "0d48d2ae26ac7ebab9b0e4cac56324807ec1ea8ae30df06b0b9e79066dc0a14a",
+ "facts": {
+  "app80": {
+   "value": {
+    "schema": 1,
+    "mailbox": {
+     "page": 0,
+     "offset": 128,
+     "configuration_limit": 256
+    },
+    "source": {
+     "format": "dispatch32",
+     "table": 56560368,
+     "dispatcher": 49567208,
+     "records": 188,
+     "table_sha256": "78f8a5625287b665971ecc45442a387a5fca42090a3e7a5ce4e4369137a42255"
+    },
+    "entries": [
+     {
+      "code": 0,
+      "label": "handler_02f45880",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49567872,
+      "parameter_table": 56566624
+     },
+     {
+      "code": 1,
+      "label": "handler_02f45a60",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49568352,
+      "parameter_table": 56566616
+     },
+     {
+      "code": 2,
+      "label": "handler_02f45be8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49568744,
+      "parameter_table": 56566416
+     },
+     {
+      "code": 3,
+      "label": "handler_02f45c3c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49568828,
+      "parameter_table": 56566440
+     },
+     {
+      "code": 4,
+      "label": "handler_02f45c58",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49568856,
+      "parameter_table": 56566464
+     },
+     {
+      "code": 5,
+      "label": "handler_02f45cbc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49568956,
+      "parameter_table": 56566456
+     },
+     {
+      "code": 6,
+      "label": "handler_02f45d1c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49569052,
+      "parameter_table": 56566640
+     },
+     {
+      "code": 7,
+      "label": "handler_02f45e88",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49569416,
+      "parameter_table": 56566648
+     },
+     {
+      "code": 8,
+      "label": "handler_02f461c8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49570248,
+      "parameter_table": 56566480
+     },
+     {
+      "code": 9,
+      "label": "handler_02f463d4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49570772,
+      "parameter_table": 56566424
+     },
+     {
+      "code": 10,
+      "label": "handler_02f464c8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49571016,
+      "parameter_table": 56566448
+     },
+     {
+      "code": 11,
+      "label": "handler_02f464d0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49571024,
+      "parameter_table": 56566520
+     },
+     {
+      "code": 12,
+      "label": "handler_02f468dc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49572060,
+      "parameter_table": 56566600
+     },
+     {
+      "code": 13,
+      "label": "handler_02f469c8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49572296,
+      "parameter_table": 56566552
+     },
+     {
+      "code": 14,
+      "label": "handler_02f46b90",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49572752,
+      "parameter_table": 56566568
+     },
+     {
+      "code": 15,
+      "label": "handler_02f46bac",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49572780,
+      "parameter_table": 56566576
+     },
+     {
+      "code": 16,
+      "label": "handler_02f46ffc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49573884,
+      "parameter_table": 56566704
+     },
+     {
+      "code": 17,
+      "label": "handler_02f47164",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49574244,
+      "parameter_table": 56566680
+     },
+     {
+      "code": 18,
+      "label": "handler_02f47874",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49576052,
+      "parameter_table": 56566712
+     },
+     {
+      "code": 19,
+      "label": "handler_02f478f0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49576176,
+      "parameter_table": 56566696
+     },
+     {
+      "code": 20,
+      "label": "handler_02f4790c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49576204,
+      "parameter_table": 56566672
+     },
+     {
+      "code": 21,
+      "label": "handler_02f479e0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49576416,
+      "parameter_table": 56566720
+     },
+     {
+      "code": 22,
+      "label": "handler_02f47a94",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49576596,
+      "parameter_table": 56566784
+     },
+     {
+      "code": 23,
+      "label": "handler_02f4801c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49578012,
+      "parameter_table": 56566776
+     },
+     {
+      "code": 24,
+      "label": "handler_02f48614",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579540,
+      "parameter_table": 56566728
+     },
+     {
+      "code": 25,
+      "label": "handler_02f48630",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579568,
+      "parameter_table": 56566664
+     },
+     {
+      "code": 28,
+      "label": "handler_02f48660",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579616,
+      "parameter_table": 56566800
+     },
+     {
+      "code": 29,
+      "label": "handler_02f4867c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579644,
+      "parameter_table": 56566792
+     },
+     {
+      "code": 30,
+      "label": "handler_02f48698",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579672,
+      "parameter_table": 56566768
+     },
+     {
+      "code": 32,
+      "label": "handler_02f4875c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579868,
+      "parameter_table": 56566920
+     },
+     {
+      "code": 33,
+      "label": "handler_02f487c8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49579976,
+      "parameter_table": 56566936
+     },
+     {
+      "code": 34,
+      "label": "handler_02f4884c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49580108,
+      "parameter_table": 56566944
+     },
+     {
+      "code": 35,
+      "label": "handler_02f488e8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49580264,
+      "parameter_table": 56566928
+     },
+     {
+      "code": 36,
+      "label": "handler_02f48904",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49580292,
+      "parameter_table": 56566968
+     },
+     {
+      "code": 40,
+      "label": "handler_02f48a94",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49580692,
+      "parameter_table": 56566952
+     },
+     {
+      "code": 41,
+      "label": "handler_02f48ba4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49580964,
+      "parameter_table": 56566960
+     },
+     {
+      "code": 42,
+      "label": "handler_02f48bec",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49581036,
+      "parameter_table": 56567008
+     },
+     {
+      "code": 43,
+      "label": "handler_02f48c14",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49581076,
+      "parameter_table": 56566888
+     },
+     {
+      "code": 44,
+      "label": "handler_02f48c8c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49581196,
+      "parameter_table": 56566896
+     },
+     {
+      "code": 45,
+      "label": "handler_02f48dc8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49581512,
+      "parameter_table": 56566992
+     },
+     {
+      "code": 48,
+      "label": "handler_02f48fb0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49582000,
+      "parameter_table": 56567040
+     },
+     {
+      "code": 49,
+      "label": "handler_02f49084",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49582212,
+      "parameter_table": 56567024
+     },
+     {
+      "code": 50,
+      "label": "handler_02f49100",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49582336,
+      "parameter_table": 56567016
+     },
+     {
+      "code": 52,
+      "label": "handler_02f4937c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49582972,
+      "parameter_table": 56567048
+     },
+     {
+      "code": 53,
+      "label": "handler_02f49398",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49583000,
+      "parameter_table": 56567032
+     },
+     {
+      "code": 54,
+      "label": "handler_02f49408",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49583112,
+      "parameter_table": 56567056
+     },
+     {
+      "code": 64,
+      "label": "handler_02f49720",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49583904,
+      "parameter_table": 56567792
+     },
+     {
+      "code": 66,
+      "label": "handler_02f4973c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49583932,
+      "parameter_table": 56567832
+     },
+     {
+      "code": 67,
+      "label": "handler_02f498b8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49584312,
+      "parameter_table": 56567936
+     },
+     {
+      "code": 68,
+      "label": "handler_02f4997c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49584508,
+      "parameter_table": 56567800
+     },
+     {
+      "code": 69,
+      "label": "handler_02f49bf4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49585140,
+      "parameter_table": 56567840
+     },
+     {
+      "code": 70,
+      "label": "handler_02f49d30",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49585456,
+      "parameter_table": 56567944
+     },
+     {
+      "code": 71,
+      "label": "handler_02f4a200",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49586688,
+      "parameter_table": 56567856
+     },
+     {
+      "code": 72,
+      "label": "handler_02f4a620",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49587744,
+      "parameter_table": 56567864
+     },
+     {
+      "code": 73,
+      "label": "handler_02f4a744",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49588036,
+      "parameter_table": 56567960
+     },
+     {
+      "code": 74,
+      "label": "handler_02f4aafc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49588988,
+      "parameter_table": 56567744
+     },
+     {
+      "code": 75,
+      "label": "handler_02f4ab80",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49589120,
+      "parameter_table": 56567768
+     },
+     {
+      "code": 76,
+      "label": "handler_02f4acc4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49589444,
+      "parameter_table": 56567784
+     },
+     {
+      "code": 77,
+      "label": "handler_02f4ad10",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49589520,
+      "parameter_table": 56567728
+     },
+     {
+      "code": 78,
+      "label": "handler_02f4ae54",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49589844,
+      "parameter_table": 56567752
+     },
+     {
+      "code": 79,
+      "label": "handler_02f4aec8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49589960,
+      "parameter_table": 56567712
+     },
+     {
+      "code": 80,
+      "label": "handler_02f4b06c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49590380,
+      "parameter_table": 56568008
+     },
+     {
+      "code": 81,
+      "label": "handler_02f4b1c8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49590728,
+      "parameter_table": 56568024
+     },
+     {
+      "code": 82,
+      "label": "handler_02f4b228",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49590824,
+      "parameter_table": 56568032
+     },
+     {
+      "code": 83,
+      "label": "handler_02f4b288",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49590920,
+      "parameter_table": 56568000
+     },
+     {
+      "code": 84,
+      "label": "handler_02f4b2dc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591004,
+      "parameter_table": 56568040
+     },
+     {
+      "code": 85,
+      "label": "handler_02f4b330",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591088,
+      "parameter_table": 56568048
+     },
+     {
+      "code": 86,
+      "label": "handler_02f4b384",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591172,
+      "parameter_table": 56567992
+     },
+     {
+      "code": 90,
+      "label": "handler_02f4b3e8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591272,
+      "parameter_table": 56567968
+     },
+     {
+      "code": 91,
+      "label": "handler_02f4b404",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591300,
+      "parameter_table": 56567984
+     },
+     {
+      "code": 92,
+      "label": "handler_02f4b420",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591328,
+      "parameter_table": 56567976
+     },
+     {
+      "code": 96,
+      "label": "handler_02f60030",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676336,
+      "parameter_table": 56573328
+     },
+     {
+      "code": 97,
+      "label": "handler_02f600b8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676472,
+      "parameter_table": 56573360
+     },
+     {
+      "code": 98,
+      "label": "handler_02f60118",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676568,
+      "parameter_table": 56573400
+     },
+     {
+      "code": 99,
+      "label": "handler_02f4b43c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591356,
+      "parameter_table": 56568176
+     },
+     {
+      "code": 100,
+      "label": "handler_02f4b4b8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49591480,
+      "parameter_table": 56568096
+     },
+     {
+      "code": 101,
+      "label": "handler_02f4b4d4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49591508,
+      "parameter_table": 56568144
+     },
+     {
+      "code": 102,
+      "label": "handler_02f4b4f0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49591536,
+      "parameter_table": 56568064
+     },
+     {
+      "code": 103,
+      "label": "handler_02f4b50c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49591564,
+      "parameter_table": 56568112
+     },
+     {
+      "code": 104,
+      "label": "handler_02f4b528",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591592,
+      "parameter_table": 56568192
+     },
+     {
+      "code": 105,
+      "label": "handler_02f4b528",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49591592,
+      "parameter_table": 56568192
+     },
+     {
+      "code": 106,
+      "label": "handler_02f60160",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676640,
+      "parameter_table": 56573320
+     },
+     {
+      "code": 107,
+      "label": "handler_02f6017c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676668,
+      "parameter_table": 56573352
+     },
+     {
+      "code": 108,
+      "label": "handler_02f60198",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676696,
+      "parameter_table": 56573376
+     },
+     {
+      "code": 109,
+      "label": "handler_02f601b4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676724,
+      "parameter_table": 56573344
+     },
+     {
+      "code": 110,
+      "label": "handler_02f601d0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49676752,
+      "parameter_table": 56573368
+     },
+     {
+      "code": 112,
+      "label": "handler_02f4b760",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592160,
+      "parameter_table": 56568248
+     },
+     {
+      "code": 113,
+      "label": "handler_02f4b818",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592344,
+      "parameter_table": 56568264
+     },
+     {
+      "code": 114,
+      "label": "handler_02f4b87c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592444,
+      "parameter_table": 56568280
+     },
+     {
+      "code": 115,
+      "label": "handler_02f4b8ec",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592556,
+      "parameter_table": 56568200
+     },
+     {
+      "code": 116,
+      "label": "handler_02f4b908",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592584,
+      "parameter_table": 56568208
+     },
+     {
+      "code": 117,
+      "label": "handler_02f4b978",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592696,
+      "parameter_table": 56568240
+     },
+     {
+      "code": 118,
+      "label": "handler_02f4b9d8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592792,
+      "parameter_table": 56568232
+     },
+     {
+      "code": 119,
+      "label": "handler_02f4ba8c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49592972,
+      "parameter_table": 56568224
+     },
+     {
+      "code": 120,
+      "label": "handler_02f4bb48",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49593160,
+      "parameter_table": 56568216
+     },
+     {
+      "code": 122,
+      "label": "handler_02f4bb64",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49593188,
+      "parameter_table": 56568272
+     },
+     {
+      "code": 123,
+      "label": "handler_02f4bc9c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49593500,
+      "parameter_table": 56568256
+     },
+     {
+      "code": 128,
+      "label": "handler_02f4e958",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 4,
+      "firmware_kind": 1,
+      "handler": 49604952,
+      "parameter_table": 56569384
+     },
+     {
+      "code": 128,
+      "label": "handler_02f4e958",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49604952,
+      "parameter_table": 56569384
+     },
+     {
+      "code": 129,
+      "label": "handler_02f4e974",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 4,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49604980,
+      "parameter_table": 56569640
+     },
+     {
+      "code": 130,
+      "label": "handler_02f4e990",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 60,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49605008,
+      "parameter_table": 56569376
+     },
+     {
+      "code": 131,
+      "label": "handler_02f4f6c0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49608384,
+      "parameter_table": 56569456
+     },
+     {
+      "code": 132,
+      "label": "handler_02f4ff24",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49610532,
+      "parameter_table": 56569392
+     },
+     {
+      "code": 133,
+      "label": "handler_02f4eabc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49605308,
+      "parameter_table": 56569512
+     },
+     {
+      "code": 134,
+      "label": "handler_02f4ead8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49605336,
+      "parameter_table": 56569360
+     },
+     {
+      "code": 135,
+      "label": "handler_02f4eaf4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49605364,
+      "parameter_table": 56569608
+     },
+     {
+      "code": 136,
+      "label": "handler_02f4eb10",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49605392,
+      "parameter_table": 56569392
+     },
+     {
+      "code": 137,
+      "label": "handler_02f56f60",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49639264,
+      "parameter_table": 56569392
+     },
+     {
+      "code": 138,
+      "label": "handler_02f4f6f8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49608440,
+      "parameter_table": 56569504
+     },
+     {
+      "code": 139,
+      "label": "handler_02f4f730",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49608496,
+      "parameter_table": 56569496
+     },
+     {
+      "code": 140,
+      "label": "handler_02f4ee68",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49606248,
+      "parameter_table": 56569552
+     },
+     {
+      "code": 141,
+      "label": "handler_02f4ef60",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 12,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49606496,
+      "parameter_table": 56569624
+     },
+     {
+      "code": 142,
+      "label": "handler_02f4ef7c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49606524,
+      "parameter_table": 56569432
+     },
+     {
+      "code": 144,
+      "label": "handler_02f57564",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49640804,
+      "parameter_table": 56569776
+     },
+     {
+      "code": 145,
+      "label": "handler_02f575fc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 20,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49640956,
+      "parameter_table": 56569784
+     },
+     {
+      "code": 146,
+      "label": "handler_02f5770c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49641228,
+      "parameter_table": 56569672
+     },
+     {
+      "code": 147,
+      "label": "handler_02f57adc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49642204,
+      "parameter_table": 56569696
+     },
+     {
+      "code": 148,
+      "label": "handler_02f57b38",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49642296,
+      "parameter_table": 56569664
+     },
+     {
+      "code": 149,
+      "label": "handler_02f57b54",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49642324,
+      "parameter_table": 56569712
+     },
+     {
+      "code": 150,
+      "label": "handler_02f57d88",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49642888,
+      "parameter_table": 56569704
+     },
+     {
+      "code": 160,
+      "label": "handler_02f58070",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 5,
+      "next_mode": 8,
+      "firmware_kind": 1,
+      "handler": 49643632,
+      "parameter_table": 56571936
+     },
+     {
+      "code": 161,
+      "label": "handler_02f586c0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 1,
+      "firmware_kind": 1,
+      "handler": 49645248,
+      "parameter_table": 56571928
+     },
+     {
+      "code": 162,
+      "label": "handler_02f59750",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49649488,
+      "parameter_table": 56571920
+     },
+     {
+      "code": 163,
+      "label": "handler_02f452dc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49566428,
+      "parameter_table": 0
+     },
+     {
+      "code": 164,
+      "label": "handler_02f58d38",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49646904,
+      "parameter_table": 56571944
+     },
+     {
+      "code": 165,
+      "label": "handler_02f58d4c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 16,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49646924,
+      "parameter_table": 56571872
+     },
+     {
+      "code": 166,
+      "label": "handler_02f58850",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 16,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49645648,
+      "parameter_table": 56571864
+     },
+     {
+      "code": 167,
+      "label": "handler_02f58d4c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 16,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49646924,
+      "parameter_table": 56571872
+     },
+     {
+      "code": 168,
+      "label": "handler_02f58fa8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49647528,
+      "parameter_table": 56571888
+     },
+     {
+      "code": 169,
+      "label": "handler_02f58d4c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 16,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49646924,
+      "parameter_table": 56571872
+     },
+     {
+      "code": 170,
+      "label": "handler_02f45298",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 40,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49566360,
+      "parameter_table": 0
+     },
+     {
+      "code": 171,
+      "label": "handler_02f58db0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 8,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49647024,
+      "parameter_table": 56572016
+     },
+     {
+      "code": 172,
+      "label": "handler_02f588dc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49645788,
+      "parameter_table": 56571880
+     },
+     {
+      "code": 176,
+      "label": "handler_02f59a5c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 1,
+      "next_mode": 2,
+      "firmware_kind": 1,
+      "handler": 49650268,
+      "parameter_table": 56572408
+     },
+     {
+      "code": 177,
+      "label": "handler_02f5a0f8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 2,
+      "next_mode": 1,
+      "firmware_kind": 1,
+      "handler": 49651960,
+      "parameter_table": 56572392
+     },
+     {
+      "code": 178,
+      "label": "handler_02f5a150",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 2,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49652048,
+      "parameter_table": 56572360
+     },
+     {
+      "code": 179,
+      "label": "handler_02f5ad7c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 2,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49655164,
+      "parameter_table": 56572400
+     },
+     {
+      "code": 186,
+      "label": "handler_02f5ae84",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49655428,
+      "parameter_table": 56572384
+     },
+     {
+      "code": 187,
+      "label": "handler_02f5af0c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49655564,
+      "parameter_table": 56572368
+     },
+     {
+      "code": 188,
+      "label": "handler_02f5b0c0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49656000,
+      "parameter_table": 56572352
+     },
+     {
+      "code": 192,
+      "label": "handler_02f5b528",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 5,
+      "next_mode": 64,
+      "firmware_kind": 1,
+      "handler": 49657128,
+      "parameter_table": 56572592
+     },
+     {
+      "code": 193,
+      "label": "handler_02f5b544",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 1,
+      "firmware_kind": 1,
+      "handler": 49657156,
+      "parameter_table": 56572504
+     },
+     {
+      "code": 194,
+      "label": "handler_02f5b5d4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49657300,
+      "parameter_table": 56572496
+     },
+     {
+      "code": 195,
+      "label": "handler_02f5b6d8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 5,
+      "next_mode": 1,
+      "firmware_kind": 1,
+      "handler": 49657560,
+      "parameter_table": 56572488
+     },
+     {
+      "code": 195,
+      "label": "handler_02f5b6d8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49657560,
+      "parameter_table": 56572488
+     },
+     {
+      "code": 196,
+      "label": "handler_02f5b734",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49657652,
+      "parameter_table": 56572512
+     },
+     {
+      "code": 197,
+      "label": "handler_02f5b804",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49657860,
+      "parameter_table": 56572520
+     },
+     {
+      "code": 198,
+      "label": "handler_02f5b918",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49658136,
+      "parameter_table": 56572552
+     },
+     {
+      "code": 200,
+      "label": "handler_02f5bc14",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49658900,
+      "parameter_table": 56572576
+     },
+     {
+      "code": 201,
+      "label": "handler_02f5bd5c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49659228,
+      "parameter_table": 56572616
+     },
+     {
+      "code": 202,
+      "label": "handler_02f5bd78",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49659256,
+      "parameter_table": 56572536
+     },
+     {
+      "code": 203,
+      "label": "handler_02f5bfb8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49659832,
+      "parameter_table": 56572528
+     },
+     {
+      "code": 204,
+      "label": "handler_02f5c07c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 88,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49660028,
+      "parameter_table": 56572480
+     },
+     {
+      "code": 205,
+      "label": "handler_02f5c154",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 64,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49660244,
+      "parameter_table": 56572600
+     },
+     {
+      "code": 208,
+      "label": "handler_02f5c2d4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49660628,
+      "parameter_table": 56572696
+     },
+     {
+      "code": 209,
+      "label": "handler_02f5c58c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49661324,
+      "parameter_table": 56572816
+     },
+     {
+      "code": 210,
+      "label": "handler_02f5c6e4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49661668,
+      "parameter_table": 56572672
+     },
+     {
+      "code": 211,
+      "label": "handler_02f5c7ac",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49661868,
+      "parameter_table": 56572688
+     },
+     {
+      "code": 212,
+      "label": "handler_02f5c8c0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49662144,
+      "parameter_table": 56572664
+     },
+     {
+      "code": 213,
+      "label": "handler_02f5c958",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49662296,
+      "parameter_table": 56572712
+     },
+     {
+      "code": 214,
+      "label": "handler_02f5c9f4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49662452,
+      "parameter_table": 56572736
+     },
+     {
+      "code": 215,
+      "label": "handler_02f5cb9c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49662876,
+      "parameter_table": 56572704
+     },
+     {
+      "code": 216,
+      "label": "handler_02f5cc98",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663128,
+      "parameter_table": 56572800
+     },
+     {
+      "code": 218,
+      "label": "handler_02f5ccb4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49663156,
+      "parameter_table": 56572640
+     },
+     {
+      "code": 219,
+      "label": "handler_02f5ccd0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49663184,
+      "parameter_table": 56572624
+     },
+     {
+      "code": 220,
+      "label": "handler_02f5ccec",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 0,
+      "handler": 49663212,
+      "parameter_table": 56572656
+     },
+     {
+      "code": 221,
+      "label": "handler_02f5cd08",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663240,
+      "parameter_table": 56572808
+     },
+     {
+      "code": 222,
+      "label": "handler_02f5cdd8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 24,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663448,
+      "parameter_table": 56572720
+     },
+     {
+      "code": 229,
+      "label": "handler_02f5ce54",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663572,
+      "parameter_table": 56572864
+     },
+     {
+      "code": 234,
+      "label": "handler_02f5cf34",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663796,
+      "parameter_table": 56572856
+     },
+     {
+      "code": 235,
+      "label": "handler_02f5cf50",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663824,
+      "parameter_table": 56572840
+     },
+     {
+      "code": 236,
+      "label": "handler_02f5cf6c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49663852,
+      "parameter_table": 56572848
+     },
+     {
+      "code": 237,
+      "label": "handler_02f5d0ac",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 95,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49664172,
+      "parameter_table": 56572832
+     },
+     {
+      "code": 240,
+      "label": "handler_02f5d27c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49664636,
+      "parameter_table": 56573008
+     },
+     {
+      "code": 241,
+      "label": "handler_02f5d350",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49664848,
+      "parameter_table": 56572984
+     },
+     {
+      "code": 242,
+      "label": "handler_02f5d81c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49666076,
+      "parameter_table": 56573000
+     },
+     {
+      "code": 243,
+      "label": "handler_02f5daa0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49666720,
+      "parameter_table": 56572968
+     },
+     {
+      "code": 244,
+      "label": "handler_02f5dbe0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49667040,
+      "parameter_table": 56573032
+     },
+     {
+      "code": 245,
+      "label": "handler_02f5dd98",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49667480,
+      "parameter_table": 56573056
+     },
+     {
+      "code": 246,
+      "label": "handler_02f5e2a8",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49668776,
+      "parameter_table": 56573016
+     },
+     {
+      "code": 247,
+      "label": "handler_02f5e604",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49669636,
+      "parameter_table": 56573040
+     },
+     {
+      "code": 248,
+      "label": "handler_02f5e87c",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49670268,
+      "parameter_table": 56572920
+     },
+     {
+      "code": 249,
+      "label": "handler_02f5e940",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49670464,
+      "parameter_table": 56572936
+     },
+     {
+      "code": 250,
+      "label": "handler_02f5eb24",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49670948,
+      "parameter_table": 56573104
+     },
+     {
+      "code": 251,
+      "label": "handler_02f5ebc4",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49671108,
+      "parameter_table": 56572944
+     },
+     {
+      "code": 252,
+      "label": "handler_02f5ebe0",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49671136,
+      "parameter_table": 56572912
+     },
+     {
+      "code": 253,
+      "label": "handler_02f5ea28",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49670696,
+      "parameter_table": 56572928
+     },
+     {
+      "code": 254,
+      "label": "handler_02f5ebfc",
+      "codec": "research",
+      "slots": [],
+      "enabled_modes": 92,
+      "next_mode": 0,
+      "firmware_kind": 1,
+      "handler": 49671164,
+      "parameter_table": 56572952
+     }
+    ],
+    "unit": "main"
+   },
+   "locator": "app80.locate",
+   "emulator_confirmed": false
+  },
+  "cfgdata_location": {
+   "value": {
+    "kind": "pointer",
+    "address": 34718152
+   },
+   "locator": "remote_menu.cfgdata_location",
+   "emulator_confirmed": false
+  },
+  "cfgdata_reader": {
+   "value": 22452088,
+   "locator": "remote_menu.cfgdata_reader",
+   "emulator_confirmed": false
+  },
+  "debug_gate": {
+   "value": 247,
+   "locator": "remote_menu.debug_gate",
+   "emulator_confirmed": false
+  },
+  "debug_keys": {
+   "value": [
+    {
+     "name": "EXE_M",
+     "event": 1
+    },
+    {
+     "name": "UP",
+     "event": 2
+    },
+    {
+     "name": "DOWN",
+     "event": 3
+    },
+    {
+     "name": "LEFT",
+     "event": 4
+    },
+    {
+     "name": "RIGHT",
+     "event": 5
+    },
+    {
+     "name": "POWER",
+     "event": 6
+    },
+    {
+     "name": "S1",
+     "event": 7
+    },
+    {
+     "name": "S2",
+     "event": 8
+    },
+    {
+     "name": "BARR_OP",
+     "event": 8272
+    },
+    {
+     "name": "BARR_CL",
+     "event": 8273
+    },
+    {
+     "name": "CRADLE",
+     "event": 8246
+    },
+    {
+     "name": "ADAPTER",
+     "event": 11
+    },
+    {
+     "name": "USB",
+     "event": 13
+    },
+    {
+     "name": "DOOR",
+     "event": 8242
+    },
+    {
+     "name": "CARD",
+     "event": 15
+    },
+    {
+     "name": "FMODE",
+     "event": 8282
+    },
+    {
+     "name": "EXP",
+     "event": 17
+    },
+    {
+     "name": "METER",
+     "event": 8259
+    },
+    {
+     "name": "TELE2",
+     "event": 8276
+    },
+    {
+     "name": "WIDE2",
+     "event": 8277
+    },
+    {
+     "name": "TELE",
+     "event": 8274
+    },
+    {
+     "name": "WIDE",
+     "event": 8275
+    },
+    {
+     "name": "ND",
+     "event": 8283
+    },
+    {
+     "name": "AF",
+     "event": 8284
+    },
+    {
+     "name": "DRIVE",
+     "event": 18
+    },
+    {
+     "name": "VIDEO",
+     "event": 19
+    },
+    {
+     "name": "HDTV",
+     "event": 20
+    },
+    {
+     "name": "CONT",
+     "event": 21
+    },
+    {
+     "name": "AS_MODE",
+     "event": 12301
+    },
+    {
+     "name": "DISP_B",
+     "event": 9
+    },
+    {
+     "name": "K_HOME",
+     "event": 8257
+    },
+    {
+     "name": "K_PLAY",
+     "event": 10
+    },
+    {
+     "name": "FACE",
+     "event": 8243
+    },
+    {
+     "name": "CRD_P",
+     "event": 8247
+    },
+    {
+     "name": "CRD_U",
+     "event": 8248
+    },
+    {
+     "name": "MET_SP",
+     "event": 8238
+    },
+    {
+     "name": "MET_AV",
+     "event": 8240
+    },
+    {
+     "name": "MET_MU",
+     "event": 8239
+    },
+    {
+     "name": "MET_CN",
+     "event": 8241
+    },
+    {
+     "name": "HVS_0",
+     "event": 8192
+    },
+    {
+     "name": "HVS_90",
+     "event": 8193
+    },
+    {
+     "name": "HVS_180",
+     "event": 8194
+    },
+    {
+     "name": "HVS_270",
+     "event": 8195
+    },
+    {
+     "name": "POP",
+     "event": 22
+    },
+    {
+     "name": "C_DIAL+",
+     "event": 23
+    },
+    {
+     "name": "C_DIAL-",
+     "event": 24
+    },
+    {
+     "name": "W_DIAL+",
+     "event": 8199
+    },
+    {
+     "name": "W_DIAL-",
+     "event": 8200
+    },
+    {
+     "name": "MF_AF_A",
+     "event": 25
+    },
+    {
+     "name": "MF_AF_C",
+     "event": 26
+    },
+    {
+     "name": "MF_AF_M",
+     "event": 27
+    },
+    {
+     "name": "1P_AF+",
+     "event": 28
+    },
+    {
+     "name": "F_RING+",
+     "event": 8201
+    },
+    {
+     "name": "F_RING-",
+     "event": 8202
+    },
+    {
+     "name": "Z_RING+",
+     "event": 29
+    },
+    {
+     "name": "Z_RING-",
+     "event": 30
+    },
+    {
+     "name": "AE-LOCK",
+     "event": 31
+    },
+    {
+     "name": "AF-LOCK",
+     "event": 8209
+    },
+    {
+     "name": "AF-ON",
+     "event": 8210
+    },
+    {
+     "name": "EVF_LCD",
+     "event": 32
+    },
+    {
+     "name": "INFO",
+     "event": 8258
+    },
+    {
+     "name": "AEAF_LOCK",
+     "event": 8231
+    },
+    {
+     "name": "WB",
+     "event": 40
+    },
+    {
+     "name": "K_PS",
+     "event": 8245
+    },
+    {
+     "name": "AE",
+     "event": 41
+    },
+    {
+     "name": "VIEW",
+     "event": 8249
+    },
+    {
+     "name": "K_Q",
+     "event": 44
+    },
+    {
+     "name": "EVF_OVF",
+     "event": 35
+    },
+    {
+     "name": "MACRO",
+     "event": 8244
+    },
+    {
+     "name": "CMD_PUSH",
+     "event": 37
+    },
+    {
+     "name": "CMD_LEFT",
+     "event": 38
+    },
+    {
+     "name": "CMD_RIGHT",
+     "event": 39
+    },
+    {
+     "name": "MOVIE_REC",
+     "event": 46
+    },
+    {
+     "name": "EYE_SEN",
+     "event": 45
+    },
+    {
+     "name": "RING_OFF",
+     "event": 8196
+    },
+    {
+     "name": "RING_STB",
+     "event": 8197
+    },
+    {
+     "name": "RING_ON",
+     "event": 8198
+    },
+    {
+     "name": "FUNCTION2",
+     "event": 8255
+    },
+    {
+     "name": "FUNCTION",
+     "event": 34
+    },
+    {
+     "name": "WLAN",
+     "event": 50
+    },
+    {
+     "name": "CRING+",
+     "event": 8206
+    },
+    {
+     "name": "CRING-",
+     "event": 8207
+    },
+    {
+     "name": "CRING_MF",
+     "event": 8208
+    },
+    {
+     "name": "CR_TELE2",
+     "event": 8269
+    },
+    {
+     "name": "CR_WIDE2",
+     "event": 8271
+    },
+    {
+     "name": "CR_TELE",
+     "event": 8268
+    },
+    {
+     "name": "CR_WIDE",
+     "event": 8270
+    },
+    {
+     "name": "FOCUS",
+     "event": 8261
+    },
+    {
+     "name": "DELETE",
+     "event": 8262
+    },
+    {
+     "name": "CMD2_PUSH",
+     "event": 69
+    },
+    {
+     "name": "CMD2_L",
+     "event": 70
+    },
+    {
+     "name": "CMD2_R",
+     "event": 71
+    },
+    {
+     "name": "EXTFUNC",
+     "event": 8263
+    },
+    {
+     "name": "GRIP_C_L",
+     "event": 8264
+    },
+    {
+     "name": "GRIP_C_R",
+     "event": 8265
+    },
+    {
+     "name": "GRIP_C2_L",
+     "event": 8266
+    },
+    {
+     "name": "GRIP_C2_R",
+     "event": 8267
+    },
+    {
+     "name": "8DIR_U",
+     "event": 60
+    },
+    {
+     "name": "8DIR_R_U",
+     "event": 61
+    },
+    {
+     "name": "8DIR_R",
+     "event": 62
+    },
+    {
+     "name": "8DIR_R_D",
+     "event": 63
+    },
+    {
+     "name": "8DIR_D",
+     "event": 64
+    },
+    {
+     "name": "8DIR_L_D",
+     "event": 65
+    },
+    {
+     "name": "8DIR_L",
+     "event": 66
+    },
+    {
+     "name": "8DIR_L_U",
+     "event": 67
+    },
+    {
+     "name": "8DIR_PUSH",
+     "event": 68
+    },
+    {
+     "name": "PLAY",
+     "event": 12288
+    },
+    {
+     "name": "REC",
+     "event": 12289
+    },
+    {
+     "name": "AUTO",
+     "event": 12290
+    },
+    {
+     "name": "QUICK",
+     "event": 12291
+    },
+    {
+     "name": "SP",
+     "event": 12292
+    },
+    {
+     "name": "SP2",
+     "event": 12293
+    },
+    {
+     "name": "SR",
+     "event": 12294
+    },
+    {
+     "name": "PORTRAIT",
+     "event": 12295
+    },
+    {
+     "name": "LANDSCAPE",
+     "event": 12296
+    },
+    {
+     "name": "SPORTS",
+     "event": 12297
+    },
+    {
+     "name": "NIGHT",
+     "event": 8287
+    },
+    {
+     "name": "BLURRE",
+     "event": 8289
+    },
+    {
+     "name": "NATURAL",
+     "event": 8288
+    },
+    {
+     "name": "PROGRAM",
+     "event": 12298
+    },
+    {
+     "name": "SHUTTER",
+     "event": 12299
+    },
+    {
+     "name": "APERTURE",
+     "event": 12300
+    },
+    {
+     "name": "MANUAL",
+     "event": 12302
+    },
+    {
+     "name": "N_FLASH",
+     "event": 8290
+    },
+    {
+     "name": "C1",
+     "event": 12308
+    },
+    {
+     "name": "C2",
+     "event": 12309
+    },
+    {
+     "name": "C3",
+     "event": 12310
+    },
+    {
+     "name": "FSB",
+     "event": 12315
+    },
+    {
+     "name": "ISO",
+     "event": 33
+    },
+    {
+     "name": "ADVANCE",
+     "event": 12317
+    },
+    {
+     "name": "FILTER",
+     "event": 12318
+    },
+    {
+     "name": "PANORAMA",
+     "event": 12319
+    },
+    {
+     "name": "S-A",
+     "event": 12321
+    },
+    {
+     "name": "S-1/8000",
+     "event": 12322
+    },
+    {
+     "name": "S-1/4000",
+     "event": 12323
+    },
+    {
+     "name": "S-1/2000",
+     "event": 12324
+    },
+    {
+     "name": "S-1/1000",
+     "event": 12325
+    },
+    {
+     "name": "S-1/500",
+     "event": 12326
+    },
+    {
+     "name": "S-1/250",
+     "event": 12327
+    },
+    {
+     "name": "S-1/125",
+     "event": 12329
+    },
+    {
+     "name": "S-1/60",
+     "event": 12330
+    },
+    {
+     "name": "S-1/30",
+     "event": 12331
+    },
+    {
+     "name": "S-1/15",
+     "event": 12332
+    },
+    {
+     "name": "S-1/8",
+     "event": 12333
+    },
+    {
+     "name": "S-1/4",
+     "event": 12334
+    },
+    {
+     "name": "S-1/2",
+     "event": 12335
+    },
+    {
+     "name": "S-1/1",
+     "event": 12336
+    },
+    {
+     "name": "S-T",
+     "event": 12337
+    },
+    {
+     "name": "S-B",
+     "event": 12338
+    },
+    {
+     "name": "E-D+3.0",
+     "event": 12339
+    },
+    {
+     "name": "E-D+2.7",
+     "event": 12340
+    },
+    {
+     "name": "E-D+2.3",
+     "event": 12341
+    },
+    {
+     "name": "E-D+2.0",
+     "event": 12342
+    },
+    {
+     "name": "E-D+1.7",
+     "event": 12343
+    },
+    {
+     "name": "E-D+1.3",
+     "event": 12343
+    },
+    {
+     "name": "E-D+1.0",
+     "event": 12345
+    },
+    {
+     "name": "E-D+0.7",
+     "event": 12346
+    },
+    {
+     "name": "E-D+0.3",
+     "event": 12347
+    },
+    {
+     "name": "E-D=0",
+     "event": 12348
+    },
+    {
+     "name": "E-D-0.3",
+     "event": 12349
+    },
+    {
+     "name": "E-D-0.7",
+     "event": 12350
+    },
+    {
+     "name": "E-D-1.0",
+     "event": 12351
+    },
+    {
+     "name": "E-D-1.3",
+     "event": 12353
+    },
+    {
+     "name": "E-D-1.7",
+     "event": 12353
+    },
+    {
+     "name": "E-D-2.0",
+     "event": 12354
+    },
+    {
+     "name": "E-D-2.3",
+     "event": 12355
+    },
+    {
+     "name": "E-D-2.7",
+     "event": 12356
+    },
+    {
+     "name": "E-D-3.0",
+     "event": 12357
+    },
+    {
+     "name": "E-D=C",
+     "event": 12358
+    },
+    {
+     "name": "ISO_A",
+     "event": 20503
+    },
+    {
+     "name": "ISO_L",
+     "event": 20504
+    },
+    {
+     "name": "I200",
+     "event": 20507
+    },
+    {
+     "name": "I200_1_3",
+     "event": 20508
+    },
+    {
+     "name": "I200_2_3",
+     "event": 20509
+    },
+    {
+     "name": "I400",
+     "event": 20510
+    },
+    {
+     "name": "I400_1_3",
+     "event": 20511
+    },
+    {
+     "name": "I400_2_3",
+     "event": 20512
+    },
+    {
+     "name": "I800",
+     "event": 20513
+    },
+    {
+     "name": "I800_1_3",
+     "event": 20514
+    },
+    {
+     "name": "I800_2_3",
+     "event": 20515
+    },
+    {
+     "name": "I1600",
+     "event": 20516
+    },
+    {
+     "name": "I1600_1_3",
+     "event": 20517
+    },
+    {
+     "name": "I1600_2_3",
+     "event": 20518
+    },
+    {
+     "name": "I3200",
+     "event": 20519
+    },
+    {
+     "name": "I3200_1_3",
+     "event": 20520
+    },
+    {
+     "name": "I3200_2_3",
+     "event": 20521
+    },
+    {
+     "name": "I6400",
+     "event": 20522
+    },
+    {
+     "name": "I6400_1_3",
+     "event": 20523
+    },
+    {
+     "name": "I6400_2_3",
+     "event": 20524
+    },
+    {
+     "name": "I12800",
+     "event": 20525
+    },
+    {
+     "name": "ISO_H1",
+     "event": 20526
+    },
+    {
+     "name": "ISO_H2",
+     "event": 20527
+    },
+    {
+     "name": "DRV-PANO",
+     "event": 20529
+    },
+    {
+     "name": "DRV-ADV",
+     "event": 20530
+    },
+    {
+     "name": "DRV-MULTI",
+     "event": 20531
+    },
+    {
+     "name": "DRV-ONE",
+     "event": 20532
+    },
+    {
+     "name": "DRV-C_L",
+     "event": 20533
+    },
+    {
+     "name": "DRV-C_M",
+     "event": 20534
+    },
+    {
+     "name": "DRV-C_H",
+     "event": 20535
+    },
+    {
+     "name": "DRV-BKT",
+     "event": 20536
+    },
+    {
+     "name": "DRV-MOV",
+     "event": 20539
+    },
+    {
+     "name": "I-M_A",
+     "event": 16384
+    },
+    {
+     "name": "I-M_F16",
+     "event": 20480
+    },
+    {
+     "name": "I-M_F11",
+     "event": 20483
+    },
+    {
+     "name": "I-M_F8.0",
+     "event": 20486
+    },
+    {
+     "name": "I-M_F5.6",
+     "event": 20489
+    },
+    {
+     "name": "I-M_F4.0",
+     "event": 20492
+    },
+    {
+     "name": "I-M_F2.8",
+     "event": 20495
+    },
+    {
+     "name": "I-M_F2.0",
+     "event": 20498
+    },
+    {
+     "name": "I-M_POS30",
+     "event": 16415
+    },
+    {
+     "name": "I-M_POS29",
+     "event": 16414
+    },
+    {
+     "name": "I-M_POS28",
+     "event": 16413
+    },
+    {
+     "name": "I-M_POS27",
+     "event": 16412
+    },
+    {
+     "name": "I-M_POS26",
+     "event": 16411
+    },
+    {
+     "name": "I-M_POS25",
+     "event": 16410
+    },
+    {
+     "name": "I-M_POS24",
+     "event": 16409
+    },
+    {
+     "name": "I-M_POS23",
+     "event": 16408
+    },
+    {
+     "name": "I-M_POS22",
+     "event": 16407
+    },
+    {
+     "name": "I-M_POS21",
+     "event": 16406
+    },
+    {
+     "name": "I-M_POS20",
+     "event": 16405
+    },
+    {
+     "name": "I-M_POS19",
+     "event": 16404
+    },
+    {
+     "name": "I-M_POS18",
+     "event": 16403
+    },
+    {
+     "name": "I-M_POS17",
+     "event": 16402
+    },
+    {
+     "name": "I-M_POS16",
+     "event": 16401
+    },
+    {
+     "name": "I-M_POS15",
+     "event": 16400
+    },
+    {
+     "name": "I-M_POS14",
+     "event": 16399
+    },
+    {
+     "name": "I-M_POS13",
+     "event": 16398
+    },
+    {
+     "name": "I-M_POS12",
+     "event": 16397
+    },
+    {
+     "name": "I-M_POS11",
+     "event": 16396
+    },
+    {
+     "name": "I-M_POS10",
+     "event": 16395
+    },
+    {
+     "name": "I-M_POS9",
+     "event": 16394
+    },
+    {
+     "name": "I-M_POS8",
+     "event": 16393
+    },
+    {
+     "name": "I-M_POS7",
+     "event": 16392
+    },
+    {
+     "name": "I-M_POS6",
+     "event": 16391
+    },
+    {
+     "name": "I-M_POS5",
+     "event": 16390
+    },
+    {
+     "name": "I-M_POS4",
+     "event": 16389
+    },
+    {
+     "name": "I-M_POS3",
+     "event": 16388
+    },
+    {
+     "name": "I-M_POS2",
+     "event": 16387
+    },
+    {
+     "name": "I-M_POS1",
+     "event": 16386
+    },
+    {
+     "name": "I-M_POS0",
+     "event": 16385
+    },
+    {
+     "name": "F_R_+4",
+     "event": 4097
+    },
+    {
+     "name": "F_R_+3",
+     "event": 4098
+    },
+    {
+     "name": "F_R_+2",
+     "event": 4099
+    },
+    {
+     "name": "F_R_+1",
+     "event": 4100
+    },
+    {
+     "name": "F_R_STOP",
+     "event": 4101
+    },
+    {
+     "name": "F_R_-1",
+     "event": 4102
+    },
+    {
+     "name": "F_R_-2",
+     "event": 4103
+    },
+    {
+     "name": "F_R_-3",
+     "event": 4104
+    },
+    {
+     "name": "F_R_-4",
+     "event": 4105
+    },
+    {
+     "name": "SETUP",
+     "event": 12306
+    },
+    {
+     "name": "M_SEL",
+     "event": 12302
+    },
+    {
+     "name": "VOICE",
+     "event": 12303
+    },
+    {
+     "name": "MOVIE",
+     "event": 12304
+    },
+    {
+     "name": "JIG",
+     "event": 12359
+    },
+    {
+     "name": "EXR",
+     "event": 12316
+    },
+    {
+     "name": "VREC",
+     "event": 12303
+    },
+    {
+     "name": "MJPEG",
+     "event": 12304
+    },
+    {
+     "name": "SCEN_P",
+     "event": 12292
+    },
+    {
+     "name": "SCEN_S",
+     "event": 12292
+    },
+    {
+     "name": "MMOD_P",
+     "event": 12298
+    },
+    {
+     "name": "MMOD_S",
+     "event": 12299
+    },
+    {
+     "name": "MMOD_A",
+     "event": 12300
+    },
+    {
+     "name": "MMOD_M",
+     "event": 12302
+    },
+    {
+     "name": "APERT",
+     "event": 17
+    }
+   ],
+   "locator": "remote_menu.debug_keys",
+   "emulator_confirmed": false
+  },
+  "ff80_limits": {
+   "value": {
+    "memory_read": 256,
+    "memory_write": 1,
+    "configuration": 1,
+    "console": 256
+   },
+   "locator": "remote_runtime.dispatcher_limit",
+   "emulator_confirmed": false
+  },
+  "flash": {
+   "value": {
+    "schema": "flash-backup-v1",
+    "firmware_id": "x100vi-131",
+    "device": {
+     "kind": "serial-nor",
+     "jedec_id": "2c5b1b",
+     "part": "Micron MT35XU01GBBA"
+    },
+    "window": {
+     "address": "0xf0000000",
+     "size": "0x8000000"
+    },
+    "e1_window": {
+     "address": 4026531840,
+     "size": 134217728
+    },
+    "update_image": {
+     "dat_offset": "0x2bc",
+     "xor": "0xff"
+    },
+    "reader": {
+     "symbol": "flash_read",
+     "alignment": 64
+    },
+    "transport": "xp5-cmd-callback",
+    "code_ranges": [
+     {
+      "name": "flash_read",
+      "address": "0x147054c",
+      "size": 48
+     },
+     {
+      "name": "flash read request",
+      "address": "0x14702a0",
+      "size": 684
+     },
+     {
+      "name": "flash read dispatcher",
+      "address": "0x146fb9c",
+      "size": 312
+     },
+     {
+      "name": "flash DMA read",
+      "address": "0x146f1b8",
+      "size": 540
+     },
+     {
+      "name": "destination cache maintenance",
+      "address": "0x159dc6c",
+      "size": 64
+     },
+     {
+      "name": "flash bank selection",
+      "address": "0x1470da8",
+      "size": 60
+     },
+     {
+      "name": "flash CPU tail copy",
+      "address": "0x146f454",
+      "size": 168
+     }
+    ],
+    "state_checks": [
+     {
+      "name": "flash driver initialized",
+      "address": "0x020bb400",
+      "size": 4,
+      "value": "0x77666555"
+     }
+    ],
+    "control": {
+     "offset": "0xc0000",
+     "size": 32768,
+     "sha256": "1782d9b477f5a760702a0d35a440d4fb8317ebddb3090ebb45d17dace99411bb"
+    }
+   },
+   "locator": "rust:flash",
+   "emulator_confirmed": false
+  },
+  "framebuffer": {
+   "value": {
+    "address": 149561344,
+    "width": 900,
+    "height": 600,
+    "stride_bytes": 3648,
+    "pixel_format": "bgra8888",
+    "source_width": 912,
+    "source_height": 601,
+    "instance": 1,
+    "layer": 0,
+    "channel": 0,
+    "transport": "hvf-private-osd-v1"
+   },
+   "locator": "x100vi_hvf_probe.framebuffer",
+   "emulator_confirmed": "discovery"
+  },
+  "identity_checks": {
+   "value": [
+    {
+     "address": 22452088,
+     "size": 36,
+     "sha256": "0636ebf5f9a7c2b35b1dc9d23286b0122b4f3284aa2a15798c393feed5eadfd6"
+    },
+    {
+     "address": 51006668,
+     "size": 180,
+     "sha256": "31d01b81a8a2e7bce5a193c5ca2adc2b4d20b105de1a850e19b08c655c3702d2"
+    }
+   ],
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "internal_version": {
+   "value": "1.79",
+   "locator": "identity.internal_version",
+   "emulator_confirmed": false
+  },
+  "menu_cursor": {
+   "value": 38373228,
+   "locator": "state_hints.cursor",
+   "emulator_confirmed": "discovery"
+  },
+  "product_names": {
+   "value": {
+    "configuration_defaults": [
+     "X100VI"
+    ],
+    "console": []
+   },
+   "locator": "identity.product_names",
+   "emulator_confirmed": false
+  },
+  "remote_menu": {
+   "value": {
+    "uncached_alias": 0,
+    "menu_node_address": 38373216,
+    "menu_node_bytes": 8,
+    "menu_active_address": 38380280,
+    "pending_mode_address": 42188004,
+    "keys": {
+     "menu": "EXE_M",
+     "back": "DISP_B",
+     "up": "UP",
+     "down": "DOWN"
+    }
+   },
+   "locator": "remote_runtime.locate",
+   "emulator_confirmed": false
+  },
+  "ui_mode": {
+   "value": 42187992,
+   "locator": "state_hints.ui_mode",
+   "emulator_confirmed": "discovery"
+  },
+  "ui_modes": {
+   "value": {
+    "rec": 3,
+    "play": 4,
+    "setup_rec": 5,
+    "setup_play": 6
+   },
+   "locator": "ui_modes.locate",
+   "emulator_confirmed": false
+  },
+  "usb_identity_configuration": {
+   "value": {
+    "vendor": [
+     256,
+     257
+    ],
+    "product": [
+     318,
+     319
+    ],
+    "reader": 22452088
+   },
+   "locator": "identity.usb_identity_configuration",
+   "emulator_confirmed": false
+  },
+  "usb_normal_ids": {
+   "value": {
+    "vendor_id": 1227,
+    "product_id": 773
+   },
+   "locator": "usb_normal_identity64.locate",
+   "emulator_confirmed": false
+  },
+  "usb_service_ids": {
+   "value": {
+    "vendor_id": 1227,
+    "product_id": 65408
+   },
+   "locator": "identity.usb_service_ids",
+   "emulator_confirmed": false
+  }
+ }
+}

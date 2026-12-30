@@ -1,0 +1,12 @@
+{
+  "live-frames": {
+    "sources": ["live_frames_test.c", "../live_frames.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "live-frames-xp4-frames": {
+    "sources": ["xp4_frames_test.c", "../live_frames.c"],
+    "includes": ["host", "../include", "../../usb-function/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

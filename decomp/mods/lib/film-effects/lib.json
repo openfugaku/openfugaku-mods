@@ -1,0 +1,55 @@
+{
+  "description": "FILM EFFECTS page after SHADOW TONE in the SHOOTING MENU; HALATION, LIGHT LEAKS, FILM BORDERS, NEGATIVE and DATE STAMP attach to it. Also where the effects' rows stand and how they are worded on each body, and the FILM BORDERS, LIGHT LEAKS, NEGATIVE and DATE STAMP row icons.",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "libs": [
+    "menu-shooting",
+    "actions",
+    "actions/still-effect-modes",
+    "menu-tree"
+  ],
+  "soc_libs": {
+    "xp5": [],
+    "exr2": [
+      "menu/card-pages",
+      "film-effects/exr2"
+    ],
+    "xpp": [
+      "menu/card-pages",
+      "film-effects/xpp"
+    ],
+    "xp4": [
+      "menu/card-pages",
+      "film-effects/xp4"
+    ]
+  },
+  "xpp": {
+    "libs": [
+      "menu-shooting",
+      "menu/card-pages",
+      "actions",
+      "menu-tree",
+      "film-effects/xpp"
+    ]
+  },
+  "xp4": {
+    "libs": [
+      "menu-shooting",
+      "menu/card-pages",
+      "actions",
+      "actions/still-effect-modes",
+      "menu-tree",
+      "film-effects/xp4"
+    ]
+  },
+  "weak_calls": {
+    "halation_strength": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built",
+    "light_leaks_level": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built",
+    "light_leaks_expired": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built",
+    "borders_enabled": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built",
+    "negative_enabled": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built",
+    "date_stamp_on": "the effect mod that attaches its row to this page defines the setting, so naming it in libs would be a cycle; the page shows OFF while the effect is not built"
+  }
+}

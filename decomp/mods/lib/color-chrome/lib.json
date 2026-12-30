@@ -1,0 +1,36 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_chrome_host.py", "tests/test_law.py", "tests/test_row.py"],
+  "description": "Color Chrome / FX Blue on packed YYCbCr rasters: hue-sector, luma-gated darkening of saturated colors from the decoded X100VI 1.31 profiles (law.json). Caller owns rasters, tables, cores and caches.",
+  "sources": [
+    "color_chrome.c",
+    "arch/arm32/row.S",
+    "packed.c",
+    "setting.c"
+  ],
+  "long_computations": ["x70_chrome_prepare"],
+  "flags": "-O2 -fno-strict-aliasing",
+  "libs": [
+    "color",
+    "libc"
+  ],
+  "aliases": {},
+  "xpp": {
+    "assets": true,
+    "sources": [
+      "xpp/tables.c",
+      "arch/arm32/row.S"
+    ],
+    "arm_fast_path": true
+  },
+  "xp4": {
+    "libs": [
+      "color",
+      "libc"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

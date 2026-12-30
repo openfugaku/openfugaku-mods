@@ -1,0 +1,7 @@
+{
+  "crc32": {
+    "sources": ["crc32_test.c", "../crc32.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

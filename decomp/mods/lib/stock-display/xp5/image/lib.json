@@ -1,0 +1,32 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: a mod's own pictures as image nodes of stock's display task, created from caller pixels and updated in place.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_image_create",
+    "stock_image_show",
+    "stock_image_destroy",
+    "stock_compose_busy_word",
+    "stock_task_delay",
+    "stock_image_canvas_width",
+    "stock_image_canvas_height",
+    "stock_image_lock",
+    "stock_image_unlock",
+    "stock_image_handle_offset",
+    "stock_vg_image_sub_data",
+    "stock_redraw_word",
+    "stock_update_active_word",
+    "stock_compose_flush",
+    "stock_display_property_get",
+    "stock_display_output_property",
+    "stock_display_mode_size",
+    "stock_semaphore_take",
+    "stock_semaphore_give",
+    "stock_update_end_semaphore",
+    "stock_display_open_count"
+  ]
+}

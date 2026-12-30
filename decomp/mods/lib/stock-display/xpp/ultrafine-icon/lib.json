@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-T20: ULTRAFINE in place of the standard display's FINE icon.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

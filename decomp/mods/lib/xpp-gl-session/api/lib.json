@@ -1,0 +1,4 @@
+{
+  "description": "Header of the xpp-gl-session interface: the private ES target the Focal renderer draws into, implemented by the XPP pbuffer and the XP4 native pixmap surface",
+  "architectures": ["arm32"]
+}

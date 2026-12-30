@@ -1,0 +1,4 @@
+{
+  "prefix": "film_engine_movie",
+  "generate": [{"script": "../../../stock-settings/exr2/input-fields/generate.py", "target": true}]
+}

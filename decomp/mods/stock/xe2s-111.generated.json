@@ -1,0 +1,19 @@
+{
+  "firmware": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xe2s-111": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xe2s-111/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xe2s-111/facts.generated.json"
+      }
+    }
+  }
+}

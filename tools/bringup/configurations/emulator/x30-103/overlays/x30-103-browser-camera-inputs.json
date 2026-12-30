@@ -1,0 +1,14 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "x30-103-browser-camera-inputs",
+  "configuration_id": "x30-103",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "sd_card_present": true
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "XMP sidecar text for RAW frames: aspect crop and playback marks, bounded encode/decode over caller storage",
+  "data_text_sources": [
+    "xmp_sidecar.c"
+  ]
+}

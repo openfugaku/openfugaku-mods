@@ -1,0 +1,12 @@
+{
+  "name": "qfn-native-test",
+  "description": "X-T20 test mod for resources/qfn-native: a value item and an action-only item on the SET-UP section list enrolled for Q/Fn assignment at late start, plus enrollments the object must refuse",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu-setup",
+    "resources/qfn-native",
+    "xpp-settings"
+  ]
+}

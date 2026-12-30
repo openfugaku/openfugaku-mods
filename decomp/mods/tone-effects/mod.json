@@ -1,0 +1,189 @@
+{
+  "name": "tone-effects",
+  "description": "VIGNETTE, HIGHLIGHT ROLLOFF, SPLIT TONING on still JPEGs, LUT on X-E5, plus monochromatic WARM / COOL and MAGENTA / GREEN on XPP",
+  "feature": {"key": 185},
+  "architectures": ["arm32", "aarch64"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only -Oz"},
+  "aarch64": {
+    "sources": ["arch/aarch64/capture.c", "arch/aarch64/register.c"],
+    "libs": ["event", "features", "tone-effects", "still-passes"]
+  },
+  "boot_event_targets": ["xe5-112", "xm5-130"],
+  "target_sources": {
+    "xe5-112": ["arch/aarch64/grade.c", "arch/aarch64/settings.c"],
+    "xm5-130": ["arch/aarch64/grade.c", "arch/aarch64/settings.c"]
+  },
+  "target_libs": {
+    "xe5-112": ["xlut", "xlut/slots", "actions", "menu-tree", "settings", "json"],
+    "xm5-130": ["xlut", "xlut/slots", "actions", "menu-tree", "settings", "json"]
+  },
+  "configurable": {
+    "FM_VIGNETTE": {"values": [0, 1, 2, 3], "default": 0},
+    "FM_ROLLOFF": {"values": [0, 1, 2], "default": 0},
+    "FM_SPLIT_TONE": {"values": [0, 1, 2, 3, 4, 5, 6, 7, 8], "default": 0}
+  },
+  "targets": [
+    "x100f-212",
+    "xe5-112",
+    "xt20-211",
+    "xt2-441",
+    "xe3-132",
+    "xs10-311",
+    "xt4-212"
+  ],
+  "xp4": {
+    "sources": [
+      "xpp/tone_effects.c",
+      "xpp/pass.c"
+    ],
+    "libs": [
+      "libc",
+      "menu",
+      "menu-shooting",
+      "settings",
+      "tone-effects",
+      "raw-develop/geometry",
+      "xpp-settings",
+      "still-passes",
+      "live-view-looks",
+      "event"
+    ]
+  },
+  "xp4_targets": {
+    "xpro3-200-xp4": {
+      "sources": [
+        "xpp/tone_effects.c",
+        "xpp/pass.c"
+      ],
+      "libs": [
+        "libc",
+        "json",
+        "live-view-looks",
+        "event",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "tone-effects",
+        "raw-develop/geometry",
+        "xpp-settings",
+        "still-passes",
+        "xpp-icons",
+        "custom-setting-extras"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "arm_o2": true,
+      "sources": [
+        "xpp/tone_effects.c",
+        "xpp/pass.c"
+      ],
+      "libs": [
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "tone-effects",
+        "raw-develop/geometry",
+        "xpp-settings",
+        "still-passes",
+        "live-view-looks",
+        "event"
+      ],
+      "audit": {
+        "modes": ["REC"],
+        "persistent_writes": []
+      }
+    },
+    "xt20-211": {
+      "data_text_sources": ["xpp/tone_effects.c"],
+      "arm_o2": true,
+      "sources": [
+        "xpp/tone_effects.c",
+        "xpp/pass.c"
+      ],
+      "libs": [
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "tone-effects",
+        "raw-develop/geometry",
+        "xpp-settings",
+        "still-passes",
+        "live-view-looks",
+        "event",
+        "xpp-icons/stock-feel"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "stock_reads": [
+          {"data": "fm_stock_icon_vignette", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_vignette_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlight_rolloff", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlight_rolloff_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_shadows", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_shadows_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_shadow_hue", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_shadow_hue_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlights", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlights_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlight_hue", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlight_hue_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_tone_balance", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_tone_balance_gvff", "reader": "filled_gvff_reads"}
+        ]
+      }
+    },
+    "xt2-441": {
+      "arm_o2": true,
+      "sources": [
+        "xpp/tone_effects.c",
+        "xpp/pass.c"
+      ],
+      "libs": [
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "tone-effects",
+        "raw-develop/geometry",
+        "xpp-settings",
+        "still-passes",
+        "live-view-looks",
+        "event",
+        "xpp-icons/stock-feel"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "stock_reads": [
+          {"data": "fm_stock_icon_vignette", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_vignette_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlight_rolloff", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlight_rolloff_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_shadows", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_shadows_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_shadow_hue", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_shadow_hue_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlights", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlights_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_highlight_hue", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_highlight_hue_gvff", "reader": "filled_gvff_reads"},
+          {"data": "fm_stock_icon_tone_balance", "reader": "assignment_icon_record_reads"},
+          {"data": "fm_stock_icon_tone_balance_gvff", "reader": "filled_gvff_reads"}
+        ]
+      }
+    }
+  }
+}

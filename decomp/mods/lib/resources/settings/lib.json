@@ -1,0 +1,81 @@
+{
+  "description": "Private mod settings dispatch and RAM popup staging, enabled with the menu frontend.",
+  "sources": [
+    "../settings.c",
+    "profile_boot.c",
+    "../stock_choice_persistence.c",
+    "../../settings/generated/stock-choice/stock_choice_storage_profiles.generated.c",
+    "../settings_hooks.S",
+    "gates.c",
+    "hooks.c",
+    "current_form.c",
+    "preview_context.c"
+  ],
+  "flags": "-std=gnu99 -Os",
+  "events": ["FM_CustomSlotMoment"],
+  "libs": [
+    "event",
+    "actions",
+    "resources",
+    "settings",
+    "custom-slots"
+  ],
+  "target_libs": {
+    "x70-110": [
+      "resources/settings-availability-x70",
+      "resources/settings-preview-x70",
+      "resources/settings-current-x70",
+      "resources/settings-preference"
+    ],
+    "x30-103": [
+      "resources/settings-availability-x30",
+      "resources/settings-preview-x30",
+      "resources/settings-current-x70",
+      "resources/settings-preference"
+    ],
+    "x100t-111": [
+      "resources/settings-availability-x30",
+      "resources/settings-preview-x100t",
+      "resources/settings-current-x70",
+      "resources/settings-preference"
+    ],
+    "xe2-411": [
+      "resources/settings-availability-x70",
+      "resources/settings-preview-x70",
+      "resources/settings-current-x70",
+      "resources/settings-preference"
+    ],
+    "xe2s-111": [
+      "resources/settings-availability-x70",
+      "resources/settings-preview-x70",
+      "resources/settings-current-x70",
+      "resources/settings-preference"
+    ],
+    "xt10-131": [
+      "resources/settings-availability-x70",
+      "resources/settings-preview-xt10",
+      "resources/settings-current-x70"
+    ],
+    "xt1-552": [
+      "resources/settings-gates-xt1",
+      "resources/settings-preview-xt1",
+      "resources/settings-mode-flags-xt1"
+    ]
+  },
+  "xpp": {
+    "sources": ["xpp/registry.c"],
+    "include": "../include",
+    "libs": ["menu", "settings"]
+  },
+  "symbols": [
+    "ui_backup_copy_profile_settings",
+    "ui_profile_setting_read",
+    "ui_profile_setting_write"
+  ],
+  "target_sources": {
+    "x70-110": [
+      "x70_bank_facts.S",
+      "x70_bank_origins.c"
+    ]
+  }
+}

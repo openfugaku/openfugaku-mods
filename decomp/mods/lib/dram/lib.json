@@ -1,0 +1,6 @@
+{
+  "description": "The target's uncached DRAM view (uncached_alias) as DRAM_UNCACHED_ALIAS in dram_target.generated.h",
+  "target_fields": [
+    "uncached_alias"
+  ]
+}

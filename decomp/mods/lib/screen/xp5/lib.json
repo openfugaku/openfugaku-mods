@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "Publish converted shooting overlays before the stock plane install: first to the painters of small signs, then to the painters of areas and lines.",
+  "prefix": "FM_Screen",
+  "stock_package": "target",
+  "events": ["FM_ScreenShootingOverlay", "FM_ScreenShootingSigns"],
+  "target_fields": ["osd_linear_abgr"],
+  "flags": "-mgeneral-regs-only"
+}

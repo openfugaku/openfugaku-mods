@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_opacity",
+  "x-output-basename": "opacity.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "menu": {"type": "string", "enum": ["25%", "50%", "75%", "100%", "80%", "85%", "90%", "95%"], "default": "100%"},
+    "indicators": {"type": "string", "enum": ["0%", "25%", "50%", "75%", "100%"], "default": "100%"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

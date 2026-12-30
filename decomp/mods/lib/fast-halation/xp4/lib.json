@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 provider of HALATION's drawing on the DSP (X-T4 2.12): the job's program for DSP slot 12, its tables and records, and the check of the first three photos. Two files are generated from gen/ (gen/generate.py)",
+  "stock_package": "xt4-212"
+}

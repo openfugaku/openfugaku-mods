@@ -1,0 +1,8 @@
+{
+  "prefix": "pixel_map",
+  "actions": {
+    "pixel_map.menu.icon": {
+      "resource": "pixel_map_icon"
+    }
+  }
+}

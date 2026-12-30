@@ -1,0 +1,48 @@
+{
+  "description": "X-T3 5.11: NOISE REDUCTION (property 0x292) as a stock option list for lib/menu-stock-choices: its I.Q./MY MENU and Q tables and the custom-setting editor's picker (NR has no Fn chooser). noise.c; include/noise_body.h names the property for a mod's choice. xp4/noise.c with include/xt4-212/noise_body.h is the X-T4 2.12 binding (property 0x3bd), with include/xe4-201/noise_body.h the X-E4 2.01 binding (property 0x3c1), with include/xs10-311/noise_body.h the X-S10 3.11 binding (property 0x3d3) and with include/xt30ii-204/noise_body.h the X-T30 II 2.04 binding (property 0x39d), each selected for that body only. They bind the three tables their bodies have and have no custom-setting picker: none names C_SAVE_PARAM_NR_TBL.",
+  "targets": [
+    "xt3-511"
+  ],
+  "xp4": {
+    "libs": [
+      "event",
+      "menu-stock-choices",
+      "custom-setting-extras",
+      "development"
+    ],
+    "sources": [
+      "noise.c",
+      "rows.c"
+    ]
+  },
+  "xp4_targets": {
+    "xt4-212": {
+      "sources": [
+        "xp4/noise.c",
+        "rows.c"
+      ],
+      "include": "include/xt4-212"
+    },
+    "xe4-201": {
+      "sources": [
+        "xp4/noise.c",
+        "rows.c"
+      ],
+      "include": "include/xe4-201"
+    },
+    "xs10-311": {
+      "sources": [
+        "xp4/noise.c",
+        "rows.c"
+      ],
+      "include": "include/xs10-311"
+    },
+    "xt30ii-204": {
+      "sources": [
+        "xp4/noise.c",
+        "rows.c"
+      ],
+      "include": "include/xt30ii-204"
+    }
+  }
+}

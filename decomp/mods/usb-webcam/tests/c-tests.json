@@ -1,0 +1,14 @@
+{
+  "usb-webcam": {
+    "sources": ["webcam_test.c", "../webcam.c", "../../lib/uvc/uvc.c"],
+    "includes": [
+      "..",
+      "../../lib/uvc/include",
+      "../../lib/usb-function/include",
+      "../../lib/live-frames/include",
+      "../../lib/camera-config/include",
+      "../../lib/camera-model/include"
+    ],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

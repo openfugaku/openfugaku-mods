@@ -1,0 +1,19 @@
+{
+  "layer": "pure",
+  "description": "Pinned upstream LZ4 1.10.0 with bounded freestanding memory operations",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "sources": [
+    "encoder.c"
+  ],
+  "flags": "-O2 -DNDEBUG",
+  "libs": [
+    "libc"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only",
+    "arm32": "-ffreestanding -std=gnu99"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "description": "The commit a mod image was built from, with a \"+\" when the sources had changes, as a string a page shows, so that a photo of the page names the files (build_identity.py).",
+  "layer": "pure",
+  "tests": [
+    "tests/test_build_identity.py"
+  ]
+}

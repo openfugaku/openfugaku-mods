@@ -1,0 +1,18 @@
+{
+  "description": "X-Processor 4 stock menu and action providers (X-T3 5.11, X-T4 2.12): stock's menu tables read in place as a menu tree and the actions of its rows. README.md.",
+  "sources": [
+    "provider.c",
+    "actions.c",
+    "identity.c"
+  ],
+  "libs": [
+    "actions",
+    "menu",
+    "menu-tree",
+    "stock-settings",
+    "stock-settings/xp4"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

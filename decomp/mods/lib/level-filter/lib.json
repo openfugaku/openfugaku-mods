@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "Filter an accelerometer's three axes and check that their size is plausible for gravity alone.",
+  "prefix": "FM_LevelFilter",
+  "tests": ["tests/test_level_filter.py"],
+  "flags": "-std=gnu99 -Os"
+}

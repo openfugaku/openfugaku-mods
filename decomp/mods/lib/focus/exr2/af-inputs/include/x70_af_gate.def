@@ -1,0 +1,5 @@
+/* The forced-PD gate's configuration keys, read on every body that builds
+ * focus/exr2/af-inputs, and the forced value. Read by tools/af_sources.py. */
+AF_VALUE(GATE_FIRST, 0xe160)
+AF_VALUE(GATE_COUNT, 6)
+AF_VALUE(GATE_FORCED, -128)

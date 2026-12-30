@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_stock_framing_guide",
+  "generate": [{"script": "../../../picture-shape/camera/generate.py", "target": true}]
+}

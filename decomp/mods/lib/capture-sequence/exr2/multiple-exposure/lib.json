@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: stock's MULTIPLE EXPOSURE merge, its frame count and its retake (X-E2S 1.11).",
+  "prefix": "FM_CaptureSequence",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

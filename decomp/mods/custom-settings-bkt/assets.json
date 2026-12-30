@@ -1,0 +1,11 @@
+{
+  "prefix": "custom_settings_bkt",
+  "icons": {
+    "custom_settings_bkt_drive_item.menu.icon": {
+      "svg": "icons/custom_settings_bkt.svg"
+    },
+    "custom_settings_bkt_item.menu.icon": {
+      "reuse": "custom_settings_bkt_drive_item.menu.icon"
+    }
+  }
+}

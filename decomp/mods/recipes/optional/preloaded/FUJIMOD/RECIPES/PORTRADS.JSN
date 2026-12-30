@@ -1,0 +1,42 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodak Portra do Sol",
+  "author": "Gilson Teixeira (@the_hyper)",
+  "author_url": "https://instagram.com/the_hyper",
+  "source_url": "https://filmsimrecipes.com/project/kodak-portra-do-sol/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "color_chrome_effect": "strong",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 2,
+    "shift_blue": -6
+  },
+  "highlight": -2,
+  "shadow": -2,
+  "color": 3,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "clarity": -1,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 640,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation 0 to 1"
+}

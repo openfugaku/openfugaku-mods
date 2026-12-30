@@ -1,0 +1,15 @@
+{
+  "description": "Hand-authored parameter overrides for existing built-in films, read by generate.py. Enum, slug, artwork and omitted parameter groups remain those of the existing film.",
+  "films": [
+    {
+      "slug": "classic-neg",
+      "label": "CLASSIC Neg.",
+      "card_file": {"name": "212CNCV3.JSN", "sha256": "7f3ff34a859ed885b7d6e183ec24e1d685756f5525f06f0e9a2227a386723822"},
+      "matrix": [1477, -628, 175, -88, 1081, 31, 162, -429, 1291],
+      "chroma": [851, 64, -339, 752],
+      "segments": [0, 0, 1, 2, 3, 4, 5, 6, 7],
+      "points": [0, 30, 62, 98, 133, 173, 218, 323, 427, 605, 1019, 1167, 1518, 2141, 2533, 3004, 3951, 4895,
+                 5837, 7672, 9348, 10562, 12965, 13704, 14406, 15622, 16072, 16377]
+    }
+  ]
+}

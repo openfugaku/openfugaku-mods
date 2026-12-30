@@ -1,0 +1,4 @@
+{
+  "description": "Optional XPP cached scanout page leased after stock boot",
+  "target_fields": ["scanout_back_base", "scanout_back_end", "scanout_boot_completion"]
+}

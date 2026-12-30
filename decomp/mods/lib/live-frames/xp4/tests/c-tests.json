@@ -1,0 +1,7 @@
+{
+  "live-frames-xp4": {
+    "sources": ["../frames.c", "frames_xp4_check.c"],
+    "includes": ["host", "../../tests/host", "../../include", "../../../usb-function/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

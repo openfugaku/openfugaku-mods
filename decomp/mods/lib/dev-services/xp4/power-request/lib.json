@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Provider of the developer mailbox service that restarts through the camera's own power-off request with a wake deadline, and lets the SD card build boot from that alarm wake (stock parks it); debug-USB gate in RAM, liveness timer; no Auto Power Off, direct power-off or settings requests",
+  "stock_package": "xt3-511"
+}

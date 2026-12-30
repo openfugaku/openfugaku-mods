@@ -1,0 +1,17 @@
+{
+  "firmware": "xe5-112",
+  "firmware_sha256": "0982ffa51332e148134df378ecd3e485e798eeb4ce91738509bfa0b6629e1e52",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xe5-112": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xe5-112/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xe5-112/symbols.generated.tsv"
+      }
+    }
+  }
+}

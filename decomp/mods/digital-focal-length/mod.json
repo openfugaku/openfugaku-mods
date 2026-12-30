@@ -1,0 +1,9 @@
+{
+  "name": "digital-focal-length",
+  "layer": "feature",
+  "description": "DIGITAL FOCAL LENGTH: the digital teleconverter's steps as focal lengths, with independent saved remembering and JPEG enlargement options, and a cycling button action",
+  "feature": {
+    "key": 75
+  },
+  "flags": "-fomit-frame-pointer"
+}

@@ -1,0 +1,8 @@
+{
+  "dispatch": {
+    "sources": ["dispatch_check.c", "../gles.c"],
+    "includes": [".", "../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

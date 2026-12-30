@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Callback-bank transitions, pending completions, and timeout decisions for asynchronous card jobs."
+}

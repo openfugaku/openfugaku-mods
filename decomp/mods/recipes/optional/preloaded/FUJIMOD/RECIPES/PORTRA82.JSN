@@ -1,0 +1,46 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodak Portra 800 v2",
+  "author": "Thomas Schwab; posted by Ritchie Roesch",
+  "source_url": "https://fujixweekly.com/2021/05/17/fujifilm-x-trans-iv-film-simulation-recipe-kodak-portra-800-v2/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "strong",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "strong",
+  "white_balance": {
+    "mode": "daylight",
+    "shift_red": 3,
+    "shift_blue": -6
+  },
+  "highlight": 0,
+  "shadow": -2,
+  "color": -4,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "clarity": -5,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation -2/3 to +1"
+}

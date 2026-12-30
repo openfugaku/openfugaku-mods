@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "xm5-130",
+  "model": "X-M5",
+  "model_slug": "x-m5",
+  "version": "1.30",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "ARMv8-A AArch64",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-m5/1.30/original/FWUP0034.DAT",
+    "filename": "FWUP0034.DAT",
+    "size": 110561488,
+    "sha256": "0ee53160737b770ca9927b11885140228df1142d2694ba2e8e32b127f205c03c",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-m5-130-0g6d04mn/FWUP0034.DAT",
+    "page": "https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/x-m5/",
+    "downloaded_at": "2026-10-14",
+    "release_date": "2026-06-04",
+    "outer_type": 8
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-001402bc",
+        "dat_offset": "0x1402bc",
+        "packed_size": 1150127,
+        "decoded_size": 2097208,
+        "sha256": "89f362f4b5d3f6fce94666e6f2d9772671ff3f777428d5ba4d224a818923d941",
+        "header_word_bits": 64,
+        "base": "0x881000",
+        "initialized_size": "0x201000",
+        "executable": true
+      },
+      {
+        "name": "stream-004402bc",
+        "dat_offset": "0x4402bc",
+        "packed_size": 452548,
+        "decoded_size": 599493,
+        "sha256": "ca95789cdf2c7097985e3f3ae0e4feab05ca4df797919d0d1b4e4b5962613ba9",
+        "executable": false
+      },
+      {
+        "name": "stream-009c02bc",
+        "dat_offset": "0x9c02bc",
+        "packed_size": 8161688,
+        "decoded_size": 29247904,
+        "sha256": "6580323aa7138668ddb3281e1ebf0fa87a927fe414e320184630e1089d07f6a2",
+        "header_word_bits": 64,
+        "base": "0x11c1000",
+        "initialized_size": "0xc7d000",
+        "executable": true
+      },
+      {
+        "name": "stream-011a02bc",
+        "dat_offset": "0x11a02bc",
+        "packed_size": 9896764,
+        "decoded_size": 23113728,
+        "sha256": "8bd88929e684021633b7eedef4669794fc15077c5b59318f5a136322551d621f",
+        "header_word_bits": 64,
+        "base": "0x2d9b000",
+        "initialized_size": "0x160b000",
+        "executable": true
+      },
+      {
+        "name": "stream-01b202bc",
+        "dat_offset": "0x1b202bc",
+        "packed_size": 7925196,
+        "decoded_size": 15753216,
+        "sha256": "b536953d96ea86a70708e7c16825d8a7eaade820312a3851a91aa3a962115d2b",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x60bb000",
+          "descriptor": "0x433b138",
+          "basis": "Resident stream-011a02bc holds the 64-bit pair (0x60bb000, 0xf06000) at 0x433b138; 0xf06000 is the complete decoded size, and the X-S20 3.30, X-T5 4.31 and X-H2S 7.30 (0x3ac7138) descriptors sit at the same page offset. Independently, eight absolute FONT_*.FDL filename pointers in 0x28-byte records at stream offsets 0x49c2a0..0x49c3b8 resolve to the strings at stream offsets 0x49c178..0x49c1e8 only at this base among 4 KiB-aligned bases within 256 MiB, and the update load map's first overlay bank starts at the same address. Camera evidence: the X-M5 SD-boot RAM image (fujimod sd-boot-v1-startup) places this stream at 0x60bb000..0x6fc1000, and the 3.1K open-gate RAM-overlay hooks at 0x0651ba94/0x0651bd2c (stock words 0xa9be7bfd/0x929fffe1, matching this mapping) ran on an X-M5 1.30 in 2026-11."
+        }
+      },
+      {
+        "name": "stream-02b602bc",
+        "dat_offset": "0x2b602bc",
+        "packed_size": 4938263,
+        "decoded_size": 9112832,
+        "sha256": "6091bac4135a718310ffa712a436b9c7d7be489aa8bf98ef30f0da8927b559b6",
+        "executable": false
+      },
+      {
+        "name": "stream-066a02bc",
+        "dat_offset": "0x66a02bc",
+        "packed_size": 500378,
+        "decoded_size": 2073600,
+        "sha256": "c1d24530880f3ce12bf3c8f11dec51d347a858ec48a1fb16ca5c51d1cc4a8fca",
+        "executable": false
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "reset-stage",
+        "method": "extent",
+        "dat_offset": "0x402bc",
+        "size": "0x20000",
+        "base": "0x0",
+        "sha256": "cf7245d03762385b6fc1dc0a6819945fa0bc2bee172c8be7f64ef3d1857c8c5c",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "inner-header",
+        "dat_offset": "0xc02bc",
+        "size": "0x1e2c0",
+        "base": "0x81000",
+        "sha256": "a93509990cd55fcd05e946d89016da638d133e48ae72bf35abea8d7deb134b31",
+        "executable": true,
+        "header_word_bits": 64,
+        "entry_point": "0x99190"
+      },
+      {
+        "name": "boot-setup",
+        "method": "extent",
+        "dat_offset": "0xabc",
+        "size": "0x2c000",
+        "base": "0xff800000",
+        "sha256": "d65899f242562666e9986e5fc5b7b23136c1b06fc224e7db6511b5ebe8d36426",
+        "executable": true
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "linux",
+        "method": "extent",
+        "dat_offset": "0x44f02bc",
+        "base": "0xffff000008080000",
+        "initialized_size": "0x1950000",
+        "entry_point": "0xffff000008080000",
+        "sha256": "4a8ca299deff4c28ec136f3ac1ba8cd138d720c758aa2a34204db6407d1e0fb2",
+        "paths": {
+          "mapped": ".tools/firmware/xm5-130/raw/linux-linked",
+          "corpus": ".tools/corpus/xm5-130/raw/linux-linked-full"
+        },
+        "basis": "stock load map"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xm5-130",
+    "status_lamp": "firmware/x-m5/1.30/status-lamp.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-m5/1.30/walkthrough.json",
+    "sha256": "a01dc5788eefdcc33d769c38ee6e15f2e264cdb90f7b37e7c543b663a6f74da7"
+  }
+}

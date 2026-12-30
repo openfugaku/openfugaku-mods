@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "GL contexts, offscreen targets, EGL and GLES calls. The selected backend supplies the entry points.",
+  "prefix": "FM_Gles"
+}

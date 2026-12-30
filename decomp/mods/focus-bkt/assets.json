@@ -1,0 +1,7 @@
+{
+  "prefix": "focus_bkt",
+  "icons": {
+    "focus_bkt_setting_item.menu.icon": {"svg": "icons/focus_bkt.svg"},
+    "focus_bkt_enabled_item.menu.icon": {"svg": "icons/focus_bkt_q.svg"}
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Shoot without sounds, lamps, flash and shutter curtain until switched off or restarted; no stock setting is written.",
+  "prefix": "FM_QuietShooting"
+}

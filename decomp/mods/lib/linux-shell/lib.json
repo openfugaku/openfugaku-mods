@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "Linux coprocessor wake and bounded RPMsg shell execution for mods."
+}

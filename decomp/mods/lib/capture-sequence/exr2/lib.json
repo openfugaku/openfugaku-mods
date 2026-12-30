@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II exposure notice, saved-file hook, record requests and shutter key events",
+  "prefix": "FM_CaptureSequence",
+  "stock_package": "target",
+  "flags": "-std=gnu99"
+}

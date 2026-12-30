@@ -1,0 +1,45 @@
+manual_page = 'interval-timer-shooting'
+
+[[feature]]
+id = 'interval_timer'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x8e
+group = 'photography'
+order = 64
+icon = 'interval'
+summary = 'Choose ∞ for NUMBER OF TIMES to keep interval shooting until you cancel it, keep exposures within the interval, and smooth exposure changes between frames, as on the X100VI.'
+[[feature.controls]]
+menu = 'interval_priority_item'
+targets = ['xe2s-111']
+choices = ['ON', 'OFF']
+[[feature.controls]]
+menu = 'interval_smoothing_item'
+targets = ['xe2s-111']
+choices = ['ON', 'OFF']
+
+[[card]]
+id = 'interval_timer_shooting'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x8e
+changes = 'NUMBER OF TIMES offers ∞, between 999 and 1. The shooting display shows the count of frames taken.'
+manual = 'menu_shooting/interval_timer_shooting'
+
+[[card]]
+menu = 'interval_priority_item'
+targets = ['xe2s-111']
+summary = 'ON keeps each exposure within the interval during interval timer shooting. Applies in P and A.'
+
+[[card]]
+menu = 'interval_smoothing_item'
+targets = ['xe2s-111']
+summary = 'ON smooths exposure changes between interval frames, for time-lapse movies without flicker. Applies in P, S and A, and in M with ISO AUTO.'
+
+# Only the X-E2S can limit and smooth exposures on X-Processor II; elsewhere
+# the rows stay hidden.
+[[hide]]
+menu = 'interval_priority'
+targets = ['x70-110', 'xe2-411']
+
+[[hide]]
+menu = 'interval_smoothing'
+targets = ['x70-110', 'xe2-411']

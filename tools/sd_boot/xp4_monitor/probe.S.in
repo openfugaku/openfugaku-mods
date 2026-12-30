@@ -1,0 +1,25 @@
+/* Breadcrumb probe template for XP4 Cortex-A7 SD boot bring-up.
+ * Substituted variables:
+ *   @BUF@            - DRAM buffer address (e.g. 0x3f000)
+ *   @MASK_OFFSET@    - offset into buffer for group mask (8 + 4*group)
+ *   @IDENT@          - Checkpoint ID (0 < ID <= 31)
+ *   @DISPLACED_WORD@ - 32-bit original displaced instruction word
+ *   @RETURN_ADDR@    - return address (site + 4)
+ */
+.syntax unified
+.arm
+.cpu cortex-a7
+
+.global probe_entry
+probe_entry:
+    push {r0, r1}
+    movw r0, #:lower16:@BUF@
+    movt r0, #:upper16:@BUF@
+    ldr  r1, [r0, #@MASK_OFFSET@]
+    orr  r1, r1, #(1 << @IDENT@)
+    str  r1, [r0, #@MASK_OFFSET@]
+    mcr  p15, 0, r0, c7, c10, 1
+    dsb  sy
+    pop  {r0, r1}
+    .word @DISPLACED_WORD@
+    b    @RETURN_ADDR@

@@ -1,0 +1,7 @@
+{
+  "layer": "pure",
+  "description": "Which frames of a burst belong to one long exposure, and how long a burst may stay silent.",
+  "prefix": "FM_BurstWindow",
+  "tests": ["tests/test_burst_window.py"],
+  "flags": "-std=gnu99 -Os"
+}

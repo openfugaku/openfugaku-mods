@@ -1,0 +1,37 @@
+{
+  "rows": {
+    "sources": [
+      "guides_test.c",
+      "../guides.c",
+      "../../osd-rle/osd_rle.c"
+    ],
+    "includes": [
+      "../include",
+      "../../osd-rle/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "drawing": {
+    "sources": [
+      "drawing_test.c",
+      "../drawing.c"
+    ],
+    "includes": [
+      "../include",
+      "../../osd-rle/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

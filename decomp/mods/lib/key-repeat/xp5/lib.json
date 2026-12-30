@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: stock's one function that sets a key's repeat times, on the X-H2S 7.30.",
+  "prefix": "FM_KeyRepeatXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

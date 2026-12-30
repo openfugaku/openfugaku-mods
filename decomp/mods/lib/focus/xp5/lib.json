@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 release of the manual-focus magnification on a shutter half-press.",
+  "prefix": "FM_FocusXp5",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only",
+  "weak_calls": {
+    "FM_Focus_releaseOnHalfPressEnabled": "a feature that wants the release defines it; without one the hooks leave stock's mask unchanged"
+  }
+}

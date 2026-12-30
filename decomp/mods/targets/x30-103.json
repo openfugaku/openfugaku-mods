@@ -1,0 +1,139 @@
+{
+  "custom_slot_live_profile": "7",
+  "custom_slot_current_selector": "8",
+  "name": "x30-103",
+  "firmware": "x30-103",
+  "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "camera_mode_offset": "0xbd3c",
+  "camera_previous_mode_offset": "0xbd40",
+  "camera_mode_store_coverage": 0,
+  "camera_record_transition_offset": "0x34",
+  "camera_rec_mode": 3,
+  "camera_record_transition": 1,
+  "library_wiring": "x30-103",
+  "settings_processor": "exr2",
+  "log_ring_capacity": 256,
+  "stock_units": [
+    "main",
+    "overlay47",
+    "overlay49",
+    "overlay4a",
+    "kernel0",
+    "kernel1"
+  ],
+  "symbol_map": "firmware/x30/1.03/facts.json",
+  "layout_map": "firmware/x30/1.03/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x4f0000",
+      "size": "0x110000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x7c0000",
+      "size": "0x80000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-2",
+      "address": "0x19a7000",
+      "size": "0x19000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "spill_regions": [
+    {
+      "name": "located-1-spill",
+      "address": "0x7c0000",
+      "size": "0x80000",
+      "status": "reviewed",
+      "initialization": "mod-clear",
+      "io_policy": "Never use as an SD/NAND read destination."
+    },
+    {
+      "name": "located-2-spill",
+      "address": "0x19a7000",
+      "size": "0x19000",
+      "status": "reviewed",
+      "initialization": "mod-clear",
+      "io_policy": "Never use as an SD/NAND read destination."
+    },
+    {
+      "name": "above-image-0",
+      "address": "0x1f60000",
+      "size": "0x100000",
+      "status": "reviewed",
+      "initialization": "runtime-zero",
+      "io_policy": "Never use as an SD/NAND read destination."
+    }
+  ],
+  "spill_policy": "full",
+  "bss_clears": [
+    {
+      "start": "0xc1afa0",
+      "end": "0xf8f6c0"
+    },
+    {
+      "start": "0x1551fa0",
+      "end": "0x19a6c80"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x03647000",
+  "memory_spare_end_0": "0x03747000",
+  "memory_spare_start_1": "0x1ff8c000",
+  "memory_spare_end_1": "0x20000000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "flash_update": {
+    "format": "exr2-type4",
+    "alignment": 131072,
+    "preload_flash_offset": 44171264,
+    "preload_flash_capacity": 8912896,
+    "preload_units": [
+      5
+    ],
+    "preload": {
+      "call": 7556,
+      "expected_call": "0xeb00013b",
+      "section4_reader": 8824,
+      "block_reader": 8548,
+      "scratch": 1134313472
+    }
+  },
+  "required_libs": [
+    "memory/exr2/language-font-row"
+  ],
+  "kernel_tick_word_address": "0xfff004c4",
+  "still_plane_max_width": 4000,
+  "still_plane_max_height": 3000,
+  "still_plane_max_pitch": 8064,
+  "ui_timer_oneshot_id": "0x10f",
+  "ui_timer_late_release_table": "0x0",
+  "still_raf_preview_width": 2048,
+  "still_timer_reload": 30000,
+  "grain_large_taps": [
+    48,
+    28,
+    12,
+    256,
+    48,
+    28,
+    12,
+    256
+  ],
+  "still_encode_semaphore": 108,
+  "still_cont_mode_offset": 12,
+  "still_ccd_raw_offset": 104,
+  "net_worker_channel": "0x63",
+  "raf_tag_count": "10",
+  "generated_by": "tools.bringup.mod_target",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65"
+}

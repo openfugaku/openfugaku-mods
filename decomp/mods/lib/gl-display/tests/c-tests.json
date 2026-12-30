@@ -1,0 +1,19 @@
+{
+  "display-frame-schedule": {
+    "sources": [
+      "frame_schedule_check.c",
+      "../frame_schedule.c"
+    ],
+    "includes": [
+      "../../screen/include",
+      "../../focal-host/camera/gl",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

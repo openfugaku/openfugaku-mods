@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "x100vi-131",
+  "model": "X100VI",
+  "model_slug": "x100vi",
+  "version": "1.31",
+  "generation": {
+    "sensor": "X-Trans CMOS 5 HR",
+    "sensor_id": "x-trans-5-hr",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "ARMv8-A AArch64",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x100vi/1.31/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 109251576,
+    "sha256": "0d48d2ae26ac7ebab9b0e4cac56324807ec1ea8ae30df06b0b9e79066dc0a14a",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x100vi-131-a7wr26ib/FPUPDATE.DAT",
+    "outer_type": 8
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-001402bc",
+        "dat_offset": "0x1402bc",
+        "decoded_size": 2091592,
+        "sha256": "fbbacc6736e28c9bb44550fac0f450d8ae23b5a26e94b060c49cfc142cdbeaed",
+        "header_word_bits": 64,
+        "base": "0x881000",
+        "initialized_size": "0x1ff000",
+        "executable": true
+      },
+      {
+        "name": "stream-004402bc",
+        "dat_offset": "0x4402bc",
+        "decoded_size": 599493,
+        "sha256": "ca95789cdf2c7097985e3f3ae0e4feab05ca4df797919d0d1b4e4b5962613ba9",
+        "executable": false
+      },
+      {
+        "name": "stream-009c02bc",
+        "dat_offset": "0x9c02bc",
+        "decoded_size": 27121096,
+        "sha256": "77456fe5c9808ce5e638b1a5f6f12d9e8e40c1751e1f9b4640134fde662e09d4",
+        "header_word_bits": 64,
+        "base": "0x11c1000",
+        "initialized_size": "0xb22000",
+        "executable": true
+      },
+      {
+        "name": "stream-010e02bc",
+        "dat_offset": "0x10e02bc",
+        "decoded_size": 22253568,
+        "sha256": "14b0557bd724fa74b51ff641fcd5481da5b3ac64146d4fc69375086dafcfb174",
+        "header_word_bits": 64,
+        "base": "0x2b8f000",
+        "initialized_size": "0x1539000",
+        "executable": true
+      },
+      {
+        "name": "stream-01a202bc",
+        "verification_base": "0x5a7e000",
+        "dat_offset": "0x1a202bc",
+        "decoded_size": 15278080,
+        "sha256": "b752cb7b3b146377ed36346055feeac14bdc9e87857012c62c5c42653c075db7",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x5a7e000",
+          "descriptor": "0x4059138",
+          "basis": "Resident stream-010e02bc holds the 64-bit pair (0x5a7e000, 0xe92000) at 0x4059138; 0xe92000 is the complete decoded size (same descriptor layout as X-M5 1.30 0x433b138). Evidence: the native 65:24 SD cards A, L and M ran with edits in this stream on a full-image start (camera, 2026-12). Independently, eight absolute FONT_*.FDL filename pointers in 0x28-byte records at stream offsets 0x455440..0x455558 resolve to the strings at stream offsets 0x455318..0x455388 only at this base among 4 KiB-aligned bases within 256 MiB. The update load map's first overlay bank starts at the same address. Static only; no camera read."
+        }
+      },
+      {
+        "name": "stream-02b602bc",
+        "dat_offset": "0x2b602bc",
+        "decoded_size": 7587656,
+        "sha256": "8b200f477797764f843379338fc8611a7269a663e32a74e540e7fa99289b6edc",
+        "executable": false
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "loader-000c02bc",
+        "method": "inner-header",
+        "dat_offset": "0xc02bc",
+        "size": "0x1e2c0",
+        "base": "0x81000",
+        "header_word_bits": 64,
+        "entry_point": "0x991b0",
+        "executable": true,
+        "sha256": "05caba32b0b698706d3af4ccc87fd90b1ae66ee7f4a072b5bb2b6e0df0c54a09"
+      },
+      {
+        "name": "boot-setup",
+        "method": "extent",
+        "dat_offset": "0xabc",
+        "size": "0x12000",
+        "base": "0xff800000",
+        "sha256": "96a39ff275db2d8593d23ee5a97b613da84ab8ed9bd98c5aa43d34e6cee71a9d",
+        "executable": true
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "bootrom",
+        "method": "boot-rom",
+        "base": "0xfff00000",
+        "initialized_size": "0x10000",
+        "entry_point": "0xfff00000",
+        "sha256": "41d68e8cf37b5fb6ba14238fe678eb106cf7c471075ec8e71e8d838afab859eb",
+        "basis": "CPU read at SD entry; complete region and next-address abort documented in firmware/x100vi/boot-rom/README.md",
+        "paths": {
+          "corpus": ".tools/corpus/x100vi-131-bootrom-20261025-reviewed"
+        }
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x100vi-131",
+    "status_lamp": "firmware/x100vi/1.31/status-lamp.json"
+  },
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "41d68e8cf37b5fb6ba14238fe678eb106cf7c471075ec8e71e8d838afab859eb"
+    }
+  },
+  "mods": {
+    "target": null
+  },
+  "configuration_id": "x100vi-131",
+  "decomp": {
+    "matching": false
+  }
+}

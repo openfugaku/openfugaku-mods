@@ -1,0 +1,17 @@
+{
+  "software-renderer": {
+    "sources": ["draw_check.c", "../software.c", "../../gl-renderer/capacity.c", "../../gl-renderer/custom.c"],
+    "includes": [
+      "../include",
+      "../../gl-renderer/include",
+      "../../../rect/include",
+      "../../geometry/include",
+      "../../gl-renderer/tests/draw-api",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/utest.h",
+      "../../../../include"
+    ],
+    "flags": ["-std=c99", "-O2", "-Wall", "-Wextra", "-Werror"]
+  }
+}

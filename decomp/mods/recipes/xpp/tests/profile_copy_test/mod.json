@@ -1,0 +1,7 @@
+{
+  "name": "recipes-profile-copy-test",
+  "description": "X-T20 graph-test observer that reads the stock film value after a custom-profile recall finishes",
+  "targets": [
+    "xt20-211"
+  ]
+}

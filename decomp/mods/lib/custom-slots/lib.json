@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Read stock custom settings banks and observe their copy transactions.",
+  "flags": "-std=gnu99"
+}

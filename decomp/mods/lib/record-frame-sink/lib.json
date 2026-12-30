@@ -1,0 +1,4 @@
+{
+  "description": "Owned developed-frame consumption before native JPEG and per-frame storage",
+  "sources": ["sink.c", "average.c"]
+}

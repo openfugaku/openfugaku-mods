@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_ModPage",
+  "description": "Pages of a mod's own over the camera's screen: a notice when one comes up and when it is gone."
+}

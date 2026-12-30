@@ -1,0 +1,203 @@
+{
+  "reading": {
+    "sources": [
+      "../fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../fm_mod_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "fake_providers.c",
+      "reading_check.c",
+      "../tests/no_declarations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": []
+  },
+  "conformance": {
+    "sources": [
+      "../fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../fm_mod_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "conformance.c",
+      "fake_providers.c",
+      "conformance_check.c",
+      "../tests/no_declarations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": []
+  },
+  "mod_menu": {
+    "sources": [
+      "../fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../fm_mod_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "fake_providers.c",
+      "conformance.c",
+      "mod_menu_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-DFM_MENU_HAS_FEATURES=1",
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": []
+  },
+  "no_menu_body": {
+    "sources": [
+      "../fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../fm_mod_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "../fm_stock_names.c",
+      "no_body_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-DFM_MENU_HAS_BODY=0",
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-sign-compare"
+    ],
+    "libraries": []
+  },
+  "revision-interleave": {
+    "sources": [
+      "../fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../fm_mod_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "fake_providers.c",
+      "revision_interleave_check.c",
+      "../tests/no_declarations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include",
+      "../../elapsed/include",
+      "../../elapsed/testing"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": []
+  },
+  "shown": {
+    "sources": [
+      "../fm_menu_shown.c",
+      "../../actions/fm_menu_revision.c",
+      "../../event/dispatch.c",
+      "shown_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu-kind/include",
+      "../../../include",
+      "../../actions/include",
+      "../../event/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

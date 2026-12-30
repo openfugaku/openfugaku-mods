@@ -1,0 +1,7 @@
+{
+  "menu-kind": {
+    "sources": ["kind_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

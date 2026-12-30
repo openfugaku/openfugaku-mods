@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "rom_sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6",
+  "mount": 4293928264,
+  "open": 4293928888,
+  "read": 4293929088,
+  "filesystem": 4293975820,
+  "sd_host": 4294517248,
+  "sd_card_flags": 4293975928,
+  "stack": 4293975552,
+  "evidence": "A test runs this ROM and uses its SRAM stack. DRAM stack buffers select whole-sector DMA and are unsafe for mount."
+}

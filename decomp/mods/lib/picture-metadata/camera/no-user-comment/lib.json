@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "A body whose Exif IFD writer is not located: no UserComment is written.",
+  "events": [
+    "FM_UserCommentQuery"
+  ]
+}

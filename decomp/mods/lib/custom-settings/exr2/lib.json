@@ -1,0 +1,10 @@
+{
+  "description": "The settings CUSTOM SETTINGS carries on exr2, generated from recipe.schema.json by ../generate.py.",
+  "libs": [
+    "settings"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

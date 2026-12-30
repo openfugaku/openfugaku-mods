@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Save one changed byte through the located storage operation.",
+  "stock_package": "target"
+}

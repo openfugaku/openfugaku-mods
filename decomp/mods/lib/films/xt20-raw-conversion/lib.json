@@ -1,0 +1,44 @@
+{
+  "description": "Added films in X-Processor Pro and X-Processor 4 playback RAW CONVERSION pickers and still development.",
+  "targets": ["xt20-211", "xe3-132", "xt3-511"],
+  "libs": ["films/xt20-choice", "films/raw-conversion/state", "camera-state", "event"],
+  "events": ["FM_RawConversionRestore", "FM_LutConversionFilmAsked"],
+  "xpp": {
+    "arm_fast_path": true,
+    "target_libs": {"xt20-211": ["xpp-still/xt20-211-conversion"], "xe3-132": [], "xt3-511": []},
+    "audit": {
+      "stock_reads": [
+        {"data": "fm_raw_film_records", "reader": "menu_value_resource_read_3"},
+        {"data": "fm_raw_film_rows", "reader": "menu_current_row_key_read"},
+        {"data": "fm_raw_film_rows", "reader": "menu_current_row_child_read"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_current_key_read"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_previous_key_read"},
+        {"data": "fm_raw_film_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "fm_raw_film_rows", "reader": "menu_row_info_read_6"},
+        {"data": "fm_raw_film_rows", "reader": "menu_row_info_read_7"},
+        {"data": "fm_raw_film_rows", "reader": "menu_row_info_read_8"},
+        {"data": "fm_raw_film_rows", "reader": "menu_option_info_read_9"},
+        {"data": "fm_raw_film_rows", "reader": "menu_option_info_read_10"},
+        {"data": "fm_raw_film_rows", "reader": "menu_option_info_read_11"},
+        {"data": "fm_raw_film_rows", "reader": "menu_option_info_read_7"},
+        {"data": "fm_raw_film_rows", "reader": "menu_value_resource_read_2"},
+        {"data": "fm_raw_film_rows", "reader": "menu_value_resource_read_8"},
+        {"data": "fm_raw_film_rows", "reader": "menu_value_resource_read_4"},
+        {"data": "fm_raw_film_rows", "reader": "menu_row_count_read_2"},
+        {"data": "fm_raw_film_rows", "reader": "menu_row_count_read_3"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_6"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_10"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_11"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_8"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_9"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_4"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_table_read_3"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_initialize_read_1"},
+        {"data": "fm_raw_film_rows", "reader": "menu_cursor_initialize_read_2"}
+      ]
+    }
+  },
+  "xp4": {
+    "arm_fast_path": true
+  }
+}

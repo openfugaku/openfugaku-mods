@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "How the processor maps a range of addresses now: mapped or not, physical runs, memory type, cacheability and privileged access.",
+  "prefix": "FM_MemoryMap"
+}

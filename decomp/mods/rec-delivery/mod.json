@@ -1,0 +1,8 @@
+{
+  "name": "rec-delivery",
+  "layer": "feature",
+  "configurable": {"FM_REC_BATTERY": {"values": [0, 1], "default": 0}},
+  "requires_mods": ["recipe-qr-import"],
+  "description": "Offer newly recorded JPEGs to a paired Companion over station Wi-Fi",
+  "flags": "-std=gnu99 -Os -Imodinc/../lib/bsd-sockets/include"
+}

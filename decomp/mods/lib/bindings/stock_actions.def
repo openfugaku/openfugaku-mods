@@ -1,0 +1,55 @@
+/* Stock menu choice discovery policy. Every remaining popup is enrolled.
+ * Physical choice sets and flag ownership come from controls.json. */
+STOCK_EXCLUDE_PREFIX("UI_SETP_PLAY_", "Playback operation")
+STOCK_EXCLUDE_PREFIX("UI_SETP_RAW_DEV_", "Playback RAW development")
+STOCK_EXCLUDE_PREFIX("UI_SETP_INSTAX_", "Printer connection or credential")
+STOCK_EXCLUDE_PREFIX("UI_SETP_WLAN_", "Network credential")
+STOCK_EXCLUDE_PREFIX("UI_SETP_WILESS_", "Wireless setup")
+STOCK_EXCLUDE_PREFIX("UI_SETP_WIRELESS", "Wireless setup")
+STOCK_EXCLUDE_PREFIX("UI_SETP_PC_SAVE", "Computer transfer setup")
+STOCK_EXCLUDE_PREFIX("UI_SETP_Q_MENU_SELECT", "Q assignment editor")
+STOCK_EXCLUDE_PREFIX("UI_SETP_DUST_REDUCTION_", "Power-on/off sensor cleaning policy")
+STOCK_EXCLUDE_PREFIX("UI_SETP_DATE_", "System clock editor")
+STOCK_EXCLUDE_PREFIX("UI_SETP_WORLD", "Travel clock editor")
+STOCK_EXCLUDE_PREFIX("UI_SETP_FILE_NAME_", "Filename character keyboard")
+STOCK_EXCLUDE(UI_SETP_CTLRING_SET, "Control-ring assignment editor")
+STOCK_EXCLUDE(UI_SETP_RESET_CATEGORY, "Settings reset")
+STOCK_EXCLUDE(UI_SETP_LANGUAGE, "System language picker")
+STOCK_EXCLUDE(UI_SETP_REC_ERASE, "Image deletion")
+STOCK_EXCLUDE(UI_SETP_FUNC_SET, "Function-button assignment editor")
+STOCK_EXCLUDE(UI_SETP_SPEAKER_VOLUME, "Playback audio volume")
+STOCK_EXCLUDE(UI_SETP_WB_TUNING, "Two-axis controller; separate red/blue value pickers are enrolled")
+STOCK_EXCLUDE(UI_SETP_GPS_INFO, "Information screen operation")
+STOCK_EXCLUDE(UI_SETP_SMARTPHONE_COMPRESS, "Wireless transfer setup")
+/* X30 1.03 reader 0x10c7d70 takes the focus mode from the physical selector,
+ * so a menu choice cannot change it; the selector's own action covers it. */
+STOCK_EXCLUDE(UI_SETP_FOCUS_MODE, "Follows the physical focus mode selector")
+
+/* Names describe the action, independently of stock's abbreviated symbols. */
+STOCK_NAME(UI_SETP_WB, WHITE_BALANCE)
+STOCK_NAME(UI_SETP_FILM_SIM, FILM_SIMULATION)
+STOCK_NAME(UI_SETP_SUPER_RESOLUTION_ZOOM_STEP, TELECONVERTER)
+STOCK_NAME(UI_SETP_FOCUS, AF_MODE)
+
+/* Mixed named/numeric native sets whose intended ordering is directional. */
+STOCK_ORDER(ISO, DIRECTIONAL)
+STOCK_ORDER(ISO_MOVIE, DIRECTIONAL)
+STOCK_ORDER(ISOAUTO_SET_BASE, DIRECTIONAL)
+STOCK_ORDER(ISOAUTO_SET_MAX, DIRECTIONAL)
+STOCK_ORDER(ISOAUTO_SET_LOWSPD_SHUT, DIRECTIONAL)
+STOCK_ORDER(TELECONVERTER, DIRECTIONAL)
+STOCK_ORDER(BKT_SETTING, CYCLIC)
+STOCK_ORDER(BKT_SETTING2, CYCLIC)
+STOCK_ORDER(REC_DRV_BKT_ADV_FILTER, CYCLIC)
+STOCK_ORDER(REC_DRV_BKT_ADV_FILTER2, CYCLIC)
+STOCK_ORDER(REC_LCDDISP, CYCLIC)
+STOCK_ORDER(OSD_FRAME, CYCLIC)
+STOCK_ORDER(TURNING_DIRECTION, CYCLIC)
+STOCK_ORDER(MIC_LEVEL, DIRECTIONAL)
+STOCK_ORDER(CONTINUOUS_FPS, DIRECTIONAL)
+STOCK_ORDER(BRIGHTNESS, DIRECTIONAL)
+STOCK_ORDER(MF_ASSIST_AND_PEAKING, CYCLIC)
+STOCK_ORDER(INTERVAL_START_HOUR, DIRECTIONAL)
+
+/* Composite DRIVE action follows the native menu categories. */
+STOCK_SYNTHETIC(DRIVE, UI_SETP_CONTINUOUS, CYCLIC, "DRIVE")

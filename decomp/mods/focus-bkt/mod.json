@@ -1,0 +1,36 @@
+{
+  "name": "focus-bkt",
+  "layer": "feature",
+  "description": "FOCUS BKT: one press takes FRAMES photos, stepping focus toward infinity, after the X-T4, X-T5 and X100VI",
+  "flags": "-std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 420
+  },
+  "sources": [
+    "focus_bkt.c",
+    "move.c",
+    "prompt.c"
+  ],
+  "libs": [
+    "event",
+    "camera-state",
+    "features",
+    "focus",
+    "capture-sequence",
+    "actions",
+    "menu",
+    "menu-kind",
+    "resources",
+    "menu-tree",
+    "stock-menu",
+    "menu-shooting",
+    "settings",
+    "json",
+    "libc",
+    "picture-effects",
+    "menu-text", "menu/screen-overlays",
+    "input",
+    "still-drive-mode", "drive-modes",
+    "power-hold"
+  ]
+}

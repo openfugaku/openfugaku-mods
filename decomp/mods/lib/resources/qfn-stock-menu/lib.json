@@ -1,0 +1,14 @@
+{
+  "description": "Native Q/Fn menu declarations and popup bindings for stock actions.",
+  "flags": "-Os",
+  "libs": [
+    "actions",
+    "critical-sections",
+    "menu",
+    "resources/qfn-native",
+    "resources/qfn-stock"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "kind": "xp5-sd-autostart",
+ "format_version": 1,
+ "firmware_id": "xt5-431",
+ "update_filename": "FWUP0030.DAT",
+ "source_sha256": "790d6deecf26766188b0e506e40645e6b816addfeba39a52334349405421724e",
+ "rom_reference": "x100vi-131",
+ "rom_sha256": "41d68e8cf37b5fb6ba14238fe678eb106cf7c471075ec8e71e8d838afab859eb",
+ "flash": {
+  "dat_origin": "0x274",
+  "xor": "0xff",
+  "mapped_address": "0xf0000000",
+  "subsector_size": "0x1000",
+  "sector_size": "0x20000",
+  "redirect_subsector_offset": "0x27000",
+  "redirect_subsector_sha256": "67876ea5de5e7efeab330da5dd3cd4fcb8e0e2c6cf2d4d76182e954f5c261b7f",
+  "redirect_offset": "0x271c0",
+  "stock_continuation": "0x0",
+  "stub_offset": "0x40000",
+  "stub_max_size": "0x4000",
+  "scratch_subsector_offset": "0x5f000"
+ },
+ "rom": {
+  "clear_workspace": "0xfff07f80",
+  "mount": "0xfff03d58",
+  "open": "0xfff03df0",
+  "read": "0xfff03f20",
+  "close": "0xfff03d30",
+  "sd_clk_reg": "0xff90c32c",
+  "sd_clk_val": "0x0100007f",
+  "sd_rst_reg": "0xff90c940",
+  "sd_rst_val": "0x01000003",
+  "sd_pad_writes": [
+   [
+    "0xff90c150",
+    "0x0000001f"
+   ],
+   [
+    "0xff9072d0",
+    "0x00c00040"
+   ],
+   [
+    "0xff9072d0",
+    "0x03000100"
+   ],
+   [
+    "0xff90734c",
+    "0x03000100"
+   ]
+  ],
+  "sdhci_present_state": "0xff9b0024",
+  "sdhci_card_inserted_mask": "0x00010000",
+  "sdhci_present_polls": "0x40",
+  "sdhci_present_spin": "0x8000"
+ },
+ "sram": {
+  "auto_buffer": "0xff800000",
+  "auto_max_bytes": "0x1c000",
+  "run_address": "0xff81c000",
+  "workspace": "0xff81d000",
+  "report": "0xff81d400",
+  "crc_table": "0xff81d800",
+  "stack_top": "0xff820000"
+ },
+ "reset_stage": {
+  "flash_offset": "0x28000",
+  "ram_address": "0x0",
+  "size": "0x14000",
+  "crc32": "0x6c7dcdcc",
+  "sha256": "280476c96acd2ed0a3cb956467b2dd04185c651eb6bbedcf43d5c4aa4ae1cb14",
+  "section4_call_site": "0x26dc",
+  "section4_call_old": "0x940001ee",
+  "section4_decode_fn": "0x2e94",
+  "trampoline_address": "0x300",
+  "trampoline_max_bytes": "0x400"
+ },
+ "stage2": {
+  "mode": "direct",
+  "patch_min": "0x1101000",
+  "patch_max": "0x1c35000",
+  "max_words": 96
+ },
+ "region": {
+  "min": "0x1b94000",
+  "max": "0x1b9a000"
+ },
+ "stage_one": {
+  "sram_base": "0xff800000",
+  "sram_length": "0x12000",
+  "flash_aperture": "0xf0000000",
+  "first_flash_offset": "0x800",
+  "continuation": "0xf0027190",
+  "return_veneers": [
+   [
+    "0x271d0",
+    "0xff80e024"
+   ],
+   [
+    "0x271e0",
+    "0xff80dffc"
+   ]
+  ]
+ }
+}

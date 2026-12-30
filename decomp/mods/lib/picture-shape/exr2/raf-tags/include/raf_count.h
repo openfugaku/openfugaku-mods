@@ -1,0 +1,2 @@
+#include "picture_shape_exr2_raf_tags_target.generated.h"
+#define FM_RAF_TAG_COUNT PICTURE_SHAPE_EXR2_RAF_TAGS_RAF_TAG_COUNT

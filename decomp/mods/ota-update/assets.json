@@ -1,0 +1,4 @@
+{
+  "prefix": "ota_update",
+  "generate": [{"script": "gen_release_identity.py", "target": true}]
+}

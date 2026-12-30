@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "stock_package": "target",
+  "description": "EXR II picture outputs: LCD and HDMI presence, the active engine, exclusive output sessions, and retained layers in the output's hardware windows.",
+  "libs": ["libc", "event"],
+  "target_fields": ["uncached_alias"],
+  "allow_raw": true
+}

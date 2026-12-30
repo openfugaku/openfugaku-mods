@@ -1,0 +1,40 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'halation'
+name = 'Halation'
+group = 'recipes'
+order = 86
+summary = 'Add a film-like red glow around light sources in JPEG photographs.'
+where = ['halation_item', 'halation_strength_item']  # some bodies list the rows without a page
+[[feature.controls]]
+menu = 'halation_strength_item'
+choices = ['OFF', 'WEAK', 'MEDIUM', 'STRONG', 'ULTRA']
+[[feature.controls]]
+menu = 'halation_color_item'
+choices = ['WARM', 'NEUTRAL', 'RED']
+[[feature.controls]]
+menu = 'halation_size_item'
+choices = ['REALISTIC', 'MEDIUM', 'LARGE']
+
+
+[[card]]
+menu = 'halation_strength_item'
+photo_frame = { screen_height = 0.5, min_height = 400, focus = [0.2, 0.21] }
+summary = 'Choose how strongly light sources glow. Bursts in continuous drive are recorded without halation.'
+related = [['setting_control', 'keep HALATION the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'halation_color_item'
+photo_frame = { screen_height = 0.5, min_height = 400, focus = [0.2, 0.21] }
+summary = 'Choose warm, neutral or red halation.'
+
+[[card]]
+menu = 'halation_size_item'
+photo_frame = { screen_height = 0.5, min_height = 400, focus = [0.2, 0.21] }
+summary = 'Choose how far the glow spreads around light sources.'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'HALATION']
+page = 'film-effects'
+summary = "Add a glow around bright areas."

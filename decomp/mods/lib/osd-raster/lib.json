@@ -1,0 +1,27 @@
+{
+  "description": "Generated OSD images uploaded through the stock font raster workspace, without caller-owned pixel buffers.",
+  "sources": [
+    "raster.c"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/raster.c"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "audit": {
+        "stock_reads": [
+          {"data": "x70_osd_raster_arena", "reader": "stock_copy_forward_read_8"},
+          {"data": "x70_osd_raster_arena", "reader": "stock_copy_forward_read_byte"},
+          {"data": "x70_osd_raster_arena", "reader": "stock_copy_forward_read_4"}
+        ]
+      }
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xp4/raster.c"
+    ]
+  }
+}

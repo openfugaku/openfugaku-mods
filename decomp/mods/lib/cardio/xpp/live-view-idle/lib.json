@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Whether live view is idle, from stock's mode, capture and backup bytes",
+  "flags": "-Os",
+  "stock_package": "target"
+}

@@ -1,0 +1,21 @@
+{
+  "no-touch": {
+    "sources": [
+      "no_touch_check.c",
+      "../no_touch.c"
+    ],
+    "includes": [
+      "../../../include",
+      "../../../../gpu/include",
+      "../../../../screen/include",
+      "../../../../rect/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

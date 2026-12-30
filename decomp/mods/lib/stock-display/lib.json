@@ -1,0 +1,9 @@
+{
+  "layer": "interface",
+  "description": "Stock's shooting display as items: filter each drawn item, and add an item at a stock item's place.",
+  "prefix": "FM_StockDisplay",
+  "events": [
+    "FM_StockDisplayFramingQuery",
+    "FM_StockDisplayPreview"
+  ]
+}

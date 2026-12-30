@@ -1,0 +1,71 @@
+{
+  "stock_settings_conformance": {
+    "sources": ["../stock_settings.c", "../host/tests/stock_settings_host.c", "conformance.c"],
+    "includes": ["../include", "..", "../host/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_settings_exr2_unqualified_quality": {
+    "sources": ["../exr2/quality_names.c", "quality_unqualified.c"],
+    "includes": ["quality-none-fixture", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_settings_exr2_popup": {
+    "sources": ["../exr2/popup.c", "popup.c"],
+    "includes": ["quality-fixture", "../exr2/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_settings_exr2_popup_short_records": {
+    "sources": ["../exr2/popup.c", "popup_short_records.c"],
+    "includes": ["popup-short-fixture", "../exr2/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_settings_exr2_provider": {
+    "sources": ["../stock_settings.c", "../exr2/settings.c", "../exr2/quality_names.c",
+      "../exr2/quality_preview.c", "../exr2/lcd_levels.c", "exr2_provider.c"],
+    "includes": ["provider-fixture", "../../action-provider-stock/exr2/tests/host",
+      "../include", "../exr2", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST"]
+  },
+  "stock_settings_exr2_fields": {
+    "sources": ["../exr2/fields.c", "fields-fixture/fields.c"],
+    "includes": ["fields-fixture", "../include", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "stock_settings_exr2_fn_native": {
+    "sources": ["../stock_settings.c", "../exr2/settings.c", "../exr2/fn_assignment.c",
+      "../exr2/popup.c", "fn_native_provider.c", "exr2/ready_host.c"],
+    "includes": ["fn-fixture", "../include", "../exr2", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST"]
+  },
+  "stock_settings_exr2_recipe_native": {
+    "sources": ["../stock_settings.c", "../exr2/settings.c", "recipe_native_provider.c", "exr2/ready_host.c"],
+    "includes": ["recipe-fixture", "../include", "../exr2", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST"]
+  },
+  "stock_settings_exr2_unqualified_provider": {
+    "sources": ["../stock_settings.c", "../exr2/settings.c", "exr2_unqualified_provider.c", "exr2/ready_host.c"],
+    "includes": ["quality-none-fixture", "../include", "../exr2", "../exr2/include", "../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST"]
+  },
+  "stock_settings_exr2_code_values": {
+    "sources": [
+      "../exr2/code_values.c",
+      "code_values.c"
+    ],
+    "includes": [
+      "../exr2/include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "exr2_drive": {
+    "sources": ["../stock_settings.c", "../exr2/settings.c", "../exr2/drive.c", "exr2/drive_check.c", "exr2/ready_host.c"],
+    "includes": ["../include", "../exr2", "../exr2/include", "exr2", "exr2/host", "../../event/include"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror", "-DFM_STOCK_SETTINGS_TASK_TEST"]
+  }
+}

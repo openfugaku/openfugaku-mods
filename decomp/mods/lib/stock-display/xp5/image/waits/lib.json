@@ -1,0 +1,20 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: tells the request of a mod that asks stock for compositions again and again when a task of stock's is waiting for the composition under way, so that the mod lets it go first. Counts the sleeps of stock's four waits for its composing flag.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_task_delay",
+    "stock_compose_wait_flush_site",
+    "stock_compose_wait_flush_word",
+    "stock_compose_wait_item_site",
+    "stock_compose_wait_item_word",
+    "stock_compose_wait_request_site",
+    "stock_compose_wait_request_word",
+    "stock_compose_wait_end_site",
+    "stock_compose_wait_end_word"
+  ]
+}

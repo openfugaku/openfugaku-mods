@@ -1,0 +1,6 @@
+{
+  "description": "Generated menu card-page root ids and picker root from the selected firmware's stock root table.",
+  "architectures": [
+    "arm32"
+  ]
+}

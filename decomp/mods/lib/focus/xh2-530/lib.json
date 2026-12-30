@@ -1,0 +1,5 @@
+{
+  "description": "X-Processor 5 (X-H2 5.30) AF-C tuning hooks, FujiMod menu preset selector, and DV720 slot-0 detector runner.",
+  "allow_raw": true,
+  "flags": "-mgeneral-regs-only"
+}

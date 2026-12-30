@@ -1,0 +1,8 @@
+{
+  "description": "The model name of the camera an image is built for (\"X-S10\"), as a string: build-generated from the firmware registry (camera_model.py).",
+  "layer": "pure",
+  "prefix": "FM_CameraModel",
+  "tests": [
+    "tests/test_camera_model.py"
+  ]
+}

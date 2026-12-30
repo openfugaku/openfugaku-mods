@@ -1,0 +1,100 @@
+{
+  "name": "internal-data-backup",
+  "unported": {"xe3-132": "The X-E3 internal storage geometry and native backup reader are not qualified."},
+  "description": "BACK UP INTERNAL DATA in FUJIMOD SET-UP: the camera's internal flash copied to the SD card",
+  "requires_mods": [
+    "fujimod"
+  ],
+  "sources": [],
+  "libs": [
+    "fujimod-setup/backup"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "requires_mods": []
+  },
+  "xpp": {
+    "sources": [
+      "xpp/backup.c",
+      "xpp/block_heap.c",
+      "xpp/menu.c",
+      "xpp/setup.c"
+    ],
+    "libs": [
+      "fujimod-page",
+      "menu-setup",
+      "fujimod-setup",
+      "cardio",
+      "lifetime",
+      "memory/xpp/native-heap",
+      "checksum",
+      "power-hold"
+    ]
+  },
+  "xp4_targets": {
+    "gfx100s-213": {
+      "sources": [
+        "xpp/backup.c",
+        "xpp/block_heap.c",
+        "xpp/menu.c",
+        "xpp/setup.c"
+      ],
+      "libs": [
+        "fujimod-page",
+        "menu-setup",
+        "fujimod-setup",
+        "cardio",
+        "lifetime",
+        "memory/xpp/native-heap",
+        "checksum",
+        "power-hold"
+      ]
+    },
+    "xs10-311": {
+      "sources": [
+        "xpp/backup.c",
+        "xpp/block_lease.c",
+        "xpp/menu.c",
+        "xpp/setup.c"
+      ],
+      "libs": [
+        "fujimod-page",
+        "menu-setup",
+        "fujimod-setup",
+        "cardio",
+        "memory/xp4/pool-heap",
+        "checksum",
+        "power-hold",
+        "spare-memory",
+        "caches"
+      ]
+    },
+    "xt4-212": {
+      "sources": [
+        "xpp/backup.c",
+        "xpp/block_heap.c",
+        "xpp/menu.c",
+        "xpp/setup.c"
+      ],
+      "libs": [
+        "fujimod-page",
+        "menu-setup",
+        "fujimod-setup",
+        "cardio",
+        "lifetime",
+        "memory/xp4/pool-heap",
+        "checksum",
+        "power-hold",
+        "caches"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["xpp/backup.c"]
+    }
+  }
+}

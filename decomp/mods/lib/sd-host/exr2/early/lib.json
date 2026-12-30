@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Bounded interrupt-free SD0 initialization and single-block PIO reads before the kernel starts.",
+  "flags": "-std=gnu99 -O2 -ffreestanding",
+  "allow_raw": true
+}

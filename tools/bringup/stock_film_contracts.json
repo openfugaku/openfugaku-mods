@@ -1,0 +1,1355 @@
+{
+  "schema": 1,
+  "bodies": {
+    "x70-110": {
+      "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+      "routines": {
+        "0x93851c": {
+          "address": 9667868,
+          "ranges": [
+            [
+              9667868,
+              9668188
+            ]
+          ],
+          "family": 2251,
+          "sha256": "b7f75413e02177394cac5281e8f6b1de6c633ac659dfb6712080030acb84955f"
+        },
+        "0x109826c": {
+          "address": 17400428,
+          "ranges": [
+            [
+              17400428,
+              17400532
+            ]
+          ],
+          "family": 17839,
+          "sha256": "f0c594bb52180060227fa48ec4cc1007e4265423745a898b5901db5e0a56e107"
+        },
+        "0x10982d4": {
+          "address": 17400532,
+          "ranges": [
+            [
+              17400532,
+              17400684
+            ]
+          ],
+          "family": 17840,
+          "sha256": "340817fb0c74234921ea31a77983d581805b4c654c2085dcf0ffefb2e594a6c2"
+        },
+        "0x10983d0": {
+          "address": 17400784,
+          "ranges": [
+            [
+              17400784,
+              17400908
+            ]
+          ],
+          "family": 17843,
+          "sha256": "dd0ddfeee16d11917ca01ae722a49800743407b8e4f802accf56055b6b97ab4b"
+        },
+        "0x1098978": {
+          "address": 17402232,
+          "ranges": [
+            [
+              17402232,
+              17402356
+            ]
+          ],
+          "family": 17849,
+          "sha256": "23c90376118ab5cd675dee4653f7bf65f9b07ec01d80b42b8d560a1b7f418617"
+        },
+        "0x1098f4c": {
+          "address": 17403724,
+          "ranges": [
+            [
+              17403724,
+              17404240
+            ]
+          ],
+          "family": 17853,
+          "sha256": "bb432793b7c2878fde6eb5581775057d59d20060fe5439118ffce092c5c085ea"
+        },
+        "0x109a1d0": {
+          "address": 17408464,
+          "ranges": [
+            [
+              17408464,
+              17409144
+            ]
+          ],
+          "family": 17868,
+          "sha256": "61cda70021879230b9fddcb26e38959ded37e4b1c7c87b362b1f42328013ea32"
+        },
+        "0x109a790": {
+          "address": 17409936,
+          "ranges": [
+            [
+              17409936,
+              17409984
+            ],
+            [
+              17410000,
+              17410112
+            ],
+            [
+              17410128,
+              17410452
+            ],
+            [
+              17410468,
+              17410704
+            ],
+            [
+              17410720,
+              17410960
+            ]
+          ],
+          "family": 17870,
+          "sha256": "9639808f554a169d38f9c6a54b48abc4f504c58d0dd2a05928acc273548e9844"
+        },
+        "0x109c814": {
+          "address": 17418260,
+          "ranges": [
+            [
+              17418260,
+              17418344
+            ]
+          ],
+          "family": 17902,
+          "sha256": "95444ff807cf6a771a4b23dbb9e7e3f7dc995226c3a1d3ecf1f7418d45f6e990"
+        },
+        "0x109ca90": {
+          "address": 17418896,
+          "ranges": [
+            [
+              17418896,
+              17419044
+            ]
+          ],
+          "family": 17907,
+          "sha256": "360654215da450c7e5e2e061f00b705fd9e09a105eebd0cdbf08e7a99342024a"
+        },
+        "0x109cb88": {
+          "address": 17419144,
+          "ranges": [
+            [
+              17419144,
+              17419420
+            ]
+          ],
+          "family": 17909,
+          "sha256": "1013bba77c9d360ea50ec37054d6a149cf4f15ecc953919416e258dcb6c31959"
+        },
+        "0x109d070": {
+          "address": 17420400,
+          "ranges": [
+            [
+              17420400,
+              17421180
+            ],
+            [
+              17421200,
+              17421348
+            ]
+          ],
+          "family": 17912,
+          "sha256": "af046d2b18809eb5dc7e3e1517bdc9ab0af41502794923449245b0f5ecc3295b"
+        },
+        "0x109df28": {
+          "address": 17424168,
+          "ranges": [
+            [
+              17424168,
+              17425068
+            ]
+          ],
+          "family": 17923,
+          "sha256": "e17febe22d13ab6c1cb24fdc67e1a480648a1287d982d0c575ad7fa14fcd8c6b"
+        }
+      },
+      "tables": {
+        "0xb624e0": {
+          "address": 11936992,
+          "routine": "0x93851c",
+          "offset": 208
+        },
+        "0xb624e8": {
+          "address": 11937000,
+          "routine": "0x93851c",
+          "offset": 240
+        },
+        "0x1445dec": {
+          "address": 21257708,
+          "routine": "0x1098978",
+          "offset": 96
+        },
+        "0x1445e70": {
+          "address": 21257840,
+          "routine": "0x1098f4c",
+          "offset": 268
+        },
+        "0x1445f10": {
+          "address": 21258000,
+          "routine": "0x1098f4c",
+          "offset": 244
+        },
+        "0x1445fa0": {
+          "address": 21258144,
+          "routine": "0x10983d0",
+          "offset": 32
+        },
+        "0x1445fb4": {
+          "address": 21258164,
+          "routine": "0x10982d4",
+          "offset": 16
+        },
+        "0x1446210": {
+          "address": 21258768,
+          "routine": "0x1098f4c",
+          "offset": 112
+        },
+        "0x1446288": {
+          "address": 21258888,
+          "routine": "0x10983d0",
+          "offset": 80
+        },
+        "0x1446378": {
+          "address": 21259128,
+          "routine": "0x109826c",
+          "offset": 60
+        },
+        "0x1446de4": {
+          "address": 21261796,
+          "routine": "0x109a1d0",
+          "offset": 364
+        },
+        "0x1446df8": {
+          "address": 21261816,
+          "routine": "0x109a1d0",
+          "offset": 388
+        },
+        "0x14474e4": {
+          "address": 21263588,
+          "routine": "0x109a790",
+          "offset": 384
+        },
+        "0x1447e94": {
+          "address": 21266068,
+          "routine": "0x109cb88",
+          "offset": 16
+        },
+        "0x144802c": {
+          "address": 21266476,
+          "routine": "0x109ca90",
+          "offset": 64
+        },
+        "0x1448408": {
+          "address": 21267464,
+          "routine": "0x109d070",
+          "offset": 304
+        },
+        "0x14485fc": {
+          "address": 21267964,
+          "routine": "0x109d070",
+          "offset": 252
+        },
+        "0x1448854": {
+          "address": 21268564,
+          "routine": "0x109c814",
+          "offset": 44
+        },
+        "0x1448b7c": {
+          "address": 21269372,
+          "routine": "0x109ca90",
+          "offset": 108
+        },
+        "0x1448f08": {
+          "address": 21270280,
+          "routine": "0x109df28",
+          "offset": 520
+        }
+      }
+    },
+    "x30-103": {
+      "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+      "routines": {
+        "0x93851c": {
+          "address": 9674744,
+          "ranges": [
+            [
+              9674744,
+              9675064
+            ]
+          ],
+          "family": 2251,
+          "sha256": "f9f9b0098816c68c08088afda8b8c9fc2d4967a8eb496f06fdac294e6a6de539"
+        },
+        "0x109826c": {
+          "address": 17632956,
+          "ranges": [
+            [
+              17632956,
+              17633060
+            ]
+          ],
+          "family": 17839,
+          "sha256": "e79e4901a437ca4638ab0ab970e4a48b050f45ea474ed20b77855cbe5efd1c06"
+        },
+        "0x10982d4": {
+          "address": 17633060,
+          "ranges": [
+            [
+              17633060,
+              17633212
+            ]
+          ],
+          "family": 17840,
+          "sha256": "7c8973f967f283f16c626f5c0df659970d37b06d78d83a11b1885b19521adc9a"
+        },
+        "0x10983d0": {
+          "address": 17633312,
+          "ranges": [
+            [
+              17633312,
+              17633436
+            ]
+          ],
+          "family": 17843,
+          "sha256": "e5e9d04bad7dfa6af77bd7732bbb0d4541123f1be3e9d3dd9201a84c6535c0c8"
+        },
+        "0x1098978": {
+          "address": 17634760,
+          "ranges": [
+            [
+              17634760,
+              17634884
+            ]
+          ],
+          "family": 17849,
+          "sha256": "5df4639bde9b94496ddfbad9d332aefe52554024d2817105df7a536caca7e2ac"
+        },
+        "0x1098f4c": {
+          "address": 17636252,
+          "ranges": [
+            [
+              17636252,
+              17636768
+            ]
+          ],
+          "family": 17853,
+          "sha256": "7ec954c9476207425577d563ebfc891c51aee6ee981b935f6a9131f381335b9c"
+        },
+        "0x109a1d0": {
+          "address": 17640992,
+          "ranges": [
+            [
+              17640992,
+              17641672
+            ]
+          ],
+          "family": 17868,
+          "sha256": "39f019ee3ae57f3d631c04a3aa40f1b412188e131bbb2c45e3f06b1b9ad49b66"
+        },
+        "0x109a790": {
+          "address": 17642464,
+          "ranges": [
+            [
+              17642464,
+              17642512
+            ],
+            [
+              17642528,
+              17642640
+            ],
+            [
+              17642656,
+              17642980
+            ],
+            [
+              17642996,
+              17643232
+            ],
+            [
+              17643248,
+              17643488
+            ]
+          ],
+          "family": 17870,
+          "sha256": "dc0546bb23dedde4d2253ea5b425a1e31a369cf3cb3d8130163fba51843fa9cc"
+        },
+        "0x109c814": {
+          "address": 17650788,
+          "ranges": [
+            [
+              17650788,
+              17650872
+            ]
+          ],
+          "family": 17902,
+          "sha256": "6f565e2bae30cdaf632abb3354df84603e28b6c54207c2935bb64f400be514a3"
+        },
+        "0x109ca90": {
+          "address": 17651424,
+          "ranges": [
+            [
+              17651424,
+              17651572
+            ]
+          ],
+          "family": 17907,
+          "sha256": "8393d81286fb2283c9e9da6e9bda4c6f3df92428a8fa18d8bb6e826141e79940"
+        },
+        "0x109cb88": {
+          "address": 17651672,
+          "ranges": [
+            [
+              17651672,
+              17651948
+            ]
+          ],
+          "family": 17909,
+          "sha256": "6bd0d5ce73d724ac56b3c39ac8965fae7a96e0ac5bb385afccc5d20e014efa99"
+        },
+        "0x109d070": {
+          "address": 17652928,
+          "ranges": [
+            [
+              17652928,
+              17653708
+            ],
+            [
+              17653728,
+              17653876
+            ]
+          ],
+          "family": 17912,
+          "sha256": "abe6b5698b23e85b97f1dc4e45b59aa575454a151420d501483f447897586b26"
+        },
+        "0x109df28": {
+          "address": 17656696,
+          "ranges": [
+            [
+              17656696,
+              17657596
+            ]
+          ],
+          "family": 17923,
+          "sha256": "9dedeb6d33b234c41c7f348ed733aa9ef07dba80e2c9348427bb40cf3c981104"
+        }
+      },
+      "tables": {
+        "0xb624e0": {
+          "address": 12198656,
+          "routine": "0x93851c",
+          "offset": 208
+        },
+        "0xb624e8": {
+          "address": 12198664,
+          "routine": "0x93851c",
+          "offset": 240
+        },
+        "0x1445dec": {
+          "address": 21359020,
+          "routine": "0x1098978",
+          "offset": 96
+        },
+        "0x1445e70": {
+          "address": 21359152,
+          "routine": "0x1098f4c",
+          "offset": 268
+        },
+        "0x1445f10": {
+          "address": 21359312,
+          "routine": "0x1098f4c",
+          "offset": 244
+        },
+        "0x1445fa0": {
+          "address": 21359456,
+          "routine": "0x10983d0",
+          "offset": 32
+        },
+        "0x1445fb4": {
+          "address": 21359476,
+          "routine": "0x10982d4",
+          "offset": 16
+        },
+        "0x1446210": {
+          "address": 21360080,
+          "routine": "0x1098f4c",
+          "offset": 112
+        },
+        "0x1446288": {
+          "address": 21360200,
+          "routine": "0x10983d0",
+          "offset": 80
+        },
+        "0x1446378": {
+          "address": 21360440,
+          "routine": "0x109826c",
+          "offset": 60
+        },
+        "0x1446de4": {
+          "address": 21363108,
+          "routine": "0x109a1d0",
+          "offset": 364
+        },
+        "0x1446df8": {
+          "address": 21363128,
+          "routine": "0x109a1d0",
+          "offset": 388
+        },
+        "0x14474e4": {
+          "address": 21364900,
+          "routine": "0x109a790",
+          "offset": 384
+        },
+        "0x1447e94": {
+          "address": 21367380,
+          "routine": "0x109cb88",
+          "offset": 16
+        },
+        "0x144802c": {
+          "address": 21367788,
+          "routine": "0x109ca90",
+          "offset": 64
+        },
+        "0x1448408": {
+          "address": 21368776,
+          "routine": "0x109d070",
+          "offset": 304
+        },
+        "0x14485fc": {
+          "address": 21369276,
+          "routine": "0x109d070",
+          "offset": 252
+        },
+        "0x1448854": {
+          "address": 21369876,
+          "routine": "0x109c814",
+          "offset": 44
+        },
+        "0x1448b7c": {
+          "address": 21370684,
+          "routine": "0x109ca90",
+          "offset": 108
+        },
+        "0x1448f08": {
+          "address": 21371592,
+          "routine": "0x109df28",
+          "offset": 520
+        }
+      }
+    },
+    "x100t-111": {
+      "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+      "routines": {
+        "0x93851c": {
+          "address": 9679752,
+          "ranges": [
+            [
+              9679752,
+              9680072
+            ]
+          ],
+          "family": 2251,
+          "sha256": "f23f20c43fe18c84700dd1e09c0af32ca311c9bb28be1a2d67a54e8be7b236ab"
+        },
+        "0x109826c": {
+          "address": 17390324,
+          "ranges": [
+            [
+              17390324,
+              17390428
+            ]
+          ],
+          "family": 17839,
+          "sha256": "a8e210b1b6536e20269141f7fb6a11f9f680d06766fcc9983217bbf1c26aa420"
+        },
+        "0x10982d4": {
+          "address": 17390428,
+          "ranges": [
+            [
+              17390428,
+              17390580
+            ]
+          ],
+          "family": 17840,
+          "sha256": "7489a6a1edfd37eb70b5d4a5087bc0c853b4dedfd5e3d933049fb6592b743951"
+        },
+        "0x10983d0": {
+          "address": 17390680,
+          "ranges": [
+            [
+              17390680,
+              17390804
+            ]
+          ],
+          "family": 17843,
+          "sha256": "e6cdf1b82a14e7e3468619f53b40c74fe4543b0469e3d444b883a1dfbf71ad8c"
+        },
+        "0x1098978": {
+          "address": 17392128,
+          "ranges": [
+            [
+              17392128,
+              17392252
+            ]
+          ],
+          "family": 17849,
+          "sha256": "bdd35872f22b613b9e69d6ff408119c91207673bd8545fb6787469827ad98e2b"
+        },
+        "0x1098f4c": {
+          "address": 17393620,
+          "ranges": [
+            [
+              17393620,
+              17394136
+            ]
+          ],
+          "family": 17853,
+          "sha256": "ab54bad12bb8c5e51f8cad5886c8967505eb618387928e17b047479053c27a85"
+        },
+        "0x109a1d0": {
+          "address": 17398360,
+          "ranges": [
+            [
+              17398360,
+              17399040
+            ]
+          ],
+          "family": 17868,
+          "sha256": "e1210fff3d5a68309b832f87356572dabe2db654097f9b94b07220a72bfad12d"
+        },
+        "0x109a790": {
+          "address": 17399832,
+          "ranges": [
+            [
+              17399832,
+              17399880
+            ],
+            [
+              17399896,
+              17400008
+            ],
+            [
+              17400024,
+              17400348
+            ],
+            [
+              17400364,
+              17400600
+            ],
+            [
+              17400616,
+              17400856
+            ]
+          ],
+          "family": 17870,
+          "sha256": "16b05ca74e3c62497a27428faf8f6a46a2d4cde7f06268502fc72267a5e6cd05"
+        },
+        "0x109c814": {
+          "address": 17408156,
+          "ranges": [
+            [
+              17408156,
+              17408240
+            ]
+          ],
+          "family": 17902,
+          "sha256": "10b247b572a2dde5d1c407b6ea3ad900debd4aa6c6e061e0981339bdcd830dd6"
+        },
+        "0x109ca90": {
+          "address": 17408792,
+          "ranges": [
+            [
+              17408792,
+              17408940
+            ]
+          ],
+          "family": 17907,
+          "sha256": "2491056001f1b52b65f6697979aaf75bae4d71f3cc7bbdcd934ca038a19b08f4"
+        },
+        "0x109cb88": {
+          "address": 17409040,
+          "ranges": [
+            [
+              17409040,
+              17409316
+            ]
+          ],
+          "family": 17909,
+          "sha256": "1163a4fb135cab10654445d4ab5ce2074ebed98795e7efe4a33c5735cb774ef1"
+        },
+        "0x109d070": {
+          "address": 17410296,
+          "ranges": [
+            [
+              17410296,
+              17411076
+            ],
+            [
+              17411096,
+              17411244
+            ]
+          ],
+          "family": 17912,
+          "sha256": "1aea5df92cbc633d4242317c907680690ede6b32b388e2f33a6b774cb4e7fbd1"
+        },
+        "0x109df28": {
+          "address": 17414064,
+          "ranges": [
+            [
+              17414064,
+              17414964
+            ]
+          ],
+          "family": 17923,
+          "sha256": "cfca84c7d693bfbba4a97d34aa87f73332de3b6a6693b358511c0dcf207bfba7"
+        }
+      },
+      "tables": {
+        "0xb624e0": {
+          "address": 11949280,
+          "routine": "0x93851c",
+          "offset": 208
+        },
+        "0xb624e8": {
+          "address": 11949288,
+          "routine": "0x93851c",
+          "offset": 240
+        },
+        "0x1445dec": {
+          "address": 21186652,
+          "routine": "0x1098978",
+          "offset": 96
+        },
+        "0x1445e70": {
+          "address": 21186784,
+          "routine": "0x1098f4c",
+          "offset": 268
+        },
+        "0x1445f10": {
+          "address": 21186944,
+          "routine": "0x1098f4c",
+          "offset": 244
+        },
+        "0x1445fa0": {
+          "address": 21187088,
+          "routine": "0x10983d0",
+          "offset": 32
+        },
+        "0x1445fb4": {
+          "address": 21187108,
+          "routine": "0x10982d4",
+          "offset": 16
+        },
+        "0x1446210": {
+          "address": 21187712,
+          "routine": "0x1098f4c",
+          "offset": 112
+        },
+        "0x1446288": {
+          "address": 21187832,
+          "routine": "0x10983d0",
+          "offset": 80
+        },
+        "0x1446378": {
+          "address": 21188072,
+          "routine": "0x109826c",
+          "offset": 60
+        },
+        "0x1446de4": {
+          "address": 21190740,
+          "routine": "0x109a1d0",
+          "offset": 364
+        },
+        "0x1446df8": {
+          "address": 21190760,
+          "routine": "0x109a1d0",
+          "offset": 388
+        },
+        "0x14474e4": {
+          "address": 21192532,
+          "routine": "0x109a790",
+          "offset": 384
+        },
+        "0x1447e94": {
+          "address": 21195012,
+          "routine": "0x109cb88",
+          "offset": 16
+        },
+        "0x144802c": {
+          "address": 21195420,
+          "routine": "0x109ca90",
+          "offset": 64
+        },
+        "0x1448408": {
+          "address": 21196408,
+          "routine": "0x109d070",
+          "offset": 304
+        },
+        "0x14485fc": {
+          "address": 21196908,
+          "routine": "0x109d070",
+          "offset": 252
+        },
+        "0x1448854": {
+          "address": 21197508,
+          "routine": "0x109c814",
+          "offset": 44
+        },
+        "0x1448b7c": {
+          "address": 21198316,
+          "routine": "0x109ca90",
+          "offset": 108
+        },
+        "0x1448f08": {
+          "address": 21199224,
+          "routine": "0x109df28",
+          "offset": 520
+        }
+      }
+    },
+    "xe2s-111": {
+      "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+      "routines": {
+        "0x93851c": {
+          "address": 9665088,
+          "ranges": [
+            [
+              9665088,
+              9665408
+            ]
+          ],
+          "family": 2251,
+          "sha256": "3ca304a539e3eae555d4d3c75a34dc8c027b21904fabae7e670e162b66f7453e"
+        },
+        "0x109826c": {
+          "address": 17549048,
+          "ranges": [
+            [
+              17549048,
+              17549152
+            ]
+          ],
+          "family": 17839,
+          "sha256": "4cf0c2a01e4d559e1461a087438e030e7fb9864cd5cecf08e781c7fc8951199a"
+        },
+        "0x10982d4": {
+          "address": 17549152,
+          "ranges": [
+            [
+              17549152,
+              17549304
+            ]
+          ],
+          "family": 17840,
+          "sha256": "588763673dd0c1adb4b5def14cad1550458366cde686cf212c5e1d7f99e03986"
+        },
+        "0x10983d0": {
+          "address": 17549404,
+          "ranges": [
+            [
+              17549404,
+              17549528
+            ]
+          ],
+          "family": 17843,
+          "sha256": "c857c2e9a982266894a80bf758abe9aa362a181ef5740107a8220856f3fee266"
+        },
+        "0x1098978": {
+          "address": 17550852,
+          "ranges": [
+            [
+              17550852,
+              17550976
+            ]
+          ],
+          "family": 17849,
+          "sha256": "0a9a60fe6a1f0353c35dd704e7bf065dd755ff3ec0df0db898c5dd8d71c45620"
+        },
+        "0x1098f4c": {
+          "address": 17552344,
+          "ranges": [
+            [
+              17552344,
+              17552860
+            ]
+          ],
+          "family": 17853,
+          "sha256": "79e29397f2ec002ae15681152b86e1752fa53b6c7d1ff45f12fac34b27eb93c1"
+        },
+        "0x109a1d0": {
+          "address": 17557084,
+          "ranges": [
+            [
+              17557084,
+              17557764
+            ]
+          ],
+          "family": 17868,
+          "sha256": "ee40e7bcf89d646388c287c3fb58a875bdf0b495eec6ae855cb2685ce6c54721"
+        },
+        "0x109a790": {
+          "address": 17558556,
+          "ranges": [
+            [
+              17558556,
+              17558604
+            ],
+            [
+              17558620,
+              17558732
+            ],
+            [
+              17558748,
+              17559072
+            ],
+            [
+              17559088,
+              17559324
+            ],
+            [
+              17559340,
+              17559580
+            ]
+          ],
+          "family": 17870,
+          "sha256": "dfbea146bb1511d63fa7a32b9a58c1b78c6549a8fb36750d84c356a6bfd766eb"
+        },
+        "0x109c814": {
+          "address": 17566880,
+          "ranges": [
+            [
+              17566880,
+              17566964
+            ]
+          ],
+          "family": 17902,
+          "sha256": "4664dee5d0e3ba888744afaa8159048eec3ebabbf923bdbdbd762968b3efcdd4"
+        },
+        "0x109ca90": {
+          "address": 17567516,
+          "ranges": [
+            [
+              17567516,
+              17567664
+            ]
+          ],
+          "family": 17907,
+          "sha256": "217d8a9b0d4ed21f65a0d633604682ce72f31d9e33cea8133133a0667eed82f9"
+        },
+        "0x109cb88": {
+          "address": 17567764,
+          "ranges": [
+            [
+              17567764,
+              17568040
+            ]
+          ],
+          "family": 17909,
+          "sha256": "a352bd4b88a08b1df887d16c03c599d3bf9d2e2fc5f96578cfe71852831e1340"
+        },
+        "0x109d070": {
+          "address": 17569020,
+          "ranges": [
+            [
+              17569020,
+              17569800
+            ],
+            [
+              17569820,
+              17569968
+            ]
+          ],
+          "family": 17912,
+          "sha256": "1cb4f5da2b74913d8e849bf10c83047fd372dc9057e18eb12f5e27d83500d9cf"
+        },
+        "0x109df28": {
+          "address": 17572800,
+          "ranges": [
+            [
+              17572800,
+              17573700
+            ]
+          ],
+          "family": 17923,
+          "sha256": "fa1aec7c5c6f904b73895418aa8f10d184c59d5f5cd64a224a02b94ca2d7d973"
+        }
+      },
+      "tables": {
+        "0xb624e0": {
+          "address": 12074096,
+          "routine": "0x93851c",
+          "offset": 208
+        },
+        "0xb624e8": {
+          "address": 12074104,
+          "routine": "0x93851c",
+          "offset": 240
+        },
+        "0x1445dec": {
+          "address": 21453744,
+          "routine": "0x1098978",
+          "offset": 96
+        },
+        "0x1445e70": {
+          "address": 21453876,
+          "routine": "0x1098f4c",
+          "offset": 268
+        },
+        "0x1445f10": {
+          "address": 21454036,
+          "routine": "0x1098f4c",
+          "offset": 244
+        },
+        "0x1445fa0": {
+          "address": 21454180,
+          "routine": "0x10983d0",
+          "offset": 32
+        },
+        "0x1445fb4": {
+          "address": 21454200,
+          "routine": "0x10982d4",
+          "offset": 16
+        },
+        "0x1446210": {
+          "address": 21454804,
+          "routine": "0x1098f4c",
+          "offset": 112
+        },
+        "0x1446288": {
+          "address": 21454924,
+          "routine": "0x10983d0",
+          "offset": 80
+        },
+        "0x1446378": {
+          "address": 21455164,
+          "routine": "0x109826c",
+          "offset": 60
+        },
+        "0x1446de4": {
+          "address": 21457832,
+          "routine": "0x109a1d0",
+          "offset": 364
+        },
+        "0x1446df8": {
+          "address": 21457852,
+          "routine": "0x109a1d0",
+          "offset": 388
+        },
+        "0x14474e4": {
+          "address": 21459624,
+          "routine": "0x109a790",
+          "offset": 384
+        },
+        "0x1447e94": {
+          "address": 21462104,
+          "routine": "0x109cb88",
+          "offset": 16
+        },
+        "0x144802c": {
+          "address": 21462512,
+          "routine": "0x109ca90",
+          "offset": 64
+        },
+        "0x1448408": {
+          "address": 21463500,
+          "routine": "0x109d070",
+          "offset": 304
+        },
+        "0x14485fc": {
+          "address": 21464000,
+          "routine": "0x109d070",
+          "offset": 252
+        },
+        "0x1448854": {
+          "address": 21464600,
+          "routine": "0x109c814",
+          "offset": 44
+        },
+        "0x1448b7c": {
+          "address": 21465408,
+          "routine": "0x109ca90",
+          "offset": 108
+        },
+        "0x1448f08": {
+          "address": 21466316,
+          "routine": "0x109df28",
+          "offset": 520
+        }
+      }
+    },
+    "xe2-411": {
+      "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+      "routines": {
+        "0x93851c": {
+          "address": 9664828,
+          "ranges": [
+            [
+              9664828,
+              9665148
+            ]
+          ],
+          "family": 2251,
+          "sha256": "548b107a3f96919f8153cc7720f635a8e6a7d71d8fecbbfbe6e6035722f6f71c"
+        },
+        "0x109826c": {
+          "address": 17488540,
+          "ranges": [
+            [
+              17488540,
+              17488644
+            ]
+          ],
+          "family": 17839,
+          "sha256": "f29d6df9d2f8396f81878c724248f5674440d787a3042d2435a0a962fab5c369"
+        },
+        "0x10982d4": {
+          "address": 17488644,
+          "ranges": [
+            [
+              17488644,
+              17488796
+            ]
+          ],
+          "family": 17840,
+          "sha256": "409a8c123c3867a85c8e7989067286005179431a4ffd30814b56e417ced128c1"
+        },
+        "0x10983d0": {
+          "address": 17488896,
+          "ranges": [
+            [
+              17488896,
+              17489020
+            ]
+          ],
+          "family": 17843,
+          "sha256": "94fedf3f2425e12f1621258fd304e6f86accaf82f361d242b58b45a05ad058a2"
+        },
+        "0x1098978": {
+          "address": 17490344,
+          "ranges": [
+            [
+              17490344,
+              17490468
+            ]
+          ],
+          "family": 17849,
+          "sha256": "e3a6da56d7767c23bd4fd91541818e01a53b7230399d755482bcc988267ed1fe"
+        },
+        "0x1098f4c": {
+          "address": 17491836,
+          "ranges": [
+            [
+              17491836,
+              17492352
+            ]
+          ],
+          "family": 17853,
+          "sha256": "c5dbcd7218be30695899a71619c438afac25d007771212e1635fd3c5addfc382"
+        },
+        "0x109a1d0": {
+          "address": 17496576,
+          "ranges": [
+            [
+              17496576,
+              17497256
+            ]
+          ],
+          "family": 17868,
+          "sha256": "dd8ca7f3fda407fcd26709230c6b2fb5f9aec815979685cdc8c84e98702ca5af"
+        },
+        "0x109a790": {
+          "address": 17498048,
+          "ranges": [
+            [
+              17498048,
+              17498096
+            ],
+            [
+              17498112,
+              17498224
+            ],
+            [
+              17498240,
+              17498564
+            ],
+            [
+              17498580,
+              17498816
+            ],
+            [
+              17498832,
+              17499072
+            ]
+          ],
+          "family": 17870,
+          "sha256": "0591346c058f5d5f00b6d3ea55e1615b3b9a92e580978868fc5e1d91e0242e4b"
+        },
+        "0x109c814": {
+          "address": 17506372,
+          "ranges": [
+            [
+              17506372,
+              17506456
+            ]
+          ],
+          "family": 17902,
+          "sha256": "4c5335e34bf7511c78b4236f30fd0d5c5779759942a643ccc680801c180132de"
+        },
+        "0x109ca90": {
+          "address": 17507008,
+          "ranges": [
+            [
+              17507008,
+              17507156
+            ]
+          ],
+          "family": 17907,
+          "sha256": "6578c3d14ffc4437fb63f03bb10e664a562c507609a0a813dd416e331233ab77"
+        },
+        "0x109cb88": {
+          "address": 17507256,
+          "ranges": [
+            [
+              17507256,
+              17507532
+            ]
+          ],
+          "family": 17909,
+          "sha256": "4a87d5ac9f1846122026c9d438655841b8c9819ad8ac66963b484e3c41df2470"
+        },
+        "0x109d070": {
+          "address": 17508512,
+          "ranges": [
+            [
+              17508512,
+              17509292
+            ],
+            [
+              17509312,
+              17509460
+            ]
+          ],
+          "family": 17912,
+          "sha256": "b0ad31d4404c3908e26f072a0da9d12a7441817da5ae82eb9f658aab3d153146"
+        },
+        "0x109df28": {
+          "address": 17512292,
+          "ranges": [
+            [
+              17512292,
+              17513192
+            ]
+          ],
+          "family": 17923,
+          "sha256": "2ae281e30f44de96f34704cd48e7f0060bce05f248588124a52972278efe0674"
+        }
+      },
+      "tables": {
+        "0xb624e0": {
+          "address": 12073424,
+          "routine": "0x93851c",
+          "offset": 208
+        },
+        "0xb624e8": {
+          "address": 12073432,
+          "routine": "0x93851c",
+          "offset": 240
+        },
+        "0x1445dec": {
+          "address": 21392856,
+          "routine": "0x1098978",
+          "offset": 96
+        },
+        "0x1445e70": {
+          "address": 21392988,
+          "routine": "0x1098f4c",
+          "offset": 268
+        },
+        "0x1445f10": {
+          "address": 21393148,
+          "routine": "0x1098f4c",
+          "offset": 244
+        },
+        "0x1445fa0": {
+          "address": 21393292,
+          "routine": "0x10983d0",
+          "offset": 32
+        },
+        "0x1445fb4": {
+          "address": 21393312,
+          "routine": "0x10982d4",
+          "offset": 16
+        },
+        "0x1446210": {
+          "address": 21393916,
+          "routine": "0x1098f4c",
+          "offset": 112
+        },
+        "0x1446288": {
+          "address": 21394036,
+          "routine": "0x10983d0",
+          "offset": 80
+        },
+        "0x1446378": {
+          "address": 21394276,
+          "routine": "0x109826c",
+          "offset": 60
+        },
+        "0x1446de4": {
+          "address": 21396944,
+          "routine": "0x109a1d0",
+          "offset": 364
+        },
+        "0x1446df8": {
+          "address": 21396964,
+          "routine": "0x109a1d0",
+          "offset": 388
+        },
+        "0x14474e4": {
+          "address": 21398736,
+          "routine": "0x109a790",
+          "offset": 384
+        },
+        "0x1447e94": {
+          "address": 21401216,
+          "routine": "0x109cb88",
+          "offset": 16
+        },
+        "0x144802c": {
+          "address": 21401624,
+          "routine": "0x109ca90",
+          "offset": 64
+        },
+        "0x1448408": {
+          "address": 21402612,
+          "routine": "0x109d070",
+          "offset": 304
+        },
+        "0x14485fc": {
+          "address": 21403112,
+          "routine": "0x109d070",
+          "offset": 252
+        },
+        "0x1448854": {
+          "address": 21403712,
+          "routine": "0x109c814",
+          "offset": 44
+        },
+        "0x1448b7c": {
+          "address": 21404520,
+          "routine": "0x109ca90",
+          "offset": 108
+        },
+        "0x1448f08": {
+          "address": 21405428,
+          "routine": "0x109df28",
+          "offset": 520
+        }
+      }
+    }
+  }
+}

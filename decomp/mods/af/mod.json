@@ -1,0 +1,8 @@
+{
+  "name": "af",
+  "layer": "feature",
+  "description": "One configurable AF-S mod: shared SD settings and AFBench setup ABI.",
+  "feature": {
+    "key": 10
+  }
+}

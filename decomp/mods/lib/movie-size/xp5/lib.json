@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 3.1K, 3K and FHD 3:2 movie sizes: their MOVIE MODE rows, settings, size getters and frame rates (NOTES.md).",
+  "prefix": "FM_MovieSize",
+  "allow_raw": true,
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "events": [
+    "FM_MovieSizesAsked"
+  ]
+}

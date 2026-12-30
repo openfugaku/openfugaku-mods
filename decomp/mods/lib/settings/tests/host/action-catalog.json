@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "actions": [],
+  "legacy_enrollments": [
+    {"identifier": "SELECT_RECIPE", "kind": "binding", "owner": "recipes"}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "xp4-contract": {
+    "sources": [
+      "../../dsp_jobs.c",
+      "../provider.c",
+      "../../../memory-map/memory_map.c",
+      "../../../memory-map/host/provider.c",
+      "../../../memory-map/short-descriptor/short_descriptor.c",
+      "../../../memory/memory.c",
+      "../../../caches/caches.c",
+      "../../../checksum/crc32.c",
+      "../../../event/dispatch.c",
+      "../../tests/support.c",
+      "fake_hw.c",
+      "xp4_caches_stub.c",
+      "xp4_contract.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../include",
+      "../../tests",
+      "../../../memory-map/include",
+      "../../../memory-map/host/include",
+      "../../../memory-map/short-descriptor/include",
+      "../../../memory/include",
+      "../../../caches/include", "../../../caches/xpp/include",
+      "../../../checksum/include",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_DSP_JOBS_XP4_HOST_TEST",
+      "-DDSP_JOBS_TEST_NO_CACHES",
+      "-include",
+      "fm_event_host.h"
+    ]
+  },
+  "xp4-lost": {
+    "sources": [
+      "../../dsp_jobs.c",
+      "../provider.c",
+      "../../../memory-map/memory_map.c",
+      "../../../memory-map/host/provider.c",
+      "../../../memory-map/short-descriptor/short_descriptor.c",
+      "../../../memory/memory.c",
+      "../../../caches/caches.c",
+      "../../../checksum/crc32.c",
+      "../../../event/dispatch.c",
+      "../../tests/support.c",
+      "fake_hw.c",
+      "xp4_caches_stub.c",
+      "xp4_lost.c"
+    ],
+    "includes": [
+      ".",
+      "../include",
+      "../../include",
+      "../../tests",
+      "../../../memory-map/include",
+      "../../../memory-map/host/include",
+      "../../../memory-map/short-descriptor/include",
+      "../../../memory/include",
+      "../../../caches/include", "../../../caches/xpp/include",
+      "../../../checksum/include",
+      "../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_DSP_JOBS_XP4_HOST_TEST",
+      "-DDSP_JOBS_TEST_NO_CACHES",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: ULTRAFINE's all-ones tables for the first attempt and a bounded per-frame output budget.",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target"
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Combine shutter limits and trade shutter speed for gain.",
+  "prefix": "FM_Exposure",
+  "flags": "-std=gnu99 -Os"
+}

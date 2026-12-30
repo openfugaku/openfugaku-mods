@@ -1,0 +1,14 @@
+[[feature]]
+id = 'eye_sensor_delay'
+menu = 'eye_sensor_delay_item'
+group = 'system'
+order = 20
+icon = 'theme'
+summary = 'The viewfinder switches on only when an eye stays at the eye sensor, not for bright sky or a quick swing.'
+[[card]]
+menu = 'eye_sensor_delay_item'
+summary = 'How long an eye must stay at the eye sensor before the viewfinder takes over. Taking the camera from your eye switches back to the LCD at once.'
+[card.choices]
+'OFF' = 'Stock: the viewfinder switches on at the first reflection.'
+'0.3 SEC' = 'The eye must stay 0.3 s. Ignores sky and quick swings.'
+'0.6 SEC' = 'The eye must stay 0.6 s. Steadiest.'

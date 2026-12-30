@@ -1,0 +1,8 @@
+{
+  "name": "raw-teleconverter",
+  "layer": "feature",
+  "description": "Digital teleconversion in RAW and RAW+JPEG with a recoverable RAW zoom crop",
+  "feature": {
+    "key": 245
+  }
+}

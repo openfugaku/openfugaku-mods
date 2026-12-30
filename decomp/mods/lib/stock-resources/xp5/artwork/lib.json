@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: replace a row of stock's artwork catalog in place, so a stock id that no screen refers to shows a picture of a mod's own.",
+  "prefix": "FM_UilibArtwork",
+  "stock_package": "target",
+  "target_fields": ["uilib_artwork_catalog", "uilib_artwork_rows"],
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

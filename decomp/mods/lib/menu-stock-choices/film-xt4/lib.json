@@ -1,0 +1,17 @@
+{
+  "description": "X-T4 2.12: FILM SIMULATION (UI_SETP_FILM_SIM 0x42e) as a stock option list for lib/menu-stock-choices: its I.Q. picker (and its alternate header), Fn chooser and Q list, generated from menu_tables.json and the stock image by lib/films/picker/xpp/generate.py (the custom-setting editor and the bracket pickers stay stock). The Q tile and the I.Q. row value read an added film's row through menu-stock-choices/xt4-212/value_readers.c (menu-stock-rows).",
+  "targets": ["xt4-212", "xs10-311", "xe4-201"],
+  "xp4": {
+    "sources": ["film.generated.c"],
+    "audit": {
+      "persistent_writes": ["settings_bank0", "settings_bank_slots"],
+      "stock_reads": [
+        {"data": "xpp_stock_film_menu_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_fn_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_quick_rows", "reader": "menu_table_boot_row_read"}
+      ]
+    }
+  },
+  "xp4_targets": {"xs10-311": {"sources": ["xs10-311/film.generated.c"]},
+                  "xe4-201": {"sources": ["xe4-201/film.generated.c"]}}
+}

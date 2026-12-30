@@ -1,0 +1,16 @@
+{
+  "layer": "pure",
+  "description": "Pinned Project Nayuki QR encoder; bounded caller-owned buffers, no heap.",
+  "private_include_dirs": ["private"],
+  "xpp": {
+    "compile_flags": [
+      "-DNDEBUG",
+      "-Os"
+    ]
+  },
+  "flags": "-std=gnu99 -DNDEBUG",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

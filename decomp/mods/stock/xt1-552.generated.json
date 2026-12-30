@@ -1,0 +1,19 @@
+{
+  "firmware": "xt1-552",
+  "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xt1-552": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xt1-552/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xt1-552/facts.generated.json"
+      }
+    }
+  }
+}

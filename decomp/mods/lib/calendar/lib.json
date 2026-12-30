@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The camera's date and time, read without waiting.",
+  "prefix": "FM_Calendar"
+}

@@ -1,0 +1,32 @@
+{
+  "xt3-511": {
+    "property": "0x2d5",
+    "keep": [12, 1, 5, 9],
+    "stock_hidden": [12]
+  },
+  "xpro3-200-xp4": {
+    "property": "0x3b9",
+    "keep": [21, 1, 8, 15],
+    "stock_hidden": [21]
+  },
+  "xs10-311": {
+    "property": "0x427",
+    "keep": [21, 1, 8, 15],
+    "stock_hidden": [21]
+  },
+  "xt4-212": {
+    "property": "0x40f",
+    "keep": [21, 1, 8, 15],
+    "stock_hidden": [21]
+  },
+  "xe4-201": {
+    "property": "0x411",
+    "keep": [
+      21,
+      1,
+      8,
+      15
+    ],
+    "stock_hidden": [21]
+  }
+}

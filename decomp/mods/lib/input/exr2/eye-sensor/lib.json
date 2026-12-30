@@ -1,0 +1,6 @@
+{
+  "description": "EXR II bodies with a viewfinder eye sensor: hold the approach key from stock and send it once the eye has stayed.",
+  "layer": "implementation",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

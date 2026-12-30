@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "The smooth letters of the 35-TO-120 edge print, packed by scan line.",
+  "flags": "-Os",
+  "tests": [
+    "tests/test_captions.py"
+  ]
+}

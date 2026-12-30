@@ -1,0 +1,122 @@
+{
+  "motion-math": {
+    "sources": [
+      "math_check.c",
+      "../motion_math.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "motion-curve": {
+    "sources": [
+      "curve_check.c",
+      "../curve.c",
+      "../motion_math.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "motion-table": {
+    "sources": [
+      "table_check.c",
+      "../table.c",
+      "../curve.c",
+      "../motion_math.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "motion-tracker": {
+    "sources": [
+      "tracker_check.c",
+      "../tracker.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "motion-against-transition": {
+    "sources": [
+      "against_transition_check.c",
+      "../table.c",
+      "../curve.c",
+      "../motion_math.c",
+      "../tracker.c",
+      "../../ui/transition.c",
+      "../../../rect/rect.c",
+      "../../layer/layer_tree.c",
+      "../../display-list/display_list.c"
+    ],
+    "includes": [
+      "../include",
+      "../../ui/include",
+      "../../layer-layout/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../clay/include",
+      "../../../../../../repos/clay",
+      "../../../../../../repos/utest.h",
+      "../../../rect/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": [
+      "m"
+    ]
+  }
+}

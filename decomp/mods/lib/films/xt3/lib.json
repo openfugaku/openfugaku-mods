@@ -1,0 +1,12 @@
+{
+  "description": "X-T3 5.11: the five added-film recipes (films.generated.c).",
+  "targets": [
+    "xt3-511"
+  ],
+  "sources": [
+    "films.generated.c"
+  ],
+  "libs": [
+    "film-engine"
+  ]
+}

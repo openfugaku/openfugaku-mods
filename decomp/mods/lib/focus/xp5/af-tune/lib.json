@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 AF-C Tier-1 tuning, AF-area rectangle deadband, and Movie AF-C cadence/standby-glide hooks sharing one payload island veneer.",
+  "prefix": "FM_FocusAfTuneXp5",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -mgeneral-regs-only"
+}

@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 tasks over located stock routines: functions posted to stock's UI task as a UI message the key filter chain takes back, the running task and its core, a timed park of the running task, a borrowed stack for it, and the interrupt mask; own tasks and timers are not available yet. A body's wiring selects it in place of tasks/xp5 once its target has these facts.",
+  "prefix": "FM_TasksProvider",
+  "stock_package": "target",
+  "tests": ["tests/test_xp5.py"],
+  "target_fields": [
+    "ui_event_send",
+    "ui_event_post_code",
+    "stock_task_delay",
+    "stock_task_current",
+    "stock_task_table",
+    "stock_task_entry_bytes",
+    "stock_task_stack_bounds"
+  ]
+}

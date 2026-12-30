@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-T20 2.11 adapter for lib/raw-develop",
+  "stock_package": "target",
+  "data_text_sources": true
+}

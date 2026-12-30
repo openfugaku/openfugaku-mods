@@ -1,0 +1,10 @@
+{
+  "name": "catalog-test",
+  "description": "X-T20 test mod for lib/menu: an X70_MENU_ITEM with dynamic choices in SET UP > SAVE DATA SET-UP",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu-save-data"
+  ]
+}

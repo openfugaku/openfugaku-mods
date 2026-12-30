@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II record_process_capture_dimensions appends the extension before queuing the file.",
+  "stock_package": "target",
+  "prefix": "FM_PictureNamingExr2"
+}

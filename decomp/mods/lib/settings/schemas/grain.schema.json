@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_grain",
+  "x-output-basename": "grain.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "roughness": {"type": "string", "enum": ["off", "weak", "strong", "auto"], "default": "off"},
+    "size": {"type": "string", "enum": ["small", "large"], "default": "small"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

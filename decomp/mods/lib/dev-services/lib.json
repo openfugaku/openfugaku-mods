@@ -1,0 +1,41 @@
+{
+  "layer": "interface",
+  "tests": [
+    "tests/test_dev_services.py"
+  ],
+  "description": "Developer mailbox service: a host-written block of RAM drives a liveness timer, a hang guard that power-cycles the camera, and optional settings requests",
+  "configurable": {
+    "FM_DEVSVC_DEBUG_USB": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "FM_DEVSVC_APO_OFF": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "FM_DEVSVC_SETTINGS": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "FM_DEVSVC_BOOT_SECONDS": {
+      "values": [
+        0,
+        10,
+        30,
+        60,
+        120,
+        300
+      ],
+      "default": 0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "layer": "pure",
+  "description": "Freestanding string and memory functions for mod code on every target.",
+  "sources": [
+    "string.c"
+  ],
+  "flags": "-ffreestanding -fno-builtin",
+  "local_symbols": [
+    "memcpy",
+    "memmove",
+    "memset",
+    "memcmp",
+    "strlen",
+    "strcmp",
+    "strncmp",
+    "strcpy",
+    "strchr",
+    "strcat",
+    "stpcpy",
+    "strstr"
+  ],
+  "aliases": {},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  }
+}

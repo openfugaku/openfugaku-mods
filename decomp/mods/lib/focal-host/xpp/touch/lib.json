@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Touch on X-Processor Pro and 4: stock's panel record, taken before its gesture recognizer, as Focal touch frames",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

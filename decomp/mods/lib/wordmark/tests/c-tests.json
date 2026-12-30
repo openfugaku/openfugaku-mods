@@ -1,0 +1,53 @@
+{
+  "wordmark": {
+    "sources": [
+      "wordmark_check.c",
+      "../wordmark.c",
+      "../../focal/layer-layout/tests/glyph_stubs.c",
+      "../../focal/layer-layout/layer_layout.c",
+      "../../focal/layer-layout/measure.c",
+      "../../focal/layer/layer_tree.c",
+      "../../rect/rect.c",
+      "../../focal/display-list/display_list.c",
+      "../../clay/clay.c"
+    ],
+    "includes": [
+      "../include",
+      "../../focal/layer-layout/tests",
+      "../../focal/layer-layout/include",
+      "../../focal/ui/include",
+      "../../focal/display-list/include",
+      "../../focal/layer/include",
+      "../../rect/include",
+      "../../glyphs/include",
+      "../../vectors/include",
+      "../../clay/include",
+      "../../focal/gl-renderer/include",
+      "../../focal/geometry/include",
+      "../../gl-api/include",
+      "../../../../../repos/clay",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-function"
+    ],
+    "libraries": [
+      "m"
+    ],
+    "source_flags": {
+      "../../clay/clay.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-missing-braces",
+        "-Wno-unused-variable",
+        "-Wno-unknown-pragmas"
+      ]
+    }
+  }
+}

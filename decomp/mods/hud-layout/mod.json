@@ -1,0 +1,9 @@
+{
+  "name": "hud-layout",
+  "layer": "feature",
+  "description": "HUD LAYOUT (STOCK / PHONE): PHONE moves the shooting display's battery to the top-right corner and the film icon and digital focal length to the bottom-right corner",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 160
+  }
+}

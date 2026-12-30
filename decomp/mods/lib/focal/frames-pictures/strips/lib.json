@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "A screen kept as horizontal strips, each a picture the display holds: which strips a damage touches, and the bookkeeping of their pictures",
+  "flags": "-O2 -std=gnu99"
+}

@@ -1,0 +1,51 @@
+{
+  "layer-layout": {
+    "sources": [
+      "layer_layout_check.c",
+      "glyph_stubs.c",
+      "../layer_layout.c",
+      "../measure.c",
+      "../../components/Custom.c",
+      "../../layer/layer_tree.c",
+      "../../../rect/rect.c",
+      "../../display-list/display_list.c",
+      "../../../clay/clay.c"
+    ],
+    "includes": [
+      "../include",
+      "../../components/include",
+      "../../display-list/include",
+      "../../layer/include",
+      "../../../rect/include",
+      "../../../glyphs/include",
+      "../../../vectors/include",
+      "../../../clay/include",
+      "../../gl-renderer/include",
+      "../../geometry/include",
+      "../../../gpu/include",
+      "../../../screen/include",
+      "../../../../../../repos/clay",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": [
+      "m"
+    ],
+    "source_flags": {
+      "../../../clay/clay.c": [
+        "-std=gnu99",
+        "-O1",
+        "-Wno-missing-braces",
+        "-Wno-unused-variable",
+        "-Wno-unknown-pragmas"
+      ]
+    }
+  }
+}

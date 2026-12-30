@@ -1,0 +1,148 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_screen",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "aspect_ratio": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "image_aspect_ratio_t",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "default": 3,
+          "js2cType": "uint16_t"
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "default": 2,
+          "js2cType": "uint16_t"
+        }
+      }
+    },
+    "custom_aspect_ratios": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "js2cType": "image_aspect_ratio_t",
+        "properties": {
+          "width": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 3,
+            "js2cType": "uint16_t"
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 2,
+            "js2cType": "uint16_t"
+          }
+        }
+      }
+    },
+    "disabled_aspect_ratios": {
+      "type": "array",
+      "maxItems": 17,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "js2cType": "image_aspect_ratio_t",
+        "properties": {
+          "width": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 3,
+            "js2cType": "uint16_t"
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 2,
+            "js2cType": "uint16_t"
+          }
+        }
+      }
+    },
+    "enabled_aspect_ratios": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "js2cType": "image_aspect_ratio_t",
+        "properties": {
+          "width": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 3,
+            "js2cType": "uint16_t"
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535,
+            "default": 2,
+            "js2cType": "uint16_t"
+          }
+        }
+      }
+    },
+    "surround": {
+      "type": "string",
+      "enum": [
+        "black",
+        "semi_transparent",
+        "line"
+      ],
+      "default": "black"
+    },
+    "desqueeze": {
+      "type": "string",
+      "enum": [
+        "off",
+        "1.25x",
+        "1.33x",
+        "1.5x",
+        "1.6x",
+        "1.8x",
+        "2x"
+      ],
+      "default": "off"
+    },
+    "desqueeze_jpeg": {
+      "type": "boolean",
+      "default": true
+    },
+    "framing_guideline": {
+      "type": "string",
+      "enum": [
+        "off",
+        "grid_9",
+        "hd",
+        "golden_ratio",
+        "golden_spiral_bottom_left",
+        "golden_spiral_bottom_right",
+        "golden_spiral_top_left",
+        "golden_spiral_top_right",
+        "dynamic_symmetry"
+      ],
+      "default": "off"
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

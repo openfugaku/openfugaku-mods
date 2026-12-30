@@ -1,0 +1,302 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_film",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "maxLength": 27,
+      "default": "Custom"
+    },
+    "short": {"type": "string", "maxLength": 6, "default": ""},
+    "input": {"type": "string", "maxLength": 15, "default": ""},
+    "author": {
+      "type": "string",
+      "maxLength": 127,
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 511,
+      "default": ""
+    },
+    "icon": {
+      "type": "string",
+      "maxLength": 27,
+      "default": "custom"
+    },
+    "base": {
+      "type": "string",
+      "maxLength": 27,
+      "default": "provia"
+    },
+    "tool_sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tone_curve": {"type": "string", "maxLength": 27, "default": ""},
+        "color_mix": {"type": "string", "maxLength": 27, "default": ""},
+        "color": {"type": "string", "maxLength": 27, "default": ""},
+        "saturation_by_tone": {"type": "string", "maxLength": 27, "default": ""},
+        "channels": {"type": "string", "maxLength": 27, "default": ""}
+      }
+    },
+    "matrix": {
+      "type": "array",
+      "maxItems": 9,
+      "items": {
+        "type": "integer",
+        "minimum": -4096,
+        "maximum": 4095,
+        "default": 0,
+        "js2cType": "int32_t"
+      }
+    },
+    "mode": {"type": "string", "enum": ["residual", "still-n", "hardware"], "default": "residual"},
+    "live": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "matrix": {
+          "type": "array", "maxItems": 9,
+          "items": {"type": "integer", "minimum": -4096, "maximum": 4095, "default": 0, "js2cType": "int32_t"}
+        },
+        "red": {
+          "type": "array", "maxItems": 28,
+          "items": {"type": "integer", "minimum": 0, "maximum": 16383, "default": 0, "js2cType": "int32_t"}
+        },
+        "green": {
+          "type": "array", "maxItems": 28,
+          "items": {"type": "integer", "minimum": 0, "maximum": 16383, "default": 0, "js2cType": "int32_t"}
+        },
+        "blue": {
+          "type": "array", "maxItems": 28,
+          "items": {"type": "integer", "minimum": 0, "maximum": 16383, "default": 0, "js2cType": "int32_t"}
+        }
+      },
+      "dependencies": {
+        "matrix": ["red", "green", "blue"],
+        "red": ["matrix", "green", "blue"],
+        "green": ["matrix", "red", "blue"],
+        "blue": ["matrix", "red", "green"]
+      }
+    },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "matrix": {
+          "type": "array",
+          "maxItems": 9,
+          "items": {
+            "type": "integer",
+            "minimum": -4096,
+            "maximum": 4095,
+            "default": 0,
+            "js2cType": "int32_t"
+          }
+        }
+      }
+    },
+    "chroma": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "integer",
+        "minimum": -4096,
+        "maximum": 4095,
+        "default": 0,
+        "js2cType": "int32_t"
+      }
+    },
+    "luma": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bounds": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255,
+            "default": 0,
+            "js2cType": "int32_t"
+          }
+        },
+        "shift": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "integer",
+            "minimum": -1024,
+            "maximum": 2047,
+            "default": 0,
+            "js2cType": "int32_t"
+          }
+        },
+        "gain": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1023,
+            "default": 0,
+            "js2cType": "int32_t"
+          }
+        }
+      }
+    },
+    "tone_curve": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "combined": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "widths": {
+              "type": "array",
+              "maxItems": 9,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "points": {
+              "type": "array",
+              "maxItems": 28,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 16383,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "table": {
+              "type": "string",
+              "maxLength": 27,
+              "default": ""
+            }
+          }
+        },
+        "red": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "widths": {
+              "type": "array",
+              "maxItems": 9,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "points": {
+              "type": "array",
+              "maxItems": 28,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 16383,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "table": {
+              "type": "string",
+              "maxLength": 27,
+              "default": ""
+            }
+          }
+        },
+        "green": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "widths": {
+              "type": "array",
+              "maxItems": 9,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "points": {
+              "type": "array",
+              "maxItems": 28,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 16383,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "table": {
+              "type": "string",
+              "maxLength": 27,
+              "default": ""
+            }
+          }
+        },
+        "blue": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "widths": {
+              "type": "array",
+              "maxItems": 9,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "points": {
+              "type": "array",
+              "maxItems": 28,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 16383,
+                "default": 0,
+                "js2cType": "int32_t"
+              }
+            },
+            "table": {
+              "type": "string",
+              "maxLength": 27,
+              "default": ""
+            }
+          }
+        }
+      }
+    },
+    "position": {
+      "type": "string",
+      "enum": [
+        "last",
+        "after_color"
+      ],
+      "default": "last"
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

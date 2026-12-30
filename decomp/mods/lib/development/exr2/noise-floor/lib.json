@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: still noise reduction below -2, as an added choice over stock -2 and as words of the still engine's register copies.",
+  "prefix": "FM_Development",
+  "events": ["FM_FilmNoiseOptionAsked"],
+  "stock_package": "target"
+}

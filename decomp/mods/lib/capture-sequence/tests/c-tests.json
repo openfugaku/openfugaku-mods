@@ -1,0 +1,15 @@
+{
+  "burst_average_frames": {
+    "sources": ["burst_average_check.c", "../../burst-window/window.c", "../../image-merge/average.c"],
+    "includes": [
+      "burst_host", "../include", "../../burst-window/include", "../../image-merge/include", "../../work/include",
+      "../../event/include", "../../input/include", "../../menu/include", "../../camera-state/include", "../../still-passes/include",
+      "../../lifetime/include", "../../settings/include", "../../bindings/include", "../../../include"
+    ],
+    "flags": [
+      "-std=gnu99", "-Wall", "-Wextra", "-Werror", "-Wno-int-to-pointer-cast", "-Wno-pointer-to-int-cast",
+      "-Wno-unused-function", "-include", "../../../targets/xt20-211.h"
+    ],
+    "platforms": ["linux"]
+  }
+}

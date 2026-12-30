@@ -1,0 +1,5 @@
+# Added setting values a start without mods misreads, with no accepted stock result
+# (decomp/tools/mod_stock_values.py, checked at every image link). One line each:
+#   firmware owner table value problem
+# This is a list of defects, not of exemptions: it only shrinks.
+xe2s-111 lib-exposure/exr2/min-shutter-auto ui_isoauto_min_shutter_conversion 15 AUTO stays stored; without mods stock misses it in its 15 rows and silently uses a 1/4 s minimum shutter speed until the user chooses one. Fix: keep AUTO in SETTINGS.JSN through X70_STOCK_CHOICE.

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II capture request, buffer, JPEG and storage observations.",
+  "prefix": "FM_Capture",
+  "stock_package": "target",
+  "flags": "-Os"
+}

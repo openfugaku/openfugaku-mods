@@ -1,0 +1,31 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "recipe-files": {
+    "sources": [
+      "recipe_files_check.c",
+      "../names.c",
+      "../listing.c",
+      "../document.c",
+      "../iso.c",
+      "../places.c",
+      "../../settings/json.c",
+      "../../json/json.c",
+      "$settings/recipe.c",
+      "$settings/stock_choices.generated.c",
+      "$settings/recipes.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../include",
+      "../../settings/include",
+      "../../json/include",
+      "../../cardio/include",
+      "../../settings/tests/host"
+    ],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Wno-misleading-indentation"]
+  }
+}

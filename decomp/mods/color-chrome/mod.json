@@ -1,0 +1,9 @@
+{
+  "name": "color-chrome",
+  "layer": "feature",
+  "description": "Required core mod (never optional): COLOR CHROME EFFECT and COLOR CHROME FX BLUE (OFF, WEAK, STRONG), before grain: X100VI-profile darkening of saturated colors on still JPEGs, REALA ACE's built-in correction; only FX BLUE where the camera has COLOR CHROME EFFECT of its own",
+  "flags": "-std=gnu99 -Os",
+  "configurable": {
+    "FM_COLOR_CHROME_ROWS": {"values": [0, 1], "default": 0}
+  }
+}

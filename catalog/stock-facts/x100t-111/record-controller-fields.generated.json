@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "firmware": "x100t-111",
+ "base_symbol": "record_controller_state",
+ "fields": {
+  "settings": {
+   "offset": "0x4050",
+   "accessor": "0x10fab78"
+  },
+  "work": {
+   "offset": "0x4054"
+  }
+ }
+}

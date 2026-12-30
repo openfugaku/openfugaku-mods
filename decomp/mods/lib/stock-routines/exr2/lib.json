@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Cortex-R4 bodies and X-Processor 4: an instruction hook on __aeabi_uldivmod with a Thumb UDIV fast path.",
+  "stock_package": "target"
+}

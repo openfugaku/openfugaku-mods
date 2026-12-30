@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "A body whose live view rebuilds only with the stock film",
+  "prefix": "FM_FilmXpp",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "card-selection-fixture",
+  "description": "Independent stock card-selection prototype; no C1 or packet rewriting and no lib/menu.c dependency.",
+  "sources": [
+    "fixture.c",
+    "cards.c"
+  ],
+  "libs": [
+    "event",
+    "menu-kind",
+    "resources",
+    "settings",
+    "resources/settings",
+    "resources/menu-scenes"
+  ],
+  "options": {
+    "X70_MENU_CARDS_SELECTION_FIXTURE": 1
+  }
+}

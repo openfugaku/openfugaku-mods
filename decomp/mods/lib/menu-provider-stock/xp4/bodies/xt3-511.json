@@ -1,0 +1,87 @@
+{
+  "firmware": "xt3-511",
+  "page_anchors": {
+    "shooting": ["SHOOTING"],
+    "setup": ["SET UP"],
+    "playback": ["PLAYBACK"],
+    "my_menu": ["MY MENU"],
+    "af_mf": ["AF/MF"],
+    "movie": ["MOVIE"],
+    "screen_setup": ["SET UP", "SCREEN SET-UP"],
+    "save_data": ["SET UP", "SAVE DATA SET-UP"],
+    "power_management": ["SET UP", "POWER MANAGEMENT"],
+    "button_dial": ["SET UP", "BUTTON/DIAL SETTING"],
+    "edit_custom_setting": ["I.Q.", "EDIT/SAVE CUSTOM SETTING"],
+    "movie_mode": ["MOVIE", "MOVIE MODE"]
+  },
+  "row_anchors": {
+    "shooting_film_simulation": ["I.Q.", "FILM SIMULATION"],
+    "highlight_tone": ["I.Q.", "HIGHLIGHT TONE"],
+    "shadow_tone": ["I.Q.", "SHADOW TONE"],
+    "noise_reduction": ["I.Q.", "NOISE REDUCTION"],
+    "dynamic_range": ["I.Q.", "DYNAMIC RANGE"],
+    "image_size": ["I.Q.", "IMAGE SIZE"],
+    "image_quality": ["I.Q.", "IMAGE QUALITY"],
+    "long_exposure_nr": ["I.Q.", "LONG EXPOSURE NR"],
+    "white_balance": ["I.Q.", "WHITE BALANCE"],
+    "color": ["I.Q.", "COLOR"],
+    "sharpness": ["I.Q.", "SHARPNESS"],
+    "interlock_spot_ae_focus_area": ["AF/MF", "INTERLOCK SPOT AE & FOCUS AREA"],
+    "touch_screen_mode": ["AF/MF", "TOUCH SCREEN MODE"],
+    "self_timer": ["SHOOTING", "SELF-TIMER"],
+    "shutter_type": ["SHOOTING", "SHUTTER TYPE"],
+    "ae_af_lock_mode": ["SET UP", "BUTTON/DIAL SETTING", "AE/AF-LOCK MODE"]
+  },
+  "sections": [
+    {
+      "title": "IMAGE QUALITY",
+      "tab": "I.Q.",
+      "rows": ["IMAGE SIZE", "IMAGE QUALITY", "RAW RECORDING", "COLOR SPACE", "LONG EXPOSURE NR", "LENS MODULATION OPTIMIZER", "PIXEL MAPPING"],
+      "remaining": false
+    },
+    {
+      "title": "IMAGE PROCESSING",
+      "tab": "I.Q.",
+      "rows": ["FILM SIMULATION", "B & W ADJ. (Warm/Cool)", "GRAIN EFFECT", "COLOR CHROME EFFECT", "WHITE BALANCE", "DYNAMIC RANGE", "D RANGE PRIORITY", "HIGHLIGHT TONE", "SHADOW TONE", "COLOR", "SHARPNESS", "NOISE REDUCTION", "SELECT CUSTOM SETTING", "EDIT/SAVE CUSTOM SETTING"],
+      "remaining": true
+    },
+    {
+      "title": "AF/MF SETTING",
+      "tab": "AF/MF",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "title": "SHOOTING SETTING",
+      "tab": "SHOOTING",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "title": "FLASH SETTING",
+      "tab": "FLASH",
+      "rows": [],
+      "remaining": true
+    },
+    {
+      "title": "MOVIE SETTING",
+      "tab": "MOVIE",
+      "rows": [],
+      "remaining": true
+    }
+  ],
+  "display_adjustments": [
+    {"property": "0x47", "row": ["SET UP", "SCREEN SET-UP", "LCD BRIGHTNESS"]},
+    {"property": "0x48", "row": ["SET UP", "SCREEN SET-UP", "EVF BRIGHTNESS", "MANUAL"]},
+    {"property": "0x4c", "row": ["SET UP", "SCREEN SET-UP", "LCD COLOR"]},
+    {"property": "0x4d", "row": ["SET UP", "SCREEN SET-UP", "EVF COLOR"]}
+  ],
+  "quick_menu_slots": [
+    {"property": "0x240", "row": ["SET UP", "BUTTON/DIAL SETTING", "EDIT/SAVE QUICK MENU"]}
+  ],
+  "stock_lists": [],
+  "row_choice_lists": [],
+  "back_restores": [],
+  "shift_grids": [],
+  "tone_editors": []
+}

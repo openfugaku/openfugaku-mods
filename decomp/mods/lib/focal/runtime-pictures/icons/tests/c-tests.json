@@ -1,0 +1,47 @@
+{
+  "focal_runtime_pictures_icons": {
+    "sources": [
+      "check.c",
+      "../icons.c",
+      "../../../../icons/outline_ids.c",
+      "../../../../icons/icons.generated.c",
+      "../../../../icons/raster.c",
+      "../../../../vectors/lookup.c",
+      "../../../../vectors/shadow_ids.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../../focal-host/include",
+      "../../../ui/include",
+      "../../../display-list/include",
+      "../../../layer/include",
+      "../../../../icons/include",
+      "../../../../vectors/include",
+      "../../../../glyphs/include",
+      "../../../../clay/include",
+      "../../../../../include",
+      "../../../../../../../repos/clay",
+      "../../../../focal-host/exr2/include",
+      "../../../components/include",
+      "../../../gl-renderer/include",
+      "../../../layer-layout/include",
+      "../../../../gpu/include",
+      "../../../../screen/include",
+      "../../../../rect/include",
+      "../../../../input/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter"
+    ],
+    "libraries": [
+      "m"
+    ]
+  }
+}

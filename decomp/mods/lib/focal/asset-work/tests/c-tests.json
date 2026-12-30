@@ -1,0 +1,7 @@
+{
+  "asset-work": {
+    "sources": ["asset_work_check.c", "../asset_work.c"],
+    "includes": ["../include", "../../../elapsed/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

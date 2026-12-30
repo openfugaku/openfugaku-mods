@@ -1,0 +1,18 @@
+/* Resident hooks. @CODE@ is the code address; ffl_resident is a link symbol for the state block. */
+ENTRY(ffl_hook_handoff)
+SECTIONS
+{
+	.resident @CODE@ : {
+		KEEP(*(.text.ffl_hooks))
+		*(.text .text.*)
+		*(.rodata .rodata.*)
+		. = ALIGN(4);
+	}
+	.data : { *(.data .data.*) }
+	.bss : { *(.bss .bss.*) *(COMMON) }
+	.got : { *(.got*) *(.igot*) }
+	/DISCARD/ : { *(.ARM.exidx*) *(.ARM.extab*) *(.comment) *(.note*) *(.text.ffl_entry) *(.text.ffl_vectors) }
+	ASSERT(SIZEOF(.data) == 0, "ffl resident must not have .data")
+	ASSERT(SIZEOF(.bss) == 0, "ffl resident must not have .bss")
+	ASSERT(SIZEOF(.got) == 0, "ffl resident must not have a GOT")
+}

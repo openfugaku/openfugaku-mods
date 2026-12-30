@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "Keep the priority with each Auto WB request and apply the common blend profiles.",
+  "prefix": "FM_Development",
+  "weak_calls": {
+    "FM_Development_requestedAwbPriority": "The AWB priority feature supplies this choice. Without it automatic white balance stays native."
+  },
+  "flags": "-Os -std=gnu99"
+}

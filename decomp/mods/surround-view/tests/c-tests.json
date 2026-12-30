@@ -1,0 +1,7 @@
+{
+  "surround_mask": {
+    "sources": ["mask.c", "../mask.c", "../../lib/capture-formats/formats.c", "../../lib/framing-guides/guides.c", "../../lib/capture-crop/composition.c"],
+    "includes": ["..", "../../lib/capture-formats/include", "../../lib/capture-crop/include", "../../lib/osd-rle/include", "../../lib/framing-guides/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

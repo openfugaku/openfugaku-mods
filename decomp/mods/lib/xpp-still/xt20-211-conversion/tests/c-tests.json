@@ -1,0 +1,11 @@
+{
+  "xt20-capture-latch": {
+    "sources": ["capture_latch_check.c"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "xt20-output-request": {
+    "sources": ["output_request_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

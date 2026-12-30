@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "A completed-frame Movie preview's two moments: the rear LCD's picture load, where a feature may hand the LCD its own picture in place of stock's, and a tick on the UI task before it waits for its next message.",
+  "prefix": "FM_MoviePreview"
+}

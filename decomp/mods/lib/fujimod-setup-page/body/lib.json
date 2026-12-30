@@ -1,0 +1,160 @@
+{
+  "description": "FUJIMOD SET-UP as a declared menu (DESIGN.md): its actions and tree over lib/fujimod-setup's state and the appearance settings, and the views that draw it.",
+  "sources": [
+    "menu.c",
+    "parts.c",
+    "changed.c",
+    "MenuSections.c",
+    "FactGrid.c",
+    "FactCell.c",
+    "SetupButton.c",
+    "SetupMods.c",
+    "SetupUpdatesRow.c",
+    "SetupUpdates.c",
+    "SetupDownload.c",
+    "SetupWifiRow.c",
+    "SetupWifi.c",
+    "SetupNetwork.c",
+    "SetupSearchRow.c",
+    "SetupBootSummary.c",
+    "SetupBoot.c",
+    "SetupBootChoice.c",
+    "SetupBackup.c",
+    "Swatch.c",
+    "SetupColorEditor.c",
+    "SwatchGrid.c",
+    "HueBar.c"
+  ],
+  "libs": [
+    "fujimod-setup-page",
+    "fujimod-setup",
+    "menu-setup",
+    "menu/card-pages",
+    "actions",
+    "menu-tree",
+    "event",
+    "settings",
+    "text-entry",
+    "icons",
+    "clay",
+    "focal/ui",
+    "focal/components",
+    "focal-host",
+    "focal/gl-renderer",
+    "wordmark"
+  ],
+  "xpp": {
+    "assets": false,
+    "libs": [
+      "fujimod-setup-page",
+      "fujimod-setup",
+      "menu-setup",
+      "menu/card-pages",
+      "actions",
+      "menu-tree",
+      "event",
+      "settings",
+      "text-entry",
+      "icons",
+      "clay",
+      "focal/ui",
+      "focal/components",
+      "focal/gl-renderer",
+      "wordmark",
+      "compiler-runtime"
+    ],
+    "target_libs": {
+      "xt20-211": [
+        "compiler-runtime"
+      ],
+      "xt2-441": [
+        "compiler-runtime"
+      ],
+      "xe3-132": [
+        "compiler-runtime"
+      ]
+    }
+  },
+  "xp4": {
+    "assets": false,
+    "libs": [
+      "fujimod-setup-page",
+      "fujimod-setup",
+      "menu-setup",
+      "menu/card-pages",
+      "actions",
+      "menu-tree",
+      "event",
+      "settings",
+      "text-entry",
+      "icons",
+      "clay",
+      "focal/ui",
+      "focal/components",
+      "focal/gl-renderer",
+      "wordmark",
+      "compiler-runtime"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["menu.c"],
+      "cold_text_sources": [
+        "parts.c",
+        "MenuSections.c",
+        "FactGrid.c",
+        "FactCell.c",
+        "SetupButton.c",
+        "SetupMods.c",
+        "SetupUpdatesRow.c",
+        "SetupUpdates.c",
+        "SetupDownload.c",
+        "SetupWifiRow.c",
+        "SetupWifi.c",
+        "SetupNetwork.c",
+        "SetupSearchRow.c",
+        "SetupBootSummary.c",
+        "SetupBoot.c",
+        "SetupBootChoice.c",
+        "SetupBackup.c",
+        "Swatch.c",
+        "SetupColorEditor.c",
+        "SwatchGrid.c",
+        "HueBar.c"
+      ]
+    }
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": [
+      "menu.c",
+      "parts.c",
+      "changed.c",
+      "MenuSections.c",
+      "FactGrid.c",
+      "FactCell.c",
+      "SetupMods.c"
+    ],
+    "libs": [
+      "fujimod-setup-page",
+      "fujimod-setup",
+      "actions",
+      "menu-tree",
+      "event",
+      "clay",
+      "focal/ui",
+      "focal/components",
+      "focal-host",
+      "focal/gl-renderer",
+      "wordmark"
+    ]
+  },
+  "flags": "-Os -std=gnu99 -Wno-missing-braces",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16",
+    "aarch64": "-DFM_SETUP_PAGE_JOBS=0 -DFM_SETUP_PAGE_APPEARANCE=0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "band-plan": {
+    "sources": ["band_plan_check.c", "../band_plan.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

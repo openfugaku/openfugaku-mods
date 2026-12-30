@@ -1,0 +1,12 @@
+{
+  "xp5_film_provider": {
+    "sources": ["../../stock_settings.c", "../film.c", "provider.c", "../unbound/unsupported.c"],
+    "includes": ["../../include", "../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "xp5_film_picker": {
+    "sources": ["../../../menu/xp5-tree/tree.c", "../../../menu-row-order/menu_row_order.c", "picker.c"],
+    "includes": ["../../../menu/xp5-tree/include", "../../../menu-row-order/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "layer": "implementation",
+  "description": "The task that owns every native SD card request, with completion wakes, deadline wakes and drained teardown",
+  "flags": "-Os",
+  "stock_package": "target",
+  "audit": {
+    "stock_reads": [
+      {
+        "data": "FM_cardio_find_details",
+        "reader": "media_find_attribute_reads",
+        "offsets": [
+          48,
+          49
+        ]
+      }
+    ]
+  }
+}

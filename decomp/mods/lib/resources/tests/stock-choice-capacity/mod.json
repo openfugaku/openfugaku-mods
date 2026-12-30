@@ -1,0 +1,5 @@
+{
+  "name": "stock-choice-capacity",
+  "libs": ["event", "resources/settings"],
+  "allow_raw": true
+}

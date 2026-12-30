@@ -1,0 +1,26 @@
+{
+  "description": "Added films in playback RAW CONVERSION > FILM SIMULATION and in the conversion's development.",
+  "sources": [
+    "raw_conversion.c",
+    "gate.S"
+  ],
+  "libs": [
+    "event",
+    "film-engine",
+    "films",
+    "resources/settings",
+    "resources",
+    "raw-conversion-events"
+  ],
+  "allow_raw": true,
+  "architectures": [
+    "arm32"
+  ],
+  "symbols": [
+    "ui_film_raw_conversion_node",
+    "ui_film_raw_conversion_children",
+    "ui_film_raw_conversion_records",
+    "ui_update_raw_conversion_setting",
+    "ui_initialize_raw_conversion_settings"
+  ]
+}

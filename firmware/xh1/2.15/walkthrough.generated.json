@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "firmware_id": "xh1-215",
+  "firmware_sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+  "body_id": "xh1",
+  "implementations": {
+    "camera": "emulator.viewer.xpp.walkthrough:XppCamera",
+    "stock_menus": "emulator.viewer.xpp.stock_menus:stock_menus"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xh1-215",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "menu_ok": "EXE_M",
+      "up": "UP",
+      "down": "DOWN",
+      "left": "LEFT",
+      "right": "RIGHT"
+    },
+    "gpio": {
+      "shutter_half": [
+        0,
+        0
+      ],
+      "shutter_full": [
+        0,
+        1
+      ],
+      "playback": [
+        8,
+        2
+      ],
+      "focus": {
+        "mf": [
+          [
+            8,
+            7,
+            false
+          ],
+          [
+            8,
+            8,
+            true
+          ]
+        ],
+        "afs": [
+          [
+            8,
+            7,
+            true
+          ],
+          [
+            8,
+            8,
+            false
+          ]
+        ],
+        "afc": [
+          [
+            8,
+            7,
+            true
+          ],
+          [
+            8,
+            8,
+            true
+          ]
+        ]
+      }
+    },
+    "gpio_basis": "reviewed"
+  },
+  "execution": {
+    "max_render_instructions": 400000000
+  },
+  "observation": {
+    "marker_log": 18829508,
+    "live_view_marker": 33620992,
+    "shot_markers": [
+      318767104,
+      335544320
+    ],
+    "shutter_error": 34227203,
+    "notes": "reviewed",
+    "playback": {
+      "screen": {
+        "address": 39420028,
+        "width": 2,
+        "mask": 4095
+      },
+      "page": {
+        "address": 39420056,
+        "width": 2,
+        "mask": 4095
+      },
+      "basis": "reviewed",
+      "info_screens": {
+        "UILIB_SUB_SCR_PLAYINFO": 273,
+        "UILIB_SUB_SCR_PLAYINFO2": 274
+      },
+      "info_off_screen": 263,
+      "info_off_drawn": 265
+    }
+  },
+  "camera_settings": {
+    "setup": "done",
+    "language": "en"
+  },
+  "modes": {
+    "record": 3
+  },
+  "addresses": {
+    "ui_shooting_menu_node": 16128800,
+    "ui_setup_menu_node": 16070008,
+    "ui_button_dial_menu_node": 16132784,
+    "ui_save_data_menu_node": 16363904,
+    "ui_isoauto_setting_menu_node": 15929448
+  }
+}

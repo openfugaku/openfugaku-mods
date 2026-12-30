@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Shrink a packed still picture in place inside a solid matte, a batch of rows at a time, and lay the matte out",
+  "prefix": "FM_Matte",
+  "flags": "-O2"
+}

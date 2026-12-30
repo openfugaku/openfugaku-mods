@@ -1,0 +1,9 @@
+{
+  "name": "exr2-sd-fixture",
+  "description": "Test-only entry points for the polled EXR II SD0 driver.",
+  "flags": "-Imodinc/../lib/fatfs/private",
+  "libs": [
+    "event",
+    "sd-fat-device"
+  ]
+}

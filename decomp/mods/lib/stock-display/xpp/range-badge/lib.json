@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-T20: D RANGE PRIORITY in place of the standard display's dynamic range icon.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

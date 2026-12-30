@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "firmware": "xe3-132",
+  "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+  "selectors": [
+    1,
+    2
+  ],
+  "sampler": {
+    "address": "0xc998f4",
+    "size": 56,
+    "sha256": "8535e5b48930800518d3fe2330ffda732147d0d99efbbf491137386a1dd19e67"
+  },
+  "position_inputs": {
+    "scanner": {
+      "address": "0xfe53c8",
+      "size": 2336,
+      "sha256": "28007eba5caa06e8945cf82d90d89168b8765aaf7475b58e89bf1bdb33e9e81a"
+    },
+    "translation": {
+      "address": "0xf1ccb8",
+      "size": 1008,
+      "sha256": "53d07f6dfc8eec7e58302916178891527278671795657fd9e191c86628cf098d"
+    },
+    "key_is_set": {
+      "address": "0xbf9fb8",
+      "size": 80,
+      "sha256": "7add94f96ad24d0f0f9e163837710ebffd59e25a089ca2ea7379cc03b07c83c4"
+    }
+  },
+  "conversion": {
+    "symbol": "conv_lookup_body",
+    "address": "0xbf85a0",
+    "size": 236,
+    "sha256": "22fb20f5e7dd1ca3e89b43f1bc46672eaef1f1d6964e199c0c1ef4428c72294f",
+    "slots": "0xfda5b0"
+  },
+  "controls": [
+    {
+      "id": "quick_menu_button",
+      "label": "Q BUTTON",
+      "record": "0xfe5468",
+      "physical_key": "0x19",
+      "event": "0x2a",
+      "record_sha256": "e2312fd8d0eb32ca2cee08c7ed84bf9bc2fb690d9e26b6b69461f28a1a244fdf"
+    },
+    {
+      "id": "fn1_button",
+      "label": "Fn1",
+      "record": "0xfe5628",
+      "physical_key": "0x1e",
+      "event": "0x20",
+      "record_sha256": "f89486c1ec81e3753bcc520f5ff224e36ceac2b8ecdc26df339bca1025ff9fd8"
+    },
+    {
+      "id": "ae_lock_button",
+      "label": "AE-L",
+      "record": "0xfe5be8",
+      "physical_key": "0x29",
+      "event": "0x2023",
+      "record_sha256": "a83f9d045222e603cd35e8ffa9ad4efcb9f91c3696d84435aec29151f15a8fe8"
+    },
+    {
+      "id": "af_lock_button",
+      "label": "AF-L",
+      "record": "0xfe5448",
+      "physical_key": "0x2a",
+      "event": "0x2024",
+      "record_sha256": "bc06d2adaecedeeb4f8ea7607af9d0c9a02523eac63710f3b6514562bb7cbac3"
+    },
+    {
+      "id": "command_control_press",
+      "label": "FRONT COMMAND DIAL PRESS",
+      "record": "0xfe5c08",
+      "physical_key": "0x21",
+      "event": "0x23",
+      "record_sha256": "29c1c5fac0aaec5979b1658a5e9e59eb89aace2e7a12eb1acd182d7bec7d8776"
+    },
+    {
+      "id": "command_dial_press",
+      "label": "REAR COMMAND DIAL PRESS",
+      "record": "0xfe5c28",
+      "physical_key": "0x24",
+      "event": "0x201f",
+      "record_sha256": "8d5ba78504e922af9e5edc708a2430ef46077c8863e738e570e9e76eab70c4dc"
+    },
+    {
+      "id": "drive_button",
+      "label": "DRIVE BUTTON",
+      "record": "0xfe5bc8",
+      "physical_key": "0x8d",
+      "event": "0x10",
+      "record_sha256": "878e0ae4cb531b7993481897a3be37f96ce69534f6e83a9c982ddb5f7a200764"
+    },
+    {
+      "id": "command_control",
+      "physical_id": "front_command_dial",
+      "label": "FRONT COMMAND DIAL",
+      "kind": "turning",
+      "decrease": {
+        "name": "CMD2_L",
+        "event": "0x3c",
+        "addresses": [
+          "0x19f4ec0",
+          "0x19fb600"
+        ]
+      },
+      "increase": {
+        "name": "CMD2_R",
+        "event": "0x3d",
+        "addresses": [
+          "0x19f4ed0",
+          "0x19fb610"
+        ]
+      }
+    },
+    {
+      "id": "command_dial",
+      "physical_id": "rear_command_dial",
+      "label": "REAR COMMAND DIAL",
+      "kind": "turning",
+      "decrease": {
+        "name": "CMD_LEFT",
+        "event": "0x24",
+        "addresses": [
+          "0x19f4d80",
+          "0x19fb4c0"
+        ]
+      },
+      "increase": {
+        "name": "CMD_RIGHT",
+        "event": "0x25",
+        "addresses": [
+          "0x19f4d90",
+          "0x19fb4d0"
+        ]
+      }
+    },
+    {
+      "id": "exposure_compensation_dial",
+      "label": "EV DIAL",
+      "kind": "position",
+      "reader": {
+        "address": "0xc21960",
+        "size": 544,
+        "sha256": "3ff0459dc8e200ad48ab0ad1f96f838e14de2365a022d380ae54245ad947d668"
+      },
+      "key_check_return": "0xc21b80",
+      "key_check_word": "0xebff610d",
+      "group": {
+        "address": "0xe2e084",
+        "size": 42,
+        "sha256": "a8a7d65228064b922a8363abc9fc0bc3f8807237f8942892910cb5c564b65593",
+        "stride": 2
+      },
+      "positions": [
+        ["-3", "0x302c", 40, 200],
+        ["-2 2/3", "0x302d", 39, 250],
+        ["-2 1/3", "0x302e", 38, 320],
+        ["-2", "0x302f", 37, 400],
+        ["-1 2/3", "0x3030", 36, 500],
+        ["-1 1/3", "0x3031", 35, 640],
+        ["-1", "0x3032", 34, 800],
+        ["-2/3", "0x3033", 33, 1000],
+        ["-1/3", "0x3034", 32, 1250],
+        ["0", "0x3035", 31, 1600],
+        ["+1/3", "0x3036", 30, 2000],
+        ["+2/3", "0x3037", 29, 2500],
+        ["+1", "0x3038", 28, 3200],
+        ["+1 1/3", "0x3039", 27, 4000],
+        ["+1 2/3", "0x303a", 26, 5000],
+        ["+2", "0x303b", 25, 6400],
+        ["+2 1/3", "0x303c", 24, 8000],
+        ["+2 2/3", "0x303d", 23, 10000],
+        ["+3", "0x303e", 22, 12800],
+        ["C", "0x303f", 41, -1]
+      ]
+    },
+    {
+      "id": "shutter_speed_dial",
+      "label": "SHUTTER DIAL",
+      "kind": "position",
+      "reader": {
+        "address": "0xc17c04",
+        "size": 40,
+        "sha256": "c696b9b49cb5f7a4f13f159413138204f91adf594b1983287403a76d2cef4dbd"
+      },
+      "key_check_return": "0xc17c2c",
+      "key_check_word": "0xebff88e2",
+      "group": {
+        "address": "0xf1ca50",
+        "size": 144,
+        "sha256": "e5d292a0e6427bf7adb8206df3d9787dc2c90a254620d27b3e1782e0908c33c6",
+        "stride": 8
+      },
+      "positions": [
+        ["B", "0x302b", 42, 500],
+        ["T", "0x302a", 43, 640],
+        ["1", "0x3029", 44, 800],
+        ["2", "0x3028", 45, 1000],
+        ["4", "0x3027", 46, 1250],
+        ["8", "0x3026", 47, 1600],
+        ["15", "0x3025", 48, 2000],
+        ["30", "0x3024", 49, 2500],
+        ["60", "0x3023", 50, 3200],
+        ["125", "0x3022", 51, 4000],
+        ["180X", "0x3021", 52, 4000],
+        ["250", "0x3020", 53, 5000],
+        ["500", "0x301f", 54, 6400],
+        ["1000", "0x301e", 55, 8000],
+        ["2000", "0x301d", 56, 10000],
+        ["4000", "0x301c", 57, 12800],
+        ["A", "0x301b", 58, -1]
+      ]
+    },
+    {
+      "id": "focus_mode_selector",
+      "label": "FOCUS MODE",
+      "kind": "position",
+      "reader": {
+        "address": "0xc1e270",
+        "size": 204,
+        "sha256": "28453eb64bf80df3cb0f02e47589659e1d28a9d369a5d58944795213e8663ee2"
+      },
+      "key_check_return": "0xc1e33c",
+      "key_check_word": "0xebff6f1e",
+      "group": {
+        "address": "0xe2e060",
+        "size": 8,
+        "sha256": "32f655e5f4de93bf936da63403d84f9fc66125f50103dcb34de98c8036a5b5c6",
+        "stride": 2
+      },
+      "positions": [
+        ["S", "0x17", 59, -1],
+        ["C", "0x18", 60, 12800],
+        ["M", "0x19", 61, 10000]
+      ]
+    },
+    {
+      "id": "auto_mode_selector_lever",
+      "label": "AUTO LEVER",
+      "kind": "position",
+      "reader": {
+        "address": "0xc17814",
+        "size": 104,
+        "sha256": "91e25ab5f247fd94a051f087bfc7ff25c728e2220dd6f50db792f6a603eecca6"
+      },
+      "key_check_return": "0xc1787c",
+      "key_check_word": "0xebff89ce",
+      "group": {
+        "address": "0xe2e030",
+        "size": 6,
+        "sha256": "6388ee7217502ebb8199875c2b651988a741125d7b20e967fb769e238e67a71f",
+        "stride": 2
+      },
+      "positions": [
+        ["manual", "0x2021", 20, 200],
+        ["AUTO", "0x2020", 21, -1]
+      ]
+    }
+  ],
+  "stock_fn_list": {
+    "rows": "0xee1b8c", "records": "0xefddb4", "row_count": 38,
+    "rows_sha256": "26332a291b2bb34bfe5dcb658e532381951aa27ca9010eecc63d1ecf24e042de",
+    "records_sha256": "4a7022cc1462ef63afd83450e6b8703497d8d387f95390b620c424bd25700328",
+    "functions": {"ae_lock_button": "0x10", "af_lock_button": "0x11", "af_ae_lock_button": "0x13"},
+    "evidence": "SETUP_FUNC_SET_TBL, the value list of every Fn button. Record word 1 is a row's artwork; all 38 row icons rendered from the firmware: AE-L, AF-L and AEL/AFL are the named rows (0xff0007cf, 0xff0007d0 and 0xff0007d1), and no row is a Q or quick menu function."
+  },
+  "stock_actions": [
+    {
+      "id": "iso",
+      "parent": "0xef8004",
+      "parent_row": 8,
+      "anchor": "0x0",
+      "descriptor": "0xf0ede0",
+      "table_id": "0xf6",
+      "setting": "0x26c",
+      "row_count": 28,
+      "code_count": 35,
+      "node_sha256": "149fcf12b0578f0b90fc34cfa6f7b3a1ee0cee6539ea61403fa245ed4b3e1708",
+      "rows_sha256": "852e800e8940dd0180b5dc09726d03cc38e2ec11df2e7a9f138bcb16c22adb40",
+      "resources_sha256": "9b923299e45c89302ac0488e92960e6311adf2d53bf49e149cc16f849172a178",
+      "code_sha256": "f680077a4b1dee92a5080adb307330641c5d0471b7675a4008df49144a531d24",
+      "auto_profiles": {
+        "rows": [
+          [32, -1, "0x746"],
+          [33, -2, "0x794"],
+          [34, -3, "0x796"]
+        ],
+        "submenu": {
+          "descriptor": "0xed0cd8",
+          "property": "0x27c",
+          "sha256": "06cdfc861d33add024d6d89a05ade4f8d074b57707f9843b002c1e4f226c220b"
+        },
+        "quick": {
+          "descriptor": "0xef65f4",
+          "property": "0x26c",
+          "sha256": "5876185f6545cace759d67398eef64642756c5322c81f4a197db0f1a89a064c1"
+        },
+        "fn": {
+          "descriptor": "0xed3874",
+          "property": "0x27b",
+          "sha256": "adcb54cbacbc9987d598613862b0c64e26ccfbb2f5ed410a64c1aaa36c8c3543"
+        }
+      }
+    },
+    {
+      "id": "film_simulation",
+      "parent": "0xed273c",
+      "parent_row": 3,
+      "anchor": "0x19",
+      "descriptor": "0xed9708",
+      "table_id": "0xce",
+      "setting": "0x20e",
+      "row_count": 9,
+      "code_count": 20,
+      "node_sha256": "0759beaa7705f67e3292cd024692a2e65c13baed15bde9abeaebab53d76af05a",
+      "rows_sha256": "136a2d487be46d9a13025b693fb230142ec5d8d20b9a7ec032767afe5b57889e",
+      "resources_sha256": "038d05f362e90a8b98d54f753d01ee90b4af27106ffe4ff60cbef043b9f4f6ce",
+      "code_sha256": "0f0c43df4eee0c43fd8aa750b387ef734ee7e857998a1c7726f6d23eb7d5268a"
+    },
+    {
+      "id": "drange",
+      "parent": "0xed273c",
+      "parent_row": 5,
+      "anchor": "0x1a",
+      "descriptor": "0xee0818",
+      "table_id": "0xd0",
+      "setting": "0x21a",
+      "row_count": 4,
+      "code_count": 6,
+      "node_sha256": "fd47d0de9000b9d749934d36757bb806a7d44632eb529b5f5e4943f772921930",
+      "rows_sha256": "dad6c5d8e8a30265cb1efcd8c5025958574f5831fc59ea0ad4d86004b701f4ed",
+      "resources_sha256": "d7fb1efa5bbd5b7cfe89ba2c72073177a958babf02962f8f85e5540df4f78b9f",
+      "code_sha256": "1f656233696631ac1ebcd6d3579b699c3b4d340c0d9298ac49c3b0fccf899418"
+    },
+    {
+      "id": "highlight",
+      "parent": "0xed273c",
+      "parent_row": 7,
+      "anchor": "0x1e",
+      "descriptor": "0xee5298",
+      "table_id": "0xd2",
+      "setting": "0x227",
+      "row_count": 7,
+      "code_count": 7,
+      "node_sha256": "890dd5e5acec6de78fc68b5ddff3186ccc88e81430d3777f55244b5222b6f5be",
+      "rows_sha256": "e5861af9291c9375526f93310b293a929e0e8eefb315d138a56cb98485c167e9",
+      "resources_sha256": "ab293139305fb4ba29398d9631f906bfaeef177a11ba59345b1224cc56cc0a11",
+      "code_sha256": "f60adba333595a71b9775ef1a847a8e015564ea0b14cefaae92851f8e19aeecf"
+    },
+    {
+      "id": "shadow",
+      "parent": "0xed273c",
+      "parent_row": 8,
+      "anchor": "0x1f",
+      "descriptor": "0xf13430",
+      "table_id": "0xd3",
+      "setting": "0x228",
+      "row_count": 7,
+      "code_count": 7,
+      "node_sha256": "f12c0356a4068fe2ecf04713224a746b0148bef5fb90aeb618cc8248350d0565",
+      "rows_sha256": "e5861af9291c9375526f93310b293a929e0e8eefb315d138a56cb98485c167e9",
+      "resources_sha256": "827113b72ab99aea09096685f49f46fd1f27af9229b2cf7a847feddb355eff3d",
+      "code_sha256": "f60adba333595a71b9775ef1a847a8e015564ea0b14cefaae92851f8e19aeecf"
+    },
+    {
+      "id": "stillcolor",
+      "parent": "0xed273c",
+      "parent_row": 9,
+      "anchor": "0x3",
+      "descriptor": "0xf0e370",
+      "table_id": "0xd4",
+      "setting": "0x225",
+      "row_count": 9,
+      "code_count": 9,
+      "node_sha256": "ff8207ba98ca7320910297afdb74dc042d69c8a86cc1b81fe5ed7cd6f7207a44",
+      "rows_sha256": "fc7b37712e79ad32115010daffeb1049a77ca1a5ea6eabe1b2f2f63a4983ad06",
+      "resources_sha256": "219fff157e4bf4b7e9747c682cd6d0f5ed309df2663366b5ad5d0f7a1994518a",
+      "code_sha256": "066f64fdeb5599bae17093084e4c4bf0ef514b8ab3b2096fa9005943aab1be4d"
+    },
+    {
+      "id": "sharpness",
+      "parent": "0xed273c",
+      "parent_row": 10,
+      "anchor": "0x1d",
+      "descriptor": "0xf02c0c",
+      "table_id": "0xd5",
+      "setting": "0x226",
+      "row_count": 9,
+      "code_count": 9,
+      "node_sha256": "52cf91fcb7527585a20ae3bd946b5b512ce58e21317c4c11a8c5ba8f1918745e",
+      "rows_sha256": "fc7b37712e79ad32115010daffeb1049a77ca1a5ea6eabe1b2f2f63a4983ad06",
+      "resources_sha256": "22e22f42a912aae4a4cd7a45ff1a9fd715f995d16ba9ddce13f2e7ece307be6d",
+      "code_sha256": "5c3b65ee8583ebd3b8e6d92e29ecdec359db920cc96335407816710aab3d63a6"
+    },
+    {
+      "id": "nr",
+      "parent": "0xed273c",
+      "parent_row": 11,
+      "anchor": "0x21",
+      "descriptor": "0xf0e964",
+      "table_id": "0xd6",
+      "setting": "0x1e7",
+      "row_count": 9,
+      "code_count": 9,
+      "node_sha256": "0574b3970699069e3c9b2b4b52d20c76f69abba3b9bc1833067ac2b7c644e5dd",
+      "rows_sha256": "6993246b50d06504c7042bcfd9d5552d9421fb49f198404afe24719dda9f9a57",
+      "resources_sha256": "14fcf35bad683661abf09905d59b8e010f265e8277eea5fe179a6a49b22e8caa",
+      "code_sha256": "ef96a40837a4e1fc43c123750b7ac3d830e59b9a7c88c6e1f6732fdc9f3645fd"
+    },
+    {
+      "id": "quality",
+      "parent": "0xed273c",
+      "parent_row": 1,
+      "anchor": "0x40",
+      "descriptor": "0xf1788c",
+      "table_id": "0xcc",
+      "setting": "0x203",
+      "row_count": 5,
+      "code_count": 5,
+      "node_sha256": "5051b5719578a362c52cd335ddeb023befbbb7919cef983dd21d4c3b47b8409d",
+      "rows_sha256": "69fd2079c0870fba007a569c828f6162e49f13e2bc8906b9d37e3ec1300cdd82",
+      "resources_sha256": "f6e359215f16023fa4bbf75aaf1a00b4e2fe1c35e9e414d79aa501ca7b9a4afa",
+      "code_sha256": "52186d636c8a694ef5a481d328eed64fbdc99d44577000168946a6ace9f6c47f"
+    },
+    {
+      "id": "selftimer",
+      "parent": "0xef8004",
+      "parent_row": 1,
+      "anchor": "0x2e",
+      "descriptor": "0xf0e738",
+      "table_id": "0xef",
+      "setting": "0x266",
+      "row_count": 3,
+      "code_count": 7,
+      "node_sha256": "fab89f50a276a03c7e077fe6ca54edcce5242cf59003415c5e9deb542480cb87",
+      "rows_sha256": "8b0818b4502ed445920209818bd824b302dc7a668cc8e2c0a94c6f5c470504b9",
+      "resources_sha256": "8b92dbc408d84fca1cdbade11d5fd64fe0367126910baa0f6a46ac69c6d21c4a",
+      "code_sha256": "484c35e2a9f76fcc6dba7013e09f07efea478fe860ed1a89a90513f7b1515824"
+    }
+  ]
+}

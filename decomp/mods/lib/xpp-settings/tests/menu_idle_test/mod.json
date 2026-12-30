@@ -1,0 +1,11 @@
+{
+  "name": "menu-idle-test",
+  "description": "X-T20 test mod for the lib/settings menu gate: a card-backed DATE FOLDERS entry with a SET-UP row and a Q slot",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu",
+    "xpp-settings"
+  ]
+}

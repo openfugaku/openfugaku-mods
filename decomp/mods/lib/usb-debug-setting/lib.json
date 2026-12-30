@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "prefix": "FM_UsbDebug",
+  "description": "Read and apply the USB debugging choice shared by the stock frontends."
+}

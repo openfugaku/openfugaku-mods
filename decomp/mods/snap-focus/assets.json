@@ -1,0 +1,20 @@
+{
+  "prefix": "snap",
+  "backends": ["arm32"],
+  "actions": {
+    "snap_focus.menu.icon": {"svg": "icons/snap_trigger.svg"},
+    "snap_focus_distance.menu.icon": {"library": "snap-focus"},
+    "snap_focus_distance.qtile.icon": {"reuse": "snap_focus_distance.menu.icon"},
+    "snap_focus_distance.OFF.qtile.icon": {"resource": "snap_q_off"},
+    "snap_focus_distance.0.3m.qtile.icon": {"resource": "snap_q_0_3m"},
+    "snap_focus_distance.1m.qtile.icon": {"resource": "snap_q_1m"},
+    "snap_focus_distance.1.5m.qtile.icon": {"resource": "snap_q_1_5m"},
+    "snap_focus_distance.2m.qtile.icon": {"resource": "snap_q_2m"},
+    "snap_focus_distance.2.5m.qtile.icon": {"resource": "snap_q_2_5m"},
+    "snap_focus_distance.3.5m.qtile.icon": {"resource": "snap_q_3_5m"},
+    "snap_focus_distance.5m.qtile.icon": {"resource": "snap_q_5m"},
+    "snap_focus_distance.INF.qtile.icon": {"resource": "snap_q_inf"},
+    "snap_focus_distance.HYPERFOCAL.qtile.icon": {"resource": "snap_q_hyperfocal"}
+  },
+  "generate": [{"script": "artwork.py", "ninja_plan": "artwork_inputs.py"}]
+}

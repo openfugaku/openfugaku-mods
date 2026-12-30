@@ -1,0 +1,30 @@
+{
+  "lut_convert_model": {
+    "sources": [
+      "../cube.c",
+      "../model.c",
+      "../extension/tables.c",
+      "../fit.c",
+      "../output.c",
+      "../../../../checksum/crc32.c",
+      "../../live_companion.c",
+      "model_cli.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../include",
+      "../../../../checksum/include",
+      "../../../../films/picker/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O2",
+      "-fno-math-errno",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_LV3D_PRODUCT"
+    ]
+  }
+}

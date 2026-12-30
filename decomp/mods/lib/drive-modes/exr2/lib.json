@@ -1,0 +1,31 @@
+{
+  "description": "Stock DRIVE screen of the X70, X-E2, X-E2S and X100T (nine-category kind-7 tree) with virtual rows; render.c draws every body from layouts.json: stock's static layout bank (stock-menu/exr2/drive-layout-bank) or, on a body whose drawer builds its packets on the stack (X100T), the packets layouts.json lists",
+  "sources": [
+    "drive.c",
+    "navigation.c",
+    "navigation_hooks.S",
+    "render.c",
+    "actions.c"
+  ],
+  "symbols": [
+    "g_00c978f8",
+    "menu_cursor",
+    "menu_cursor_set_node",
+    "ui_menu_cursor_move_by_page",
+    "ui_menu_update_visible_rows"
+  ],
+  "libs": [
+    "drive-modes/rows",
+    "event",
+    "stock-settings",
+    "resources/qfn-stock-menu"
+  ],
+  "target_fields": [
+    "drive_setting",
+    "drive_ae_bkt_setting",
+    "drive_iso_bkt_setting",
+    "drive_wb_bkt_setting",
+    "drive_adv_setting",
+    "drive_menu_root"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "description": "X-H2S 7.30 LP64 stock menu node (0x38 bytes, 0x60-byte records) and 610-root cursor ABI for lib/menu; header only.",
+  "architectures": ["aarch64"]
+}

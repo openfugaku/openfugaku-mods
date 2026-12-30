@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "Override the normal color group 1 gain during still development on X-Processor 5",
+  "prefix": "FM_StillNoise",
+  "stock_package": "target",
+  "events": [
+    "FM_StillNoiseGain"
+  ],
+  "flags": "-mgeneral-regs-only"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "X-E2 and X-E2S named persistence for film codes outside their four-bit native field.",
+  "libs": [
+    "event",
+    "resources/settings",
+    "resources",
+    "menu/card-pages"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "symbols": [
+    "ui_apply_available_fsim"
+  ]
+}

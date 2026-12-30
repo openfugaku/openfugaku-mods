@@ -1,0 +1,12 @@
+{
+  "name": "matte",
+  "layer": "feature",
+  "description": "MATTE: a solid border around saved still JPEGs, with a color, a fixed or proportional size, and an optional output aspect ratio",
+  "configurable": {
+    "FM_SAVED_MATTE": {"values": [0, 1, 2, 3, 4, 5, 6], "default": 0}
+  },
+  "feature": {
+    "key": 360
+  },
+  "flags": "-Os"
+}

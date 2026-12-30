@@ -1,0 +1,9 @@
+{
+  "prefix": "light_leaks",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "light_leaks_item.menu.icon": {
+      "resource": "light_leaks_icon"
+    }
+  }
+}

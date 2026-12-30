@@ -1,0 +1,5 @@
+{
+  "prefix": "shape_aspect_ratio",
+  "backends": ["aarch64"],
+  "generate": [{"script": "generate.py", "target": true}]
+}

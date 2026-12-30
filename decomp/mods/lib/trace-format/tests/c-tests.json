@@ -1,0 +1,7 @@
+{
+  "trace_format": {
+    "sources": ["stamp.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

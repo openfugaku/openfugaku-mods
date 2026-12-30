@@ -1,0 +1,5 @@
+{
+  "name": "lens-compatibility",
+  "layer": "feature",
+  "description": "Apply compatibility profiles for supported electronically coupled lenses on older camera firmware."
+}

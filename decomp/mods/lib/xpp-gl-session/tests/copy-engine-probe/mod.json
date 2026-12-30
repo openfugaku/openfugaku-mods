@@ -1,0 +1,7 @@
+{
+  "name": "xpp-copy-engine-probe",
+  "description": "Trace the X-T20 EGL copy engine with two private texture bands",
+  "targets": ["xt20-211"],
+  "libs": ["xpp-settings", "xpp-gl-session", "gpu/xpp", "spare-memory"],
+  "audit": {"modes": ["REC"], "persistent_writes": []}
+}

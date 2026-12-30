@@ -1,0 +1,15 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "x30-103-still-capture-inputs",
+  "configuration_id": "x30-103",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "sensor_frame_clock": "sensor",
+        "face_register_mode": "retained_words"
+      }
+    }
+  }
+}

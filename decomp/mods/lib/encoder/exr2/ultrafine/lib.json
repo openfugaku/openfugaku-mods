@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: ULTRAFINE as added choices of IMAGE QUALITY, all-ones tables within a bounded per-frame output budget, and that budget in stock's count of remaining shots.",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target"
+}

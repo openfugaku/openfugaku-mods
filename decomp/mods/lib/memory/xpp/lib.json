@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Shared session block, one zeroed X70_SHARED arena: X-Processor Pro and X-Processor 4 select it",
+  "target_fields": ["shared_session_bytes"]
+}

@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_xpp_menu_identity",
+  "generate": [{"script": "gen_my_menu_stock.py", "target": true}]
+}

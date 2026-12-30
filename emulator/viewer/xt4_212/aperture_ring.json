@@ -1,0 +1,11 @@
+{
+  "control": "aperture_ring",
+  "address": 28809008,
+  "width": 8,
+  "auto_bit": 15,
+  "basis": "reviewed",
+  "lenses": [
+    "xf50mmf1.0-r-wr-lens"
+  ],
+  "lenses_basis": "reviewed"
+}

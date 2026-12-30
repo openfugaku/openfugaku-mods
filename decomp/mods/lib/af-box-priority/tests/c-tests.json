@@ -1,0 +1,8 @@
+{
+  "policy": {
+    "sources": ["policy_check.c", "../af_box_priority.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

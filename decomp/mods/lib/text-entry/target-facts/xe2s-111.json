@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "text_entry_menu_cache_first_offset": {
+      "value": 440,
+      "kind": "stock-layout",
+      "symbol": "menu_cache"
+    },
+    "text_entry_menu_cache_second_offset": {
+      "value": 444,
+      "kind": "stock-layout",
+      "symbol": "menu_cache"
+    },
+    "text_entry_long_frame_offset": {
+      "value": 0,
+      "kind": "stock-layout",
+      "symbol": "ov48u_password_long_frame"
+    },
+    "text_entry_short_frame_offset": {
+      "value": 0,
+      "kind": "stock-layout",
+      "symbol": "ov48u_password_short_frame"
+    },
+    "text_entry_bracket_color_offset": {
+      "value": 0,
+      "kind": "stock-layout",
+      "symbol": "ov48u_password_bracket_color"
+    }
+  }
+}

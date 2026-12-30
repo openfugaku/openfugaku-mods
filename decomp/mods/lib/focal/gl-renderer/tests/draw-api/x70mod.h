@@ -1,0 +1,4 @@
+#ifndef FOCAL_LAYER_GL_TEST_X70MOD_H
+#define FOCAL_LAYER_GL_TEST_X70MOD_H
+#define X70_SHARED
+#endif

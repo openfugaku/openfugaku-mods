@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The diffusion pass in lib/mist's bounded steps, on the bodies with memory for it",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

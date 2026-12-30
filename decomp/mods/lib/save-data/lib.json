@@ -1,0 +1,21 @@
+{
+  "description": "The save_data section of FUJIMOD/SETTINGS.JSN: SAVE DATA SET-UP preferences shared by the date-folders and sd-volume-name mods.",
+  "libs": [
+    "event",
+    "settings"
+  ],
+  "configurable": {
+    "FM_SAVE_DATA_DATE_CARD_NAME_DEFAULT": {"values": [0, 1], "default": 1}
+  },
+  "xpp": {
+    "libs": [
+      "event",
+      "settings",
+      "xpp-settings"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

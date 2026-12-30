@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 42">
+  <title>RAW HIGHLIGHT metering, XPP menu badge: drawn brackets around a right arrow, left in the record cell</title>
+  <path id="plate" fill="white" d="M0 0 L150 0 L150 42 L0 42 Z"/>
+  <path id="subject" fill="black" d="M10 2 L1 2 L1 40 L10 40 L10 36 L5 36 L5 6 L10 6 Z M49 2 L40 2 L40 6 L45 6 L45 36 L40 36 L40 40 L49 40 Z M24.17 10.6 L20.53 14.24 L24.72 18.43 L13.77 18.43 L13.77 23.57 L24.72 23.57 L20.53 27.76 L24.17 31.4 L34.57 21 Z"/>
+</svg>

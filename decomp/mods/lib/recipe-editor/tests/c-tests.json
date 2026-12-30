@@ -1,0 +1,41 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "recipe_editor": {
+    "sources": [
+      "../recipe_editor.c",
+      "../../actions/tests/host/registered_actions.c",
+      "../../menu-tree/fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../../custom-settings/exr2/custom_settings.generated.c",
+      "recipe_editor_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../actions/include",
+      "../../custom-settings/include",
+      "../../custom-settings/exr2/include",
+      "../../menu-tree/include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../settings/generated",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../../include",
+      "../../../../../repos/utest.h",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the asked opacity as the alpha of the graphics window stock's display configuration writes.",
+  "prefix": "FM_Screen",
+  "stock_package": "target"
+}

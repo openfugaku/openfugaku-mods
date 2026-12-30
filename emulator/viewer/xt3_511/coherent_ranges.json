@@ -1,0 +1,11 @@
+{
+  "line_bytes": 64,
+  "basis": "reviewed",
+  "ranges": [
+    {
+      "name": "osd-pixmap-planes-1280x960-x2",
+      "begin": "0x0474d000",
+      "size": 9830400
+    }
+  ]
+}

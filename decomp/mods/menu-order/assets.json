@@ -1,0 +1,22 @@
+{
+  "prefix": "menu_order",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    },
+    {
+      "script": "icons.py",
+      "ninja_plan": "icon_inputs.py"
+    },
+    {
+      "script": "generate_more_shooting_options.py",
+      "target": true
+    }
+  ],
+  "icons": {
+    "ae_af_lock_item.menu.icon": {
+      "resource": "ae_af_lock_icon"
+    }
+  }
+}

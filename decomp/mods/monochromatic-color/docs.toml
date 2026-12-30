@@ -1,0 +1,37 @@
+manual_page = 'color'
+
+[[feature]]
+id = 'monochromatic_color'
+menu = 'monochromatic_color_item'
+group = 'photography'
+order = 61
+icon = 'white-balance'
+summary = 'Tone monochrome photographs warm or cool, magenta or green.'
+[[feature.controls]]
+menu = 'monochromatic_warm_cool_item'
+choices = ['-9', '-8', '-7', '-6', '-5', '-4', '-3', '-2', '-1', '0', '+1', '+2', '+3', '+4', '+5', '+6', '+7', '+8', '+9']
+[[feature.controls]]
+menu = 'monochromatic_magenta_green_item'
+choices = ['-9', '-8', '-7', '-6', '-5', '-4', '-3', '-2', '-1', '0', '+1', '+2', '+3', '+4', '+5', '+6', '+7', '+8', '+9']
+
+[[card]]
+menu = 'monochromatic_color_item'
+summary = 'Applies to MONOCHROME, MONOCHROME with a filter and the ACROS films. With any other film the row is grayed and photographs are not toned. RAW CONVERSION keeps the values the RAF was shot with.'
+
+[[card]]
+menu = 'monochromatic_warm_cool_item'
+summary = 'Positive values tone the photograph warm, negative values cool. Still JPEGs are toned; live view and movies are not.'
+
+[[card]]
+menu = 'monochromatic_magenta_green_item'
+summary = 'Positive values tone the photograph green, negative values magenta. Still JPEGs are toned; live view and movies are not.'
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION', 'MONOCHROME MG']
+page = 'raw-conversion'
+summary = "Shift the tint of a monochrome image toward magenta or green."
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION', 'MONOCHROME WC']
+page = 'raw-conversion'
+summary = "Make a monochrome image warmer or cooler."

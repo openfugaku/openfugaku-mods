@@ -1,0 +1,11 @@
+{
+  "description": "X-Processor 5 one-shot timers and millisecond clock over the located ThreadX calls",
+  "stock_package": "target",
+  "layer": "implementation",
+  "prefix": "FM_TimerClockProvider",
+  "owns_stock": [
+    "tx_timer_create",
+    "tx_timer_deactivate",
+    "tx_timer_delete"
+  ]
+}

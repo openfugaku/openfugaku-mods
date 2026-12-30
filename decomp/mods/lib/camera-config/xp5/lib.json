@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Read the effective configuration byte after the boot gate has intercepted the stock read, and set the running camera's.",
+  "stock_package": "target"
+}

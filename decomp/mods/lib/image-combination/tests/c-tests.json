@@ -1,0 +1,7 @@
+{
+  "image_combination_jobs": {
+    "sources": ["jobs.c", "../image_combination.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

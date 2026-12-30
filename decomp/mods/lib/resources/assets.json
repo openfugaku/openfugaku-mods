@@ -1,0 +1,10 @@
+{
+  "prefix": "resources",
+  "images": [],
+  "generate": [
+    {
+      "script": "generate_bitmap_hooks.py",
+      "target": true
+    }
+  ]
+}

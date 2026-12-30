@@ -1,0 +1,14 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_tone_fx.py"],
+  "description": "Tone effects on packed YYCbCr rasters: HIGHLIGHT ROLLOFF (luma shoulder, chroma rolloff), MONOCHROMATIC COLOR (WC/MG toning), SPLIT TONING and a cos^4 VIGNETTE from one per-shot table object, in one walk of the pixels. Caller owns rasters, tables, cores and caches.",
+  "sources": ["tone_fx.c", "presets.c", "tone_run.S"],
+  "flags": "-Os -fno-strict-aliasing",
+  "aliases": {},
+  "xpp": {"arm_fast_path": true, "sources": ["xpp/tone_fx_regs.c", "presets.c", "tone_run.S"]},
+  "aarch64": {
+    "sources": ["tone_fx.c", "presets.c"]
+  },
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only -Oz"},
+  "architectures": ["arm32", "aarch64"]
+}

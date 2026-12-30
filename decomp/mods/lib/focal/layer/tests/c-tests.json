@@ -1,0 +1,24 @@
+{
+  "layer-tree": {
+    "sources": [
+      "layer_tree_check.c",
+      "../layer_tree.c",
+      "../../../rect/rect.c",
+      "../../display-list/display_list.c"
+    ],
+    "includes": [
+      "../include",
+      "../../display-list/include",
+      "../../../rect/include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic"
+    ],
+    "libraries": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "exposure_blend": {
+    "sources": ["blend_check.c", "../exposure_blend.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

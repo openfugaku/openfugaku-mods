@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Thumb-aware undefined-instruction retry for XPP startup",
+  "prefix": "FM_Startup",
+  "stock_package": "target"
+}

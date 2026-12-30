@@ -1,0 +1,7 @@
+{
+  "conformance": {
+    "sources": ["../input.c", "conformance.c"],
+    "includes": [".", "../include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "$inputs": {
+    "settings": "../../../lib/settings/host_inputs.py"
+  },
+  "session_open_at": {
+    "sources": [
+      "open_at_check.c"
+    ],
+    "includes": [
+      "../../../lib/clay/include",
+      "../..",
+      "../host-api",
+      "../../../include",
+      "../../../lib/bindings/include",
+      "../../../lib/resources/include",
+      "$settings",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/glyphs/include",
+      "../../../lib/vectors/include",
+      "../../../lib/icons",
+      "../../../lib/icons/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/focal/motion/include",
+      "../../../lib/focal-host/exr2/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/layer-layout/include",
+      "../../../lib/focal/layer/include",
+      "../../../lib/rect/include",
+      "../../../lib/focal/gl-renderer/include",
+      "../../../lib/focal/geometry/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/gl/include",
+      "../../../lib/gl-display/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/spare-memory/include",
+      "../../../lib/lifetime/include",
+      "../../../lib/log/include",
+      "../../../lib/critical-sections/include",
+      "../../../lib/menu-driver/include",
+      "../../../../app",
+      "../../../../../repos/utest.h",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/stock-menu/exr2/abi/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/menu-tree/tests",
+      "../../../lib/actions/include",
+      "../../../lib/menu/rows/include",
+      "../../../lib/menu-setup/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../gen_assets.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_stock_screen.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_target_facts.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "session_selection_root": {
+    "sources": [
+      "selection_root_check.c"
+    ],
+    "includes": [
+      "../../../lib/clay/include",
+      "../..",
+      "../host-api",
+      "../../../include",
+      "../../../lib/bindings/include",
+      "../../../lib/resources/include",
+      "$settings",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/glyphs/include",
+      "../../../lib/vectors/include",
+      "../../../lib/icons",
+      "../../../lib/icons/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/focal/motion/include",
+      "../../../lib/focal-host/exr2/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/layer-layout/include",
+      "../../../lib/focal/layer/include",
+      "../../../lib/rect/include",
+      "../../../lib/focal/gl-renderer/include",
+      "../../../lib/focal/geometry/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/gl/include",
+      "../../../lib/gl-display/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/spare-memory/include",
+      "../../../lib/lifetime/include",
+      "../../../lib/log/include",
+      "../../../lib/critical-sections/include",
+      "../../../lib/menu-driver/include",
+      "../../../../app",
+      "../../../../../repos/utest.h",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/stock-menu/exr2/abi/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/menu-tree/tests",
+      "../../../lib/actions/include",
+      "../../../lib/menu/rows/include",
+      "../../../lib/menu-setup/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../gen_assets.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_stock_screen.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_target_facts.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "session_output_hold": {
+    "sources": [
+      "output_hold_check.c"
+    ],
+    "includes": [
+      "../../../lib/clay/include",
+      "../..",
+      "../host-api",
+      "../../../include",
+      "../../../lib/bindings/include",
+      "../../../lib/resources/include",
+      "$settings",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/glyphs/include",
+      "../../../lib/vectors/include",
+      "../../../lib/icons",
+      "../../../lib/icons/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/focal/motion/include",
+      "../../../lib/focal-host/exr2/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/layer-layout/include",
+      "../../../lib/focal/layer/include",
+      "../../../lib/rect/include",
+      "../../../lib/focal/gl-renderer/include",
+      "../../../lib/focal/geometry/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/gl/include",
+      "../../../lib/gl-display/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/spare-memory/include",
+      "../../../lib/lifetime/include",
+      "../../../lib/log/include",
+      "../../../lib/critical-sections/include",
+      "../../../lib/menu-driver/include",
+      "../../../../app",
+      "../../../../../repos/utest.h",
+      "../../../lib/menu/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/stock-menu/exr2/abi/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/menu-tree/tests",
+      "../../../lib/actions/include",
+      "../../../lib/menu/rows/include",
+      "../../../lib/menu-setup/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../gen_assets.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_stock_screen.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_target_facts.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  },
+  "session_menu_while_closing": {
+    "sources": [
+      "menu_while_closing_check.c"
+    ],
+    "includes": [
+      "../../../lib/clay/include",
+      "../..",
+      "../host-api",
+      "../../../include",
+      "../../../lib/bindings/include",
+      "../../../lib/resources/include",
+      "$settings",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/glyphs/include",
+      "../../../lib/vectors/include",
+      "../../../lib/icons",
+      "../../../lib/icons/include",
+      "../../../lib/focal/ui/include",
+      "../../../lib/focal/motion/include",
+      "../../../lib/focal-host/exr2/include",
+      "../../../lib/focal-host/include",
+      "../../../lib/focal/components/include",
+      "../../../lib/focal/layer-layout/include",
+      "../../../lib/focal/layer/include",
+      "../../../lib/rect/include",
+      "../../../lib/focal/gl-renderer/include",
+      "../../../lib/focal/geometry/include",
+      "../../../lib/focal/display-list/include",
+      "../../../lib/gl/include",
+      "../../../lib/gl-display/include",
+      "../../../lib/gpu/include",
+      "../../../lib/screen/include",
+      "../../../lib/spare-memory/include",
+      "../../../lib/lifetime/include",
+      "../../../lib/log/include",
+      "../../../lib/critical-sections/include",
+      "../../../lib/menu-driver/include",
+      "../../../../app",
+      "../../../../../repos/utest.h",
+      "../../../lib/menu/include",
+      "../../../lib/settings/include",
+      "../../../lib/json/include",
+      "../../../lib/event/include",
+      "../../../lib/stock-menu/exr2/abi/include",
+      "../../../lib/menu-kind/include",
+      "../../../lib/menu-tree/include",
+      "../../../lib/menu-tree/tests",
+      "../../../lib/actions/include",
+      "../../../lib/menu/rows/include",
+      "../../../lib/menu-setup/include",
+      "../../../lib/stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-Wno-unused-variable",
+      "-Wno-sign-compare",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [
+      "-Wl,-dead_strip"
+    ],
+    "generated": [
+      {
+        "script": "../../gen_assets.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_stock_screen.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../gen_target_facts.py",
+        "firmware": "x70-110"
+      },
+      {
+        "script": "../../../lib/stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

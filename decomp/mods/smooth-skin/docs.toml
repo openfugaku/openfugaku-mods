@@ -1,0 +1,27 @@
+manual_page = 'color'
+
+[[feature]]
+id = 'smooth_skin'
+name = 'Smooth Skin Effect'
+group = 'recipes'
+order = 86
+summary = 'Smooth skin tones in JPEG photographs, as the X100VI does.'
+[[feature.controls]]
+menu = 'smooth_skin_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+
+
+[[card]]
+menu = 'smooth_skin_item'
+summary = 'Smooth the complexion of portrait subjects. Bursts in continuous drive are recorded without it.'
+related = [['setting_control', 'keep SMOOTH SKIN EFFECT the same for every custom setting, or give each its own']]
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'SMOOTH SKIN EFFECT']
+page = 'color'
+summary = "Smooth skin tones."
+
+[[manual_row]]
+path = ['PLAYBACK MENU', 'RAW CONVERSION', 'SMOOTH SKIN EFFECT']
+page = 'raw-conversion'
+summary = "Smooth skin tones in the converted image."

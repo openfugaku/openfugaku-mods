@@ -1,0 +1,148 @@
+{
+  "name": "bug-report",
+  "unported": {
+    "xt4-212": "Not run on this body: nobody has opened the report there."
+  },
+  "description": "Default-on delete-button long-press bug reports with a diagnostic archive and a local-first bug-report page.",
+  "sources": [
+    "report.c",
+    "x70.c",
+    "ui.c",
+    "paint.c",
+    "generated/manifest.c",
+    "generated/state.c",
+    "collect.c",
+    "generated/link.c",
+    "screen.c",
+    "snapshot.c"
+  ],
+  "libs": [
+    "memory",
+    "event",
+    "dev-tools",
+    "osd-image",
+    "osd-surface",
+    "screen-cache",
+    "microtar",
+    "qrcode",
+    "base64url",
+    "menu/canvas",
+    "session-io",
+    "cardio",
+    "yuv-overlay-rgb565",
+    "color",
+    "tasks",
+    "lifetime/tasks",
+    "lz4",
+    "checksum",
+    "resources/native-state",
+    "spare-memory",
+    "actions",
+    "menu-tree",
+    "features",
+    "dram",
+    "timer-clock",
+    "input",
+    "memory-guard",
+    "stack-budget"
+  ],
+  "flags": "-std=gnu99 -Os -Imodinc/../lib/microtar/private",
+  "target_libs": {
+    "xs10-311": [
+      "bulk-zero"
+    ],
+    "xt3-511": [
+      "bulk-zero"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "report.c",
+      "generated/manifest.c",
+      "generated/link.c",
+      "xpp/report_task.c",
+      "xpp/screen.c",
+      "xpp/storage.c",
+      "xpp/panel.c"
+    ],
+    "libs": [
+      "dev-tools",
+      "menu/screen-overlays",
+      "osd-image",
+      "bitmap-font",
+      "log",
+      "tasks",
+      "lifetime/tasks",
+      "camera-state",
+      "microtar",
+      "qrcode",
+      "base64url",
+      "cardio",
+      "spare-memory",
+      "settings",
+      "features",
+      "memory-guard",
+      "stack-budget"
+    ],
+    "asset_generators": true,
+    "audit": {
+      "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+      "persistent_writes": ["settings_bank0", "settings_bank_slots"],
+      "stock_reads": [
+        {"data": "FM_report_qr_pixels", "reader": "stock_copy_forward_read_8"},
+        {"data": "FM_report_qr_pixels", "reader": "stock_copy_forward_read_byte"},
+        {"data": "FM_report_qr_pixels", "reader": "stock_copy_forward_read_4"},
+        {"data": "FM_report_label_pixels", "reader": "stock_copy_forward_read_8"},
+        {"data": "FM_report_label_pixels", "reader": "stock_copy_forward_read_byte"},
+        {"data": "FM_report_label_pixels", "reader": "stock_copy_forward_read_4"},
+        {"data": "FM_report_black", "reader": "stock_copy_forward_read_8"},
+        {"data": "FM_report_black", "reader": "stock_copy_forward_read_byte"},
+        {"data": "FM_report_black", "reader": "stock_copy_forward_read_4"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_1"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_2"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_3"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_4"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_5"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_6"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_7"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_8"},
+        {"data": "cardio_find_first", "reader": "app_copy_bytes_read_9"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_1"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_2"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_3"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_4"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_5"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_6"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_7"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_8"},
+        {"data": "cardio_find_next", "reader": "app_copy_bytes_read_9"}
+      ],
+      "exceptions": []
+    }
+  },
+  "xp4": {
+    "sources": [
+      "ui.c",
+      "system_text.c"
+    ],
+    "asset_generators": true,
+    "libs": [
+      "dev-tools",
+      "xpp-settings",
+      "qrcode",
+      "base64url",
+      "menu/screen-overlays",
+      "osd-image",
+      "cardio",
+      "bitmap-font",
+      "input",
+      "camera-model",
+      "json",
+      "lifetime",
+      "stack-budget"
+    ]
+  },
+  "feature": {
+    "key": 30
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 film table slots: a table installed in the stored copy and the plain and toned buffers the image processor reads.",
+  "prefix": "FM_FilmTableSlotXp5",
+  "stock_package": "target"
+}

@@ -1,0 +1,17 @@
+{
+  "xpp": {"sources": ["xpp/publish.c"], "arm_fast_path": true},
+  "xp4": {"sources": ["xp4/publish.c"]},
+  "description": "Live color publication through the native XPP descriptor copier, and through a spare colour block on X-Processor 4",
+  "targets": ["xt20-211", "xe3-132", "xs10-311"],
+  "xpp_targets": {
+    "xe3-132": {
+      "audit": {
+        "stock_reads": [
+          {"data": "film_live_scratch", "reader": "live_colour_value_reads"},
+          {"data": "film_live_descriptors", "reader": "live_colour_descriptor_reads"}
+        ]
+      }
+    }
+  },
+  "libs": ["films/live-policy"]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Asks lib/cardio again when the media task dequeues one of its opens or deletes, and rejects it there before it touches the SD card",
+  "flags": "-Os",
+  "stock_package": "target"
+}

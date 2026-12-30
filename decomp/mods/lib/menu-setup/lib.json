@@ -1,0 +1,16 @@
+{
+  "description": "lib/menu binding for the SETUP root (ui_setup_menu_node, wrench tabs 1-3 as its pages): owns its child/record table words and appends the X70_MENU_ITEM rows that name it.",
+  "sources": ["setup.c", "preferences.c"],
+  "events": ["FM_MenuStyleChanged"],
+  "weak_calls": {
+    "x70_menu_style_has_focalized_ui": "lib/focalized-ui defines it and links lib/menu-setup, so naming it would make a cycle; it says whether that renderer is in the image.",
+    "x70_menu_style_focalized_only": "The Focalized UI target provider links lib/menu-setup and declares when FUJIMOD is the only menu style.",
+    "x70_menu_style_has_themes": "lib/menu-theme defines it and links lib/menu-setup, so naming it would make a cycle; it says whether the theme renderer is in the image.",
+    "x70_menu_style_has_extra_themes": "lib/menu-theme defines it and links lib/menu-setup, so naming it would make a cycle; it says whether the extra themes are in the image.",
+    "menu_style_choice_icon": "lib/menu-theme defines it and links lib/menu-setup, so naming it would make a cycle; it draws a MENU STYLE choice's icon."
+  },
+  "layout_fields": ["MENU_SETUP_NODE", "MENU_SETUP_CHILDREN", "MENU_SETUP_RECORDS"],
+  "xpp": {
+    "sources": ["xpp/setup.c"]
+  }
+}

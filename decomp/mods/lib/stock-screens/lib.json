@@ -1,0 +1,8 @@
+{
+  "layer": "interface",
+  "description": "Screens stock draws itself. Today: a notice when a named stock screen has been drawn, with text and boxes to draw over it.",
+  "prefix": "FM_StockScreens",
+  "events": [
+    "FM_StockScreenDrawn"
+  ]
+}

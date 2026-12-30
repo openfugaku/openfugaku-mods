@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 playback size gate (NOTES.md).",
+  "prefix": "FM_StockPlaySizeXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "events": [
+    "FM_StockPlaySizeAsked"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "prefix": "FM_PictureNaming",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99",
+  "description": "X-Processor 4 DCF filename allocator hook for opt-in 10-aligned grouped bracket filenames."
+}

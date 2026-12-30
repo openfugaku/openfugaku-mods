@@ -1,0 +1,6 @@
+{
+  "description": "Stock menu table layout of the selected firmware for lib/menu's card engine: the table header struct from the target's menu_layout and the stock row lists read from the firmware image.",
+  "architectures": [
+    "arm32"
+  ]
+}

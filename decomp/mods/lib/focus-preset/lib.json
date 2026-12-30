@@ -1,0 +1,7 @@
+{
+  "layer": "feature",
+  "description": "The preset focus distance in effect and the move to the hyperfocal distance, for the mods that move the lens: snap-focus and zone-focus. A body's wiring selects the lib/focus parts that read and move its lens.",
+  "events": [
+    "FM_FocusHyperfocalAsked"
+  ]
+}

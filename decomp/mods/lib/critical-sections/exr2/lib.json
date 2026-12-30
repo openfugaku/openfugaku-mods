@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "ARM32 interrupt-mask and two-core count binding: EXR II, X-Processor Pro and X-Processor 4 select it",
+  "prefix": "FM_CriticalProvider"
+}

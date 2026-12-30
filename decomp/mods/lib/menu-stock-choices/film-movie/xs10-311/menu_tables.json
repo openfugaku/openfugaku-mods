@@ -1,0 +1,79 @@
+{
+  "firmware": "xs10-311",
+  "property": "0x449",
+  "binding": "film_simulation_movie",
+  "array": "xpp_stock_film_movie",
+  "title": "MOVIE SETTING > FILM SIMULATION (UI_SETP_FILM_SIM_MOVIE 0x449)",
+  "extra_rows": 14,
+  "extra_rows_note": "the stills lists' extra rows (film-xt4/xs10-311): 4 added films + 10 card films, keys 0x20 up",
+  "lists": {
+    "menu": {
+      "stem": "recmenu_fsim_movie",
+      "headers": [
+        "recmenu_fsim_movie_table",
+        "recmenu_fsim_movie_alt_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "recmenu_fsim_acros_movie_table",
+          "property": "0x44b"
+        },
+        "0x7": {
+          "table": "recmenu_fsim_mono_movie_table",
+          "property": "0x44c"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": 1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image (xp4_menu_tables): RECMENU_FSIM_MOVIE_TBL 0x153c780 and _TBL_2 0x153c7a0, property 0x449 (UI_SETP_FILM_SIM_MOVIE, menu_setting_names), share rows 0x153c4a8 (12 rows: keys 0 3 1 e d c f 10 11 12 7 5; key 0x12 ACROS child 0x153bdc8 property 0x44b, key 7 MONO child 0x153c468 property 0x44c) and 0x30-byte records 0x153c510: the stills FILM SIMULATION list (film-xt4/xs10-311) without its AUTO row 0x17. Records, words 0..4: title 0xab4; word 1 badge ff000a42..; word 2 name 0x2f3..; word 3 description; word 4 picker icon ff00082e..: the stills picker's record pattern."
+    },
+    "fn": {
+      "stem": "fn_fsim_movie",
+      "headers": [
+        "fn_fsim_movie_table",
+        "fn_fsim_movie_alt_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "fn_fsim_acros_movie_table",
+          "property": "0x44b"
+        },
+        "0x7": {
+          "table": "fn_fsim_mono_movie_table",
+          "property": "0x44c"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image: FUNCTION_FSIM_MOVIE_TBL 0x150f748 and _TBL_2 0x150f768, property 0x449, rows 0x150f470 (the same 12 keys; key 0x12 child 0x150eeb0 property 0x44b, key 7 child 0x150f430 property 0x44c), records 0x150f4d8; words as the MOVIE picker except word 1 is zero (the Fn pattern)."
+    },
+    "quick": {
+      "stem": "quickmenu_fsim_movie",
+      "headers": [
+        "quickmenu_fsim_movie_table"
+      ],
+      "children": {},
+      "words": {
+        "text": -1,
+        "second": -1,
+        "icon": -1,
+        "tile": 4,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image: QUICKMENU_FSIM_MOVIE_TBL 0x152a700, property 0x449, 18 flat rows 0x152a2d8 (keys 0 3 1 e d c f 10 11 13 15 14 16 8 a 9 b 5) and records 0x152a370: word 0 title 0xab5, word 4 tile icon ff00090a..; words 1..3 zero."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'light_leaks'
+name = 'Light Leaks'
+group = 'recipes'
+order = 87
+summary = 'Add film-camera light leaks and an expired-film look to JPEG photographs.'
+where = 'light_leaks_item'
+[[feature.controls]]
+menu = 'light_leaks_level_item'
+choices = ['OFF', 'SUBTLE', 'STRONG']
+[[feature.controls]]
+menu = 'light_leaks_color_item'
+choices = ['WARM', 'RED', 'RAINBOW']
+[[feature.controls]]
+menu = 'light_leaks_expired_item'
+choices = ['OFF', 'ON']
+
+
+[[card]]
+menu = 'light_leaks_level_item'
+summary = 'Choose how strongly a soft light leak enters from an edge or corner. Each photograph gets its own leak, and now and then none. Bursts in continuous drive are recorded without it.'
+related = [['setting_control', 'keep LIGHT LEAKS the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'light_leaks_color_item'
+summary = 'Choose warm, red or rainbow leaks.'
+
+[[card]]
+menu = 'light_leaks_expired_item'
+summary = 'Give each photograph a slight random color cast, faded blacks and softer contrast, as old film does.'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'LIGHT LEAKS']
+page = 'film-effects'
+summary = "Add the effect of light reaching the edge of the film."

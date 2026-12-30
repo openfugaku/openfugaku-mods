@@ -1,0 +1,19 @@
+{
+  "firmware": "x100t-111",
+  "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "x100t-111": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/x100t-111/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/x100t-111/facts.generated.json"
+      }
+    }
+  }
+}

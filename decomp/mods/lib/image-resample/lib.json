@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Nearest-pixel scaling of 32-bit pixels from one size to another",
+  "flags": "-std=gnu99 -O2"
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "The faces the camera detects in live view, and which of them is the main face.",
+  "prefix": "FM_Faces"
+}

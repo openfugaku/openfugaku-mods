@@ -1,0 +1,47 @@
+{
+  "description": "Append mod settings to the stock MOVIE SET-UP card.",
+  "sources": ["movie.c"],
+  "libs": ["event", "menu", "menu/card-pages"],
+  "xp4": {
+    "sources": ["xpp/movie_menu.c"],
+    "libs": ["menu"]
+  },
+  "target_libs": {"x30-103": ["menu-movie/key-gates"], "x70-110": [], "x100t-111": [], "xe2-411": [], "xe2s-111": [], "xt10-131": []},
+  "xpp": {
+    "sources": ["xpp/movie_menu.c"],
+    "libs": ["menu"],
+    "audit": {
+      "stock_reads": [
+        {"data": "xpp_menu_movie_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_6"},
+        {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_8"}
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "audit": {
+        "stock_reads": [
+          {"data": "FM_Menu_screenRows", "reader": "menu_table_boot_row_read"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_table_boot_row_read"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_6"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_8"},
+          {"data": "xpp_menu_movie_resources", "reader": "menu_row_resource_read_1"}
+        ]
+      }
+    },
+    "xt20-211": {
+      "audit": {
+        "stock_reads": [
+          {"data": "xpp_menu_movie_rows", "reader": "menu_table_boot_row_read"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_6"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_info_read_8"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_value_resource_read_1"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_count_read_2"},
+          {"data": "xpp_menu_movie_rows", "reader": "menu_row_count_read_3"},
+          {"data": "xpp_menu_movie_resources", "reader": "menu_row_resource_read_1"}
+        ]
+      }
+    }
+  }
+}

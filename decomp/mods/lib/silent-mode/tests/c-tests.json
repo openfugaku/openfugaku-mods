@@ -1,0 +1,7 @@
+{
+  "silent_mode": {
+    "sources": ["silent_mode_check.c", "../silent_mode.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

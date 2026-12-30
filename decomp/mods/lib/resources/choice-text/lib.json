@@ -1,0 +1,10 @@
+{
+  "description": "Native Q and Fn choice-list mod text resources in the stock drawing paths, without assignment catalogs or controller bindings.",
+  "sources": [
+    "../choice_text.c"
+  ],
+  "libs": [
+    "resources",
+    "resources/q-pass"
+  ]
+}

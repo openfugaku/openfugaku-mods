@@ -1,0 +1,16 @@
+{
+  "prefix": "raw_view",
+  "backends": ["arm32", "xpp", "xp4"],
+  "generate": [
+    {
+      "script": "generate.py",
+      "ninja_plan": "asset_inputs.py",
+      "target": true
+    }
+  ],
+  "actions": {
+    "raw_view.menu.icon": {
+      "svg": "icons/raw_view.svg"
+    }
+  }
+}

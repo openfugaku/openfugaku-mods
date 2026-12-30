@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_replace": {
+    "sources": ["check.c", "../replace.c", "../../items/item.c"],
+    "includes": ["../../chain/include", "../../items/include", "../../update/include", "../../items/tests/stub", "stub"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

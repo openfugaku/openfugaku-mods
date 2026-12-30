@@ -1,0 +1,13 @@
+# An installed release takes precedence over the checkout sources.
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fujimod-checkout"
+version = "0"
+requires-python = "==3.14.*"
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+dev-mode-dirs = ["../../../.tools/fujimod-packages/python/active", "../../../fujimod/bindings/python/python"]

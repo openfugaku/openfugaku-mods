@@ -1,0 +1,30 @@
+manual_page = 'focus'
+
+[[feature]]
+id = 'autofocus'
+name = 'AUTOFOCUS'
+path = ['SYSTEM CHANGES']
+group = 'system'
+order = 50
+icon = 'autofocus'
+summary = 'In AF-S mode, when phase detection fails, the camera estimates focus and measures again before using contrast detection.'
+
+[[card]]
+menu = 'af_range_item'
+summary = 'Limits how close the camera focuses, so AF finds distant subjects faster.'
+[card.choices]
+'FULL' = 'Focus over the full range.'
+'0.3 M - INF' = 'Focus from 0.3 m to infinity.'
+'1 M - INF' = 'Focus from 1 m to infinity.'
+
+[[card]]
+menu = 'af_miss_item'
+summary = 'Choose where the lens rests when AF cannot find focus.'
+[card.choices]
+'HOLD' = 'The lens stays where it is.'
+'HYPERFOCAL' = 'The lens moves to the hyperfocal distance.'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'AUTOFOCUS SETTING']
+page = 'focus'
+summary = "Adjust how the camera searches for focus."

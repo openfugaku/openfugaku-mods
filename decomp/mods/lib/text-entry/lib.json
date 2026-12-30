@@ -1,0 +1,87 @@
+{
+  "description": "Touch and button text keyboard with letter, number and symbol layers, shift, caps lock and long-press choices",
+  "architectures": ["arm32", "aarch64"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only"},
+  "aarch64": {
+    "sources": ["text_entry.c", "layouts.c", "editing.c"],
+    "libs": ["libc"]
+  },
+  "targets": [
+    "xe5-112",
+    "x70-110",
+    "xe2s-111",
+    "xe2-411",
+    "x30-103",
+    "xt3-511",
+    "xt20-211",
+    "xt2-441",
+    "x100f-212",
+    "xe3-132",
+    "xt10-131",
+    "x100t-111"
+  ],
+  "sources": [
+    "text_entry.c",
+    "host_x70_menu.c",
+    "layouts.c",
+    "editing.c"
+  ],
+  "libs": [
+    "menu/card-pages",
+    "menu-tree"
+  ],
+  "target_sources": {
+    "xe2-411": [
+      "stock_keyboard.c"
+    ],
+    "xe2s-111": [
+      "stock_keyboard.c"
+    ],
+    "xt10-131": [
+      "stock_keyboard.c"
+    ],
+    "x100t-111": [
+      "stock_keyboard.c"
+    ]
+  },
+  "flags": "-std=gnu99",
+  "xp4": {
+    "sources": [
+      "text_entry.c",
+      "layouts.c",
+      "editing.c"
+    ],
+    "libs": [
+      "libc"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "text_entry.c",
+      "layouts.c",
+      "editing.c"
+    ],
+    "libs": [
+      "libc"
+    ]
+  },
+  "xp4_targets": {
+    "xt30ii-204": {
+      "sources": ["layouts.c", "editing.c"],
+      "libs": ["libc"]
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["layouts.c", "text_entry.c"]
+    },
+    "x100f-212": {
+      "sources": ["text_entry.c", "layouts.c", "editing.c", "xpp/text_page.c"],
+      "libs": ["libc", "menu", "menu-tree"]
+    },
+    "xe3-132": {
+      "sources": ["text_entry.c", "layouts.c", "editing.c", "xpp/text_page.c"],
+      "libs": ["libc", "menu", "menu-tree"]
+    }
+  }
+}

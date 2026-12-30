@@ -1,0 +1,7 @@
+{
+  "osd-linear": {
+    "sources": ["check.c", "../header.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "description": "X-T20 standard LCD film and dynamic range status slots, drawn through stock's status block.",
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "xe3-132"
+  ],
+  "libs": [
+    "xpp-icons",
+    "xpp-icons/stock-feel",
+    "menu"
+  ],
+  "weak_calls": {
+    "FM_Xt20_recFilmIcon": "lib/films/xt20-choice is a feature over this status slot and links it, so naming it in \"libs\" would be a cycle; the weak call asks which film icon the selected film uses.",
+    "FM_Xt20_recRangeIcon": "lib/stock-display/xpp/range-badge is over this status slot: it links this library and answers the dynamic-range icon, so a \"libs\" entry would be a cycle."
+  }
+}

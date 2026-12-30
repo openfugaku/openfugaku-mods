@@ -1,0 +1,12 @@
+{
+  "layer": "pure",
+  "description": "Pinned heatshrink codec with caller-owned state for recipe sharing",
+  "sources": ["encode.c", "decode.c"],
+  "libs": ["libc"],
+  "private_include_dirs": ["private"],
+  "flags": "-std=gnu99",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

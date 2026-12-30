@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II boot-flight snapshot provider: X70 UI/REC/SYS state arrays, scheduler words and task tables, plus the storage/record/configuration/subsystems boot checkpoints",
+  "prefix": "FM_FlightSnapshotExr2",
+  "stock_package": "target"
+}

@@ -1,0 +1,67 @@
+{
+  "xp4_stretched_still": {
+    "sources": [
+      "stretch_check.c",
+      "../stretched_still.c",
+      "../../../../encoder/xp4/stages.c"
+    ],
+    "includes": [
+      "host",
+      "../../../include",
+      "../../../../capture-crop/include",
+      "../../../../caches/include",
+      "../../../../encoder/include",
+      "../../../../memory-map/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unknown-pragmas",
+      "-DXPP_STILL_SOURCE_INDEX=6u",
+      "-DXPP_STILL_MEM_TYPE_INDEX=7u",
+      "-DXPP_STILL_MAX_PITCH=12480u",
+      "-DXPP_STILL_MAX_HEIGHT=4160u"
+    ],
+    "platforms": [
+      "linux"
+    ]
+  },
+  "xp4_stretched_preview": {
+    "sources": [
+      "preview_check.c"
+    ],
+    "includes": [
+      "../../../../capture-crop/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xp4_stretched_preview_640": {
+    "sources": [
+      "preview_check.c"
+    ],
+    "includes": [
+      "../../../../capture-crop/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXP4_STILL_PREVIEW_WIDTH=640",
+      "-DXP4_STILL_PREVIEW_HEIGHT=480",
+      "-DXP4_STILL_PREVIEW_TOP=28",
+      "-DXP4_STILL_PREVIEW_PICTURE=424"
+    ]
+  }
+}

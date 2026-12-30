@@ -1,0 +1,64 @@
+manual_page = 'shape-aspect'
+
+[[feature]]
+id = 'aspect_ratio'
+menu = 'shape_aspect_item'
+group = 'photography'
+order = 30
+icon = 'aspect'
+summary = 'Choose the aspect ratio of still pictures.'
+where = 'shape_item'
+[[feature.controls]]
+menu = 'shape_aspect_item'
+primary = true
+choices = ['17:6', '65:24', '2.35:1', '16:9', '3:2', '4:3', '5:4', '7:6', '1:1']
+stock = ['3:2', '16:9', '1:1']
+icons = 'ratio'
+
+[[card]]
+id = 'image_size'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x3b
+manual = 'menu_shooting/image_size'
+changes = 'Controls image max size only. Aspect ratio selection moved to SHAPE & ASPECT > ASPECT RATIO.'
+[[card]]
+menu = 'shape_aspect_item'
+summary = 'Choose the shape of still pictures: wide, square or tall.'
+related = [['image_size', 'set the max width and height before applying the crop']]
+[card.choices]
+'3:2' = "The sensor's full frame, uncropped."
+'16:9' = 'Widescreen, like a TV or movie.'
+'1:1' = 'A square frame.'
+'4:3' = 'A taller frame, like most phones.'
+'65:24' = 'A panoramic strip, as on the Fujifilm TX-1 / Hasselblad XPan.'
+'17:6' = 'A wide panoramic strip.'
+'2.35:1' = 'CinemaScope widescreen.'
+'7:6' = 'A near-square frame, like 6×7 film.'
+'5:4' = 'A frame like 4×5 large-format film.'
+[card.choice_credits.'65:24']
+[card.choice_credits.'4:3']
+
+[[card]]
+menu = 'aspect_ratio_editor_item'
+summary = 'Add up to eight custom ratios and hide ratios from the picker.'
+
+[[hide]]
+menu = 'aspect_ratio_editor_item'
+children = true
+
+[[hide]]
+menu = 'aspect_ratio_editor__rows__page_item'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'SHAPE & ASPECT']
+page = 'shape-aspect'
+summary = "Choose the aspect ratio, framing guides, and anamorphic display settings."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'IMAGE SIZE']
+page = 'image-size-and-image-quality'
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'SHAPE & ASPECT', 'EDIT ASPECT RATIOS', 'ADD RATIO']
+page = 'shape-aspect'
+summary = "Add an aspect ratio to the list."

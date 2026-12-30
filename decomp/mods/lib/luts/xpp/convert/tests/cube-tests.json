@@ -1,0 +1,7 @@
+{
+  "lut_cube": {
+    "sources": ["../cube.c", "cube_check.c"],
+    "includes": [".."],
+    "flags": ["-std=c99", "-O2", "-Wall", "-Wextra", "-Werror"]
+  }
+}

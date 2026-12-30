@@ -1,0 +1,7 @@
+{
+  "name": "films-xt20-xt2-test",
+  "description": "X-T2 test mod for lib/films/xt20's processing: a PROVIA build takes the Classic Neg. recipe, so a still exercises every hook without a film selection",
+  "targets": [
+    "xt2-441"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "description": "Located X-Processor 4 binding of lib/xpp-icons (X-T4 2.12, X-S10 3.11, X-E4 2.01): the getter and caller word patches at the body's located mod-symbol rows (icons.S) and xpp_icon_table's head, the stock last-icon record restated from the update at build time (head.py).",
+  "targets": ["xt4-212", "xs10-311", "xe4-201"],
+  "target_fields": ["icon_stock_bound"],
+  "assets": true
+}

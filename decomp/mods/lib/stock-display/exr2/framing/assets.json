@@ -1,0 +1,4 @@
+{
+  "prefix": "FM_Exr2Framing",
+  "generate": [{"script": "../../../picture-shape/camera/generate.py", "target": true}]
+}

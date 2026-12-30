@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_StockMessages",
+  "description": "Stock's messages between its own tasks: whether a request waits a bounded time for room when the task it is for has no free message block, where stock gives up at once and never asks again, and whether that task keeps up with its messages."
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "EXR II memory-map provider: the Cortex-R4F has an MPU and no translation tables, and no MPU reader exists yet, so the mapping is reported unreadable.",
+  "prefix": "FM_MemoryMap"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "light-leaks",
+  "layer": "feature",
+  "description": "LIGHT LEAKS (LEAKS, COLOR, EXPIRED) among the film effects: a random warm light leak per still and an optional expired-film look on JPEGs, after halation and before film borders and the date stamp",
+  "flags": "-std=gnu99 -Os",
+  "feature": {"key": 180},
+  "configurable": {
+    "FM_LEAK_LOOK": {
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "default": 0
+    }
+  }
+}

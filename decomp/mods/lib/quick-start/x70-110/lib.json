@@ -1,0 +1,5 @@
+{
+  "description": "X70 1.10 QUICK START: wraps the four calls of the stock sleep-delay decision (0x008fa6bc), adds the row to SET-UP > POWER MANAGEMENT and tells lib/cardio of an SD card swapped during sleep.",
+  "libs": ["menu-setup", "menu-power", "settings", "cardio", "event", "actions", "menu-tree"],
+  "flags": "-Os"
+}

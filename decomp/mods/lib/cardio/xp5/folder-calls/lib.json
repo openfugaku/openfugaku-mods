@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "The worker lists a folder with stock's directory functions itself.",
+  "stock_package": "target"
+}

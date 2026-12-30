@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the standard LCD shooting display's battery, film simulation and digital focal length, moved to its free corners.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

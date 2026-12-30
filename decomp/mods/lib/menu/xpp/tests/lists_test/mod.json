@@ -1,0 +1,12 @@
+{
+  "name": "lists-test",
+  "description": "X-T20 test mod for lib/menu: X70_MENU_ITEM rows on the I.Q. page (lib/menu-shooting) and the SET-UP section list (lib/menu-setup), an item page there and an action row",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu-shooting",
+    "menu-setup",
+    "menu/card-pages"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "stock_menu_xp5": {
+    "sources": [
+      "check.c",
+      "stock.c",
+      "../provider.c"
+    ],
+    "includes": [
+      "../../include",
+      "../../../menu/xp5-tree/include",
+      "stub"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

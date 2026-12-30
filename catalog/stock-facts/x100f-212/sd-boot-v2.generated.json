@@ -1,0 +1,61 @@
+{
+ "format_version": 1,
+ "firmware_id": "x100f-212",
+ "source_sha256": "c0d4c31985aaf793e060924fbfdfbd7cf205a27986cda43c1806688e01523f89",
+ "patch_file": {
+  "name": "FMPATCH.BIN",
+  "capacity": 4165632
+ },
+ "staging": {
+  "address": 16134144,
+  "size": 4165632
+ },
+ "resident_space": {
+  "address": 147456,
+  "size": 57344
+ },
+ "release_record_space": {
+  "address": 209024,
+  "size": 64
+ },
+ "immediate_ranges": [
+  {
+   "address": 45023232,
+   "size": 1114112
+  },
+  {
+   "address": 46137344,
+   "size": 393216
+  },
+  {
+   "address": 48693248,
+   "size": 1638400
+  }
+ ],
+ "triggers": [
+  {
+   "name": "kernel-handoff",
+   "kind": "once",
+   "address": 380,
+   "word": 3785420803
+  },
+  {
+   "name": "unit6-complete",
+   "kind": "once",
+   "address": 13372252,
+   "word": 3904735728
+  },
+  {
+   "name": "unit7-map",
+   "kind": "range",
+   "address": 13445356,
+   "base_register": 0,
+   "length_register": 1
+  }
+ ],
+ "apply_abi": {
+  "access": 0,
+  "once_base": 0,
+  "once_length": 4294967295
+ }
+}

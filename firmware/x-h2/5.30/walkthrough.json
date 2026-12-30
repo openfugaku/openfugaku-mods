@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "firmware_id": "xh2-530",
+  "firmware_sha256": "be47168cb075ef726e67cb4bb08175a896047a3b0de2bcb6e65333b22cfcb203",
+  "body_id": "xh2",
+  "implementations": {
+    "camera": "emulator.viewer.xp5_walkthrough.cold_boot:ColdBootCamera"
+  },
+  "profile": {
+    "kind": "configuration",
+    "configuration_id": "xh2-530",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "menu_ok_button": "MENU",
+      "disp_back_button": "BACK",
+      "selector_up_button": "UP",
+      "selector_down_button": "DOWN",
+      "selector_left_button": "LEFT",
+      "selector_right_button": "RIGHT"
+    },
+    "key_hold_seconds": 0.2,
+    "return_key": "BACK",
+    "acceptance": {
+      "scanner": {
+        "base": 29696272,
+        "stride": 40,
+        "stable_offset": 33
+      },
+      "rows": {
+        "MENU": 30,
+        "BACK": 28,
+        "UP": 31,
+        "DOWN": 32,
+        "LEFT": 33,
+        "RIGHT": 34
+      },
+      "basis": "reviewed"
+    },
+    "unsupported": {}
+  },
+  "execution": {
+    "max_render_instructions": 400000000000,
+    "scheduling_quantum": 1000,
+    "step_seconds": 0.05,
+    "engine": "hypervisor",
+    "execution_policy": "interactive",
+    "basis": "reviewed"
+  },
+  "stock_budget": {
+    "guest_seconds": 60.0,
+    "host_cpu_seconds": 7200,
+    "basis": "reviewed"
+  },
+  "boot": {
+    "setup_presses": [
+      [
+        1300,
+        "BACK"
+      ],
+      [
+        2800,
+        "BACK"
+      ],
+      [
+        4300,
+        "BACK"
+      ],
+      [
+        7300,
+        "MENU"
+      ],
+      [
+        8500,
+        "MENU"
+      ]
+    ],
+    "setup_hold_seconds": 0.15,
+    "rec_wall_guest_seconds": 30.0,
+    "rec_settle_seconds": 2.0,
+    "ready_seconds": 14.0,
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3
+  },
+  "observation": {
+    "display_output": 1,
+    "ui_mode": 40601696,
+    "capture_quiet_seconds": 0.3,
+    "basis": "reviewed"
+  }
+}

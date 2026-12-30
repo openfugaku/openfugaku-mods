@@ -1,0 +1,44 @@
+manual_page = 'film-effects'
+
+[[feature]]
+id = 'date_stamp'
+menu = 'date_stamp_item'
+group = 'recipes'
+order = 88
+summary = 'Print the date or time in a corner of JPEG photographs, like a point-and-shoot film camera.'
+
+[[card]]
+menu = 'date_stamp_item'
+summary = 'Choose whether new JPEG photographs carry the date, and how it looks.'
+related = [['setting_control', 'keep DATE STAMP the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'date_stamp_on_item'
+summary = 'Turn the date stamp on or off. RAW files are not changed.'
+[card.choices]
+'ON' = 'New JPEG photographs carry the stamp.'
+'OFF' = 'Photographs are saved without a stamp.'
+
+[[card]]
+menu = 'date_stamp_style_item'
+summary = 'Choose the color of the stamp.'
+[card.choices]
+'ORANGE LED' = 'Orange digits with a faint glow.'
+'WHITE' = 'White digits.'
+'YELLOW' = 'Yellow digits.'
+
+[[card]]
+menu = 'date_stamp_format_item'
+summary = 'Choose what the stamp shows and its order.'
+[card.choices]
+"'YY MM DD" = 'Year, month and day: the year starts with an apostrophe.'
+"DD MM 'YY" = 'Day, month and year.'
+"MM DD 'YY" = 'Month, day and year.'
+'TIME' = 'Hours and minutes.'
+
+[[card]]
+menu = 'date_stamp_corner_item'
+summary = 'Choose the corner of the photograph that carries the stamp.'
+[card.choices]
+'BOTTOM RIGHT' = 'The stamp sits in the lower right corner.'
+'BOTTOM LEFT' = 'The stamp sits in the lower left corner.'

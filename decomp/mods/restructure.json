@@ -1,0 +1,498 @@
+{
+  "interfaces": {
+    "pc-connection": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "still-drive-mode": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "shooting-text": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-readout": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-frame": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-restart": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-supersampling": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-view": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-size": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "play-sizes": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "raw-develop": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "playback-cursor": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "linux-shell": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "hardware-trace": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "live-view-handoff": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "live-view-looks": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "audio-capture": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "caches": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "critical-sections": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "timer-clock": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "work": {
+      "group": "kernel"
+    },
+    "event": {
+      "group": "kernel"
+    },
+    "tasks": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "core-jobs": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "frame-crew": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "memory": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "memory-map": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "patching": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "stock-routines": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "mod-pages": {
+      "group": "devices"
+    },
+    "pixel-shift": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-messages": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "log": {
+      "group": "kernel"
+    },
+    "cpu-counters": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "startup": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "lifetime": {
+      "group": "kernel"
+    },
+    "cardio": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "internal-flash": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "camera-config": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "power": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "restart-settings": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "restart": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "wifi": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "sockets": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "usb": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "rec-erase": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "message-auth": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "entropy": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "input": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "gpu": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "gpu-session": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "screen": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "sd-host": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "dsp-jobs": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "camera-state": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "calendar": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-settings": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-menu": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-screens": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-resources": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-display": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "capture-events": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "stock-diagnostics": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "custom-slots": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "still-passes": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "encoder": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-encoder": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "picture-shape": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-record": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "one-touch-movie": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "recording-drive": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "capture-sequence": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-nr": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "art-substitutes": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-all-intra": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "text-substitutes": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "development": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "film-engine": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "film-table-slots": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "picture-metadata": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "picture-naming": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-preview": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "completed-frame-preview": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "movie-preview-locations": {
+      "group": "camera"
+    },
+    "zebra-locations": {
+      "group": "camera"
+    },
+    "volume-label": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "electronic-level": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "exposure": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "key-repeat": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "quiet-shooting": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "lens": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "lens-link": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "focus": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "faces": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "raw-conversion": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "raw-conversion-samples": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "live-view-frames": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "safe-files": {
+      "group": "services"
+    },
+    "settings": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "actions": {
+      "group": "services"
+    },
+    "net-clients": {
+      "group": "services"
+    },
+    "extensions": {
+      "group": "services"
+    },
+    "menu-tree": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "focal/effects": {
+      "group": "services"
+    },
+    "focal-host": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "films": {
+      "group": "services"
+    },
+    "luts": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "boot-flight-snapshot": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "boot-handoff": {
+      "group": "services"
+    },
+    "boot-loader": {
+      "group": "services"
+    },
+    "xh2-payload": {
+      "group": "services"
+    },
+    "psk-tls": {
+      "group": "services"
+    },
+    "debug-agent": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "dev-services": {
+      "group": "services",
+      "platform_providers": true
+    },
+    "ft-xh": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "fast-clarity": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "fast-halation": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "image-combination": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "jpeg-strips": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "instax-print": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "image-scale": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "picture-effects": {
+      "group": "camera"
+    },
+    "playback-edit": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "playback-large-photo": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "usb-function": {
+      "group": "devices",
+      "platform_providers": true
+    },
+    "live-frames": {
+      "group": "camera",
+      "platform_providers": true
+    },
+    "core-clock": {
+      "group": "kernel",
+      "platform_providers": true
+    },
+    "pixel-shift-memory": {
+      "group": "kernel",
+      "platform_providers": true
+    }
+  }
+}

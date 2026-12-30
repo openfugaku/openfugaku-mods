@@ -1,0 +1,18 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 still descriptor decoding and writable page checks",
+  "prefix": "FM_StillXP5",
+  "stock_package": "target",
+  "flags": "-Oz -mgeneral-regs-only",
+  "target_fields": [
+    "primary_selector_offset",
+    "secondary_selector_offset",
+    "plane_address_offset",
+    "second_plane_offset",
+    "plane_size_offset",
+    "plane_stride_offset",
+    "plane_width_offset",
+    "plane_height_offset",
+    "plane_flags_offset"
+  ]
+}

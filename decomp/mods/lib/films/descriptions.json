@@ -1,0 +1,15 @@
+{
+  "description": "FILM SIMULATION picker descriptions of the films this library adds, read by generate.py and the film-sims descriptions walkthrough. Up to three lines of at most 22 characters, the width of the stock X70 description lines (longest: 'Soft color and enhanced', 23); stock films keep their own text. The ported films use the X100VI's descriptions (X100VI Owner's Manual, FILM SIMULATION), reflowed to the X70 panel and shortened to three lines where needed; the ACROS filters read as the stock MONOCHROME filters do. Drawn with plain Unicode text in the stock help font, as stock descriptions are; see README.md, Descriptions.",
+  "films": {
+    "eterna": ["Soft color and rich", "shadow tone suitable", "for film look movie."],
+    "bleach-bypass": ["Unique color with low", "saturation and high", "contrast."],
+    "classic-neg": ["Enhanced color with", "hard tonality to", "increase image depth."],
+    "nostalgic-neg": ["Amber highlights and", "rich shadow tone for", "printed photo look."],
+    "reala-ace": ["Faithful color with", "hard tonality for", "various scenes."],
+    "acros": ["Shoots in black and", "white in rich details", "with sharpness."],
+    "acros-ye": ["Slightly enhances", "contrast and", "darkens skies."],
+    "acros-r": ["Enhances contrast", "and darkens skies", "considerably."],
+    "acros-g": ["Produces pleasing", "skin tones", "in portrait."],
+    "neutral": ["Plain color with", "no film look, a flat", "base for editing"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "description": "X70 1.10 extension memory leased from a main-JPEG slot, spare memory, or stock runtime storage.",
+  "target_fields": ["uncached_alias"],
+  "architectures": [
+    "arm32"
+  ]
+}

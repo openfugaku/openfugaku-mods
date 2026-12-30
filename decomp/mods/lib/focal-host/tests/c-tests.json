@@ -1,0 +1,353 @@
+{
+  "contract": {
+    "sources": [
+      "contract_check.c",
+      "../host/provider.c",
+      "../camera/no-touch/no_touch.c",
+      "../../focal/row-window/row_window.c",
+      "../../focal/ui/ui.c",
+      "../../focal/ui/identity.c",
+      "../../focal/ui/animation.c",
+      "../../focal/motion/table.c",
+      "../../focal/motion/curve.c",
+      "../../focal/motion/motion_math.c",
+      "../../focal/ui/gestures/gesture.c",
+      "../../focal/motion/tracker.c",
+      "../../focal/ui/scroll_view.c",
+      "../../focal/ui/lazy_list.c",
+      "../../focal/ui/list_paging.c",
+      "../../focal/ui/focus.c",
+      "../../focal/ui/control.c",
+      "../../focal/ui/transition.c",
+      "../../focal/ui/retained.c",
+      "../../focal/ui/navigation.c",
+      "../../focal/ui/presentation.c",
+      "../../focal/ui/layout_text.c",
+      "../../focal/ui/asset_collector.c",
+      "../../focal/ui/scroll_physics.c",
+      "../../rect/rect.c",
+      "../../focal/geometry/corner_raster.c",
+      "../../focal/geometry/corner_analytic.c",
+      "../../focal/components/theme.c",
+      "../../focal/layer-layout/layer_layout.c",
+      "../../focal/layer-layout/measure.c",
+      "../../focal/layer/layer_tree.c",
+      "../../focal/display-list/display_list.c",
+      "../../glyphs/wants.c",
+      "../../vectors/shadow_ids.c",
+      "../../icons/outline_ids.c",
+      "../../clay/clay.c",
+      "../host.c",
+      "../overlays.c",
+      "../requests.c",
+      "../input.c",
+      "../screen.c",
+      "../failure.c",
+      "../held_keys.c",
+      "../step_post.c",
+      "../display_owner.c",
+      "../display_hold.c",
+      "../camera/engine.c",
+      "../../focal/geometry/rim_mask.generated.c",
+      "../../focal/fluid-kit/core/Motion.c",
+      "../../focal/fluid-kit/core/Spring.c",
+      "../../focal/fluid-kit/core/FluidMath.c",
+      "../../focal/gl-renderer/capacity.c",
+      "../../focal/gl-renderer/custom.c",
+      "../../focal/layer-layout/tests/glyph_stubs.c"
+    ],
+    "includes": [
+      "../host/include",
+      "../include",
+      "..",
+      "../../elapsed/include",
+      "../../focal/ui/include",
+      "../../focal/motion/include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../focal/components/include",
+      "../../focal/components",
+      "../../focal/layer-layout/include",
+      "../../focal/display-list/include",
+      "../../focal/layer/include",
+      "../../rect/include",
+      "../../focal/gl-renderer/include",
+      "../../glyphs/include",
+      "../../vectors/include",
+      "../../icons/include",
+      "../../icons",
+      "../../clay/include",
+      "../../../include",
+      "../../../../repos/clay",
+      "../../../../../repos/utest.h",
+      "../../focal/geometry/include",
+      "../../focal/effects/include",
+      "../../focal/fluid-kit/include",
+      "../../log/include",
+      "../../critical-sections/include",
+      "../../focal/row-window/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter"
+    ],
+    "libraries": [
+      "m"
+    ],
+    "source_flags": {
+      "../../clay/clay.c": [
+        "-O1",
+        "-Wno-unused-variable",
+        "-Wno-unknown-pragmas"
+      ]
+    }
+  },
+  "display-owner": {
+    "sources": [
+      "display_owner_check.c",
+      "../display_owner.c",
+      "../display_hold.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../host/include",
+      "../../screen/include",
+      "../../focal/ui/include",
+      "../../elapsed/include",
+      "../../gpu/include",
+      "../../clay/include",
+      "../../rect/include",
+      "../../../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "display-hold": {
+    "sources": [
+      "display_hold_check.c",
+      "../display_hold.c"
+    ],
+    "includes": [
+      "..",
+      "../include",
+      "../../elapsed/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "display-hold-interleave": {
+    "sources": [
+      "interleave/display_hold_interleave_check.c",
+      "../display_hold.c"
+    ],
+    "includes": [
+      "interleave",
+      "..",
+      "../include",
+      "../../elapsed/include",
+      "../../elapsed/testing",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "glyph-refusals": {
+    "sources": [
+      "glyph_refusals_check.c",
+      "../camera/gl/glyph_refusals.c",
+      "../../glyphs/glyphs.c",
+      "../../glyphs-xpp/raster.c"
+    ],
+    "includes": [
+      "../camera/gl",
+      "../../glyphs/include",
+      "../../glyphs-xpp",
+      "../../elapsed/include",
+      "../../../include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "glyph-wait": {
+    "sources": [
+      "glyph_wait_check.c",
+      "../camera/gl/glyph_wait.c"
+    ],
+    "includes": [
+      "../camera/gl",
+      "../../elapsed/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "glyph-post-interleave": {
+    "sources": [
+      "interleave/glyph_post_interleave_check.c",
+      "../xp4/glyph_post.c",
+      "../xp4/font-marks/font_use.c"
+    ],
+    "includes": [
+      "glyph-post-host",
+      "interleave",
+      "..",
+      "../include",
+      "../../screen/include",
+      "../../gpu/include",
+      "../../rect/include",
+      "../../clay/include",
+      "../../elapsed/include",
+      "../../elapsed/testing",
+      "../../../include",
+      "../../../../../repos/clay",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "glyph-wait-interleave": {
+    "sources": [
+      "interleave/glyph_wait_interleave_check.c",
+      "interleave/historic/glyph_post.c",
+      "../camera/gl/glyph_wait.c"
+    ],
+    "includes": [
+      "interleave",
+      "..",
+      "../camera/gl",
+      "../include",
+      "../../elapsed/include",
+      "../../elapsed/testing",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "held-step": {
+    "sources": [
+      "held_step_check.c",
+      "../xp4/held_step.c"
+    ],
+    "includes": [
+      "glyph-post-host",
+      "..",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "held-keys": {
+    "sources": [
+      "held_keys_check.c",
+      "../held_keys.c"
+    ],
+    "includes": [
+      "..",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "step-post": {
+    "sources": [
+      "step_post_check.c",
+      "../step_post.c"
+    ],
+    "includes": [
+      "..",
+      "../../elapsed/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "step-post-interleave": {
+    "sources": [
+      "interleave/step_post_interleave_check.c",
+      "interleave/historic/step_post_reposting.c",
+      "interleave/historic/step_post_separate_words.c",
+      "interleave/historic/step_post_stamped_at_request.c",
+      "../step_post.c"
+    ],
+    "includes": [
+      "interleave",
+      "..",
+      "../camera/gl",
+      "../include",
+      "../../elapsed/include",
+      "../../elapsed/testing",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xp5-storage": {
+    "sources": [
+      "xp5_storage_check.c",
+      "../xp5/storage.c"
+    ],
+    "includes": [
+      "../xp5",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

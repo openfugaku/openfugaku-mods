@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "source": {
+    "path": "fujimod/catalog/bodies/x70/cameras/reference/nand-configuration.bin.zst",
+    "size": 34594,
+    "sha256": "78561ddc5a07166f2c6377a55642e34e9e57477b5bee5a03ef4bfdc3408728d6"
+  },
+  "basis": "The catalog's X70 reference camera configuration; generated host input observations verify each used calibration word against the running firmware before pressing a contact. This declares external ADC input levels, not measured converter timing."
+}

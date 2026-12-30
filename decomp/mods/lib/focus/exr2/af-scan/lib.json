@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "EXR II contrast scan: its plan, each contrast sample, when it stops, the computed best position and the reported focus.",
+  "events": [
+    "FM_FocusScanReset",
+    "FM_FocusScanPlanned",
+    "FM_FocusScanSampled",
+    "FM_FocusScanStopAsked",
+    "FM_FocusScanFitStarting",
+    "FM_FocusScanFitted",
+    "FM_FocusScanReporting",
+    "FM_FocusScanReported"
+  ],
+  "prefix": "FM_FocusExr2",
+  "stock_package": "target"
+}

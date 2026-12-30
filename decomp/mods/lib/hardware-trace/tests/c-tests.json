@@ -1,0 +1,7 @@
+{
+  "hardware_trace": {
+    "sources": ["../trace.c", "ring.c"],
+    "includes": ["../include", "../../trace-format/include", "../../critical-sections/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

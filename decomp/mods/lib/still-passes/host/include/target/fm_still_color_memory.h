@@ -1,0 +1,13 @@
+#ifndef FM_STILL_COLOR_MEMORY_H
+#define FM_STILL_COLOR_MEMORY_H
+
+#define FM_STILL_HAS_COLOR 1
+#define FM_STILL_COLOR_STOCK_EFFECT 0
+#define FM_STILL_COLOR_FILM_LOOKS 0
+#define FM_STILL_COLOR_PREVIEWS 1
+#define FM_STILL_COLOR_LIVE_VIEW 0
+#define FM_STILL_COLOR_CONVERTS 0
+#define FM_STILL_COLOR_MEMORY .storage = 0u
+#define FM_STILL_COLOR_ALSO(name) _Static_assert(1, #name)
+
+#endif

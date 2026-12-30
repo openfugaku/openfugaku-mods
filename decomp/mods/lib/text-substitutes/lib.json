@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Mod text answered in place of stock's: a feature gives the words for a stock text id the camera looks up.",
+  "prefix": "FM_StockText"
+}

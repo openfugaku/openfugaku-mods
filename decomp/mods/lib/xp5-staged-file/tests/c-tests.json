@@ -1,0 +1,7 @@
+{
+  "xp5-staged-file": {
+    "sources": ["staged_file_test.c", "../staged_file.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

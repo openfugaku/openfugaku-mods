@@ -1,0 +1,26 @@
+{
+  "generator_revision": "570075656a080a6756add4dc209d8f8d5ed4c0da",
+  "jsmn_revision": "85695f3d5903b1cd5b4030efe50db3b4f5f3c928",
+  "schemas": {
+    "fujimod/catalog/schemas/ota-release-manifest.schema.json": "b6a518448c20b6e432c6d9cdaab9f3c7f2304f6783bb4e36a17fbb959745c760",
+    "fujimod/catalog/schemas/ota-system-manifest.schema.json": "26a39368790cce3fe7aee95f6ea11ec30ddc490c739ec439870841efb9bcffe6",
+    "decomp/mods/lib/sd-boot-v2-documents/schemas/boot-state.schema.json": "6284a7f1cc36a25e227afe637bdfdc3c860f85673c4859e1bef241ed7d4ee07d",
+    "decomp/mods/lib/sd-boot-v2-documents/schemas/boot-health.schema.json": "884ae7362f72bc1b39e74bb4715bec0bd60469b0a6de568ff269d5671338930e",
+    "decomp/mods/lib/sd-boot-v2-documents/schemas/networks.schema.json": "1073aa253160148a88b0fe5709bb33ab08a031331982a4966a5e8226f4bb6a06"
+  },
+  "outputs": {
+    "codecs.generated.h": "dd3e750c989ec38b6553a0a8b9f91ced8c60b736e256755392729ce741e260aa",
+    "ota-health.generated.c": "6b14bde9fe3dd5d4ba8d493ee0ae18312045e8a3f52e2dfb785ff0c49c080497",
+    "ota-health.generated.h": "f38708986919316084234852925ef8e77372e04f30524376e1cada25d11d87ef",
+    "ota-networks.generated.c": "cac721ef83f82b3c85a8e95ee5ba69dce62dae1e5a074e847d940610902d9951",
+    "ota-networks.generated.h": "a2d6ac358026ccfe8c0b0b9d39847cad8d2e9cc59a8836e5087d4d6ac59555c8",
+    "ota-release-file.generated.c": "fa9bb824d4064e5f24af41cb0081b60f683e98374c6843a5dec931e31289dc1a",
+    "ota-release-file.generated.h": "f37cdd2041155bf3ed8ab419f384b68cfc1968530f7130722298dc33517c1d63",
+    "ota-release-manifest.generated.c": "dcd4471fb3d4de9929c3adbc0a473cc672c7e6d768e68e61caa74fe7a3a32087",
+    "ota-release-manifest.generated.h": "873f637b363b1d87a33cd7612f6ca11d531dd21d97fb36f9874691833aea3920",
+    "ota-state.generated.c": "a1c43e9c9f4fd9ab8297f3df8de3c7a1251339241e3c784f3f45bf3c609b6c3e",
+    "ota-state.generated.h": "9de83cf9c969bf2e7a475ffbd8198fc39afd6baa6c50eb477f9640d04354c28a",
+    "ota-system-manifest.generated.c": "62e8ee5c18971a865dba39338429c6efd603f2e57ca38e313551c55ca6188d92",
+    "ota-system-manifest.generated.h": "916e4a7e0af80068aac07d3bcdc2d50ff5498f97242dac33ab4809e782976dd0"
+  }
+}

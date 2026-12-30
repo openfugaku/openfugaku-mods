@@ -1,0 +1,11 @@
+{
+  "layer": "feature",
+  "description": "Lossless converter between packed v2 FM_EditorRecipe and generated settings_recipe_t / JSON",
+  "flags": "-mgeneral-regs-only",
+  "compile_flags": [
+    "-Wno-missing-braces"
+  ],
+  "data_text_sources": [
+    "editor_recipe_json.c"
+  ]
+}

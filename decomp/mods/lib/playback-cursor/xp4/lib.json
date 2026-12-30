@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Read the full path of the selected photo from the X-Processor 4 playback record.",
+  "stock_package": "target",
+  "prefix": "FM_PlaybackCursor"
+}

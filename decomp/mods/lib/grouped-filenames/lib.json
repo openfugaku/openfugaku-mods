@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Strict DCF-compliant 10-aligned grouped filename block alignment and path formatting (no manual folder rollover, DATE FOLDERS compatible)."
+}

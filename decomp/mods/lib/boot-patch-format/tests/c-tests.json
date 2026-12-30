@@ -1,0 +1,7 @@
+{
+  "boot-format": {
+    "sources": ["format_check.c", "../format.c", "../../word-access/word_access.c"],
+    "includes": ["../include", "../../word-access/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

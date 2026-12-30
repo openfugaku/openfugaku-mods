@@ -1,0 +1,4 @@
+{
+  "prefix": "movie_encoder_exr2",
+  "generate": [{"script": "encoder_setup.py", "target": true}]
+}

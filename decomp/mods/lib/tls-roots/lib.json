@@ -1,0 +1,15 @@
+{
+  "description": "The trust bundle a release pins, read out of the update store's newer file manifest as a NUL-terminated PEM buffer the caller frees",
+  "libs": [
+    "sd-boot-v2-store",
+    "lifetime",
+    "libc"
+  ],
+  "release_files": [
+    "/etc/ssl/cert.pem"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-std=gnu99 -O2"
+}

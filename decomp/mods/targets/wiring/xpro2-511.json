@@ -1,0 +1,39 @@
+{
+  "libs": {
+    "built-in-films": ["film-lists", "films", "films/picker"],
+    "film-lists": ["films", "films/picker", "film-lists/xpp"],
+    "picture-metadata": ["event", "picture-metadata/camera/no-user-comment"],
+    "work": ["event", "memory", "critical-sections", "timer-clock"],
+    "lifetime/work": ["event", "lifetime", "work"],
+    "critical-sections": ["critical-sections/exr2"],
+    "memory": ["memory/xpp", "event"],
+    "memory/xpp": ["memory/xpp/no-heap"],
+    "settings/camera": ["event", "critical-sections", "cardio", "boot-files"],
+    "settings": ["json", "libc", "event", "critical-sections", "safe-files", "stack-budget", "compiler-runtime", "settings/camera", "settings/camera/timer", "settings/xpp", "settings/xpp/workspace-static"],
+    "menu-tree": ["actions", "event", "elapsed", "libc", "menu-kind", "stock-menu", "menu-tree/xpp"],
+    "menu-tree/xpp": ["actions", "libc", "menu", "menu-kind", "stock-menu"],
+    "screen": ["event", "rect"],
+    "picture-shape": ["event", "capture-crop", "picture-shape/camera", "picture-shape/xpp/aspect"],
+    "stock-settings": ["libc", "stock-settings/xpp/framing-guide"],
+    "stock-settings/xpp/framing-guide": ["menu", "xpp-stock-settings"],
+    "stock-display": ["libc", "stock-display/camera", "stock-display/xpp", "stock-display/camera/packet-typed", "event", "stock-display/xpp/framing", "stock-display/camera/canvas-guides", "capture-crop"],
+    "stock-display/camera/canvas-guides": ["libc", "resources", "xpp-icons", "stock-display/camera/packet-typed", "event"],
+    "cardio": ["libc", "cardio-job-engine", "event", "cardio/xpp", "cardio/xpp/device-presence", "cardio/xpp/no-drive-gate"],
+    "cardio/xpp": ["libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/xpp/device-presence": ["cardio/xpp", "libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/xpp/no-drive-gate": ["cardio/xpp", "libc", "cardio-job-engine", "event", "lifetime"],
+    "cardio/pace": ["cardio"],
+    "film-engine": ["event", "libc", "still-passes", "film-engine/xpp", "film-engine/xpp/no-live-rebuild", "film-engine/xpp/no-live-grade", "film-engine/xpp/no-movie", "film-engine/xpp/no-raw-conversion"],
+    "focal-host": ["libc", "elapsed", "screen", "focal-host/camera", "focal-host/camera/gl", "focal-host/xpp", "focal-host/camera/no-touch"],
+    "focal-host/camera": ["libc", "elapsed", "clay", "focal/ui", "focal/layer", "focal/layer-layout", "focal/display-list", "focal/gl-renderer", "focal-host/camera/gl", "focal-host/xpp", "focal-host/camera/no-touch", "screen"],
+    "focal-host/camera/gl": ["libc", "elapsed", "gpu", "focal/asset-work", "focal/ui", "focal/layer", "focal/gl-renderer", "glyphs", "vectors", "icons", "rect", "xpp-gl", "xpp-gles", "glyphs-xpp", "focal-host/xpp", "focal-host/camera/no-touch"],
+    "focal-host/camera/frame-pacer": ["libc", "elapsed", "clay", "focal/ui", "gpu", "rect", "screen", "input", "lifetime", "menu"],
+    "focal-host/xpp": ["focal-host/camera/frame-pacer", "libc", "event", "focal/layer-layout", "lifetime", "memory/xpp/native-heap", "input", "menu", "spare-memory", "tasks", "uilib-callback", "xpp-gl", "screen"],
+    "focal-host/camera/no-touch": ["focal/ui/no-gestures", "screen"]
+  },
+  "sources": {
+    "screen": ["live_stretch.c"],
+    "stock-settings": [],
+    "cardio/pace": []
+  }
+}

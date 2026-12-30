@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "Focal frames on a display that keeps pictures: the layer tree's damage painted strip by strip with the software drawer and shown as stock display pictures",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

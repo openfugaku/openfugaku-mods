@@ -1,0 +1,16 @@
+{
+  "prefix": "fujimod",
+  "generate": [
+    {
+      "script": "gen_rle_assets.py",
+      "ninja_plan": "gen_rle_asset_inputs.py",
+      "target": true
+    },
+    {
+      "script": "gen_build_info.py",
+      "ninja_plan": "gen_build_info_asset_inputs.py",
+      "selection": "mods",
+      "target": true
+    }
+  ]
+}

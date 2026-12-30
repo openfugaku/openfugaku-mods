@@ -1,0 +1,10 @@
+{
+  "description": "FUJIMOD SET-UP's appearance settings and palette. The page itself is the declared menu in body/.",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": []
+  }
+}

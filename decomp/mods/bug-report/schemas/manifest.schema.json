@@ -1,0 +1,87 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": -2147483648,
+      "maximum": 2147483647,
+      "default": 0
+    },
+    "firmware": {
+      "type": "string",
+      "maxLength": 16,
+      "default": ""
+    },
+    "commit": {
+      "type": "string",
+      "maxLength": 40,
+      "default": ""
+    },
+    "dirty": {
+      "type": "boolean",
+      "default": false
+    },
+    "ticks": {
+      "type": "string",
+      "maxLength": 10,
+      "default": ""
+    },
+    "timer_offset": {
+      "type": "integer",
+      "minimum": -2147483648,
+      "maximum": 2147483647,
+      "default": 0
+    },
+    "log_cutoff": {
+      "type": "string",
+      "maxLength": 10,
+      "default": ""
+    },
+    "files": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "maxLength": 80,
+            "default": ""
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647,
+            "default": 0
+          },
+          "status": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647,
+            "default": 0
+          }
+        }
+      },
+      "default": []
+    },
+    "snapshot_best_effort": {
+      "type": "boolean",
+      "default": false
+    },
+    "captured_at": {
+      "type": "string",
+      "maxLength": 19,
+      "default": ""
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "report_manifest",
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "required": [
+    "captured_at"
+  ]
+}

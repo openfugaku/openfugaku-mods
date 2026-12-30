@@ -1,0 +1,34 @@
+manual_page = 'noise-reduction'
+
+[[feature]]
+id = 'noise_reduction'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x20
+group = 'recipes'
+order = 60
+icon = 'noise-reduction'
+summary = 'Choose how much luminance and color noise reduction is applied to still pictures.'
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x20
+primary = true
+choices = ['+2', '+1', '0', '-1', '-2', 'LUMA NR OFF', 'COLOR NR LOW', 'SPECKLE NR ONLY', 'NR OFF']
+stock = ['+2', '+1', '0', '-1', '-2']
+
+[[card]]
+id = 'noise_reduction'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x20
+manual = 'menu_shooting/noise_reduction'
+photo_frame = { screen_height = 0.5, min_height = 400, focus = [0.56, 0.45] }
+changes = 'Adds four levels below −2 that turn off luma noise reduction and then, step by step, color noise reduction.'
+[card.choices]
+'+2' = 'Luma noise reduction 1.7× that of 0 up to ISO 1600, 1.3× at ISO 6400.'
+'+1' = 'Luma noise reduction 1.4× that of 0 up to ISO 1600, 1.2× at ISO 6400.'
+'0' = 'Standard luma noise reduction. Color noise reduction is the same at every level from +2 to −2.'
+'-1' = 'Luma noise reduction half that of 0 up to ISO 1600, 0.7× at ISO 6400.'
+'-2' = 'Luma noise reduction off up to ISO 640, 0.4× that of 0 at ISO 6400. Fine detail is still smoothed slightly.'
+'LUMA NR OFF' = 'Turns off luma noise reduction, including the smoothing of fine detail that −2 keeps. Color noise reduction stays as at −2.'
+'COLOR NR LOW' = 'LUMA NR OFF with the color blotch filter at its weakest, about a third of −2 at ISO 3200 and above.'
+'SPECKLE NR ONLY' = 'Turns off every noise reduction stage except the color median filter, which removes single-pixel color speckle.'
+'NR OFF' = 'Turns off every noise reduction stage.'

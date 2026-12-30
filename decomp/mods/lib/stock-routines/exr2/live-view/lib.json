@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Cortex-R4 bodies: stock's live-view logarithm exponent, profile sort and profile template copy, with fewer instructions.",
+  "stock_package": "target"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "film-borders",
+  "layer": "feature",
+  "description": "FILM BORDERS (BORDERS, STYLE) and NEGATIVE among the film effects: a 35 mm negative or slide rebate with sprocket holes and edge printing, an instant-film border, a thin black frame or a full-bleed 35 mm strip burned into still JPEGs, and NEGATIVE, which writes them as an unconverted C-41 color negative scan, after Color Chrome, grain, halation and light leaks",
+  "flags": "-std=gnu99 -Os",
+  "feature": {"key": 90},
+  "configurable": {
+    "FM_BORDER_STYLE": {"values": [0, 1, 2, 3, 4, 5], "default": 0}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "attach": {
+    "sources": ["attach_check.c", "../attach.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

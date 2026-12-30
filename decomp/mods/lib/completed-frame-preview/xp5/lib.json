@@ -1,0 +1,33 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 completed-frame preview: one graphics pool 0 lease for both frames, the workers' stacks and every kernel object; a worker and two helpers render the live buffer on screen into a private frame; the rear LCD's picture load (lib/movie-preview) hands over the newest; start and drain run on the UI task's tick, with a lifetime hold for the loader's retreat. A body's live buffers, pool lock and frame size are target fields; where located also its fixed source shape, shooting-screen word, record state, UI task entry and the optional cacheable alias of the source (cacheable_alias.c).",
+  "prefix": "FM_FramePreview",
+  "stock_package": "target",
+  "allow_raw": true,
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "movie_preview_lcd_selector",
+    "movie_preview_translation_root_cell",
+    "movie_preview_source_base",
+    "movie_preview_source_stride",
+    "movie_preview_source_count",
+    "movie_preview_pool_lock",
+    "movie_preview_frame_bytes"
+  ],
+  "firmware_target_fields": {
+    "xe5-112": [
+      "movie_preview_menu_active",
+      "movie_preview_record_state"
+    ],
+    "gfx100rf-114": [
+      "movie_preview_width",
+      "movie_preview_height",
+      "movie_preview_pitch",
+      "movie_preview_shooting_ui_mode",
+      "movie_preview_ui_task_entry_offset",
+      "movie_preview_cacheable_alias"
+    ]
+  }
+}

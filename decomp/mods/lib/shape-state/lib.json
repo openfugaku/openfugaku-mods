@@ -1,0 +1,7 @@
+{
+  "layer": "feature",
+  "description": "The shape features' shared values, their one saved section and the page their rows are on.",
+  "events": [
+    "FM_ShapeSettingsLoaded"
+  ]
+}

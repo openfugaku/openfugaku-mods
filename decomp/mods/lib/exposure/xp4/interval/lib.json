@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 (X-S10 3.11): the shutter speed kept within the interval during an interval timer run, at the AE program's Tv limits. Stock has its own exposure smoothing.",
+  "prefix": "FM_Exposure",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

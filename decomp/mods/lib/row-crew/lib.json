@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "The interface by which a calculation shares its rows out between processors.",
+  "prefix": "FM_Row"
+}

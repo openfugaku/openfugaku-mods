@@ -1,0 +1,85 @@
+{
+  "description": "Shared GL atlas for stock GVFF vectors and caller-provided OpenVG paths",
+  "sources": [
+    "lookup.c",
+    "vectors.c",
+    "shadow_ids.c",
+    "render.c",
+    "artwork.c"
+  ],
+  "xpp": {
+    "arm_fast_path": true,
+    "sources": [
+      "lookup.c",
+      "vectors.c",
+      "shadow_ids.c",
+      "artwork.c",
+      "xpp/runtime_stubs.c"
+    ],
+    "libs": [
+      "gpu",
+      "xpp-gles",
+      "libc"
+    ]
+  },
+  "xp4_targets": {
+    "xe4-201": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xs10-311": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt3-511": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    },
+    "xt4-212": {
+      "compile_flags": [
+        "-mlong-calls"
+      ]
+    }
+  },
+  "libs": [
+    "gl-display"
+  ],
+  "flags": "-std=gnu99",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "sources": [
+      "lookup.c",
+      "shadow_ids.c",
+      "artwork.c"
+    ],
+    "libs": [
+      "libc"
+    ]
+  },
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "compile_flags": ["-DFM_XT20_BULK_REGION=1"],
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "FM_vectors_upload_row",
+            "reader": "gles_texel_linear_copy_read"
+          },
+          {
+            "data": "FM_vectors_rgba4_upload_row",
+            "reader": "gles_texel_copy_read"
+          }
+        ]
+      }
+    }
+  }
+}

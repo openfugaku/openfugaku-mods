@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="48" viewBox="0 0 80 48">
+  <title>neutral film, q: original canister and lettering</title>
+  <path id="plate" fill="white" d="M0 0 L80 0 L80 48 L0 48 Z"/>
+  <path id="canister" fill="black" fill-rule="evenodd" d="M10 9 L8.5 9.5 L7 10 L6.5 11.5 L6 13 L6 41 L6.5 42.5 L7 44 L8.5 44.5 L10 45 L40 45 L41.5 44.5 L43 44 L43.5 42.5 L44 42 L76 42 L76 12 L44 12 L43.5 11.5 L43 10 L41.5 9.5 L40 9 L32 9 L32 3 L16 3 L16 9 Z M51 15 L51 18 L48 18 L48 15 Z M58 15 L58 18 L55 18 L55 15 Z M65 15 L65 18 L62 18 L62 15 Z M72 15 L72 18 L69 18 L69 15 Z M51 36 L51 39 L48 39 L48 36 Z M58 36 L58 39 L55 39 L55 36 Z M65 36 L65 39 L62 39 L62 36 Z M72 36 L72 39 L69 39 L69 36 Z M38 15 L38 18.5 L16 39 L12 39 L12 35.5 L34 15 Z"/>
+</svg>

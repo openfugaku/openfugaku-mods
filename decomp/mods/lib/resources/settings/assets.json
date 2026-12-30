@@ -1,0 +1,8 @@
+{
+  "prefix": "stock_choice_scope",
+  "generate": [
+    {"script": "generate_scope.py", "target": true},
+    {"script": "generate_apply_gate.py", "target": true},
+    {"script": "generate_preview.py", "target": true}
+  ]
+}

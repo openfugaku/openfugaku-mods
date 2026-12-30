@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 subject hold for zone AF-C: call hooks where stock makes a record's target of the chosen square, finishes the record and lists the squares to light.",
+  "prefix": "FM_FocusZoneHoldXp5",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

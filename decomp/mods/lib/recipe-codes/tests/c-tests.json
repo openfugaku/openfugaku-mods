@@ -1,0 +1,7 @@
+{
+  "recipe-codes": {
+    "sources": ["recipe_codes_check.c", "../recipe_codes.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

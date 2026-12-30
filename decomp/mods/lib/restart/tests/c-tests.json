@@ -1,0 +1,7 @@
+{
+  "restart_xp5": {
+    "sources": ["../xp5/restart.c", "check.c"],
+    "includes": ["../include", "."],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

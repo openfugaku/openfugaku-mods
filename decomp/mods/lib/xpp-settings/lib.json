@@ -1,0 +1,18 @@
+{
+  "description": "Card-backed mod settings on X-Processor Pro bodies: owns the one late-start hook, then starts every registered lib/settings section and calls every registered start function once.",
+  "libs": [
+    "settings"
+  ],
+  "xp4": {
+    "libs": [
+      "settings",
+      "bulk-zero"
+    ]
+  },
+  "architectures": [
+    "arm32"
+  ],
+  "weak_calls": {
+    "xp4_boot_poll": "defined by the XP4 boot dispatcher (lib/startup/xp4) that the image builder adds to XP4 images only; X-Processor Pro images have none."
+  }
+}

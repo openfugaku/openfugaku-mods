@@ -1,0 +1,21 @@
+{
+  "description": "The film document as this camera's film record, the records of the SD card's films, and the table of cubes beside one",
+  "flags": "-std=gnu99 -Os",
+  "sources": ["document.c", "file_name.c", "records.c", "sources.c", "tool_source.c"],
+  "libs": ["films/picker", "film-edit", "cardio", "settings"],
+  "xpp": {
+    "sources": ["document.c", "file_name.c", "records.c", "sources.c", "tool_source.c"],
+    "libs": ["films/picker", "film-edit", "cardio", "settings"],
+    "target_sources": {"xt20-211": ["lut_companion.c"], "xt2-441": ["lut_companion.c"]},
+    "target_libs": {"xe3-132": [], "x100f-212": [], "xt3-511": [], "xs10-311": [], "xt20-211": ["checksum", "caches"], "xt2-441": ["checksum", "caches"]}
+  },
+  "xpp_targets": {
+    "x100f-212": {
+      "sources": ["x100f/bundled_films.c"],
+      "libs": ["films/xt20", "settings"]
+    },
+    "xt20-211": {
+      "data_text_sources": ["document.c"]
+    }
+  }
+}

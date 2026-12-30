@@ -1,0 +1,20 @@
+{
+  "date_folders_day": {
+    "sources": [
+      "../day.c",
+      "day_check.c"
+    ],
+    "includes": [
+      "..",
+      "../../lib/calendar/include",
+      "../../lib/event/include",
+      "../../lib/picture-naming/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

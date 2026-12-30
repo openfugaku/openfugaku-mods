@@ -1,0 +1,36 @@
+{
+  "$id": "settings_hide_films",
+  "x-output-basename": "hide_films.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "hidden": {
+      "type": "array",
+      "maxItems": 14,
+      "default": [],
+      "items": {
+        "type": "string",
+        "enum": [
+          "provia",
+          "velvia",
+          "astia",
+          "classic_chrome",
+          "reala_ace",
+          "pro_neg_hi",
+          "pro_neg_std",
+          "classic_neg",
+          "nostalgic_neg",
+          "eterna",
+          "eterna_bleach_bypass",
+          "acros",
+          "monochrome",
+          "sepia"
+        ]
+      },
+      "uniqueItems": true
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

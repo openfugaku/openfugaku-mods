@@ -1,0 +1,54 @@
+{
+  "description": "X-Processor Pro X70_STOCK_CHOICE enrollment, FUJIMOD/SETTINGS.JSN persistence and extra rows in stock option lists through lib/menu's engine. Bindings per stock setting are sub-libraries (quality). README.md.",
+  "targets": [
+    "xe3-132",
+    "xt20-211",
+    "xt2-441",
+    "xpro2-511"
+  ],
+  "sources": [
+    "stock_choices.c",
+    "current/stock_choice_storage.c"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu-stock-rows",
+    "resources",
+    "resources/settings",
+    "settings",
+    "xpp-settings"
+  ],
+  "weak_calls": {
+    "xpp_menu_stock_projection": "aspect-ratio is a mod over this library: it links lib/menu-stock-choices and supplies the stock projection, so naming it in \"libs\" would be a cycle.",
+    "xpp_menu_stock_transient_shown": "lib/films/xt20-raw-conversion is a feature over this library: it links lib/menu-stock-choices and answers the transient RAW rows, so naming it in \"libs\" would be a cycle.",
+    "xpp_menu_stock_transient_like": "lib/films/xt20-raw-conversion is a feature over this library: it links lib/menu-stock-choices and answers the transient RAW rows, so naming it in \"libs\" would be a cycle."
+  },
+  "xpp": {
+    "target_sources": {
+      "xt20-211": [
+        "xpp/profile_copy.c"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "data_text_sources": ["xt20-211/stock_choice_storage.c"],
+      "sources": [
+        "stock_choices.c",
+        "xt20-211/stock_choice_storage.c",
+        "../settings/generated/stock-choice/stock_choice_storage_profiles.generated.c"
+      ],
+      "audit": {
+        "persistent_writes": [
+          "canonical_block",
+          "canonical_custom_slots",
+          "custom_journal_buffers",
+          "settings_bank0",
+          "settings_bank0_mirror",
+          "settings_bank_slots"
+        ]
+      }
+    }
+  }
+}

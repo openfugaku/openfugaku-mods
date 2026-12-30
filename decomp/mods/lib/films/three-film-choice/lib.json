@@ -1,0 +1,11 @@
+{
+  "description": "The film choice of the bodies whose stock films include CLASSIC Neg. and ETERNA BLEACH BYPASS, so film-sims adds four (X-T4 2.12, X-S10 3.11, X-E4 2.01): the binding of lib/films/picker's stock-choice code (xpp/choice.c, xpp/film_labels.c): the film property and keys, the recipe type and the rows' labels with their artwork (lib/films/xt4-icons, film_xt4_artwork.h); card films publish through xpp/cards.c on the X-S10 3.11 (film_cards_body_xt4.h converts a loaded film; xpp/film_sources_xt4.generated.c holds the recipes it starts from) and are not ported to the X-T4 and X-E4 (xpp/no_cards.c).",
+  "targets": ["xt4-212", "xs10-311", "xe4-201"],
+  "sources": ["rows.c"],
+  "xp4_targets": {"xt4-212": {"include": "include/xt4-212"},
+                  "xs10-311": {"include": "include/xs10-311", "sources": ["rows.c", "xs10-311/rec_icon.c"],
+                               "libs": ["film-engine", "film-groups", "films/xt4", "films/xt4-icons", "menu-stock-choices",
+                                        "menu-stock-choices/film-xt4", "stock-display"]},
+                  "xe4-201": {"include": "include/xe4-201"}},
+  "libs": ["film-groups", "films/xt4", "films/xt4-icons", "menu-stock-choices", "menu-stock-choices/film-xt4"]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "raw-crop-file",
+  "description": "RAW CROP FILE: an XMP sidecar beside each RAW aspect-ratio or digital teleconverter crop so Lightroom opens the RAF with the in-camera crop",
+  "targets": [
+    "x100f-212",
+    "x70-110",
+    "xt10-131",
+    "xs10-311"
+  ],
+  "libs": [
+    "picture-naming",
+    "camera-state",
+    "cardio",
+    "event",
+    "lifetime",
+    "menu",
+    "menu-save-data",
+    "save-data",
+    "capture-crop/exr2"
+  ],
+  "symbols": [
+    "dispatch_elapsed_milliseconds"
+  ]
+}

@@ -1,0 +1,4 @@
+#ifndef FOCAL_BANNERS_TEST_X70MOD_H
+#define FOCAL_BANNERS_TEST_X70MOD_H
+#define X70_SHARED
+#endif

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "firmware_id": "xe3-132",
+  "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+  "body_id": "xe3",
+  "implementations": {
+    "camera": "emulator.viewer.xe3_132.walkthrough:Xe3StockCamera"
+  },
+  "profile": {
+    "kind": "stock_sd",
+    "donor_firmware_id": "xt20-211"
+  },
+  "inputs": {
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2"
+    }
+  },
+  "execution": {
+    "engine": "unicorn",
+    "max_render_instructions": 120000000
+  },
+  "still_scene": {
+    "playback_lcd_sha256": {
+      "clean": [
+        "fa9a46915520c95845a7bc05db0ec66c976bcddbb686fa21dcd091ca17d2bcb0"
+      ],
+      "information": [
+        "a5283e6e7a18897b0a49d6e5e9a907a8c9cf0accffe3b37049919c09db163429",
+        "a462277880645222abd198cf5a8b16edd137a534a939fe81e6a55b9eb7342e18"
+      ]
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 45,
+    "host_cpu_seconds": 180,
+    "basis": "reviewed"
+  }
+}

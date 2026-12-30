@@ -1,0 +1,143 @@
+manual_page = 'button-dial-setting'
+
+[[feature]]
+id = 'unlocked_controls'
+name = 'Unlocked Controls'
+group = 'system'
+order = 10
+icon = 'controls'
+summary = "Assign stock and FujiMod settings to the camera's dials, selectors and unlocked buttons."
+[[feature.controls]]
+menu = 'bindings_row_exposure_compensation_dial'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+[[feature.controls]]
+menu = 'bindings_row_command_control'
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_command_dial'
+targets = ['xe2s-111', 'xe2-411']
+[[feature.controls]]
+stock_menu = 0xac
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_auto_mode_selector_lever'
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_shutter_speed_dial'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+[[feature.controls]]
+menu = 'bindings_row_aperture_ring'
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_focus_mode_selector'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+[[feature.controls]]
+menu = 'bindings_row_af_ae_lock_button'
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_ae_lock_button'
+targets = ['xe2s-111', 'xe2-411']
+[[feature.controls]]
+menu = 'bindings_row_af_lock_button'
+targets = ['xe2s-111', 'xe2-411']
+[[feature.controls]]
+menu = 'bindings_row_drive_button'
+targets = ['x70-110', 'xe2s-111']
+[[feature.controls]]
+menu = 'bindings_row_quick_menu_button'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+[[feature.controls]]
+menu = 'bindings_row_command_control_press'
+targets = ['x70-110']
+[[feature.controls]]
+menu = 'bindings_row_command_dial_press'
+targets = ['xe2s-111', 'xe2-411']
+
+[[card]]
+menu = 'bindings_row_exposure_compensation_dial'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Choose an action and the value each EV notch selects.'
+[[card]]
+menu = 'bindings_row_command_control'
+targets = ['x70-110']
+summary = 'Choose the setting the command control adjusts.'
+[[card]]
+menu = 'bindings_row_command_dial'
+targets = ['xe2s-111', 'xe2-411']
+summary = 'Choose the setting the command dial adjusts.'
+[[card]]
+menu = 'bindings_row_auto_mode_selector_lever'
+targets = ['x70-110']
+summary = 'Choose an action and the value each Auto-lever position selects.'
+[[card]]
+menu = 'bindings_row_shutter_speed_dial'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Choose an action and the value each shutter notch selects.'
+[[card]]
+menu = 'bindings_row_aperture_ring'
+targets = ['x70-110']
+summary = 'Choose an action and the value each aperture notch selects.'
+[[card]]
+menu = 'bindings_row_focus_mode_selector'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Choose an action and the value S, C and M each select.'
+[[card]]
+menu = 'bindings_row_af_ae_lock_button'
+targets = ['x70-110']
+summary = 'Choose the AE-L/AF-L button action and press operation.'
+[[card]]
+menu = 'bindings_row_ae_lock_button'
+targets = ['xe2s-111', 'xe2-411']
+summary = 'Choose the AE-L button action and press operation.'
+[[card]]
+menu = 'bindings_row_af_lock_button'
+targets = ['xe2s-111', 'xe2-411']
+summary = 'Choose the AF-L button action and press operation.'
+[[card]]
+menu = 'bindings_row_drive_button'
+targets = ['x70-110', 'xe2s-111']
+summary = 'Choose the DRIVE button action and press operation.'
+[[card]]
+menu = 'bindings_row_quick_menu_button'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Choose the Q button action and press operation.'
+[[card]]
+menu = 'bindings_row_command_control_press'
+targets = ['x70-110']
+summary = 'Choose the command control press action and press operation.'
+[[card]]
+menu = 'bindings_row_command_dial_press'
+targets = ['xe2s-111', 'xe2-411']
+summary = 'Choose the command dial press action and press operation.'
+[[card]]
+id = 'control_ring_setting'
+stock_menu = 0xac
+targets = ['x70-110']
+manual = 'menu_shooting/control_ring_setting'
+changes = 'Adds EXPOSURE COMP. and the Fujimod settings ASPECT RATIO, SELECT RECIPE and SURROUND VIEW.'
+
+[[hide]]
+menu = 'bindings_control_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING']
+page = 'button-dial-setting'
+summary = "Assign functions to buttons and dials."
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'FUNCTION (Fn) SETTING']
+targets = ['x70-110']
+page = 'button-dial-setting'
+summary = "Choose the function each Fn button performs."
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'UNLOCKED CONTROLS']
+page = 'button-dial-setting'
+summary = "Choose assignments for camera buttons and dials."
+
+[[manual_row]]
+path = ['SET-UP', 'BUTTON/DIAL SETTING', 'UNLOCKED CONTROLS', 'CONTROL RING']
+targets = ['x70-110']
+page = 'button-dial-setting'
+summary = "Choose the setting the control ring adjusts."

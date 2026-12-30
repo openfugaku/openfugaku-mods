@@ -1,0 +1,308 @@
+{
+  "$inputs": {
+    "settings": "../host_inputs.py"
+  },
+  "tables": {
+    "sources": [
+      "tables_check.c",
+      "../json.c",
+      "../../json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../include",
+      "../../json/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation"
+    ]
+  },
+  "absent_actions": {
+    "sources": [
+      "absent_actions_check.c",
+      "../json.c",
+      "../../json/json.c",
+      "$settings/controls_function.c",
+      "$settings/controls_quick_menu.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../include",
+      "../../json/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function"
+    ]
+  },
+  "registration_exr2": {
+    "sources": [
+      "registration.c"
+    ],
+    "includes": [
+      "../include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "registration_a7": {
+    "sources": [
+      "registration.c"
+    ],
+    "includes": [
+      "../include",
+      "../../event/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET=1"
+    ]
+  },
+  "service": {
+    "sources": [
+      "../fm_settings.c",
+      "../settings_document.c",
+      "host/fake_work.c",
+      "../../safe-files/tests/host/fm_safe_files.c",
+      "../../safe-files/tests/host/fake_cardio.c",
+      "../../json/json.c",
+      "service_check.c"
+    ],
+    "includes": [
+      ".",
+      "..",
+      "../include",
+      "../../safe-files/tests/host",
+      "../../safe-files/include",
+      "../../safe-files/tests",
+      "../../json/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation"
+    ]
+  },
+  "service_parent_links": {
+    "sources": [
+      "../fm_settings.c",
+      "../settings_document.c",
+      "host/fake_work.c",
+      "../../safe-files/tests/host/fm_safe_files.c",
+      "../../safe-files/tests/host/fake_cardio.c",
+      "../../json/json.c",
+      "service_check.c"
+    ],
+    "includes": [
+      ".",
+      "..",
+      "../include",
+      "../../safe-files/tests/host",
+      "../../safe-files/include",
+      "../../safe-files/tests",
+      "../../json/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-DFM_JSON_PARENT_LINKS"
+    ]
+  },
+  "borrowed_memory": {
+    "sources": [
+      "borrowed_memory.c",
+      "../json.c",
+      "../../json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../include",
+      "../../json/include",
+      "../../event/include",
+      "../../critical-sections/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-DSETTINGS_BORROWED_MEMORY"
+    ]
+  },
+  "borrowed_save": {
+    "sources": [
+      "../../log/log.c",
+      "../../log/tests/host.c",
+      "../../event/dispatch.c",
+      "../settings.c",
+      "../json.c",
+      "../../json/json.c",
+      "../camera/card.c",
+      "../camera/storage.c",
+      "../xp5/located/gate.c",
+      "../xp5/located/flush.c",
+      "../xp5/power-off/power_off.c",
+      "../../restart/xp5/settings-flush/settings_flush.c",
+      "../../resources/native-state/native_state.c",
+      "../camera/work/schedule.c",
+      "$settings/controls_dial.c",
+      "$settings/controls_function.c",
+      "$settings/controls_quick_menu.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "$settings/menu.generated.c",
+      "$settings/save_data.c",
+      "$settings/stock_choices.generated.c",
+      "../../menu-stock-choices/current/stock_choice_storage.c",
+      "borrowed_save.c"
+    ],
+    "includes": [
+      "host/xp5",
+      "../../log/include",
+      "../../critical-sections/include",
+      "../../memory/include",
+      "../../tasks/include",
+      "../../timer-clock/include",
+      "../../event/include",
+      "../../work/include",
+      "$settings",
+      "../include",
+      "../camera/include",
+      "../../json/include",
+      "../../cardio/include",
+      "../../cardio/xpp/include",
+      "../../camera-state/include",
+      "../../safe-files/include",
+      "../../save-data/include",
+      "../../xpp-settings/include",
+      "../../menu-stock-choices/include",
+      "host/engine",
+      "host",
+      "../../resources/native-state/include",
+      "../../../include",
+      "../../restart/include",
+      "../../power/include"
+    ],
+    "flags": [
+      "-include",
+      "fm_event_host.h",
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-missing-field-initializers",
+      "-DX70_SETTINGS_HOST",
+      "-DFM_LOG_HOST",
+      "-DFM_SAVE_DATA_DATE_CARD_NAME_DEFAULT=1",
+      "-DFM_SETTINGS_HOST_XP5",
+      "-DSETTINGS_BORROWED_MEMORY"
+    ]
+  },
+  "borrowed_teardown": {
+    "sources": [
+      "../../log/log.c",
+      "../../log/tests/host.c",
+      "../../event/dispatch.c",
+      "../settings.c",
+      "../json.c",
+      "../../json/json.c",
+      "../camera/card.c",
+      "../camera/storage.c",
+      "../xp5/located/gate.c",
+      "../xp5/located/flush.c",
+      "../xp5/power-off/power_off.c",
+      "../../restart/xp5/settings-flush/settings_flush.c",
+      "../../resources/native-state/native_state.c",
+      "../camera/timer/schedule.c",
+      "../../lifetime/lifetime.c",
+      "$settings/controls_dial.c",
+      "$settings/controls_function.c",
+      "$settings/controls_quick_menu.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "$settings/menu.generated.c",
+      "$settings/save_data.c",
+      "$settings/stock_choices.generated.c",
+      "../../menu-stock-choices/current/stock_choice_storage.c",
+      "borrowed_teardown.c"
+    ],
+    "includes": [
+      "host/xp5",
+      "../../lifetime/include",
+      "../../log/include",
+      "../../critical-sections/include",
+      "../../memory/include",
+      "../../tasks/include",
+      "../../timer-clock/include",
+      "../../event/include",
+      "../../work/include",
+      "$settings",
+      "../include",
+      "../camera/include",
+      "../../json/include",
+      "../../cardio/include",
+      "../../cardio/xpp/include",
+      "../../camera-state/include",
+      "../../safe-files/include",
+      "../../save-data/include",
+      "../../xpp-settings/include",
+      "../../menu-stock-choices/include",
+      "host/engine",
+      "host",
+      "../../resources/native-state/include",
+      "../../../include",
+      "../../restart/include",
+      "../../power/include",
+      "../../../../app"
+    ],
+    "flags": [
+      "-include",
+      "fm_event_host.h",
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-missing-field-initializers",
+      "-DX70_SETTINGS_HOST",
+      "-DFM_LOG_HOST",
+      "-DFM_SAVE_DATA_DATE_CARD_NAME_DEFAULT=1",
+      "-DFM_SETTINGS_HOST_XP5",
+      "-DSETTINGS_BORROWED_MEMORY",
+      "-DFM_LIFETIME_HOST_TEST",
+      "-DFM_LIFETIME_PROVIDED_HEAP",
+      "-DX70_LIFETIME_CAPACITY=16"
+    ]
+  }
+}

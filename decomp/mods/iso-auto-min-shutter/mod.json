@@ -1,0 +1,9 @@
+{
+  "name": "iso-auto-min-shutter",
+  "layer": "feature",
+  "description": "ISO AUTO SETTING > MIN. SHUTTER SPEED: AUTO, a minimum shutter speed from the lens focal length, after the X-T3",
+  "flags": "-std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 340
+  }
+}

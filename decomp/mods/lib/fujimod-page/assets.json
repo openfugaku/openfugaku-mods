@@ -1,0 +1,15 @@
+{
+  "backends": ["arm32", "xpp", "xp4"],
+  "prefix": "fujimod_page",
+  "generate": [
+    {
+      "script": "icons.py",
+      "ninja_plan": "asset_inputs.py"
+    }
+  ],
+  "icons": {
+    "fujimod_page_item.menu.icon": {
+      "resource": "fujimod_icon"
+    }
+  }
+}

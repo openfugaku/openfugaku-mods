@@ -1,0 +1,1 @@
+{"prefix":"f_log","generate":[{"script":"generate.py","target":true,"ninja_plan":"asset_inputs.py"}]}

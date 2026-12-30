@@ -1,0 +1,45 @@
+manual_page = 'disposable'
+
+[[feature]]
+id = 'disposable'
+menu = 'disposable_item'
+group = 'recipes'
+order = 89
+icon = 'ticket'
+summary = 'Shoot a roll of 12 to 72 exposures before playback unlocks.'
+[[feature.controls]]
+menu = 'disposable_roll_item'
+choices = ['OFF', '12', '24', '27', '36', '72']
+[[feature.controls]]
+menu = 'disposable_recipe_item'
+choices = ['NONE', 'C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7']
+[[feature.controls]]
+menu = 'disposable_item'
+actions = ['START NEW ROLL', 'RESUME ROLL', 'END ROLL & RESET']
+[[feature.controls]]
+menu = 'disposable_wind_item'
+choices = ['OFF', 'ON']
+
+[[card]]
+menu = 'disposable_roll_item'
+summary = 'Choose the size of the next roll. While a roll is in progress the shooting display counts the exposures left, and PLAYBACK stays locked until the last one. OFF ends a roll in progress when the menu is closed.'
+
+[[card]]
+menu = 'disposable_recipe_item'
+summary = 'Keep one recipe selected for the whole roll: the camera selects it again at power on and whenever another recipe is chosen while shooting is idle.'
+
+[[card]]
+menu = 'disposable_start_item'
+summary = 'Begin a roll of the chosen size, 24 exposures with ROLL OFF, with the chosen recipe. The last picture ends the roll: playback unlocks and ROLL COMPLETE shows.'
+
+[[card]]
+menu = 'disposable_resume_item'
+summary = 'Run a paused roll again. Hold DISP/BACK on the shooting display to pause a roll: the camera works as usual and the roll keeps its count.'
+
+[[card]]
+menu = 'disposable_end_item'
+summary = 'End the roll in progress, after a confirmation. The pictures taken stay on the SD card.'
+
+[[card]]
+menu = 'disposable_wind_item'
+summary = 'Wind the film on after each picture: turn the rear command dial three clicks before the next one. One press takes one picture.'

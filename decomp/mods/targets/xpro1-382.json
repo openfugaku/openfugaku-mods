@@ -1,0 +1,42 @@
+{
+  "name": "xpro1-382",
+  "firmware": "xpro1-382",
+  "firmware_sha256": "709e26f6dd77e922660010628fb20937b269be871b188b8810eb2cb4d5d33236",
+  "unit": "main",
+  "cpu": "exrpro-mods",
+  "backend": "exrpro",
+  "settings_processor": "exrpro",
+  "stock_units": [
+    "main"
+  ],
+  "symbol_map": "firmware/x-pro1/3.82/facts.json",
+  "layout_map": "firmware/x-pro1/3.82/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0xdef000",
+      "size": "0x1fc80",
+      "status": "reviewed"
+    }
+  ],
+  "exrpro_mods": [
+    {
+      "name": "aspect-ratio-exrpro",
+      "directory": "decomp/mods/lib/stock-settings/exrpro/image-size",
+      "sources": [
+        "image_size_hooks.c",
+        "xpro1-382/image_size.c"
+      ],
+      "required_symbols": [
+        "ui_setting_current_value"
+      ],
+      "linker_script": "image_size.ld.in",
+      "hook_sites": "image-size"
+    }
+  ],
+  "region": null,
+  "bss_clears": [],
+  "uncached_alias": "0x40000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "generated_by": "tools/emulator/xpro1 strict cold-boot memory observation (EXR Processor Pro has no sibling generator; region hand-qualified from the native boot)"
+}

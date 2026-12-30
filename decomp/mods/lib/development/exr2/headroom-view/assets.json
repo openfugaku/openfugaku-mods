@@ -1,0 +1,5 @@
+{
+  "prefix": "fm_headroom",
+  "backends": ["arm32"],
+  "generate": [{"script": "generate.py", "ninja_plan": "asset_inputs.py"}]
+}

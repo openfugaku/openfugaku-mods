@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "The image-combination engine: a weighted sum of pictures, or one picture blended into another under a mask, without the CPU.",
+  "prefix": "FM_ImageCombination",
+  "flags": "-std=gnu99 -ffreestanding"
+}

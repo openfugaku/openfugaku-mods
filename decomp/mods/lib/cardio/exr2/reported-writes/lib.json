@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Nothing to count: this stock returns the error of a write the SD card refused",
+  "flags": "-Os"
+}

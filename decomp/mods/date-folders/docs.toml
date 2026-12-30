@@ -1,0 +1,21 @@
+manual_page = 'sd-card-folders-and-names'
+
+[[feature]]
+id = 'date_folders'
+menu = 'date_folders_item'
+group = 'system'
+order = 70
+icon = 'folder'
+summary = "Keep each day's pictures in their own folder, named after the date."
+
+[[card]]
+menu = 'date_folders_item'
+summary = "Keep each day's pictures in their own folder, named after the date."
+[card.choices]
+'ON' = 'Each day starts a new folder, such as 101_1022 for October 22.'
+'OFF' = 'Pictures are stored in folders as on an unmodified camera.'
+
+[[manual_row]]
+path = ['SET-UP', 'SAVE DATA SET-UP']
+page = 'sd-card-folders-and-names'
+summary = "Choose how the camera stores files on the SD card."

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "nand_configuration": {
+    "xt1-552": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "5b6635b28e7eccec0081df6c40faa59350ab0b22c965ae19f8c47fb506ba40f1"
+    }
+  },
+  "basis": "No camera capture holds this body's configuration words. The stock firmware loads its configuration from NAND byte 0xe0000 of the NAND base the graph presents (the registry DAT payload at byte 0xe025c, inverted). The declared bytes are the update image's configuration image, checked by SHA-256; they are update-image values, not a measured unit calibration."
+}

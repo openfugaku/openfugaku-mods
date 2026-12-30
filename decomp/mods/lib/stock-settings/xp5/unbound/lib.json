@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock settings platform part with no setting bound: every operation is unsupported, so images that carry the stock-settings types link.",
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

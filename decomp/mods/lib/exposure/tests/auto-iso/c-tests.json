@@ -1,0 +1,7 @@
+{
+  "auto-iso-xpp": {
+    "sources": ["../../xpp/auto-iso/auto_iso.c", "xpp_check.c"],
+    "includes": ["include", "../../include", "../../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

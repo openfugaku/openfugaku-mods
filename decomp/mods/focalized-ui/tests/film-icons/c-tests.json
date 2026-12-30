@@ -1,0 +1,25 @@
+{
+  "film_icons": {
+    "sources": [
+      "film_icons_check.c"
+    ],
+    "includes": [
+      "host",
+      "../..",
+      "../../../lib/focal/xpp-menu-model/include",
+      "../../../lib/glyphs/include",
+      "../../../lib/lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-DA7_CARD_TARGET=1",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-attributes",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  }
+}

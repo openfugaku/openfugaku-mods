@@ -1,0 +1,7 @@
+{
+  "description": "Build-generated FujiMod identity (version, commit, date, body, firmware, mods) for targets without the fujimod overlay mod.",
+  "layer": "pure",
+  "tests": [
+    "tests/test_build_info.py"
+  ]
+}

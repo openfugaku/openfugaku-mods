@@ -1,0 +1,624 @@
+{
+ "format_version": 1,
+ "firmware_id": "xe2s-111",
+ "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "controls": {
+  "exposure_compensation_dial": {
+   "input": "exposure_dial",
+   "start": "KEY_EXP_DIAL_M3",
+   "notches": {
+    "KEY_EXP_DIAL_P3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 18,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P8_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 17,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P7_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 16,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P2": {
+     "written": {
+      "UI_SETP_EXPOSURE": 15,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P5_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 14,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P4_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 13,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P1": {
+     "written": {
+      "UI_SETP_EXPOSURE": 12,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P2_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 11,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_P1_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 10,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_0": {
+     "written": {
+      "UI_SETP_EXPOSURE": 9,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M1_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 8,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M2_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 7,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M1": {
+     "written": {
+      "UI_SETP_EXPOSURE": 6,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M4_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 5,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M5_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 4,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M2": {
+     "written": {
+      "UI_SETP_EXPOSURE": 3,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M7_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 2,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M8_3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 1,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    },
+    "KEY_EXP_DIAL_M3": {
+     "written": {
+      "UI_SETP_EXPOSURE": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_EXPOSURE"
+     ],
+     "applied_values": {
+      "UI_SETP_EXPOSURE": 0
+     }
+    }
+   }
+  },
+  "focus_mode_selector": {
+   "input": "focus_mode_selector",
+   "start": "KEY_FOCUS_MF",
+   "notches": {
+    "KEY_FOCUS_AF": {
+     "written": {
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 3
+     }
+    },
+    "KEY_FOCUS_CAF": {
+     "written": {
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 0
+     }
+    },
+    "KEY_FOCUS_MF": {
+     "written": {
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_FOCUS"
+     ],
+     "applied_values": {
+      "UI_SETP_FOCUS": 5
+     }
+    }
+   }
+  },
+  "shutter_speed_dial": {
+   "input": "shutter_dial",
+   "start": "KEY_SHUTTER_DIAL_B",
+   "notches": {
+    "KEY_SHUTTER_DIAL_A": {
+     "written": {
+      "UI_SETP_PSHIFT": 127,
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [],
+     "applied_values": {}
+    },
+    "KEY_SHUTTER_DIAL_1_4000": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_PSHIFT": 127,
+      "UI_SETP_DIGIZOOM_STATUS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [],
+     "applied_values": {}
+    },
+    "KEY_SHUTTER_DIAL_1_2000": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 51,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 66
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_1000": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 48,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 63
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_500": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 45,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 60
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_250": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 42,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 57
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_180": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 40,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 54
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_125": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 38,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 52
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_60": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 35,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 50
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_30": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 32,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 47
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_15": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 28,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 44
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_8": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 25,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 40
+     }
+    },
+    "KEY_SHUTTER_DIAL_1_4": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 22,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 37
+     }
+    },
+    "KEY_SHUTTER_DIAL_T": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 13,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 34
+     }
+    },
+    "KEY_SHUTTER_DIAL_B": {
+     "written": {
+      "UI_SETP_SHUTTER_STEP": 452984831,
+      "UI_SETP_SHUTTER_SPEED_M": 0,
+      "UI_SETP_DIGIZOOM_POS": 0,
+      "UI_SETP_FNUMBER_STEP_A": 0,
+      "UI_SETP_FNUMBER_STEP_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_M": 0,
+      "UI_SETP_KEEP_OPTZOOM_POS_A": 0
+     },
+     "applied": [
+      "UI_SETP_SHUTTER_SPEED"
+     ],
+     "applied_values": {
+      "UI_SETP_SHUTTER_SPEED": 25
+     }
+    }
+   }
+  }
+ },
+ "assignment_settings": {}
+}

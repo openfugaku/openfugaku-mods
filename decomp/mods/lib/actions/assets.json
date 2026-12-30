@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_actions",
+  "generate": [{"script": "generate.py", "target": true, "selection": "declarations", "compile_context": "declarations"}]
+}

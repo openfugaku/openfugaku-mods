@@ -1,0 +1,5 @@
+{
+  "name": "xe5-card-loader-staged",
+  "description": "Install the X-E5 1.12 mod bundle from the copy the SD boot v2 loader staged in DRAM, without a wait; the SD card after the wait when that copy does not check",
+  "flags": "-mgeneral-regs-only -Oz"
+}

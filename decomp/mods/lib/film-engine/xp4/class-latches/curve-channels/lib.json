@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Tone curves where film_curve_channel_build fills the three channels, and the film's rows read on stock's ordinary path",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

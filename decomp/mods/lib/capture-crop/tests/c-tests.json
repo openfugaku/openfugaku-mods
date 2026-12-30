@@ -1,0 +1,49 @@
+{
+  "preview_margins": {
+    "sources": ["preview_check.c", "../preview.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  },
+  "reduce_rows": {
+    "sources": ["reduce_rows_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O2", "-Wall", "-Wextra", "-Werror"]
+  },
+  "window": {
+    "sources": ["window_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O2", "-Wall", "-Wextra", "-Werror"]
+  },
+  "geometry": {
+    "sources": [
+      "geometry_check.c",
+      "../geometry.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "composition": {
+    "sources": [
+      "composition_check.c",
+      "../composition.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "preview_retry": {
+    "sources": [
+      "preview_retry_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "chain": {
+    "sources": [
+      "../fm_still_passes.c",
+      "../host/synthetic_picture.c",
+      "chain_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pthread"
+    ],
+    "libraries": [
+      "pthread"
+    ],
+    "includes": [
+      "../host/include"
+    ]
+  },
+  "exr2_chain": {
+    "sources": [
+      "../fm_still_passes.c",
+      "../exr2/picture.c",
+      "exr2_fixture.c",
+      "chain_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-DFM_STILL_TEST_EXR2",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pthread"
+    ],
+    "libraries": [
+      "pthread"
+    ],
+    "includes": [
+      "../host/include"
+    ]
+  },
+  "exr2_split": {
+    "sources": [
+      "../fm_still_passes.c",
+      "../exr2/picture.c",
+      "exr2_split_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "includes": [
+      "../host/include"
+    ]
+  },
+  "xpp_chain": {
+    "sources": [
+      "../fm_still_passes.c",
+      "../xpp/picture.c",
+      "xpp_fixture.c",
+      "chain_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "includes": [
+      "../../look-order/include",
+      "../host/include",
+      "../xpp/include"
+    ]
+  },
+  "xp5_dispatch": {
+    "includes": [
+      "../include",
+      "../../event/include",
+      "../../picture-shape/include",
+      "../host/include"
+    ],
+    "sources": [
+      "../fm_still_passes.c",
+      "../xp5/dispatch.c",
+      "../xp5/film.c",
+      "xp5_dispatch_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "feature": {
+    "sources": [
+      "../fm_still_passes.c",
+      "../host/synthetic_picture.c",
+      "feature_check.c"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pthread"
+    ],
+    "libraries": [
+      "pthread"
+    ],
+    "includes": [
+      "../host/include"
+    ]
+  },
+  "light_tables": {
+    "sources": [
+      "light_tables_check.c"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

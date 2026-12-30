@@ -1,0 +1,28 @@
+{
+  "description": "CPU film grain on the still plane, the X100VI's: SMALL and LARGE from a 256 x 256 store of its law in spare memory, read in 128 x 128 regions; rows on both cores through lib/still-passes, kernel-timer timing and a status stamp.",
+  "sources": [
+    "exr2/grain.c",
+    "store.c",
+    "taps.c",
+    "exr2/grain_row.S",
+    "plane.c",
+    "status.c"
+  ],
+  "libs": [
+    "spare-memory",
+    "caches",
+    "core1-job",
+    "core1-caches",
+    "libc"
+  ],
+  "target_fields": [
+    "still_timer_reload",
+    "grain_large_taps",
+    "uncached_alias"
+  ],
+  "flags": "-O2",
+  "symbols": [
+    "kernel_timer_current",
+    "diagnostic_trace_tick_register"
+  ]
+}

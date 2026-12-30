@@ -1,0 +1,8 @@
+{
+  "description": "Portable MY MENU profiles, lossless named document, and computed menu-tree page.",
+  "layer": "feature",
+  "tests": [
+    "tests/test_core.py"
+  ],
+  "flags": "-Os -std=gnu99"
+}

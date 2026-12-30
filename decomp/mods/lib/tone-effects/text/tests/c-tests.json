@@ -1,0 +1,7 @@
+{
+  "text": {
+    "sources": ["tone_text_test.c", "../tone_text.c"],
+    "includes": ["../include", "../../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

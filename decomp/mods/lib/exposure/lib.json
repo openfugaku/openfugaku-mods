@@ -1,0 +1,11 @@
+{
+  "layer": "interface",
+  "description": "Control exposure decisions, including automatic shutter limits and the aperture used for metering.",
+  "flags": "-std=gnu99 -Os",
+  "prefix": "FM_Exposure",
+  "events": [
+    "FM_MovieShutterMissed",
+    "FM_MovieShutterQuery"
+  ],
+  "tests": ["tests/test_reported_aperture.py"]
+}

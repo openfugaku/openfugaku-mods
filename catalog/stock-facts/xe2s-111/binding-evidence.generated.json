@@ -1,0 +1,1878 @@
+{
+ "schema": 1,
+ "firmware": "xe2s-111",
+ "rows": [
+  {
+   "name": "adjustment_dispatch_output_banks",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12c43a8"
+  },
+  {
+   "name": "adjustment_external_buffer_address",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12e1c38"
+  },
+  {
+   "name": "adjustment_initialize_output_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x131b33c"
+  },
+  {
+   "name": "codec_process_exif",
+   "verdict": "confirmed",
+   "other_unit": "overlay4a",
+   "other_address": "0x1ceaa94"
+  },
+  {
+   "name": "cpu_process_entry",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x93dca4"
+  },
+  {
+   "name": "dcf_stop_channel2",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1223044"
+  },
+  {
+   "name": "dcf_transition_state1_to2",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1221594"
+  },
+  {
+   "name": "dcf_transition_state2_to1",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12215f4"
+  },
+  {
+   "name": "dcfu_complete_rectangle_output",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1224058"
+  },
+  {
+   "name": "dcfu_import_scan_configuration",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x122629c"
+  },
+  {
+   "name": "dcfu_import_scan_record",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1226758"
+  },
+  {
+   "name": "dcfu_initialize_profile_operation",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1224b6c"
+  },
+  {
+   "name": "dcfu_start_rectangle_channels",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1222bd0"
+  },
+  {
+   "name": "dcfu_stop_profile_channels",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1224970"
+  },
+  {
+   "name": "dcfu_update_rectangle_channels",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1222e70"
+  },
+  {
+   "name": "display_configure_mode_candidate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x974fec"
+  },
+  {
+   "name": "display_save_context",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x96ddd8"
+  },
+  {
+   "name": "display_schedule_request",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x96bc74"
+  },
+  {
+   "name": "display_write_selected_quad",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x975ab0"
+  },
+  {
+   "name": "exif_parse_tiff_directory",
+   "verdict": "confirmed",
+   "other_unit": "overlay4a",
+   "other_address": "0x1ce36d0"
+  },
+  {
+   "name": "exif_write_makernote",
+   "verdict": "confirmed",
+   "other_unit": "overlay4a",
+   "other_address": "0x1ce19c8"
+  },
+  {
+   "name": "finder_close_route_avout",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1033618"
+  },
+  {
+   "name": "fs_query_directory_path",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9aa4c4"
+  },
+  {
+   "name": "gles_active_texture",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe1c8"
+  },
+  {
+   "name": "gles_bind_buffer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe260"
+  },
+  {
+   "name": "gles_bind_framebuffer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc1020"
+  },
+  {
+   "name": "gles_bind_texture",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe2b0"
+  },
+  {
+   "name": "gles_blend_func_separate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc0774"
+  },
+  {
+   "name": "gles_buffer_data",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe360"
+  },
+  {
+   "name": "gles_buffer_sub_data",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe3c8"
+  },
+  {
+   "name": "gles_check_framebuffer_status",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc1110"
+  },
+  {
+   "name": "gles_clear",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe430"
+  },
+  {
+   "name": "gles_clear_color_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbd4a8"
+  },
+  {
+   "name": "gles_client_active_texture",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe570"
+  },
+  {
+   "name": "gles_color_mask",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe6d8"
+  },
+  {
+   "name": "gles_color_pointer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe740"
+  },
+  {
+   "name": "gles_copy_tex_sub_image2d",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe948"
+  },
+  {
+   "name": "gles_cull_face",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe9d0"
+  },
+  {
+   "name": "gles_delete_buffers",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbea18"
+  },
+  {
+   "name": "gles_delete_framebuffers",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc1070"
+  },
+  {
+   "name": "gles_delete_textures",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbea68"
+  },
+  {
+   "name": "gles_depth_function",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbeab8"
+  },
+  {
+   "name": "gles_depth_mask",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbeb00"
+  },
+  {
+   "name": "gles_disable",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbeb98"
+  },
+  {
+   "name": "gles_disable_client_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbebe4"
+  },
+  {
+   "name": "gles_draw_arrays",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbec30"
+  },
+  {
+   "name": "gles_draw_elements",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbec88"
+  },
+  {
+   "name": "gles_enable",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbecf0"
+  },
+  {
+   "name": "gles_enable_client_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbed3c"
+  },
+  {
+   "name": "gles_finish",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbed88"
+  },
+  {
+   "name": "gles_framebuffer_texture2d",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc11d4"
+  },
+  {
+   "name": "gles_front_face",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbeeb0"
+  },
+  {
+   "name": "gles_gen_buffers",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbf068"
+  },
+  {
+   "name": "gles_gen_framebuffers",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc10c0"
+  },
+  {
+   "name": "gles_gen_textures",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbf0b8"
+  },
+  {
+   "name": "gles_get_integer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbf1ac"
+  },
+  {
+   "name": "gles_light_float_vector",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbda90"
+  },
+  {
+   "name": "gles_light_model_vector",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbd9e0"
+  },
+  {
+   "name": "gles_load_identity",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbf7c4"
+  },
+  {
+   "name": "gles_load_matrix_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbdb30"
+  },
+  {
+   "name": "gles_material_float_vector",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbdbd8"
+  },
+  {
+   "name": "gles_material_scalar",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbdb78"
+  },
+  {
+   "name": "gles_matrix_mode",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbf94c"
+  },
+  {
+   "name": "gles_normal_pointer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbfaa4"
+  },
+  {
+   "name": "gles_ortho_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbdd60"
+  },
+  {
+   "name": "gles_pixel_store",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbfb74"
+  },
+  {
+   "name": "gles_scale_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbdf80"
+  },
+  {
+   "name": "gles_scissor",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbff64"
+  },
+  {
+   "name": "gles_shade_model",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbffcc"
+  },
+  {
+   "name": "gles_tex_coord_pointer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc010c"
+  },
+  {
+   "name": "gles_tex_env_integer_scalar",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc0174"
+  },
+  {
+   "name": "gles_tex_image2d",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc02fc"
+  },
+  {
+   "name": "gles_tex_parameter_integer_scalar",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc038c"
+  },
+  {
+   "name": "gles_tex_sub_image2d",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc0514"
+  },
+  {
+   "name": "gles_translate_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbbe170"
+  },
+  {
+   "name": "gles_vertex_pointer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc05fc"
+  },
+  {
+   "name": "gles_viewport",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbc0664"
+  },
+  {
+   "name": "graphics_allocate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbede38"
+  },
+  {
+   "name": "graphics_free",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbede28"
+  },
+  {
+   "name": "graphics_map_physical_address",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbee7d0"
+  },
+  {
+   "name": "image_crop_wait",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10f58b8"
+  },
+  {
+   "name": "image_geometry_wait",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10f5d14"
+  },
+  {
+   "name": "kernel_change_task_priority",
+   "verdict": "confirmed",
+   "other_unit": "kernel0",
+   "other_address": "0x458f4"
+  },
+  {
+   "name": "kernel_sleep_task",
+   "verdict": "confirmed",
+   "other_unit": "kernel0",
+   "other_address": "0x45d9c"
+  },
+  {
+   "name": "kernel_timed_sleep_task",
+   "verdict": "confirmed",
+   "other_unit": "kernel0",
+   "other_address": "0x45f1c"
+  },
+  {
+   "name": "key_initialize_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x93fef4"
+  },
+  {
+   "name": "key_scan_prepare",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x940f54"
+  },
+  {
+   "name": "metadata_prepare_tables",
+   "verdict": "confirmed",
+   "other_unit": "overlay4a",
+   "other_address": "0x1cf5480"
+  },
+  {
+   "name": "nand_write_blocks",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9c58c4"
+  },
+  {
+   "name": "netx_allocate_heap_bytes",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1f037f4"
+  },
+  {
+   "name": "operation_start_preview_stage_4003",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x13571e4"
+  },
+  {
+   "name": "ov48_descriptor_setting_enabled",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a41f38"
+  },
+  {
+   "name": "ov48_draw_option_panel_01aff014",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b208c4"
+  },
+  {
+   "name": "ov48_draw_option_panel_01aff3c4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b20c80"
+  },
+  {
+   "name": "ov48_draw_option_panel_01b00600",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b21eec"
+  },
+  {
+   "name": "ov48_draw_option_panel_01b00808",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b220f4"
+  },
+  {
+   "name": "ov48_draw_option_panel_01b009cc",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b222b8"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01a23be8",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a44f9c"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01a869d0",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1aa8418"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01a88c2c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1aaa674"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01a8b4cc",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1aacf14"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01aab97c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1acd230"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01aae384",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1acfc38"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ab13d4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1ad2c88"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ab3dd8",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1ad568c"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ab680c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1ad80c0"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ab988c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1adb140"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01abc2c4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1addb78"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ac1114",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1ae29c8"
+  },
+  {
+   "name": "ov48_draw_state_sprites_01ac65a4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1ae7e58"
+  },
+  {
+   "name": "ov48_draw_status_panel_01b04024",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b257d0"
+  },
+  {
+   "name": "ov48_draw_status_panel_01b0915c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b2a910"
+  },
+  {
+   "name": "ov48b_configure_font",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b5f718"
+  },
+  {
+   "name": "ov48b_context2_draw",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b55074"
+  },
+  {
+   "name": "ov48b_context2_draw_variant2",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b55268"
+  },
+  {
+   "name": "ov48b_context2_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b5541c"
+  },
+  {
+   "name": "ov48b_context_variants_draw_variant2",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4eaa4"
+  },
+  {
+   "name": "ov48b_context_variants_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4f260"
+  },
+  {
+   "name": "ov48b_draw_descriptor_selection",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b2db10"
+  },
+  {
+   "name": "ov48b_selection_variants_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4b948"
+  },
+  {
+   "name": "ov48b_selection_variants_draw_variant4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4ba88"
+  },
+  {
+   "name": "ov48b_state18_variants_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b540ac"
+  },
+  {
+   "name": "ov48b_state18_variants_draw_variant4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b54280"
+  },
+  {
+   "name": "ov48b_state18_variants_draw_variant5",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b54414"
+  },
+  {
+   "name": "ov48b_state31_variants_draw_variant4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b48818"
+  },
+  {
+   "name": "ov48b_state31_variants_draw_variant5",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b48a44"
+  },
+  {
+   "name": "ov48b_state31_variants_draw_variant6",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b48c30"
+  },
+  {
+   "name": "ov48b_state_switch_draw",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4f934"
+  },
+  {
+   "name": "ov48b_state_switch_variants_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b51bdc"
+  },
+  {
+   "name": "ov48b_state_switch_variants_draw_variant4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b51e5c"
+  },
+  {
+   "name": "ov48b_states33_to37_draw_variant3",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4d960"
+  },
+  {
+   "name": "ov48b_states33_to37_draw_variant5",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b4dd10"
+  },
+  {
+   "name": "ov48b_unconditional_wide_draw",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b5209c"
+  },
+  {
+   "name": "ov48b_update_bitmap_object",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1b5d240"
+  },
+  {
+   "name": "overlay_begin_grid_notice",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a16840"
+  },
+  {
+   "name": "overlay_draw_alternate_query",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a2d828"
+  },
+  {
+   "name": "overlay_draw_button_assignment_panel",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a26204"
+  },
+  {
+   "name": "overlay_draw_button_assignment_preview",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a27264"
+  },
+  {
+   "name": "overlay_draw_category_choice_panel",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0bf74"
+  },
+  {
+   "name": "overlay_draw_choice_panel",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a2548c"
+  },
+  {
+   "name": "overlay_draw_choice_resolution_footer",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a1b890"
+  },
+  {
+   "name": "overlay_draw_choice_tree_background",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a283a0"
+  },
+  {
+   "name": "overlay_draw_count_picker",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a08fe4"
+  },
+  {
+   "name": "overlay_draw_date_editor",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a07a90"
+  },
+  {
+   "name": "overlay_draw_grid_border",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a18b3c"
+  },
+  {
+   "name": "overlay_draw_nickname_keyboard",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a342ec"
+  },
+  {
+   "name": "overlay_draw_password_keyboard",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a34a90"
+  },
+  {
+   "name": "overlay_draw_preset_catalog",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a099a8"
+  },
+  {
+   "name": "overlay_draw_profile_choice_panel",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a28854"
+  },
+  {
+   "name": "overlay_draw_resolution_duration_footer",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a1b560"
+  },
+  {
+   "name": "overlay_draw_selection_range_marker",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a18b3c"
+  },
+  {
+   "name": "overlay_draw_selection_tree",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a1e3e8"
+  },
+  {
+   "name": "overlay_draw_time_offset_editor",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0c180"
+  },
+  {
+   "name": "overlay_draw_value_list_panel",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a2408c"
+  },
+  {
+   "name": "overlay_draw_zone_date",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a07194"
+  },
+  {
+   "name": "overlay_menu_option170_matches_when_not_mode4",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a39414"
+  },
+  {
+   "name": "overlay_render_event_view",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x19f53e4"
+  },
+  {
+   "name": "overlay_render_menu_panel_item_with_event_frame",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0a090"
+  },
+  {
+   "name": "overlay_render_secondary_message_914",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0d468"
+  },
+  {
+   "name": "overlay_render_secondary_message_915",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0d354"
+  },
+  {
+   "name": "overlay_render_title_87d_with_setting_marker",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a0f7c8"
+  },
+  {
+   "name": "overlay_resolve_event_alias",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x19f5094"
+  },
+  {
+   "name": "overlay_setting_pair_label",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a3a51c"
+  },
+  {
+   "name": "overlay_setting_value_with_overrides",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a3564c"
+  },
+  {
+   "name": "playback_dispatch_machine3_events",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d2b5b8"
+  },
+  {
+   "name": "playback_dispatch_machine6_events",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d2bb60"
+  },
+  {
+   "name": "playback_dispatch_media_effect_message",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d3436c"
+  },
+  {
+   "name": "playback_display_convert_properties",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d6dd94"
+  },
+  {
+   "name": "playback_initialize_media_payload_tags",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d4cfa0"
+  },
+  {
+   "name": "playback_post_event_140f",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d357dc"
+  },
+  {
+   "name": "playback_prepare_image_warp",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d3b7b8"
+  },
+  {
+   "name": "playback_stream_configure_jpeg",
+   "verdict": "confirmed",
+   "other_unit": "overlay4b",
+   "other_address": "0x1d581f4"
+  },
+  {
+   "name": "profile_configure_secondary_operations",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x124498c"
+  },
+  {
+   "name": "rec_process_stage_68",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11e6504"
+  },
+  {
+   "name": "rec_stage_compress_capture",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11e9138"
+  },
+  {
+   "name": "record_apply_calibration_overlays",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x119a4d8"
+  },
+  {
+   "name": "record_apply_capture_dimensions",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1195c98"
+  },
+  {
+   "name": "record_apply_display_buffer_transition",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1170dd4"
+  },
+  {
+   "name": "record_background_open_object",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11e1940"
+  },
+  {
+   "name": "record_background_plane_matches_geometry",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11e1718"
+  },
+  {
+   "name": "record_background_render_tracker",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11deff0"
+  },
+  {
+   "name": "record_current_open_reserve_resource",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11c262c"
+  },
+  {
+   "name": "record_current_prepare_capture_operation",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11cce18"
+  },
+  {
+   "name": "record_current_process_planes",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11aafb8"
+  },
+  {
+   "name": "record_current_release_capture_processing",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11be29c"
+  },
+  {
+   "name": "record_current_release_selected_capture_resources",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11b733c"
+  },
+  {
+   "name": "record_current_resize_planes",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11ab794"
+  },
+  {
+   "name": "record_current_teardown_selected_capture",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11b7a3c"
+  },
+  {
+   "name": "record_current_update_operation_transition",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11d5bb8"
+  },
+  {
+   "name": "record_display_buffer_path_A",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1171038"
+  },
+  {
+   "name": "record_display_buffer_path_B",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11709a0"
+  },
+  {
+   "name": "record_import_scan_stage_configuration",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x119bf34"
+  },
+  {
+   "name": "record_parameter6_select_states5_0_2",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1252514"
+  },
+  {
+   "name": "record_parameter6_select_states5_0_3",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1252578"
+  },
+  {
+   "name": "record_post_notification",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11621b4"
+  },
+  {
+   "name": "record_prepare_capture_compression",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1197360"
+  },
+  {
+   "name": "record_prepare_capture_mode_defaults",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1168f08"
+  },
+  {
+   "name": "record_prepare_capture_output_dimensions",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x119657c"
+  },
+  {
+   "name": "record_prepare_capture_output_request",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1196924"
+  },
+  {
+   "name": "record_prepare_capture_plane_dimensions",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11921a4"
+  },
+  {
+   "name": "record_prepare_capture_planes",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11931e8"
+  },
+  {
+   "name": "record_prepare_direct_capture_compression",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11979b8"
+  },
+  {
+   "name": "record_process_capture_dimensions",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11944c8"
+  },
+  {
+   "name": "record_process_capture_output",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1196054"
+  },
+  {
+   "name": "record_process_capture_triplets",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1199d94"
+  },
+  {
+   "name": "record_publish_capture_file_bank",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1195618"
+  },
+  {
+   "name": "record_publish_scan_configuration",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x119c820"
+  },
+  {
+   "name": "record_route_memory_message",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1185bf0"
+  },
+  {
+   "name": "record_select_capture_handles",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x116e8d0"
+  },
+  {
+   "name": "record_store_debug_slant_metadata",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x119f884"
+  },
+  {
+   "name": "record_submit_capture_output",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11966f4"
+  },
+  {
+   "name": "record_submit_saved_display_buffer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1170cac"
+  },
+  {
+   "name": "record_update_configuration_parameters",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x11774a4"
+  },
+  {
+   "name": "render_stage_frame",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x980a90"
+  },
+  {
+   "name": "s53c_raw_begin",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x123e308"
+  },
+  {
+   "name": "s53c_send_channel_mode_command",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x123bb68"
+  },
+  {
+   "name": "s53cx_payload_begin_mapper",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x125a948"
+  },
+  {
+   "name": "s54_apply_s1_contrast_measurement",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1271a6c"
+  },
+  {
+   "name": "s54_build_display_selection_packet",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1273170"
+  },
+  {
+   "name": "s54_commit_s1_focus_result",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x126f598"
+  },
+  {
+   "name": "s54_configure_auxiliary_profile_mode",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x128d7d0"
+  },
+  {
+   "name": "s54_initialize_s1_pdaf_limits_and_tolerances",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12758fc"
+  },
+  {
+   "name": "s54_prepare_s1_contrast_scan_plan",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1274acc"
+  },
+  {
+   "name": "s54_prepare_s1_hybrid_exposure_parameters",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12785a4"
+  },
+  {
+   "name": "s54_prepare_s1_pdaf_eligibility",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1270958"
+  },
+  {
+   "name": "s54_prepare_selection_pipeline_snapshot",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12888b0"
+  },
+  {
+   "name": "s54_publish_s1_contrast_focus_result",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12741c8"
+  },
+  {
+   "name": "s54_publish_s1_sweep_trajectory",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1272960"
+  },
+  {
+   "name": "s54_s1_contrast_scan_should_stop",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1272c98"
+  },
+  {
+   "name": "s54_start_s1_pdaf_target_drive",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12775f4"
+  },
+  {
+   "name": "s54u_adjust_scene_report",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12be5a4"
+  },
+  {
+   "name": "scan_compute_paired_coefficients",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10bd3d8"
+  },
+  {
+   "name": "service_read_status_code",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9591c8"
+  },
+  {
+   "name": "storage_submit_name",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9a522c"
+  },
+  {
+   "name": "storage_submit_path_pair",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9a4fbc"
+  },
+  {
+   "name": "syscont_register_mode3_callback",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x120f1c0"
+  },
+  {
+   "name": "ui_apply_available_dynamic_range",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90ea00"
+  },
+  {
+   "name": "ui_apply_available_fsim",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90ead0"
+  },
+  {
+   "name": "ui_apply_available_iso_and_limits",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90ebd8"
+  },
+  {
+   "name": "ui_apply_available_photometry",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90f0f8"
+  },
+  {
+   "name": "ui_apply_available_self_timer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x907834"
+  },
+  {
+   "name": "ui_apply_record_mode_settings",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x910794"
+  },
+  {
+   "name": "ui_apply_record_profile_mode",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10a4974"
+  },
+  {
+   "name": "ui_apply_selected_display_adjustment",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x109cc8c"
+  },
+  {
+   "name": "ui_backup_load_three_images",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8b63f0"
+  },
+  {
+   "name": "ui_calculate_mode_dependent_delay_value",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8f9ac0"
+  },
+  {
+   "name": "ui_clear_location_and_wifi_backup_settings",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10886dc"
+  },
+  {
+   "name": "ui_compute_function_lock_override",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x909b4c"
+  },
+  {
+   "name": "ui_compute_interval_seconds_from_settings",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x913f88"
+  },
+  {
+   "name": "ui_dispatch_menu_cursor_and_save_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10a40c0"
+  },
+  {
+   "name": "ui_enqueue_priority_record_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10923c8"
+  },
+  {
+   "name": "ui_get_record_capture_transition_policy",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1077db0"
+  },
+  {
+   "name": "ui_handle_record_policy0_transition_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x106dcb8"
+  },
+  {
+   "name": "ui_input_select_backup",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x901c50"
+  },
+  {
+   "name": "ui_machine_24_action_14",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfb9708"
+  },
+  {
+   "name": "ui_machine_24_action_16",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfb9770"
+  },
+  {
+   "name": "ui_menu_cursor_move",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xf81d3c"
+  },
+  {
+   "name": "ui_menu_cursor_move_by_page",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xf82084"
+  },
+  {
+   "name": "ui_menu_rebuild_visible_rows",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xf82988"
+  },
+  {
+   "name": "ui_menu_update_input_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10aa634"
+  },
+  {
+   "name": "ui_notify_record_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x108f1e8"
+  },
+  {
+   "name": "ui_prepare_record_mode_settings",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x106a1b0"
+  },
+  {
+   "name": "ui_profile_setting_read",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8a402c"
+  },
+  {
+   "name": "ui_profile_setting_write",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8aa27c"
+  },
+  {
+   "name": "ui_query_text_setting_status",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1089f5c"
+  },
+  {
+   "name": "ui_read_available_iso_profile_code",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x911918"
+  },
+  {
+   "name": "ui_rec_s1off_candidate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10690a8"
+  },
+  {
+   "name": "ui_record_avout_dispatch_candidate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xf887d0"
+  },
+  {
+   "name": "ui_record_control_dispatch_candidate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xf99c4c"
+  },
+  {
+   "name": "ui_record_dispatch_loop_candidate",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfad5c4"
+  },
+  {
+   "name": "ui_record_request_2_1f_00fdfa14",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1006a18"
+  },
+  {
+   "name": "ui_record_request_2_1f_00fdfc30",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1006c34"
+  },
+  {
+   "name": "ui_record_setting_profiles_differ",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10a42cc"
+  },
+  {
+   "name": "ui_request_system_beep",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x108f4e0"
+  },
+  {
+   "name": "ui_reset_record_frame_status",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x905f30"
+  },
+  {
+   "name": "ui_restart_timer3_from_settings",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10611d0"
+  },
+  {
+   "name": "ui_select_next_operation_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x108a870"
+  },
+  {
+   "name": "ui_select_record_action_with_setting_override",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90a78c"
+  },
+  {
+   "name": "ui_send_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8fa388"
+  },
+  {
+   "name": "ui_setting_lookup_available",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10aa424"
+  },
+  {
+   "name": "ui_setting_mode_flag_is_set",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8f9344"
+  },
+  {
+   "name": "ui_start_record_direction_refresh_timer",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x106e0b0"
+  },
+  {
+   "name": "ui_state_0030_event_0_state_0_00f93b84",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfb93e8"
+  },
+  {
+   "name": "ui_state_0030_event_f_state_3_00f93f40",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfb97a4"
+  },
+  {
+   "name": "ui_state_00b2_event_0_state_0_01009be0",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x102fae8"
+  },
+  {
+   "name": "ui_submit_record_event",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x108f2d8"
+  },
+  {
+   "name": "ui_super_resolution_zoom_is_available",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x90c934"
+  },
+  {
+   "name": "ui_sys_dsc_sleep",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x105fb70"
+  },
+  {
+   "name": "ui_top_default_state3",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfaf434"
+  },
+  {
+   "name": "ui_translate_setting_value",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x10b4830"
+  },
+  {
+   "name": "ui_u_route_record_gate182_state_word",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xfe264c"
+  },
+  {
+   "name": "ui_update_event_state",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x8f9c80"
+  },
+  {
+   "name": "ui_update_raw_conversion_setting",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1099b48"
+  },
+  {
+   "name": "update_descriptor_pair_01a3f894",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a60c08"
+  },
+  {
+   "name": "update_descriptor_pair_01a40d58",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a620cc"
+  },
+  {
+   "name": "update_descriptor_pair_01a4221c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a63590"
+  },
+  {
+   "name": "update_descriptor_pair_01a4456c",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a658e0"
+  },
+  {
+   "name": "update_descriptor_pair_01a49490",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a6adb0"
+  },
+  {
+   "name": "update_descriptor_pair_01a4a9d0",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a6c2f0"
+  },
+  {
+   "name": "update_descriptor_pair_01a54698",
+   "verdict": "confirmed",
+   "other_unit": "overlay48",
+   "other_address": "0x1a767a4"
+  },
+  {
+   "name": "vgc_client_finish",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5620"
+  },
+  {
+   "name": "vgc_client_get_matrix",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5790"
+  },
+  {
+   "name": "vgc_gaussian_blur",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb9390"
+  },
+  {
+   "name": "vgc_get_float",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5d00"
+  },
+  {
+   "name": "vgc_get_float_vector",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5ef8"
+  },
+  {
+   "name": "vgc_get_image_subdata",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb8574"
+  },
+  {
+   "name": "vgc_get_integer_vector",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5f8c"
+  },
+  {
+   "name": "vgc_get_paint",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb7f90"
+  },
+  {
+   "name": "vgc_get_pixels",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb8f9c"
+  },
+  {
+   "name": "vgc_get_vector_size",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xbb5e50"
+  },
+  {
+   "name": "vglib_gradient_release_forward",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x9846ec"
+  },
+  {
+   "name": "vglib_update_display_surfaces",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x981240"
+  }
+ ]
+}

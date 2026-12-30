@@ -1,0 +1,5 @@
+{
+  "name": "card-redraw-fixture",
+  "description": "Fixture-only value changes and native card redraw requests; no stock settings writes.",
+  "libs": ["event", "menu-custom-set", "menu/card-pages"]
+}

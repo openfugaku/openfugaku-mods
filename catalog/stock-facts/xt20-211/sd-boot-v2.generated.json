@@ -1,0 +1,57 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt20-211",
+ "source_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+ "patch_file": {
+  "name": "FMPATCH.BIN",
+  "capacity": 4182016
+ },
+ "staging": {
+  "address": 16281600,
+  "size": 4182016
+ },
+ "resident_space": {
+  "address": 147456,
+  "size": 57344
+ },
+ "release_record_space": {
+  "address": 209024,
+  "size": 64
+ },
+ "immediate_ranges": [
+  {
+   "address": 45547520,
+   "size": 983040
+  },
+  {
+   "address": 48693248,
+   "size": 3080192
+  }
+ ],
+ "triggers": [
+  {
+   "name": "kernel-handoff",
+   "kind": "once",
+   "address": 380,
+   "word": 3785420803
+  },
+  {
+   "name": "unit6-complete",
+   "kind": "once",
+   "address": 13469172,
+   "word": 3904735728
+  },
+  {
+   "name": "unit7-map",
+   "kind": "range",
+   "address": 13542564,
+   "base_register": 0,
+   "length_register": 1
+  }
+ ],
+ "apply_abi": {
+  "access": 0,
+  "once_base": 0,
+  "once_length": 4294967295
+ }
+}

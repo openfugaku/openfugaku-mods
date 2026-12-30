@@ -1,0 +1,7 @@
+{
+  "stock_screens_xp5_record": {
+    "sources": ["record_check.c"],
+    "includes": ["../xp5", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

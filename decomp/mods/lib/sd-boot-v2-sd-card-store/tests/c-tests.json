@@ -1,0 +1,62 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "open-read": {
+    "sources": [
+      "host/open_read.c",
+      "../store.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "..",
+      "../../cardio/include",
+      "../../tasks/include",
+      "../../sd-boot-v2-store/include",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../sd-boot-v2-documents/include",
+      "../../sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  },
+  "open-read-xpp": {
+    "sources": [
+      "host/open_read.c",
+      "../store.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "..",
+      "../../cardio/include",
+      "../../tasks/include",
+      "../../sd-boot-v2-store/include",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../sd-boot-v2-documents/include",
+      "../../sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers",
+      "-DXPP_TARGET=1"
+    ]
+  }
+}

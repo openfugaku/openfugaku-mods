@@ -1,0 +1,8 @@
+{
+  "name": "mods-active-mark",
+  "layer": "feature",
+  "description": "A small mark in a corner of the shooting display, in the viewfinder and on the rear screen, that says the mods are running; a MODS ACTIVE MARK row switches it off",
+  "feature": {
+    "key": 4187
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "The camera's picture outputs: which is active, what stock shows on them, and adding or substituting our own picture.",
+  "layer": "interface",
+  "events": [
+    "FM_ScreenChanged",
+    "FM_ScreenPresented"
+  ]
+}

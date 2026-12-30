@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "xt2-441",
+  "model": "X-T2",
+  "model_slug": "x-t2",
+  "version": "4.41",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7-A (Cortex-A7)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x-t2/4.41/original/FWUP0010.DAT",
+    "filename": "FWUP0010.DAT",
+    "size": 53543964,
+    "sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t2-441-c11o28bm/FWUP0010.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-t2/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2024-11-28",
+    "outer_type": 4
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0023025c",
+        "dat_offset": "0x23025c",
+        "packed_size": 2135201,
+        "decoded_size": 4584284,
+        "sha256": "992b9f207182cc10ab28e777a44cbcaac6fc15bfad14a977a943819cb0c7433e",
+        "header_word_bits": 32,
+        "base": "0xb51000",
+        "initialized_size": "0x460000",
+        "executable": true
+      },
+      {
+        "name": "stream-0044025c",
+        "dat_offset": "0x44025c",
+        "packed_size": 4013025,
+        "decoded_size": 7168000,
+        "sha256": "303af230324e4ffe536d590b78d0ab4f94d8f8799079e9b96e13b434d7165222",
+        "header_word_bits": 32,
+        "base": "0x13d4000",
+        "initialized_size": "0x6d6000",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x12025c",
+        "base": "0x950000",
+        "size": "0x400",
+        "sha256": "caed32aa3ca8255959e3f657b601813628449414ef9b89b2105878cb9da78a48",
+        "executable": false,
+        "basis": "Section table at flash 0x120000, RAM 0x950000: 9-word rows, then the extended-region table that places section 7. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x13025c",
+        "base": "0x950400",
+        "size": "0x3b700",
+        "sha256": "6e35f861c0dd267962fcbafe307075f77116be049f2669ced7adbf2df8539ab3",
+        "executable": true,
+        "basis": "Section-table row 3: load 0x950400, size 0x3b700, flash 0x130000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1b025c",
+        "base": "0xa50400",
+        "size": "0x3b700",
+        "sha256": "65f4472d39ddc9c152fb7e84b2d8df5f20f0c026cd791d77f169a9b58ad8807f",
+        "executable": true,
+        "basis": "Section-table row 4: load 0xa50400, size 0x3b700, flash 0x1b0000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x127025c",
+        "base": "0x1e0000",
+        "size": "0x41d28c",
+        "sha256": "a04b3c30d1f153e022be6ac1cd1498554d2610254788135b4bc5d51521971c45",
+        "executable": false,
+        "basis": "Section-table row 1: load 0x1e0000, size 0x41d28c, flash 0x1270000, uncompressed. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x183025c",
+        "base": "0x6f0000",
+        "size": "0x90330",
+        "sha256": "1767b5a2896fb32b294c1252b99ac302cb886d71a4c8ae4951114ec45d0af294",
+        "executable": false,
+        "basis": "Section-table row 2: load 0x6f0000, size 0x90330, flash 0x1830000, uncompressed. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-0",
+        "method": "extent",
+        "dat_offset": "0x82025c",
+        "base": "0x24b7000",
+        "size": "0x569000",
+        "sha256": "8f39e2c7d09ab08e1e7e1e44f1d641a1aaf7cb56d81e13a68e17b923658f4614",
+        "executable": true,
+        "basis": "Section-table row 7 (flash 0x820000, uncompressed) placed by the extended-region table: entry 0 (tag 0x50) at RAM 0x24b7000, size 0x569000, at flash 0x820000 + (ram - 0x24b7000). UI/OSD code. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-2",
+        "method": "extent",
+        "dat_offset": "0xd8925c",
+        "base": "0x2a20000",
+        "size": "0x7000",
+        "sha256": "c22e57c09399dfe3534fcd4645db645bb9b67b05930bb93fa93d312a67622e2e",
+        "executable": true,
+        "basis": "Extended-region entry 2 (tag 0x52): RAM 0x2a20000, size 0x7000, flash 0xd89000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      },
+      {
+        "name": "section-7-region-3",
+        "method": "extent",
+        "dat_offset": "0xd9025c",
+        "base": "0x2a27000",
+        "size": "0x233000",
+        "sha256": "ce2359d9d7c9b04b4273db86e07823f9e3244b95ca63308ba64e3d648f3007a9",
+        "executable": true,
+        "basis": "Extended-region entry 3 (tag 0x53): RAM 0x2a27000, size 0x233000, flash 0xd90000. Static mapping from the section and extended-region tables (sd-boot load map); not checked against a camera RAM capture."
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x6025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1bb00",
+        "entry_point": "0x57980",
+        "sha256": "3721aa21d38ef44caefc320e8c251ff4be12e36258e54dc2b3bae1c95f2af03f",
+        "executable": true
+      }
+    ],
+    "flash_dat_bias": "0x25c"
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt2-441"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 32768,
+      "sha256": "632445259ac679bf36281ea3f707b127759e0802bd507ba2b8d5b926492fd59f"
+    },
+    "prefix_of": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+  },
+  "configuration_id": "xt2-441",
+  "walkthrough": {
+    "path": "firmware/x-t2/4.41/walkthrough.generated.json",
+    "sha256": "6f606a6e038d29045be653626fa4282414eb716788c474fc8db88ee6413ab48f"
+  }
+}

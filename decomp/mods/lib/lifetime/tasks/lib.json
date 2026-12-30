@@ -1,0 +1,3 @@
+{
+  "description": "Lends lib/lifetime's holder to the tasks service at boot."
+}

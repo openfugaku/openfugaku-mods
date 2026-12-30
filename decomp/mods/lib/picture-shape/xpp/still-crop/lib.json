@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: a still cropped to the selected proportion as its JPEG is encoded, with its EXIF size, RAW hint and metering frame.",
+  "stock_package": "target"
+}

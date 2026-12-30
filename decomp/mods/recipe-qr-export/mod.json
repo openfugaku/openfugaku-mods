@@ -1,0 +1,29 @@
+{
+  "name": "recipe-qr-export",
+  "description": "Show a scannable share URL for the selected custom setting",
+  "targets": ["x70-110", "xt20-211", "xs10-311"],
+  "requires_mods": ["recipes", "focalized-ui"],
+  "target_requires_mods": {"x70-110": ["sd-boot-v2-runtime"]},
+  "sources": ["page.c", "draw.c"],
+  "libs": ["libc", "lifetime", "cardio", "extension", "work", "lifetime/work", "menu-tree", "focal/ui", "focal/components", "focal/gl-renderer", "gpu", "screen", "custom-settings"],
+  "flags": "-std=gnu99",
+  "xpp_targets": {
+    "xt20-211": {
+      "sources": ["xpp/page.c", "xpp/card_source.c", "encode.c"],
+      "libs": ["libc", "lifetime", "cardio", "work", "lifetime/work", "menu", "focal-host", "focal/components",
+               "settings", "qrcode", "heatshrink", "base64url", "recipe-share"]
+    }
+  },
+  "xp4": {
+    "extension": null,
+    "sources": ["xpp/page.c", "encode.c", "xp4/current.c", "xp4/document.c"],
+    "libs": ["libc", "lifetime", "work", "lifetime/work", "menu", "menu-shooting", "focal-host", "focal/components",
+             "recipe-codes", "settings", "qrcode", "heatshrink", "base64url", "recipe-share"]
+  },
+  "extension": {
+    "name": "recipe-qr-export",
+    "sources": ["encode.c", "extension.c"],
+    "flags": "-std=gnu99",
+    "libs": ["libc", "lifetime", "settings", "qrcode", "heatshrink", "base64url"]
+  }
+}

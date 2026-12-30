@@ -1,0 +1,29 @@
+{
+  "description": "Pinned NuttX 13.1.0 DNS client, one-shot NTP client and POSIX local time over BSD sockets.",
+  "sources": [
+    "upstream/libs/libc/netdb/lib_dnsaddserver.c",
+    "upstream/libs/libc/netdb/lib_dnsbind.c",
+    "upstream/libs/libc/netdb/lib_dnscache.c",
+    "upstream/libs/libc/netdb/lib_dnsdefaultserver.c",
+    "upstream/libs/libc/netdb/lib_dnsdelserver.c",
+    "upstream/libs/libc/netdb/lib_dnsforeach.c",
+    "upstream/libs/libc/netdb/lib_dnsinit.c",
+    "upstream/libs/libc/netdb/lib_dnsnotify.c",
+    "upstream/libs/libc/netdb/lib_dnsquery.c",
+    "upstream/libs/libc/netdb/lib_dnsqueryfamily.c",
+    "upstream/libs/libc/time/lib_localtime.c",
+    "upstream/apps/netutils/ntpclient/ntpclient.c",
+    "platform/nuttx_compat.c",
+    "platform/nuttx_net.c"
+  ],
+  "flags": "-std=gnu99 -Imodinc/../lib/nuttx-net/private -Imodinc/../lib/nuttx-net/upstream/libs/libc -Imodinc/../lib/nuttx-net/upstream/apps/include -Imodinc/../lib/nuttx-net/upstream/apps/netutils/ntpclient",
+  "architecture_flags": {
+    "arm32": "-ffreestanding -fno-builtin -include modinc/../lib/nuttx-net/private/fm_nuttx_fast_types.h -Imodinc/../lib/nuttx-net/private/arm"
+  },
+  "libs": [
+    "libc"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

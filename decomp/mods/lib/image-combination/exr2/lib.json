@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II FFF480 under stock's engine lock: request mode 7 (signed Q8 sum) and mode 5 (masked blend).",
+  "prefix": "FM_ImageCombinationExr2",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

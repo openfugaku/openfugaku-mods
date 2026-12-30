@@ -1,0 +1,10 @@
+{
+  "name": "noise-reduction",
+  "layer": "feature",
+  "description": "NOISE REDUCTION below stock's lowest level, as each image engine can make it",
+  "configurable": {
+    "FM_NR_BELOW_MINUS_FOUR": {"values": [0, 1, 2, 3], "default": 0}
+  },
+  "feature": {"key": 220},
+  "runtime_teardown": "complete"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "hide-films",
+  "layer": "feature",
+  "description": "HIDE FILMS page: hide stock, built-in and SD card films from every film picker",
+  "flags": "-Os -std=gnu99",
+  "feature": {"key": 140}
+}

@@ -1,0 +1,30 @@
+{
+  "image-pool-provider": {
+    "sources": [
+      "../provider.c",
+      "image_pool_check.c"
+    ],
+    "includes": [
+      ".",
+      "../../../tests/host-session",
+      "../../../include",
+      "../../../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_MEMORY_HOST_TEST",
+      "-DMEMORY_POOL_ALLOCATE=fake_allocate",
+      "-DMEMORY_POOL_RELEASE=fake_release",
+      "-DMEMORY_POOL_ENTRY=fake_entry",
+      "-DMEMORY_POOL_IN_ISR=fake_isr",
+      "-DMEMORY_POOL_LAYOUT=fake_layout",
+      "-DMEMORY_POOL_HDR=fake_hdr",
+      "-DMEMORY_POOL_NAMES=fake_names",
+      "-DMEMORY_MAP=fake_map",
+      "-DMEMORY_MAP_ENTRY=fake_entry_of"
+    ]
+  }
+}

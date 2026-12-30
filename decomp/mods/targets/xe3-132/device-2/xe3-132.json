@@ -1,0 +1,1456 @@
+{
+  "name": "xe3-132",
+  "ui_message_size": "0x34",
+  "firmware": "xe3-132",
+  "ui_high_keys": [
+    "0x201f",
+    "0x2023",
+    "0x2024",
+    "0x2034"
+  ],
+  "library_wiring": "xe3-132",
+  "device_selector": 2,
+  "release_arm_size_policy": true,
+  "log_ring_capacity": 960,
+  "auto_iso_shooting_only": 1,
+  "card_compile_defines": [
+    "XPP_CONTROLS_XE3",
+    "FM_XT20_STOCK_MENU",
+    "FM_LIVE_VIEW_ON_SHAPE_PAGE",
+    "XPP_MENU_DYNAMIC",
+    "XPP_MENU_DRAW_LABEL",
+    "XPP_CARDIO_TASK_ISSUE",
+    "XPP_SETTINGS_SLICE"
+  ],
+  "card_compile_options": [
+    "-Os"
+  ],
+  "shared_session_bytes": 49152,
+  "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+  "unit": "stream-035426a8",
+  "arch": "arm32",
+  "abi": "aapcs32-le",
+  "backend": "xpp",
+  "cpu": "cortex-a7",
+  "branch_reach": "long",
+  "settings_processor": "xprocessor-pro",
+  "glyph_callback_task": "0x33",
+  "uilib_queue": "0x33",
+  "uilib_noop_event": "0x5045",
+  "uilib_command": "0x141f",
+  "uilib_source": "0x0",
+  "delivery": "emulator-tested SD card mods",
+  "header": "decomp/mods/targets/xe3-132.h",
+  "shape_stock_ids": {
+    "UI_SETP_ASPECT": 514,
+    "UI_SETP_OSD_FRAME": 296,
+    "UI_SETP_LCD_CUSTOM_GUIDE": 729
+  },
+  "card_regions": [
+    {
+      "name": "located-0",
+      "address": "0x02cf0000",
+      "size": "0x150000",
+      "executable": true,
+      "data_region": "located-1",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x02e70000",
+      "size": "0x390000",
+      "executable": false,
+      "writable": true,
+      "status": "reviewed"
+    }
+  ],
+  "symbols": {
+    "stock_aeabi_uldivmod": "0x5ae00",
+    "recmenu_edit_custom_table": "0x00ecb814",
+    "recmenu_select_custom_table": "0x00ee275c",
+    "recmenu_pixelmapping_table": "0x00ed6424",
+    "recmenu_color_space_table": "0x00f0a09c",
+    "recmenu_leq_table": "0x00f1193c",
+    "recmenu_long_exposure_nr_table": "0x00ed4b14",
+    "recmenu_rawcomp_table": "0x00ed4d14",
+    "recmenu_pixel_table": "0x00ee2374",
+    "af_config_signed_byte": "0x00ce8570",
+    "af_defocus_to_position": "0x00d57c6c",
+    "af_zone_result": "0x018fd080",
+    "af_request": "0x01bc5a00",
+    "af_phase_control": "0x01d3aca8",
+    "af_zone_result_call": "0x018fa24c",
+    "af_light_single_call": "0x01904e68",
+    "af_light_zone_call": "0x01904e7c",
+    "af_light_half_call": "0x01904eb8",
+    "af_reading_limit_call": "0x01906450",
+    "af_last_window_call": "0x017c5030",
+    "af_last_window_other_call": "0x017c50b8",
+    "af_lens_limit_c7_call": "0x0190527c",
+    "af_lens_limit_c9_call": "0x01905298",
+    "af_lens_limit_cd_call": "0x019052b4",
+    "af_lens_limit_cb_call": "0x019052d0",
+    "af_lens_limit_d3_call": "0x019052ec",
+    "af_lens_limit_cf_call": "0x01905308",
+    "af_lens_limit_d1_call": "0x01905324",
+    "af_stop_limit_c7_call": "0x019055b0",
+    "af_stop_limit_c9_call": "0x019055cc",
+    "af_stop_limit_cd_call": "0x019055e8",
+    "af_stop_limit_cb_call": "0x01905604",
+    "af_stop_limit_d3_call": "0x01905620",
+    "af_stop_limit_cf_call": "0x0190563c",
+    "af_stop_limit_d1_call": "0x01905658",
+    "af_search": "0x01bb7260",
+    "af_search_limits": "0x01853454",
+    "af_search_start": "0x0180a42c",
+    "af_search_step": "0x0180a45c",
+    "af_phase_start": "0x017c7eb8",
+    "af_phase_drive": "0x0188cd5c",
+    "af_burst": "0x01c7b760",
+    "af_burst_drive": "0x0188ce24",
+    "af_lens_position": "0x01855e28",
+    "af_search_limits_start_call": "0x01864164",
+    "af_search_limits_refresh_call": "0x018673e4",
+    "af_search_start_call": "0x017c05fc",
+    "af_search_step_call": "0x017c3818",
+    "af_phase_start_call": "0x017a5e94",
+    "af_phase_drive_call": "0x017c7a6c",
+    "af_burst_drive_call": "0x01801784",
+    "af_burst_last_drive_call": "0x01801954",
+    "af_tracking_sensitivity": "0x00d6a798",
+    "af_tracking_speed": "0x00d6a820",
+    "af_tracking_zone": "0x00d6a8a8",
+    "af_tracker": "0x0190f190",
+    "af_tracker_call": "0x01904fa0",
+    "af_tracker_record": "0x0190d380",
+    "af_tracker_state": "0x01bc6074",
+    "af_tracker_hold": "0x01bc5abc",
+    "af_tracker_followed": "0x01bc5fa8",
+    "lv_display_scale": "0x00cb04f8",
+    "lv_display_scale_explicit": "0x00cb0690",
+    "lv_video_scale_return": "0x017740f4",
+    "ui_camera_mode_set_after_store": "0x00c057dc",
+    "ui_camera_mode_commit_after_store": "0x00c1384c",
+    "ui_camera_mode_initialize_after_store": "0x00c16130",
+    "ui_camera_mode_recovery_after_store": "0x0145eefc",
+    "ui_camera_transition_reset_after_store": "0x0145c594",
+    "ui_camera_transition_action_0_after_store": "0x01469874",
+    "ui_camera_transition_action_1_after_store": "0x01469898",
+    "ui_camera_transition_action_2_after_store": "0x014698b8",
+    "ui_camera_transition_action_3_after_store": "0x01469904",
+    "ui_camera_transition_action_4_after_store": "0x01469924",
+    "ui_camera_transition_prepare_after_store": "0x01469938",
+    "ui_camera_transition_prepare_alt_after_store": "0x01469978",
+    "ui_camera_transition_action_14_after_store": "0x01469be0",
+    "ui_camera_transition_action_16_after_store": "0x01469c48",
+    "ui_camera_transition_action_17_after_store": "0x01469c7c",
+    "ui_camera_transition_action_18_branch_after_store": "0x01469d9c",
+    "ui_camera_transition_action_18_call_after_store": "0x01469db0",
+    "ui_camera_transition_action_19_call_after_store": "0x01469dec",
+    "ui_camera_transition_dispatch_after_store": "0x01429a40",
+    "ui_camera_transition_follow": "0x01543aa0",
+    "ui_camera_transition_resume": "0x01469dc0",
+    "dispatch_auto_task_create": "0x00cfb6d0",
+    "dispatch_auto_task_destroy": "0x00cfb7d4",
+    "dispatch_auto_task_activate": "0x00cfb694",
+    "dispatch_auto_task_wait": "0x00cfb8b0",
+    "dispatch_auto_task_notify": "0x00cfb93c",
+    "dispatch_task_allowed_cores": "0x000566d8",
+    "ui_record_transition": "0x01c97f1c",
+    "xt20_usb_debug_fn_image_size_site": "0x015415ec",
+    "xt20_usb_debug_fn_return": "0x015424d8",
+    "xt20_usb_debug_mode_byte": "0x01246b94",
+    "xt20_usb_debug_cfg_pointer_cell": "0x010663cc",
+    "xt20_usb_debug_expected_cache": "0x03268000",
+    "xt20_usb_debug_cfg_get": "0x00ce8260",
+    "xt20_usb_debug_cfg_set_ram": "0x00ce8408",
+    "xt20_usb_debug_physical_vbus": "0xfff0c054",
+    "xt20_usb_debug_debounced_vbus": "0x01d573b8",
+    "xt20_usb_debug_driver_state": "0x01e2e940",
+    "xt20_usb_debug_context_state": "0x01d574b8",
+    "xt20_usb_debug_cable_decision": "0x01e35f30",
+    "xt20_usb_debug_context_class": "0x01d573e8",
+    "key_is_set": "0x00bf9fb8",
+    "exposure_compensation_current_key": "0x00c21960",
+    "exposure_ev_key_check_return": "0x00c21b80",
+    "shutter_dial_key_check_return": "0x00c17c2c",
+    "auto_lever_key_check_return": "0x00c1787c",
+    "focus_mode_key_check_return": "0x00c1e33c",
+    "input_focus_mode": "0x011d0834",
+    "subject_zoom_face_policy": "0x00b54e10",
+    "subject_zoom_eye_policy": "0x00b54ea8",
+    "subject_zoom_expand_mag": "0x011d0cfd",
+    "subject_zoom_face_result_call": "0x01775ae8",
+    "subject_zoom_stock_face_result": "0x01774a04",
+    "subject_zoom_eye_work_call": "0x01929260",
+    "subject_zoom_stock_eye_work": "0x01928d78",
+    "subject_zoom_stock_eye_policy": "0x019249bc",
+    "subject_zoom_press_call": "0x015475ec",
+    "subject_zoom_stock_zoom_publish": "0x01546f90",
+    "subject_zoom_snapshot_call": "0x01628374",
+    "subject_zoom_stock_snapshot_copy": "0x00cfe054",
+    "subject_zoom_crop_x_call": "0x01783c98",
+    "subject_zoom_stock_crop_x": "0x01772110",
+    "subject_zoom_crop_y_call": "0x01783c0c",
+    "subject_zoom_stock_crop_y": "0x01771fd0",
+    "subject_zoom_crop_profile": "0x01dde95c",
+    "subject_zoom_crop_scene": "0x01dde9ca",
+    "subject_zoom_crop_spans": "0x01da5460",
+    "lens_complete_focus_move": "0x00d85398",
+    "lens_complete_focus_move_error": "0x00d852d8",
+    "lens_initialize_reply_state": "0x00d84af4",
+    "lens_initialize_service": "0x00d823f8",
+    "lens_notify_link_service_event": "0x00c9b538",
+    "lens_project_cached_position": "0x00d7dfc8",
+    "lens_refresh_cached_state": "0x00d84d10",
+    "lens_refresh_focus_position": "0x00d83f74",
+    "lens_refresh_status": "0x00d83bb8",
+    "lens_refresh_zoom_position": "0x00d84150",
+    "lens_reset_cached_state": "0x00d834d0",
+    "lens_reset_link_service": "0x00c92da8",
+    "lens_reset_reference_context": "0x00d85744",
+    "lens_set_reference_context": "0x00d7d258",
+    "lens_submit_focus_target": "0x00d8369c",
+    "lens_update_reference_context": "0x00d7d2cc",
+    "lens_focus_completion_query_return": "0x00d85474",
+    "lens_focus_error_completion_query_return": "0x00d85360",
+    "lens_event9_reset_flags_return": "0x00c947e4",
+    "lens_cached_focus_position": "0x00d83298",
+    "lens_focus_status": "0x00d83238",
+    "lens_focus_unavailable": "0x00d54aa8",
+    "lens_profile_is_valid": "0x00d5a390",
+    "lens_normalize_mapping_profile": "0x00d558d0",
+    "lens_mapping_profile_count": "0x00d55860",
+    "lens_correct_focus_direction": "0x00d56d60",
+    "lens_focus_profile": "0x011b46f4",
+    "lens_focus_cache_invalid": "0x011b4794",
+    "lens_iris_profile_code": "0x011b478c",
+    "lens_focus_direction_code": "0x011b4797",
+    "lens_reference_context": "0x011b47bc",
+    "lens_link_reset_pending": "0x011c30ca",
+    "lens_link_reset_ready": "0x011c33ad",
+    "lens_focus_reply": "0x0126b9c0",
+    "lens_driver_reply": "0x0126b9b8",
+    "lens_focal_length_raw": "0x0127246c",
+    "osd_lens_execution_snapshot": "0x01111444",
+    "ui_c_rec_state": "0x01c97f78",
+    "input_record_mode": "0x011d07e0",
+    "record_exposure_status": "0x01247600",
+    "ui_update_record_release_eligibility": "0x0153e90c",
+    "ui_request_record_focus_execution": "0x01542894",
+    "ui_record_control_dispatch_candidate": "0x01445b60",
+    "mf_absolute_reference_target": "0x0124653c",
+    "lens_reference_offset": "0x00d56628",
+    "lens_map_profile_position": "0x00d58888",
+    "lens_correct_reference_context": "0x00d57708",
+    "lens_build_focus_range": "0x00d59a88",
+    "lens_table_value_to_position": "0x00d59220",
+    "lens_position_to_table_value": "0x00d58fb0",
+    "lens_focus_scale_index": "0x00d55350",
+    "lens_distance_scalars": "0x012715d0",
+    "lens_reference_distance_positions": "0x011bd70c",
+    "cfgstore_get8_wrapper": "0x00ce84f0",
+    "ui_queue_priority_event": "0x01593628",
+    "overlay_aux_text_state": "0x01b0a658",
+    "overlay_set_aux_text": "0x023e7f58",
+    "ui_request_aux_redraw": "0x0162d96c",
+    "input_display_mode": "0x011d0873",
+    "osd_aperture_label_blocked": "0x0229bcf1",
+    "info_bo_lens_execution": "0x01247045",
+    "info_lens_errors": "0x01247047",
+    "jpeg_encoder_program": "0x016137c8",
+    "raf_info_prepare": "0x017319d0",
+    "setup_button_table": "0x00ee227c",
+    "setup_button_rows": "0x00ef52c4",
+    "setup_button_resources": "0x00f1063c",
+    "setup_osd_frame_table": "0x00f12488",
+    "mymenu_osd_frame_table": "0x00f07174",
+    "setup_osd_frame_rows": "0x00f1061c",
+    "setup_osd_frame_resources": "0x00efa2e4",
+    "input_aspect": "0x011d0839",
+    "app_copy_bytes": "0x00cfe054",
+    "ui_setting_value_passes_primary_flags": "0x00bf87ec",
+    "guide_lines": "0x024d3b78",
+    "guide_grid": "0x024d4350",
+    "guide_lines_second": "0x024d49b4",
+    "guide_grid_third": "0x024d5018",
+    "guide_grid_fourth": "0x024d57d8",
+    "osd_element_shown": "0x02424874",
+    "osd_canvas": "0x022909c8",
+    "osd_rotation_set": "0x023dce18",
+    "osd_rotation_get": "0x023dcf0c",
+    "osd_image_rect_x": "0x02416f0c",
+    "osd_image_rect_y": "0x02416f80",
+    "osd_image_rect_w": "0x0241707c",
+    "osd_image_rect_h": "0x02417110",
+    "osd_rectangle_template": "0x027acba0",
+    "osd_setp_get64": "0x0240d130",
+    "overlay_draw_active_aux_text": "0x023e8324",
+    "ov48b_allocate_object": "0x0269799c",
+    "ov48b_append_object": "0x026978e8",
+    "ov48b_apply_palette_options": "0x02697cc8",
+    "ov48b_apply_item_components": "0x02697d44",
+    "ov48b_display_width": "0x02696424",
+    "ov48b_display_height": "0x0269645c",
+    "osd_output_format": "0x011cf7a1",
+    "osd_visibility_snapshot": "0x011c25f4",
+    "rec_seg7_sampled": "0x024167b0",
+    "ui_info": "0x0123ebe8",
+    "setup_func_set_table": "0x00f04b6c",
+    "setup_func_set_rows": "0x00ee1b8c",
+    "setup_func_set_resources": "0x00efddb4",
+    "quick_menu_item_table": "0x00f113c0",
+    "quick_menu_item_rows": "0x00eff9d0",
+    "quick_menu_item_resources": "0x00eceb44",
+    "menu_row_info_shown_return": "0x01424300",
+    "menu_list_cursor_shown_return": "0x014289b0",
+    "ui_property_value": "0x0240d130",
+    "ui_list_value_return": "0x0242cdd0",
+    "ui_item_film_value_return": "0x024285b4",
+    "ui_item_value_return": "0x02428e3c",
+    "recmenu_quality_table": "0x00f1788c",
+    "recmenu_quality_alt_table": "0x00f0e0f4",
+    "fn_quality_table": "0x00ed0f0c",
+    "quickmenu_quality_table": "0x00ee0a4c",
+    "recmenu_quality_rows": "0x00f03b5c",
+    "fn_quality_rows": "0x00ef8498",
+    "quickmenu_quality_rows": "0x00ed76ac",
+    "recmenu_quality_resources": "0x00f0db14",
+    "fn_quality_resources": "0x00f170e4",
+    "quickmenu_quality_resources": "0x00f080bc",
+    "quick_selectable_table": "0x00f009ac",
+    "quick_selectable_rows": "0x00f14cd8",
+    "setup_save_table": "0x00f0c6a8",
+    "setup_save_rows": "0x00ee1698",
+    "recmenu_image_table": "0x00ed273c",
+    "recmenu_image_rows": "0x00ef636c",
+    "setup_table": "0x00f069dc",
+    "bkt_fsim1_table": "0x00f01840",
+    "bkt_fsim1_rows": "0x00ef18ac",
+    "bkt_fsim1_resources": "0x00ee2778",
+    "bkt_fsim2_table": "0x00f064c4",
+    "bkt_fsim2_rows": "0x00ecc8a4",
+    "bkt_fsim2_resources": "0x00f0c78c",
+    "bkt_fsim3_table": "0x00ee5254",
+    "bkt_fsim3_rows": "0x00ef7c5c",
+    "bkt_fsim3_resources": "0x00efc758",
+    "setup_rows": "0x00ef7534",
+    "ui_mode": "0x01246b94",
+    "disp_osd_present_request": "0x00caef58",
+    "disp_output_descriptor_first_byte": "0x00caf4f8",
+    "vglib_output_layer_configure": "0x00cd2fdc",
+    "vglib_submit_scene": "0x00cd82f0",
+    "xe3_vglib_single_layer_paint_return": "0x00cd35c8",
+    "vglib_paint_layer": "0x00cd2b3c",
+    "vglib_scene_requested": "0x0105f920",
+    "vglib_scene_pending": "0x01047429",
+    "vglib_scene_active": "0x0104742a",
+    "xe3_iq_regular_list_render": "0x024429a8",
+    "xe3_regular_list_reset_clip": "0x0240ea78",
+    "xe3_rec_list_draw_return": "0x023e219c",
+    "xe3_ui_scene_vglib_call": "0x02696aec",
+    "xe3_ui_scene_completed": "0x02695388",
+    "xe3_iq_scene_empty_reply": "0x023ddc70",
+    "xe3_ui_scene_reply": "0x011cf7a8",
+    "xe3_ui_scene_effect_active": "0x0229c0b8",
+    "vglib_schedule_frame_ack_callback": "0x00cd2ac4",
+    "vglib_frame_ack_callback": "0x00cd2b24",
+    "vglib_current_output_descriptor": "0x0104751c",
+    "osd_current_screen": "0x023147fc",
+    "egl_get_proc_address": "0x00e17730",
+    "xpp_gl_current_context": "0x00e17c78",
+    "xpp_gl_texture_lookup": "0x00decbf4",
+    "xpp_texture_tiled_4x4_lookup": "0x00fcd870",
+    "uilib_message_send": "0x00cfabe8",
+    "ov48b_configure_font": "0x0269d22c",
+    "ov48b_get_text_metrics": "0x0269d604",
+    "focal_font_rasterize": "0x0269d6ec",
+    "overlay_font_object_get_option": "0x026a0504",
+    "focal_font_active_handle": "0x02290ef8",
+    "focal_font_colors": "0x02290fe5",
+    "graphics_semaphore_take": "0x00cfa784",
+    "graphics_semaphore_give": "0x00cfa7d0",
+    "graphics_allocate_raw": "0x00e18770",
+    "graphics_release": "0x00e18b48",
+    "graphics_free_allocations": "0x0128de9c",
+    "graphics_pool_base": "0x0128dea8",
+    "graphics_pool_bytes": "0x0128deb4",
+    "graphics_extents": "0x0128deb8",
+    "graphics_cpu_base": "0x0128dec8",
+    "graphics_free_extents": "0x0128decc",
+    "graphics_extent_descriptors": "0x0128ded8",
+    "graphics_forbidden_timer_task": "0x0005c088",
+    "dispatch_current_task": "0x00cfa064",
+    "tx_current_threads": "0x0005bf90",
+    "tx_interrupt_states": "0x0005bf38",
+    "dispatch_elapsed_milliseconds": "0x00cfb10c",
+    "dispatch_get_milliseconds": "0x00cfb140",
+    "dispatch_delay_request": "0x00cfa074",
+    "xpp_native_heap_allocate": "0x00e2b4ec",
+    "xpp_native_heap_release": "0x00e2b50c",
+    "xpp_still_begin_slot": "0x0299a47c",
+    "metadata_begin_compression": "0x029985a4",
+    "metadata_submit_compression": "0x02998530",
+    "exif_ifd_write": "0x00c2f828",
+    "metadata_prepare_tables": "0x029984ac",
+    "jpeg_current_output_size_site": "0x017071c8",
+    "conversion_lookup_value": "0x00d0f56c",
+    "conversion_lookup_alternate_value": "0x00d0f61c",
+    "conversion_lookup_buffer_size": "0x00d0f668",
+    "jpeg_background_output_size_site": "0x0170b2bc",
+    "record_background_operation_memory_size": "0x01709df4",
+    "record_group_object_records": "0x02219d48",
+    "jpeg_output_record_take": "0x00cfa784",
+    "jpeg_output_record_release": "0x00cfa7d0",
+    "calendar_read": "0x00c81174",
+    "osd_record_state": "0x0111144c",
+    "record_resize_capture_preview_call": "0x0170db70",
+    "record_resize_plane_wait": "0x016c6600",
+    "record_capture_jpeg_dispatch_load": "0x0170e7fc",
+    "record_capture_jpeg_dispatch_call": "0x0170e800",
+    "preview_jpeg_encode_wait": "0x016c5058",
+    "record_still_metadata": "0x01e1f3a0",
+    "record_publish_object_record": "0x016bce88",
+    "input_ccd_raw": "0x011d083a",
+    "xpp_l1_table_ptr": "0x0005bad8",
+    "xpp_dcache_clean_invalidate_both": "0x00cfd568",
+    "software_timer_start": "0x00ce4680",
+    "software_timer_cancel": "0x00ce48c4",
+    "software_timer_dispatch_stack_top": "0x00ce4b28",
+    "storage_context_slot": "0x009c0714",
+    "storage_media_queue": "0x009c19fc",
+    "storage_media_ready": "0x00965bec",
+    "storage_send_request_packet": "0x00968678",
+    "storage_read_async_wrapper": "0x00cf8b00",
+    "storage_entry_async": "0x00cf8b60",
+    "storage_seek_async": "0x00cf8bd4",
+    "ui_display_off_policy": "0x0153afb4",
+    "storage_write_file_async": "0x00cf8b30",
+    "menu_open": "0x011b21c8",
+    "ui_capture_state": "0x012475fa",
+    "ui_capture_block": "0x012475ec",
+    "raw_backup_flag": "0x011d0d30",
+    "setp_apply_row": "0x015b03e0",
+    "setp_effective_get": "0x015b72fc",
+    "menu_shown_value": "0x015bb214",
+    "setp_check_dependencies": "0x015b6198",
+    "menucom_request": "0x015bc2b0",
+    "bank_snapshot": "0x00bbd7bc",
+    "setp_get_body": "0x00bf73d0",
+    "conv_lookup_body": "0x00bf85a0",
+    "setp_conv_tables": "0x00fda5b0",
+    "highlight_shadow_curve_merge": "0x015cec78",
+    "highlight_shadow_curve_build": "0x015cf138",
+    "menu_table_by_key": "0x00bf8770",
+    "fn_button_press": "0x015424e0",
+    "fn_open_chooser": "0x0159ca7c",
+    "ui_next_event": "0x0153b818",
+    "osd_line_object_draw": "0x023dbffc",
+    "fn_index_property": "0x00bfa080",
+    "fn_record_menu_open": "0x01598c80",
+    "icon_width": "0x0269ca68",
+    "icon_height": "0x0269cac4",
+    "icon_kind": "0x0269cb20",
+    "icon_data": "0x0269cb7c",
+    "icon_draw_a": "0x023d912c",
+    "icon_draw_b": "0x023dbab8",
+    "icon_draw_c": "0x023dadc0",
+    "icon_draw_d": "0x023db0d4",
+    "icon_draw_e": "0x023db2ec",
+    "resource_kind": "0x02697ba4",
+    "resource_data": "0x02697c28",
+    "resource_class": "0x0269c7f8",
+    "resource_size": "0x0269cbd8",
+    "resource_widths": "0x0269cd08",
+    "icon_last_gvff": "0x0051cf0c",
+    "ui_post_message": "0x00d04888",
+    "ui_screen_request_send": "0x0162bdac",
+    "quick_selectable_resources": "0x00ef4cb4",
+    "setup_save_resources": "0x00f0943c",
+    "recmenu_image_resources": "0x00ef6958",
+    "setup_resources": "0x00ed674c",
+    "menu_node": "0x011b1940",
+    "ui_screen_request": "0x02314574",
+    "custom_profile_copy": "0x00bf7790",
+    "storage_request_delete_path": "0x00cf8c48",
+    "input_settings": "0x011d07e0",
+    "ui_apply_available_iso_and_limits": "0x00c23bbc",
+    "ui_read_available_iso_profile_code": "0x00c29284",
+    "uicom_iso_value_is_auto_variant": "0x00b5315c",
+    "uicom_iso_value_to_setting_value": "0x00b53180",
+    "ui_get_record_mode_auto_iso_base": "0x00c28b34",
+    "ui_get_record_mode_auto_iso_max": "0x00c28bec",
+    "ui_get_record_mode_slow_shutter_limit": "0x00c28ca4",
+    "recmenu_grain_table": "0x00ef229c",
+    "custom_recall_copy_call": "0x015a9118",
+    "xe3_iq_open_return": "0x0142823c",
+    "recmenu_fsim_table": "0x00ed9708",
+    "csave_film_slots": "0x00ecb814",
+    "csave_film_slots_my": "0x00f00530",
+    "csave_film_editor": "0x00f08e68",
+    "csave_film_menu_end": "0x00f19b54",
+    "recmenu_fsim_alt_table": "0x00ef2098",
+    "fn_fsim_table": "0x00efa210",
+    "quickmenu_fsim_table": "0x00ed4ee0",
+    "recmenu_fsim_rows": "0x00f06710",
+    "fn_fsim_rows": "0x00ef27e0",
+    "quickmenu_fsim_rows": "0x00f194e8",
+    "recmenu_fsim_resources": "0x00ef8230",
+    "fn_fsim_resources": "0x00ed424c",
+    "quickmenu_fsim_resources": "0x00f18e94",
+    "recmenu_fsim_acros_table": "0x00f10130",
+    "recmenu_fsim_mono_table": "0x00f08c34",
+    "fn_fsim_acros_table": "0x00f017ac",
+    "fn_fsim_mono_table": "0x00ee5160",
+    "film_slot_for_stored": "0x015dedec",
+    "film_matrix_row_read": "0x015d4280",
+    "film_chroma_row_select": "0x015cfc90",
+    "film_chroma_base_read": "0x015cfd0c",
+    "film_chroma_base_call": "0x015d002c",
+    "film_curve_select": "0x015d4ba0",
+    "params_tone_fill": "0x015d23d0",
+    "still_tone_copy": "0x015d4e10",
+    "film_luma_band_build": "0x015d07b4",
+    "film_highlight_family_get": "0x015cf060",
+    "colour_unit_descriptor_write": "0x00c4df40",
+    "colour_unit_block_apply": "0x01626f78",
+    "colour_unit_shadow": "0x01b22644",
+    "colour_unit_shadow_bytes": "0x00000320",
+    "colour_unit_live_mask": "0x0001ffdf",
+    "record_process_image": "0x016d49d4",
+    "image_pipeline_profile_build": "0x015cab94",
+    "live_parameters_apply_if_ready": "0x0175be54",
+    "live_apply_suspended": "0x01b8cc1c",
+    "live_color_rebuild_if_dirty": "0x0176e548",
+    "live_parameters_suspended": "0x01cad7da",
+    "live_color_status": "0x01cc3be1",
+    "live_color_film": "0x01dde9b4",
+    "live_color_dirty": "0x01cc3bd6",
+    "film_live_profile_call": "0x0176e5c4",
+    "film_build_live_profile": "0x01765254",
+    "film_live_profile": "0x01c9a3d4",
+    "film_live_preview_profile_call": "0x0176e528",
+    "film_build_live_preview_profile": "0x01764c2c",
+    "film_live_aux_profile_call": "0x0176fc54",
+    "film_build_live_aux_profile": "0x01764890",
+    "raw_develop_map_call": "0x02a81c00",
+    "raw_develop_map": "0x02ad1744",
+    "raw_develop_transfer_call": "0x0171a470",
+    "raw_develop_transfer": "0x01733b94",
+    "raw_develop_descriptor": "0x023813b8",
+    "raw_film_table": "0x00ed3cfc",
+    "raw_film_rows": "0x00f093a0",
+    "raw_film_records": "0x00ed2ac4",
+    "raw_film_apply_call": "0x01520040",
+    "raw_film_apply": "0x0159e274",
+    "raw_conversion_init_call": "0x01520064",
+    "raw_conversion_init": "0x0159e64c",
+    "raw_conversion_keep_settings": "0x01248f1c",
+    "raw_film_layout_call": "0x01428804",
+    "raw_film_row_count": "0x01427454",
+    "film_still_profile_call": "0x016c3fb0",
+    "film_build_still_profile": "0x016cce4c",
+    "recmenu_drange_table": "0x00ee0818",
+    "recmenu_wb_table": "0x00f05704",
+    "recmenu_wb_kelvin_table": "0x00f113dc",
+    "recmenu_nr_table": "0x00f0e964",
+    "recmenu_nr_alt_table": "0x00ed52bc",
+    "recmenu_nr_rows": "0x00ee5198",
+    "recmenu_nr_resources": "0x00efa404",
+    "quickmenu_nr_table": "0x00edc530",
+    "quickmenu_nr_rows": "0x00ef5274",
+    "quickmenu_nr_resources": "0x00ed3b1c",
+    "nr_xe3_publish_call": "0x01626c74",
+    "nr_xe3_publish_native": "0x00c54588",
+    "nr_unit_block": "0x01b22230",
+    "recmenu_stillcolor_table": "0x00f0e370",
+    "recmenu_sharpness_table": "0x00f02c0c",
+    "recmenu_highlight_table": "0x00ee5298",
+    "recmenu_shadow_table": "0x00f13430",
+    "lv_display_prepare": "0x01773b84",
+    "lv_display_prepare_caller_return": "0x018cab1c",
+    "recmenu_movie_table": "0x00f1014c",
+    "recmenu_movie_rows": "0x00f026c8",
+    "recmenu_movie_resources": "0x00f049ec",
+    "movie_drive": "0x01c92264",
+    "malloc": "0x00e2b4ec",
+    "free": "0x00e2b50c",
+    "kernel_tick_count": "0x0005c56c",
+    "touch_panel_dispatch_record": "0x00cad564",
+    "xpp_pcm_set_mode": "0x00c5fbb8",
+    "xpp_pcm_open": "0x00ce5a30",
+    "xpp_pcm_enqueue": "0x00ce5dc4",
+    "xpp_pcm_close": "0x00ce5d08",
+    "xpp_pcm_lock": "0x00cfd2f4",
+    "xpp_pcm_unlock": "0x00cfd318",
+    "xpp_pcm_queue_lock": "0x01065700",
+    "xpp_pcm_tx_phase": "0x00feac4c",
+    "lens_aperture_code_class": "0x00d55888",
+    "lens_encode_aperture_code": "0x00d55904",
+    "lens_compat_lens_state": "0x011b46f0",
+    "lens_compat_link_state": "0x011c309c",
+    "lens_compat_capture_site": "0x00c95554",
+    "lens_compat_body_zero_site": "0x00c96158",
+    "lens_compat_body_ones_site": "0x00c961c8",
+    "lens_compat_poll_site": "0x00c93870",
+    "lens_compat_reply_site": "0x00c95278",
+    "lens_compat_legacy_update_site": "0x00d84040",
+    "lens_compat_completion_site": "0x00d8616c",
+    "exposure_metering_aperture_minimum_site": "0x0183299c",
+    "exposure_metering_aperture_maximum_site": "0x01832abc",
+    "lens_link_poll_gate_pass": "0x00c93884",
+    "lens_link_preparation_callback_continue": "0x00d86188",
+    "lens_link_status_submit_site": "0x00c938a4",
+    "lens_link_submit_status": "0x00c89648",
+    "lens_link_status_submit_result_site": "0x00c896e0",
+    "lens_link_status_poll_skip": "0x00c938b8",
+    "lens_link_reset_service_site": "0x00c92db0",
+    "lens_link_service_state": "0x011ba08c",
+    "lens_link_startup_complete_site": "0x00c9658c",
+    "lens_link_startup_submit_result_site": "0x00c8c7d4",
+    "lens_link_startup_submit_site": "0x00c8c780",
+    "lens_link_event9_cleanup_site": "0x00c94830",
+    "lens_link_event10_cleanup_site": "0x00c94964",
+    "ui_camera_mode_set": "0x00c05754",
+    "graphics_pool_reset": "0x00e18ff0",
+    "ui_c_rec_menu_state": "0x01c97f7a",
+    "ui_setp_publish_after_apply": "0x0159ea40",
+    "disp_frame_isr": "0x00caddd0",
+    "xpp_display_commit_request": "0x00cb030c",
+    "xpp_display_commit": "0x00cb4f08",
+    "backup_set": "0x00bedb3c",
+    "ui_commit_pending_frame_mode": "0x00c13814",
+    "vglib_receive_message_call": "0x00cd2e58",
+    "xt20_display_commit_opacity_call": "0x00cb5eac",
+    "xt20_display_commit_row_skip_call": "0x00cb5f08",
+    "xt20_display_commit_control_call": "0x00cb6134",
+    "xt20_display_commit_origin_call": "0x00cb64a8",
+    "xt20_display_commit_extent_call": "0x00cb64b4",
+    "xt20_display_commit_base_call": "0x00cb64c0",
+    "xt20_graphics_redraw_vglib_load": "0x00cb8468",
+    "xt20_display_mode_vglib_call": "0x01629b58",
+    "xt20_ui_scene_vglib_call": "0x02696aec",
+    "menu_complete_operation": "0x015a2b24",
+    "quick_editor_conversion_call": "0x023ff558",
+    "setup_show_table": "0x00ed41f8",
+    "avail_is_allowed": "0x00bf87ec",
+    "backup_get": "0x00bedbac",
+    "backup_set_field": "0x00bbec10",
+    "custom_selected_slot": "0x0124a99a",
+    "datetime_commit": "0x0159ef60",
+    "datetime_staging": "0x01254134",
+    "disp_register_frame_callback": "0x00cae074",
+    "dispatch_receive_message": "0x00cfae38",
+    "fn_overview_assignment_objects": "0x027db718",
+    "live_picker_bank0": "0x011c3bcc",
+    "live_picker_bank0_mirror": "0x0103e0a0",
+    "menu_complete_operation_return": "0x01503f20",
+    "menu_page_sprite_template": "0x026e0ac8",
+    "menu_request_op": "0x01598e6c",
+    "menu_row_resource": "0x01424a38",
+    "menu_setparam": "0x01598a94",
+    "menu_value_resource": "0x01424ad8",
+    "osd_measure_text": "0x0269c66c",
+    "rec_setparam_publish": "0x01546f90",
+    "report_lcd_output_registers": "0xfff64000",
+    "resource_text_metrics": "0x02696e44",
+    "setp_get_live64": "0x01426528",
+    "setp_get_string": "0x00bbe264",
+    "setp_set_string": "0x00bbe1f4",
+    "setup_funcbtn_set_table": "0x00ed4b84",
+    "stock_request_system_beep_playback": "0x01629b68",
+    "ui_commit_running_frame_mode_return": "0x01597084",
+    "ui_exe_record": "0x00bf9db4",
+    "ui_language_setting": "0x01254169",
+    "ui_mode_pending": "0x01246b97",
+    "ui_select_next_operation_state": "0x01589c70",
+    "ui_menu_set_destination": "0x00c0647c",
+    "ui_category_code_bit_is_set": "0x00bfa5e8",
+    "ui_record_parameter_has_pending_change": "0x00c17354",
+    "ui_menu_entry_flags": "0x0124a636",
+    "ui_request_system_beep": "0x0158f7b4",
+    "uicom_map_setting_code_body": "0x00bf85a0",
+    "vglib_egl_unlock": "0x00cd4da8",
+    "vglib_send_message": "0x00cd3908",
+    "xpp_display_write_word": "0x0005ab4c",
+    "xpp_egl_copy_engine_submit": "0x00dca2c0",
+    "xt20_rec_menu_scene_empty_reply": "0x023ddc70",
+    "xt20_ui_scene_completed": "0x02695388",
+    "xt20_ui_scene_effect_active": "0x0229c0b8",
+    "xt20_ui_scene_reply": "0x011cf7a8",
+    "assignment_osd_page": "0x0228e98c",
+    "vglib_transition_active": "0x010473f8"
+  },
+  "card_words": [
+    {
+      "name": "boot_map_slot4-start-low",
+      "address": "0x00d03a90",
+      "old": "0xe3010000",
+      "new": "0xe3070000"
+    },
+    {
+      "name": "boot_map_slot4-start-high",
+      "address": "0x00d03a94",
+      "old": "0xe34000fd",
+      "new": "0xe3400141"
+    },
+    {
+      "name": "boot_map_slot4-end",
+      "address": "0x00d03a98",
+      "old": "0xe3011000",
+      "new": "0xe3a01101"
+    },
+    {
+      "name": "boot_map_slot4-unused",
+      "address": "0x00d03a9c",
+      "old": "0xe34010fd",
+      "new": "0xe320f000"
+    },
+    {
+      "name": "boot_map_slot4-attributes",
+      "address": "0x00d03aa0",
+      "old": "0xe3a0200b",
+      "new": "0xe3a02003"
+    },
+    {
+      "name": "boot_map_slot7-start-low",
+      "address": "0x00d03ad8",
+      "old": "0xe3070000",
+      "new": "0xe3000000"
+    },
+    {
+      "name": "boot_map_slot7-start-high",
+      "address": "0x00d03adc",
+      "old": "0xe3400141",
+      "new": "0xe34002cf"
+    },
+    {
+      "name": "boot_map_slot7-end",
+      "address": "0x00d03ae0",
+      "old": "0xe3a01101",
+      "new": "0xe3a017b9"
+    },
+    {
+      "name": "boot_map_slot7-attributes",
+      "address": "0x00d03ae4",
+      "old": "0xe3a02003",
+      "new": "0xe3a02007"
+    }
+  ],
+  "menu_layout": {
+    "table_header": {
+      "size": "0x1c",
+      "fields": [
+        {
+          "name": "index",
+          "offset": 0,
+          "type": "u16"
+        },
+        {
+          "name": "property",
+          "offset": 2,
+          "type": "u16"
+        },
+        {
+          "name": "rows_per_page",
+          "offset": 4,
+          "type": "u32"
+        },
+        {
+          "name": "zero",
+          "offset": 8,
+          "type": "u32"
+        },
+        {
+          "name": "parent",
+          "offset": 12,
+          "type": "u32"
+        },
+        {
+          "name": "rows",
+          "offset": 16,
+          "type": "rows"
+        },
+        {
+          "name": "resources",
+          "offset": 20,
+          "type": "resources"
+        },
+        {
+          "name": "id",
+          "offset": 24,
+          "type": "u32"
+        }
+      ]
+    },
+    "row_end": "0x7ffffffe",
+    "table_array": "0x00fdd1a8",
+    "key_list": {
+      "address": "0x00f1a188",
+      "key_bytes": 1,
+      "stride": 8
+    },
+    "stock_tables": {
+      "chooser": "UIMENUCOM_FUNCTION_PXL_TBL",
+      "quick": "UIMENUCOM_QUICKMENU_PIXEL_TBL",
+      "setup_option": "UIMENUCOM_SETUP_FRAME_NO_MEM_TBL",
+      "image_option": "UIMENUCOM_RECMENU_PIXEL_TBL"
+    },
+    "section_lists": {
+      "screen": {
+        "table": "UIMENUCOM_SETUP_SHOW_TBL",
+        "label_word": 2
+      }
+    },
+    "list_heads": {
+      "buttons": "setup_button_table",
+      "movie": "recmenu_movie_table"
+    },
+    "image_size_rows": {
+      "fn": 0,
+      "quick": 0
+    },
+    "ui_info": {
+      "fn_index": {
+        "symbol": "ui_info",
+        "offset": "0x831d"
+      },
+      "quick_slot": {
+        "symbol": "ui_info",
+        "offset": "0xbdb0"
+      },
+      "evidence": "reviewed"
+    },
+    "object_types": {
+      "message": "0x12",
+      "text": "0xd",
+      "icon": "0x8",
+      "evidence": "reviewed"
+    },
+    "text_words": {
+      "label_tag": "0xfe000000",
+      "label_tag_mask": "0xff000000",
+      "declared_bias": "0x0",
+      "evidence": "reviewed"
+    },
+    "declaration_bounds": {
+      "entries": 224,
+      "values": 50,
+      "evidence": "reviewed"
+    },
+    "evidence": "reviewed"
+  },
+  "audit": {
+    "ui_mode": {
+      "address": "0x01246b94",
+      "evidence": "reviewed"
+    },
+    "modes": {
+      "REC": 3,
+      "PLAY": 4,
+      "SETUP_REC": 5,
+      "SETUP_PLAY": 6
+    },
+    "persistent": {
+      "canonical_block": {
+        "address": "0x0124dde0",
+        "size": "0xe84",
+        "evidence": "reviewed"
+      },
+      "canonical_custom_slots": {
+        "address": "0x0124ed24",
+        "size": "0x700",
+        "evidence": "reviewed"
+      },
+      "custom_journal_buffers": {
+        "address": "0x010ebc90",
+        "size": "0x2000",
+        "evidence": "reviewed"
+      },
+      "settings_bank0": {
+        "address": "0x011c3bcc",
+        "size": "0x1724",
+        "evidence": "reviewed"
+      },
+      "settings_bank_slots": {
+        "address": "0x011c52f0",
+        "size": "0x1724",
+        "evidence": "reviewed"
+      },
+      "settings_bank0_mirror": {
+        "address": "0x0103e0a0",
+        "size": "0x1724",
+        "evidence": "reviewed"
+      }
+    },
+    "read_sites": {
+      "live_colour_descriptor_reads": {
+        "addresses": [
+          "0x00c4df68",
+          "0x00c4df70",
+          "0x00c4df78",
+          "0x00c4dfa4"
+        ],
+        "evidence": "reviewed"
+      },
+      "live_colour_value_reads": {
+        "addresses": [
+          "0x00c4df90"
+        ],
+        "evidence": "reviewed"
+      },
+      "framing_value_icon_record_reads": {
+        "addresses": [
+          "0x0269cab4",
+          "0x0269cb10",
+          "0x0269cb6c",
+          "0x0269cbc8"
+        ],
+        "evidence": "reviewed"
+      },
+      "framing_gvff_reads": {
+        "addresses": [
+          "0x00059474",
+          "0x0005949c",
+          "0x000594d0",
+          "0x000594f8",
+          "0x00cd603c",
+          "0x00cd6048",
+          "0x00cd604c",
+          "0x00cd6060",
+          "0x00cd6064",
+          "0x00cd607c",
+          "0x00cd6084",
+          "0x00cd608c",
+          "0x00cd60d8",
+          "0x00cd60e0",
+          "0x00cd6100",
+          "0x00cd6118",
+          "0x00cd6120",
+          "0x00cd6154",
+          "0x00cd6164",
+          "0x00cd61a8",
+          "0x00cd61bc",
+          "0x00cd6268",
+          "0x00cd6270",
+          "0x00cd6370",
+          "0x00cd638c",
+          "0x00cd63a0",
+          "0x00cd63b4",
+          "0x00cd6460",
+          "0x00cd646c",
+          "0x00cd6474",
+          "0x00cd647c",
+          "0x00cd6484",
+          "0x00cd648c",
+          "0x00cd64b0",
+          "0x00cd64c4",
+          "0x00cd64f0",
+          "0x00cd6578",
+          "0x00cd6594",
+          "0x00cd66c8",
+          "0x00dc0978",
+          "0x00cd6498"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_9": {
+        "addresses": [
+          "0x014247ec"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_10": {
+        "addresses": [
+          "0x014247fc"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_11": {
+        "addresses": [
+          "0x0142480c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_10": {
+        "addresses": [
+          "0x014274b8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_11": {
+        "addresses": [
+          "0x01427504"
+        ],
+        "evidence": "reviewed"
+      },
+      "stock_copy_forward_read_8": {
+        "addresses": [
+          "0x00059474"
+        ],
+        "evidence": "reviewed"
+      },
+      "stock_copy_forward_read_byte": {
+        "addresses": [
+          "0x0005949c"
+        ],
+        "evidence": "reviewed"
+      },
+      "stock_copy_forward_read_4": {
+        "addresses": [
+          "0x000594d0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_current_row_child_read": {
+        "addresses": [
+          "0x00b5163c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_current_row_key_read": {
+        "addresses": [
+          "0x00b51634"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_current_key_read": {
+        "addresses": [
+          "0x00b519e4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_initialize_read_1": {
+        "addresses": [
+          "0x01428a6c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_initialize_read_2": {
+        "addresses": [
+          "0x01428af4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_last_available_read_1": {
+        "addresses": [
+          "0x014291c4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_previous_key_read": {
+        "addresses": [
+          "0x00b519f4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_3": {
+        "addresses": [
+          "0x014288d0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_4": {
+        "addresses": [
+          "0x01428894"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_5": {
+        "addresses": [
+          "0x01427be4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_6": {
+        "addresses": [
+          "0x014274a8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_7": {
+        "addresses": [
+          "0x01427674"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_8": {
+        "addresses": [
+          "0x01427794"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_cursor_table_read_9": {
+        "addresses": [
+          "0x01427ee0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_table_row_read_6": {
+        "addresses": [
+          "0x01424578"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_item_record_read_1": {
+        "addresses": [
+          "0x00b515b8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_navigation_key_read_1": {
+        "addresses": [
+          "0x01425d6c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_1": {
+        "addresses": [
+          "0x01424720"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_2": {
+        "addresses": [
+          "0x0142472c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_3": {
+        "addresses": [
+          "0x0142473c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_4": {
+        "addresses": [
+          "0x014247a0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_5": {
+        "addresses": [
+          "0x014247c8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_6": {
+        "addresses": [
+          "0x01424828"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_option_info_read_7": {
+        "addresses": [
+          "0x01424844"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_1": {
+        "addresses": [
+          "0x014254c0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_2": {
+        "addresses": [
+          "0x01425524"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_3": {
+        "addresses": [
+          "0x014254dc"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_4": {
+        "addresses": [
+          "0x014254e8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_5": {
+        "addresses": [
+          "0x014254ec"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_availability_read_6": {
+        "addresses": [
+          "0x01425508"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_count_read_1": {
+        "addresses": [
+          "0x01427398"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_count_read_2": {
+        "addresses": [
+          "0x014273bc"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_count_read_3": {
+        "addresses": [
+          "0x014273cc"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_1": {
+        "addresses": [
+          "0x014242c4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_2": {
+        "addresses": [
+          "0x014242d0"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_3": {
+        "addresses": [
+          "0x014242dc"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_4": {
+        "addresses": [
+          "0x014242e8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_5": {
+        "addresses": [
+          "0x01424304"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_6": {
+        "addresses": [
+          "0x01424318"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_7": {
+        "addresses": [
+          "0x01424348"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_info_read_8": {
+        "addresses": [
+          "0x01424364"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_row_resource_read_1": {
+        "addresses": [
+          "0x01424aa4"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_table_boot_row_read": {
+        "addresses": [
+          "0x00b51e14"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_1": {
+        "addresses": [
+          "0x01424c14"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_5": {
+        "addresses": [
+          "0x01424b60"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_6": {
+        "addresses": [
+          "0x01424b8c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_7": {
+        "addresses": [
+          "0x01424bc8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_8": {
+        "addresses": [
+          "0x01424c64"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_9": {
+        "addresses": [
+          "0x01424d08"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_10": {
+        "addresses": [
+          "0x01424d34"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_11": {
+        "addresses": [
+          "0x01424d6c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_12": {
+        "addresses": [
+          "0x01424c20"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_13": {
+        "addresses": [
+          "0x01424c2c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_14": {
+        "addresses": [
+          "0x01424c80"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_15": {
+        "addresses": [
+          "0x01424cc8"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_2": {
+        "addresses": [
+          "0x01424c38"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_3": {
+        "addresses": [
+          "0x01424c9c"
+        ],
+        "evidence": "reviewed"
+      },
+      "menu_value_resource_read_4": {
+        "addresses": [
+          "0x01424ce4"
+        ],
+        "evidence": "reviewed"
+      },
+      "overlay_aux_text_read_1": {
+        "addresses": [
+          "0x02696d74"
+        ],
+        "evidence": "reviewed"
+      },
+      "overlay_aux_text_read_2": {
+        "addresses": [
+          "0x02696da4"
+        ],
+        "evidence": "reviewed"
+      },
+      "string_length_read_1": {
+        "addresses": [
+          "0x00cfdd68"
+        ],
+        "evidence": "reviewed"
+      },
+      "string_length_read_2": {
+        "addresses": [
+          "0x00cfdd80"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_1": {
+        "addresses": [
+          "0xcfe0d8"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_2": {
+        "addresses": [
+          "0xcfe100"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_3": {
+        "addresses": [
+          "0xcfe084"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_4": {
+        "addresses": [
+          "0xcfe0b4"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_5": {
+        "addresses": [
+          "0xcfe134"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_6": {
+        "addresses": [
+          "0xcfe15c"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_7": {
+        "addresses": [
+          "0xcfe1a0"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_8": {
+        "addresses": [
+          "0xcfe1c0"
+        ],
+        "evidence": "reviewed"
+      },
+      "app_copy_bytes_read_9": {
+        "addresses": [
+          "0xcfe1cc"
+        ],
+        "evidence": "reviewed"
+      }
+    }
+  },
+  "lens_aperture_cache_offset": "0x9c",
+  "lens_preparation_state_offset": "0xa2",
+  "lens_aperture_encoding_mode_offset": "0xa8",
+  "lens_link_reply_kind_offset": "0x10",
+  "lens_link_reply_status_offset": "0x11",
+  "lens_link_reply_result_offset": "0x14",
+  "lens_link_reply_page_offset": "0x18",
+  "lens_link_aperture_reply_busy_offset": "0x0",
+  "lens_link_aperture_reply_code_offset": "0x3",
+  "playback_screen_first": 258,
+  "playback_screen_last": 271,
+  "set_mode_entry_word": "0xe92d4818",
+  "pool_reset_entry_word": "0xe92d4800",
+  "stock_rec_start_screen": 0,
+  "stock_rec_active_first": 50,
+  "stock_menu_cover_first": 303,
+  "stock_menu_cover_last": 403,
+  "stock_quick_menu_first": 416,
+  "stock_quick_menu_last": 416,
+  "scanout_back_base": "0x07060000",
+  "scanout_back_end": "0x07360000",
+  "scanout_boot_completion": "0x011123b4",
+  "uncached_alias": "0x40000000"
+}

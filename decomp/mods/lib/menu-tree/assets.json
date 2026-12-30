@@ -1,0 +1,17 @@
+{
+  "prefix": "fm_menu_tree",
+  "generate": [
+    {
+      "script": "generate.py",
+      "ninja_plan": "generate.py",
+      "selection": [
+        "lib-features",
+        "lib-menu-provider-stock",
+        "lib-menu-provider-stock/exr2",
+        "lib-menu-provider-stock/xpp",
+        "lib-menu-provider-stock/xp4",
+        "lib-stock-menu-tree"
+      ]
+    }
+  ]
+}

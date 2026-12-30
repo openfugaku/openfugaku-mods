@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Ask features about the camera's movie live view: when it picks a sensor mode, its margin and the shape of its guides.",
+  "prefix": "FM_MovieView"
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Which AF square to follow in AF-C with many squares and no detected subject: chooses a thing once and stays at its distance and place. No firmware address, no I/O; the caller owns the state",
+  "flags": "-std=gnu99"
+}

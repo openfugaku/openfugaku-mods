@@ -1,0 +1,25 @@
+{
+  "catalog_logic": {
+    "sources": [
+      "../names.c",
+      "../cube.c",
+      "../jsn.c",
+      "../../../../json/json.c",
+      "catalog_logic_check.c"
+    ],
+    "includes": [
+      "../",
+      "../../../include",
+      "../../../../films/picker/include",
+      "../../../../json/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-parameter"
+    ]
+  }
+}

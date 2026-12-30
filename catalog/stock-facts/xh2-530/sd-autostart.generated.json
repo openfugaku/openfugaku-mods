@@ -1,0 +1,88 @@
+{
+ "kind": "xp5-sd-autostart",
+ "format_version": 1,
+ "firmware_id": "xh2-530",
+ "update_filename": "FWUP0028.DAT",
+ "source_sha256": "be47168cb075ef726e67cb4bb08175a896047a3b0de2bcb6e65333b22cfcb203",
+ "rom_sha256": "41d68e8cf37b5fb6ba14238fe678eb106cf7c471075ec8e71e8d838afab859eb",
+ "flash": {
+  "dat_origin": "0x274",
+  "xor": "0xff",
+  "mapped_address": "0xf0000000",
+  "subsector_size": "0x1000",
+  "sector_size": "0x20000",
+  "redirect_subsector_offset": "0x27000",
+  "redirect_subsector_sha256": "3b860e07bc1be7b6933ab43ac547e6f46f7c63f535c2fb2f93dc24344cff12f5",
+  "redirect_offset": "0x27180",
+  "stock_continuation": "0x0",
+  "stub_offset": "0x40000",
+  "stub_max_size": "0x4000",
+  "scratch_subsector_offset": "0x5f000"
+ },
+ "rom": {
+  "clear_workspace": "0xfff07f80",
+  "mount": "0xfff03d58",
+  "open": "0xfff03df0",
+  "read": "0xfff03f20",
+  "close": "0xfff03d30",
+  "sd_clk_reg": "0xff90c32c",
+  "sd_clk_val": "0x0100007f",
+  "sd_rst_reg": "0xff90c940",
+  "sd_rst_val": "0x01000003",
+  "sd_pad_writes": [
+   [
+    "0xff90c150",
+    "0x0000001f"
+   ],
+   [
+    "0xff9072d0",
+    "0x00c00040"
+   ],
+   [
+    "0xff9072d0",
+    "0x03000100"
+   ],
+   [
+    "0xff90734c",
+    "0x03000100"
+   ]
+  ],
+  "sdhci_present_state": "0xff9b0024",
+  "sdhci_card_inserted_mask": "0x00010000",
+  "sdhci_present_polls": "0x40",
+  "sdhci_present_spin": "0x8000"
+ },
+ "sram": {
+  "auto_buffer": "0xff800000",
+  "auto_max_bytes": "0x1c000",
+  "run_address": "0xff81c000",
+  "workspace": "0xff81d000",
+  "report": "0xff81d400",
+  "crc_table": "0xff81d800",
+  "stack_top": "0xff820000"
+ },
+ "reset_stage": {
+  "flash_offset": "0x28000",
+  "ram_address": "0x0",
+  "size": "0x13000",
+  "crc32": "0x4ea5ea55",
+  "sha256": "60b0c45b1a8b5b08f818988ee5e3055dd9a5e89172b29dc0792534a5288ba1c8",
+  "section4_call_site": "0x26d4",
+  "section4_call_old": "0x940001ef",
+  "section4_decode_fn": "0x2e90",
+  "trampoline_address": "0x300",
+  "trampoline_max_bytes": "0x400"
+ },
+ "stage2": {
+  "section_name": "segment-4",
+  "call_site": "0x14e15d8",
+  "call_old": "0x97feea20",
+  "decode_fn": "0x149be58",
+  "trampoline_address": "0x15f6c68",
+  "trampoline_max_bytes": "0x398",
+  "tail_address": "0x15f7000",
+  "tail_word": "0x0000001f",
+  "patch_min": "0x29ae000",
+  "patch_max": "0x387a000"
+ }
+}

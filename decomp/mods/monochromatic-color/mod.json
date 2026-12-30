@@ -1,0 +1,63 @@
+{
+  "name": "monochromatic-color",
+  "description": "MONOCHROMATIC COLOR (WARM-COOL, MAGENTA-GREEN, -9..+9) after FILM SIMULATION: SEPIA's hardware tint stage on MONOCHROME, its filters and ACROS stills",
+  "feature": {"key": 205},
+  "target_requires_mods": {
+    "xt20-211": ["tone-effects"],
+    "xt2-441": ["tone-effects"],
+    "xe3-132": ["tone-effects"]
+  },
+  "sources": [
+    "monochromatic_color.c",
+    "thunk.S"
+  ],
+  "libs": [
+    "event",
+    "menu-shooting",
+    "menu-raw-conversion",
+    "raw-conversion-events",
+    "makernote",
+    "makernote/short-value",
+    "settings",
+    "actions",
+    "menu-tree",
+    "features",
+    "films/picker",
+    "film-engine"
+  ],
+  "flags": "-Os",
+  "configurable": {
+    "FM_MONOCHROMATIC_COLOR_RAW_PAGE": {"values": [0, 1], "default": 0}
+  },
+  "symbols": [
+    "scan_serialize_configuration",
+    "scan_compute_paired_coefficients",
+    "ui_input_settings",
+    "ui_shooting_menu_node",
+    "ui_raw_conversion_node"
+  ],
+  "xpp_targets": {
+    "xe3-132": {
+      "sources": ["xpp/monochromatic_color.c"],
+      "libs": ["menu", "menu-shooting", "settings"],
+      "audit": {
+        "modes": ["REC"],
+        "persistent_writes": []
+      }
+    },
+    "xt20-211": {
+      "sources": ["xpp/monochromatic_color.c"],
+      "libs": ["menu", "menu-shooting", "settings", "features", "xpp-icons/stock-feel"],
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"]
+      }
+    },
+    "xt2-441": {
+      "sources": ["xpp/monochromatic_color.c"],
+      "libs": ["menu", "menu-shooting", "settings", "features", "xpp-icons/stock-feel"],
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"]
+      }
+    }
+  }
+}

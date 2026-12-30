@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "firmware": "x70-110",
+ "base_symbol": "record_controller_state",
+ "fields": {
+  "settings": {
+   "offset": "0x4094",
+   "accessor": "0x10fd2a4"
+  },
+  "work": {
+   "offset": "0x4098"
+  }
+ }
+}

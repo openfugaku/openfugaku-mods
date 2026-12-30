@@ -1,0 +1,4 @@
+{
+  "description": "A file the X-Processor 5 SD boot v2 loader copied into DRAM before the firmware started: the descriptor's layout and its check",
+  "layer": "pure"
+}

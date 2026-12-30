@@ -1,0 +1,19 @@
+{
+  "description": "One working arena for the still passes' per-shot buffers (halation, clarity, grain, Color Chrome, NEGATIVE): fixed disjoint slices laid out and reserved by the body's adapter while a pass's settings want them, taken per pass, with core-1 quarantine of a stalled job's buffers.",
+  "wired_socs": ["exr2"],
+  "sources": ["effect_arena.c"],
+  "libs": [
+    "event",
+    "work", "lifetime/work",
+    "caches",
+    "core1-caches",
+    "log",
+    "core1-job",
+    "lifetime",
+    "settings",
+    "camera-state"
+  ],
+  "flags": "-Os",
+  "symbols": [],
+  "target_fields": ["still_plane_max_pitch"]
+}

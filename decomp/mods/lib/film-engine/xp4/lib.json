@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "What the X-Processor 4 film stages share: the engine's copies of the looks, and what the generation cannot do",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99",
+  "events": [
+    "FM_FilmXp4LiveBuilt",
+    "FM_FilmXp4LiveSynced"
+  ]
+}

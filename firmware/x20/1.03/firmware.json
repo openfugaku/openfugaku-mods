@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "x20-103",
+  "model": "X20",
+  "model_slug": "x20",
+  "version": "1.03",
+  "boot_reference": "xm1-150",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-2-3-inch",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7; exact state usage not assessed",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x20/1.03/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 27362476,
+    "sha256": "7e3dd41696b6ffbd02a8d4b6555eba766a4850b18cbc0f69939f6487d8e0914b",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x20wixmOD49/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x20/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2015-08-27",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x4825c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xd7a0",
+        "entry_point": "0x40020",
+        "sha256": "cba3a8dc5ffa4f11f2b42b454234a46a2421df0a5c55558b38469deef17e6c2c"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0x5825c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xd760",
+        "entry_point": "0xd0020",
+        "sha256": "157e570148b2d682bf3d7b3c6292a856f04be7ed35e8a5695002a5bc6fe9ef9c"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-000ec25c",
+        "dat_offset": "0xec25c",
+        "packed_size": 1367463,
+        "decoded_size": 2729376,
+        "sha256": "113fbe8e40aa799ed4a87b2f4e62ae87c7919d4ffc6a64ba9256b7584b824b07",
+        "header_word_bits": 32,
+        "base": "0x61c400",
+        "initialized_size": "0x29a5c8",
+        "executable": true
+      },
+      {
+        "name": "stream-0023c25c",
+        "dat_offset": "0x23c25c",
+        "packed_size": 2718512,
+        "decoded_size": 4913280,
+        "sha256": "532ce953fc16424a94ea4d8b5ac652d6f2f34833abf8346faa1f6eebe0858887",
+        "header_word_bits": 32,
+        "base": "0xf1c220",
+        "initialized_size": "0x4af880",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0xe825c",
+      "base": "0x61c000",
+      "size": "0x400",
+      "sha256": "61b656424d5405075f31621c43964a2ae1a56afd75beab9f1821501fae3ff1b0",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay42",
+          "logical_id": 0,
+          "semaphore": "0x42",
+          "address": "0x13e0000",
+          "size": "0xac000",
+          "dat_offset": "0x4d425c",
+          "sha256": "0da0b86c2361bba19e1b920f449aee2fb1e9f80bf72553eb2790226bb0c2d2ed"
+        },
+        {
+          "name": "overlay44",
+          "logical_id": 2,
+          "semaphore": "0x44",
+          "address": "0x14a0000",
+          "size": "0x2c2c0",
+          "dat_offset": "0x59425c",
+          "sha256": "1a5a0c9040ba78a5aa10ab92d164def9697bcd2cb8319e9af4a1067d00dc11ac"
+        },
+        {
+          "name": "overlay45",
+          "logical_id": 3,
+          "semaphore": "0x45",
+          "address": "0x14e0000",
+          "size": "0xdcb40",
+          "dat_offset": "0x5d425c",
+          "sha256": "802358e3bb9601e0e261fb17f9df6516b85f43643b8ab30142953a946726edf1"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x20-103"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "x20-103",
+    "private_overlays": [
+      "x20-103-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "x20-103"
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Hyperfocal distance for every camera: the exact distance from focal length, F-number and circle of confusion, and each camera's optics (snap-focus HYPERFOCAL, af AF MISS). README.md.",
+  "sources": ["x70.c"],
+  "xpp": {
+    "sources": ["xpp/optics.c"]
+  },
+  "xp4": {
+    "sources": ["xp4/optics.c"]
+  }
+}

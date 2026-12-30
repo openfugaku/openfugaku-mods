@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "ae_bkt_plan_second_offset": {
+      "value": 682,
+      "kind": "stock-layout",
+      "symbol": "record_capture_request_state"
+    },
+    "ae_bkt_plan_references_offset": {
+      "value": 724,
+      "kind": "stock-layout",
+      "symbol": "record_capture_request_state"
+    }
+  }
+}

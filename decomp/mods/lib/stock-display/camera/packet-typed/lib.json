@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "The 92-byte canvas packet with a leading type word (resource id +4); header only."
+}

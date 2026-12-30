@@ -1,0 +1,28 @@
+{
+  "address": 27721812,
+  "movie": 45,
+  "movie_extension": [
+    ".MOV",
+    ".MP4"
+  ],
+  "movie_sensor_cadence": {
+    "frame_period_ticks": 900900,
+    "frame_active_ticks": 450450
+  },
+  "drive_menu": {
+    "button": "DRIVE",
+    "keys": [
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D",
+      "8DIR_D"
+    ],
+    "confirm": "DRIVE"
+  },
+  "basis": "reviewed"
+}

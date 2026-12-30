@@ -1,0 +1,63 @@
+{
+  "description": "Opt-in stock scene e3 choice bitmap/name/description picker over live view. Notification callbacks only; PICKER.md.",
+  "sources": [
+    "../picker.c"
+  ],
+  "libs": [
+    "menu",
+    "menu-dialog"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "target_libs": {
+    "x100s-121": [
+      "menu/picker/packet-x70"
+    ],
+    "x100t-111": [
+      "menu/picker/packet-x30"
+    ],
+    "x100vi-131": [
+      "menu/picker/packet-x70"
+    ],
+    "x20-103": [
+      "menu/picker/packet-x70"
+    ],
+    "x30-103": [
+      "menu/picker/packet-x30"
+    ],
+    "x70-110": [
+      "menu/picker/packet-x70"
+    ],
+    "xa1-150": [
+      "menu/picker/packet-x70"
+    ],
+    "xa2-130": [
+      "menu/picker/packet-x70"
+    ],
+    "xe2-411": [
+      "menu/picker/packet-x70"
+    ],
+    "xe2s-111": [
+      "menu/picker/packet-x70"
+    ],
+    "xm1-150": [
+      "menu/picker/packet-x70"
+    ],
+    "xm5-130": [
+      "menu/picker/packet-x70"
+    ],
+    "xq1-121": [
+      "menu/picker/packet-x70"
+    ],
+    "xq2-101": [
+      "menu/picker/packet-x70"
+    ],
+    "xt1-552": [
+      "menu/picker/packet-x70"
+    ],
+    "xt10-131": [
+      "menu/picker/packet-x70"
+    ]
+  }
+}

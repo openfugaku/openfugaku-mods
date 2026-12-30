@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: no decode of its own. Playback stays stock's and a request is ignored, as the interface allows for a body without a provider: MATTE asks only where a still is scaled inside its own memory (FM_PICTURE_CANVAS_SCALES), which no X-Processor 5 body does."
+}

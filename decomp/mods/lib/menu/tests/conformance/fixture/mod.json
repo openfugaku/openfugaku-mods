@@ -1,0 +1,12 @@
+{
+  "name": "menu-conformance-fixture",
+  "description": "Emulator-only conformance rows, cards, choices, dialogs and native close card. All values belong to the fixture.",
+  "libs": [
+    "event",
+    "menu-shooting",
+    "menu-setup",
+    "menu-custom-set",
+    "menu/card-pages",
+    "menu-dialog/card-pages"
+  ]
+}

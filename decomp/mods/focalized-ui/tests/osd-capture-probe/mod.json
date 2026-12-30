@@ -1,0 +1,6 @@
+{
+  "name": "focalized-ui-osd-capture-probe",
+  "description": "Test access to the Focalized UI OSD capture lifecycle",
+  "targets": ["x70-110"],
+  "flags": "-std=gnu99"
+}

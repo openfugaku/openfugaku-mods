@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Combine two exposures of packed Y0 Y1 Cb Cr pixels, and count the frames of a multiple exposure with retakes.",
+  "prefix": "FM_Exposure",
+  "flags": "-std=gnu99 -ffreestanding"
+}

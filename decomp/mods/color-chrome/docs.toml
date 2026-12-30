@@ -1,0 +1,24 @@
+manual_page = 'color'
+
+[[feature]]
+id = 'color_chrome'
+name = 'Color Chrome'
+group = 'recipes'
+order = 85
+summary = 'Deepen saturated colors and blues in JPEG photographs, as the X100VI does.'
+[[feature.controls]]
+menu = 'color_chrome_effect_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+[[feature.controls]]
+menu = 'color_chrome_blue_item'
+choices = ['OFF', 'WEAK', 'STRONG']
+
+
+[[card]]
+menu = 'color_chrome_effect_item'
+summary = 'Render saturated reds, yellows and greens deeper, with more tonal gradation. Bursts in continuous drive are recorded without it.'
+related = [['setting_control', 'keep COLOR CHROME the same for every custom setting, or give each its own']]
+
+[[card]]
+menu = 'color_chrome_blue_item'
+summary = 'Render blues, such as skies and the sea, deeper.'

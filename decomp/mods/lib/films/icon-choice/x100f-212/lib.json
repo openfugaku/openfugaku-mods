@@ -1,0 +1,14 @@
+{
+  "description": "X100F 2.12 FUJIMOD > FILM ICONS: the pack choice row and its SETTINGS.JSN section (the X70 row without option samples; README in ../../icon-packs).",
+  "libs": [
+    "films/icon-packs",
+    "fujimod-page",
+    "menu",
+    "settings",
+    "xpp-settings",
+    "lifetime"
+  ],
+  "targets": [
+    "x100f-212"
+  ]
+}

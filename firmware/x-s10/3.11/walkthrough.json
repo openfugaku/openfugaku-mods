@@ -1,0 +1,491 @@
+{
+  "schema": 1,
+  "firmware_id": "xs10-311",
+  "firmware_sha256": "141e8c3882dd456d3b954fd1dd3681b86e7d001f617dca2fb8d8dfd4f7eede53",
+  "body_id": "xs10",
+  "implementations": {
+    "camera": "emulator.viewer.xs10_311.walkthrough:XS10Camera",
+    "inventory": "emulator.viewer.xt3_511.card:CardBuild"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xs10-311",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "back": "DISP_B",
+      "quick": "K_Q",
+      "movie_recording_button": "FUNCTION"
+    },
+    "gpio": {
+      "kind": "xp4_gpio",
+      "base": "0xfff41000",
+      "bank_stride": 64,
+      "data_register": "0x14",
+      "banks": 16,
+      "pins": [
+        {
+          "port": 8,
+          "pin": 6,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "K_PLAY"
+        },
+        {
+          "port": 0,
+          "pin": 0,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "S1"
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "S2"
+        },
+        {
+          "port": 0,
+          "pin": 13,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "K_Q"
+        },
+        {
+          "port": 0,
+          "pin": 14,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "FUNCTION"
+        },
+        {
+          "port": 8,
+          "pin": 5,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "DRIVE"
+        }
+      ],
+      "levels": [
+        26627,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        864,
+        24,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "basis": "reviewed"
+    },
+    "unsupported": {
+      "autofocus": "The default X-S10 board models no lens; the stock-lens board profile (lens and focus guides) mounts the XF16-80 through xp4_lens_link. Other guides drive the shutter contacts only."
+    },
+    "still_develop": {
+      "basis": "reviewed",
+      "optical_black": [
+        24,
+        36
+      ],
+      "min_lines": 1024,
+      "file_site": [
+        0,
+        0
+      ],
+      "sensor_daylight": [
+        302,
+        617,
+        486
+      ],
+      "statistics_cell_samples": 756,
+      "still_statistics_cell_samples": 1548,
+      "optical_black_level": 512
+    },
+    "raw_conversion_dma": {
+      "basis": "reviewed",
+      "channels": [
+        1
+      ]
+    },
+    "gpio_interrupts": {
+      "basis": "reviewed",
+      "routes": [
+        {
+          "port": 0,
+          "pin": 0,
+          "line": 167,
+          "active_high": false
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "line": 168,
+          "active_high": false
+        }
+      ]
+    },
+    "stock_lens_scene": {
+      "picture": "bars",
+      "picture_focus": "25%",
+      "basis": "reviewed"
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 60,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "execution": {
+    "max_render_instructions": 1000000000,
+    "step_instructions": 5000000,
+    "quiet_instructions": 150000000,
+    "page_quiet_instructions": 300000000,
+    "scheduling_quantum": 64,
+    "walkthrough_cpu_seconds": 14400
+  },
+  "boot": {
+    "budget": 2000000000,
+    "rec_hold_until": 0,
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5
+  },
+  "observation": {
+    "ui_mode": 29472648,
+    "menu_cursor_row": 28167500,
+    "menu_open": 28170512,
+    "menu_node": 28167492,
+    "threads": {
+      "kernel": "threadx-smp",
+      "created_list": 374616,
+      "current": 374672,
+      "cores": 4,
+      "names": {
+        "main_ui": "ui"
+      },
+      "basis": "reviewed"
+    },
+    "basis": "reviewed",
+    "menu": {
+      "tab_node": 22380976,
+      "tabs": {
+        "image_quality": 0,
+        "af_mf": 1,
+        "shooting": 2,
+        "flash": 3,
+        "movie": 4,
+        "setup": 5
+      },
+      "key_gap_instructions": 400000000,
+      "settings": {
+        "focus_mode": {
+          "tab": "af_mf",
+          "row": 1,
+          "options": {
+            "mf": 0,
+            "afc": 1,
+            "afs": 2
+          },
+          "focal": {
+            "tab": "AF/MF SETTING",
+            "row": "FOCUS MODE",
+            "options": {
+              "mf": "MANUAL FOCUS",
+              "afc": "CONTINUOUS AF",
+              "afs": "SINGLE AF"
+            }
+          }
+        },
+        "shoot_without_lens": {
+          "tab": "setup",
+          "path": [
+            3
+          ],
+          "row": 7,
+          "options": {
+            "on": 0,
+            "off": 1
+          },
+          "focal": {
+            "tab": "SET UP",
+            "path": [
+              "BUTTON/DIAL SETTING"
+            ],
+            "row": "SHOOT WITHOUT LENS",
+            "options": {
+              "on": "ON",
+              "off": "OFF"
+            }
+          }
+        },
+        "image_quality": {
+          "tab": "image_quality",
+          "row": 1,
+          "options": {
+            "fine": 0,
+            "normal": 1,
+            "fine_raw": 2,
+            "normal_raw": 3,
+            "raw": 4
+          },
+          "focal": {
+            "tab": "IMAGE QUALITY SETTING",
+            "row": "IMAGE QUALITY",
+            "options": {
+              "fine": "FINE",
+              "normal": "NORMAL",
+              "fine_raw": "FINE+RAW",
+              "normal_raw": "NORMAL+RAW",
+              "raw": "RAW"
+            }
+          }
+        },
+        "is_mode": {
+          "tab": "shooting",
+          "row": 15,
+          "options": {
+            "continuous": 1,
+            "shooting_only": 3,
+            "off": 4
+          },
+          "focal": {
+            "tab": "SHOOTING SETTING",
+            "row": "IS MODE",
+            "options": {
+              "continuous": "CONTINUOUS",
+              "shooting_only": "SHOOTING ONLY",
+              "off": "OFF"
+            }
+          }
+        }
+      },
+      "basis": "reviewed"
+    },
+    "still_setup": {
+      "mode_dial": "M",
+      "basis": "reviewed",
+      "mode_dial_at_boot": "AUTO"
+    },
+    "record_mode": {
+      "address": 28868768,
+      "movie": 45,
+      "movie_extension": [
+        ".MOV",
+        ".MP4"
+      ],
+      "drive_dial": {
+        "channel": 6,
+        "movie": 1205
+      },
+      "basis": "reviewed"
+    },
+    "playback_pages": {
+      "page_presses": 4,
+      "histogram_box": [
+        370,
+        40,
+        652,
+        375
+      ],
+      "histogram_share": 0.5,
+      "basis": "reviewed"
+    },
+    "focus_result": {
+      "address": 27108374,
+      "width": 1,
+      "focused": [
+        2
+      ],
+      "basis": "reviewed"
+    },
+    "ibis": {
+      "setting": {
+        "address": 28706383,
+        "width": 1
+      },
+      "menu_setting": "is_mode",
+      "modes": [
+        {
+          "id": "shooting-only",
+          "label": "IS MODE: SHOOTING ONLY",
+          "value": 1,
+          "option": "shooting_only",
+          "link_mode": 2
+        },
+        {
+          "id": "off",
+          "label": "IS MODE: OFF",
+          "value": 2,
+          "option": "off",
+          "link_mode": 0
+        },
+        {
+          "id": "continuous",
+          "label": "IS MODE: CONTINUOUS",
+          "value": 0,
+          "option": "continuous",
+          "link_mode": 1
+        }
+      ],
+      "link": {
+        "device": "xp4-spi2",
+        "mode_command": 128,
+        "mode_mask": 7,
+        "sent": {
+          "address": 27115568,
+          "width": 1
+        },
+        "status_commands": [
+          41,
+          42,
+          282
+        ]
+      },
+      "settle_seconds": 0.3,
+      "half_press_seconds": 0.6,
+      "basis": "reviewed"
+    }
+  },
+  "guides": {
+    "lens-bus-capture": "decomp/mods/lib/focus/xp4/walkthroughs",
+    "aspect-ratio": [
+      "decomp/mods/aspect-ratio/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/aspect-ratio/walkthroughs/focal"
+    ],
+    "surround-view": [
+      "decomp/mods/surround-view/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/surround-view/walkthroughs/focal"
+    ],
+    "fujimod": [
+      "decomp/mods/fujimod/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/fujimod/walkthroughs/bodies/xs10_saved_grain.py",
+      "decomp/mods/fujimod/walkthroughs/photo.py"
+    ],
+    "film-sims": "decomp/mods/film-sims/walkthroughs/focal-keypad",
+    "hide-films": "decomp/mods/hide-films/walkthroughs/bodies/xs10_menu.py",
+    "movie-film": "decomp/mods/movie-film/walkthroughs/stock-menu",
+    "video-bitrate": [
+      "decomp/mods/video-bitrate/walkthroughs/bodies/xs10_recording.py",
+      "decomp/mods/video-bitrate/walkthroughs/bodies/xs10_rows.py"
+    ],
+    "controls": [
+      "decomp/mods/controls/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/controls/walkthroughs/focal"
+    ],
+    "framing-guideline": [
+      "decomp/mods/framing-guideline/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/framing-guideline/walkthroughs/focal"
+    ],
+    "desqueeze": "decomp/mods/desqueeze/walkthroughs/bodies/xs10_menu.py",
+    "raw-crop-file-xpp": "decomp/mods/raw-crop-file/walkthroughs/focal",
+    "focalized-ui": "decomp/mods/focalized-ui/xs10/walkthroughs",
+    "lib-menu": {
+      "none": "its guides open stock SHOOTING and SET-UP menu rows and value popouts through X70 stock menu nodes (struct x70_menu_node), which the X-Processor 4 stock menu tables do not have; the X-S10 FujiMod rows are walked on the Focal page by the X-S10 guides (fujimod/xs10, aspect-ratio/xs10 and the others)"
+    },
+    "lib-bindings": {
+      "none": "its value guides save every stock value of the X70 1.10's largest stock action (x70-110 stock actions) through the X70 EXPOSURE COMPENSATION DIAL position rows and the card's item table; the X-S10 links lib-bindings' XP4 backend, which has no position rows and no stock actions, and its COMMAND CONTROL and FN1 BUTTON rows are walked by controls/menu"
+    },
+    "lib-cardio": {
+      "none": "its guides power on with an X70 recipe and dial-binding card (x70-110 stock actions), time the X70 boot pump and check the X70 stock SHOOTING MENU; the X-S10 links lib-cardio with the drive gate, as the X-T3 and X-T4 do"
+    },
+    "lib-features": {
+      "none": "its guides read X70 stock menu nodes (struct x70_menu_node) and stock rows, which the X-Processor 4 stock menu tables do not have"
+    },
+    "lib-screen-cache": {
+      "none": "its guides need the X70 control-mod stock choices and board HDMI profiles, which the X-S10 has no stock choice file for"
+    },
+    "lib-settings": "decomp/mods/lib/settings/walkthroughs/bodies/xs10_safe_save.py",
+    "lib-spare-memory": {
+      "none": "its soak guides read lib/memory's EXR II ledger (provider.c's spare ranges) from the build's mods.elf and drive X70 recipes, film simulations and the bug report; the X-S10 links memory/xp4, whose leases are walked by internal-data-backup/menu/backup_and_cancel"
+    },
+    "lens-compatibility": {
+      "none": "its one profile (the Voigtlander Nokton 35mm f/1.2) lists only the X-E3 1.32, so on the X-S10 3.11 no profile matches and the mod changes nothing to observe; its guide boots an X-E3 card with the X-Processor Pro serial lens model, which the X-S10 board has no counterpart of"
+    },
+    "menu-animations": "decomp/mods/menu-animations/xs10/walkthroughs",
+    "sd-volume-name-xp4": "decomp/mods/sd-volume-name/xs10/walkthroughs",
+    "date-folders-xp4": "decomp/mods/date-folders/xs10/walkthroughs",
+    "halation": "decomp/mods/halation/walkthroughs/stock-menu",
+    "tone-curve": "decomp/mods/tone-curve/xs10/walkthroughs",
+    "internal-data-backup": "decomp/mods/internal-data-backup/xs10/walkthroughs",
+    "menu-order-xpp": "decomp/mods/menu-order/walkthroughs/bodies/xs10_order.py",
+    "interval-timer": [
+      "decomp/mods/interval-timer/walkthroughs/bodies/xs10_priority.py",
+      "decomp/mods/interval-timer/walkthroughs/bodies/xs10_smoothing.py"
+    ],
+    "custom-settings-bkt": [
+      "decomp/mods/custom-settings-bkt/walkthroughs/bodies/xs10_capture.py",
+      "decomp/mods/custom-settings-bkt/walkthroughs/bodies/xs10_menu.py"
+    ],
+    "eye-sensor-delay": "decomp/mods/eye-sensor-delay/walkthroughs/bodies/xs10_eye_sensor.py",
+    "live-view-speedups": "decomp/mods/live-view-speedups/walkthroughs/bodies/xs10_live_view.py",
+    "date-stamp": "decomp/mods/date-stamp/xs10/walkthroughs",
+    "light-leaks": [
+      "decomp/mods/light-leaks/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/light-leaks/walkthroughs/bodies/xs10_photo.py"
+    ],
+    "film-borders": [
+      "decomp/mods/film-borders/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/film-borders/walkthroughs/bodies/xs10_photo.py",
+      "decomp/mods/film-borders/walkthroughs/focal"
+    ],
+    "tone-effects": "decomp/mods/tone-effects/xs10/walkthroughs",
+    "hud-layout": "decomp/mods/hud-layout/walkthroughs/bodies/xs10_layout.py",
+    "matte": [
+      "decomp/mods/matte/walkthroughs/bodies/xs10_burst.py",
+      "decomp/mods/matte/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/matte/walkthroughs/bodies/xs10_photo.py"
+    ],
+    "smooth-skin": [
+      "decomp/mods/smooth-skin/walkthroughs/bodies/xs10_capture.py",
+      "decomp/mods/smooth-skin/walkthroughs/bodies/xs10_photo.py"
+    ],
+    "sd-autostart": "decomp/mods/sd-autostart/xs10/walkthroughs",
+    "noise-reduction": [
+      "decomp/mods/noise-reduction/walkthroughs/bodies/xs10_keep.py",
+      "decomp/mods/noise-reduction/walkthroughs/bodies/xs10_menu.py"
+    ],
+    "recipes": "decomp/mods/recipes/walkthroughs/keypad",
+    "af-miss": "decomp/mods/af-miss/walkthroughs/bodies/xs10_miss.py",
+    "snap-focus": [
+      "decomp/mods/snap-focus/walkthroughs/bodies/xs10_button.py",
+      "decomp/mods/snap-focus/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/snap-focus/walkthroughs/focal"
+    ],
+    "zone-focus": "decomp/mods/zone-focus/walkthroughs/bodies/xs10_zone.py",
+    "bug-report": "decomp/mods/bug-report/xs10/walkthroughs",
+    "recipe-exif": "decomp/mods/recipe-exif/walkthroughs/bodies/xs10_photo.py",
+    "recipe-qr-export": "decomp/mods/recipe-qr-export/xs10/walkthroughs",
+    "hardware-divide": "decomp/mods/hardware-divide/walkthroughs/pc_watch",
+    "usb-debug": "decomp/mods/usb-debug/xs10/walkthroughs",
+    "highlight-meter": "decomp/mods/highlight-meter/walkthroughs/bodies/xs10_menu.py",
+    "raw-exposure": "decomp/mods/raw-exposure/walkthroughs/bodies/xs10_menu.py",
+    "raw-view": "decomp/mods/raw-view/walkthroughs/bodies/xs10_raw_view.py",
+    "usb-webcam": "decomp/mods/usb-webcam/walkthroughs/focal",
+    "request-wait": "decomp/mods/request-wait/walkthroughs/focal",
+    "jpeg-max": [
+      "decomp/mods/jpeg-max/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/jpeg-max/walkthroughs/bodies/xs10_photo.py",
+      "decomp/mods/jpeg-max/walkthroughs/focal"
+    ],
+    "desqueeze-jpeg": [
+      "decomp/mods/desqueeze-jpeg/walkthroughs/bodies/xs10_menu.py",
+      "decomp/mods/desqueeze-jpeg/walkthroughs/bodies/xs10_photo.py"
+    ],
+    "card-films": "decomp/mods/card-films/walkthroughs/bodies/xs10_menu.py"
+  }
+}

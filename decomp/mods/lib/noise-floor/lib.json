@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "NOISE REDUCTION levels below stock's lowest, as each image engine can make them.",
+  "prefix": "FM_NoiseFloor"
+}

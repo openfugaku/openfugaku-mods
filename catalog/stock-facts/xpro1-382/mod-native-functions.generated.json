@@ -1,0 +1,487 @@
+{
+ "format": "native-mod-symbols-v1",
+ "firmware": "xpro1-382",
+ "firmware_sha256": "709e26f6dd77e922660010628fb20937b269be871b188b8810eb2cb4d5d33236",
+ "exports": [
+  {
+   "name": "xpro1_kernel0_dcache_clean_invalidate",
+   "unit": "kernel0",
+   "address": "0x00042b04",
+   "ranges": [
+    [
+     "0x00042b04",
+     "0x00042b0c"
+    ]
+   ],
+   "sha256": "8f0bd666ba3b42297514abf9c761bdce6b47235c638984ccaafe3e904027fe49",
+   "semantics": "core-0-dcache-clean-invalidate-range",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_kernel0_dcache_clean",
+   "unit": "kernel0",
+   "address": "0x00042b0c",
+   "ranges": [
+    [
+     "0x00042b0c",
+     "0x00042b14"
+    ]
+   ],
+   "sha256": "233a989b59c736bf7fcea05fae77d91b01a353fe4e3af8c701bb61c306a923b9",
+   "semantics": "core-0-dcache-clean-range",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_kernel0_dcache_invalidate",
+   "unit": "kernel0",
+   "address": "0x00042b14",
+   "ranges": [
+    [
+     "0x00042b14",
+     "0x00042b1c"
+    ]
+   ],
+   "sha256": "31f554673180fbb6a669dc9816cf62f69c0cfec46ddc9000cc074012ab847b41",
+   "semantics": "core-0-dcache-invalidate-range",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_dcache_clean_invalidate",
+   "unit": "main",
+   "address": "0x008a5c84",
+   "ranges": [
+    [
+     "0x008a5c84",
+     "0x008a5c8c"
+    ]
+   ],
+   "sha256": "8f0bd666ba3b42297514abf9c761bdce6b47235c638984ccaafe3e904027fe49",
+   "semantics": "dcache-clean-invalidate-range",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_ovf_auto_brightness_ready",
+   "unit": "main",
+   "address": "0x00885a9c",
+   "ranges": [
+    [
+     "0x00885a9c",
+     "0x00885b04"
+    ]
+   ],
+   "sha256": "80c20467f8a46efa48320ad1c57d65155d07701773260dbbe419029c7f960ab9",
+   "semantics": "finder-auto-brightness-gate",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_finder_curtain_ready",
+   "unit": "main",
+   "address": "0x009ae2fc",
+   "ranges": [
+    [
+     "0x009ae2fc",
+     "0x009ae30c"
+    ]
+   ],
+   "sha256": "7bfa2d157551e3a2fd9328a82cc00c1172d5f1d039ab6e004caeb4e7cd8432f9",
+   "semantics": "finder-curtain-ready",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_finder_curtain_move",
+   "unit": "main",
+   "address": "0x009ae30c",
+   "ranges": [
+    [
+     "0x009ae30c",
+     "0x009ae390"
+    ]
+   ],
+   "sha256": "60a9f95d8010056c1a103162da41ae6a0a54b99e0d38d7952c01481cee1bb17e",
+   "semantics": "finder-curtain-move-request",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_ui_dispatch_record_state",
+   "unit": "main",
+   "address": "0x00e270b8",
+   "ranges": [
+    [
+     "0x00e270b8",
+     "0x00e28494"
+    ]
+   ],
+   "sha256": "773e6deb1c3f85491466e1f8815a75534d095b21503c19ab6d45ab68462f3090",
+   "semantics": "ui-dispatch-current-record-state",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_key_dial_push_press",
+   "unit": "main",
+   "address": "0x00e96648",
+   "ranges": [
+    [
+     "0x00e96648",
+     "0x00e96804"
+    ]
+   ],
+   "sha256": "f68480029754de984af986903e131d6ddcad6e44436b4994cd5b68f47212efce",
+   "semantics": "live-view-key-dial-push-press",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_key_fn",
+   "unit": "main",
+   "address": "0x00e98338",
+   "ranges": [
+    [
+     "0x00e98338",
+     "0x00e98a78"
+    ]
+   ],
+   "sha256": "24d747b54f1f184c4cfa42b1b34d7ff37f3e44884d75c804fa233007cdeaba7e",
+   "semantics": "live-view-key-fn",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_key_disp_press",
+   "unit": "main",
+   "address": "0x00e99154",
+   "ranges": [
+    [
+     "0x00e99154",
+     "0x00e991bc"
+    ]
+   ],
+   "sha256": "9e030dc0f0107999eed7993a8f90d567f41e94d311e1f7d6a110105458b31652",
+   "semantics": "live-view-key-disp-press",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_key_drive",
+   "unit": "main",
+   "address": "0x00e99d90",
+   "ranges": [
+    [
+     "0x00e99d90",
+     "0x00e99e04"
+    ]
+   ],
+   "sha256": "ddfdc10020aca7ad6bcd8176d026962f145066f38a463319d414a5e24b8a3155",
+   "semantics": "live-view-key-drive",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_ui_cancel_key_timer",
+   "unit": "main",
+   "address": "0x00ee80e8",
+   "ranges": [
+    [
+     "0x00ee80e8",
+     "0x00ee8124"
+    ]
+   ],
+   "sha256": "66951a09363fd4f8f24e14c4ca7184651c5365df63fc8c30c68615f75ded7be0",
+   "semantics": "ui-cancel-key-timer",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_button_choice",
+   "unit": "main",
+   "address": "0x00eeb15c",
+   "ranges": [
+    [
+     "0x00eeb15c",
+     "0x00eeb1b4"
+    ]
+   ],
+   "sha256": "e702d1e7b98466e2a356b6f52e507711d624fa0b9372da644910ac070e96726c",
+   "semantics": "button-assigned-function",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_ui_end_key_action",
+   "unit": "main",
+   "address": "0x00f0d558",
+   "ranges": [
+    [
+     "0x00f0d558",
+     "0x00f0d6f0"
+    ]
+   ],
+   "sha256": "33b18e5017ba93be77228902cfbbc4b9354a035a30e85adf07f29a72da1f58bc",
+   "semantics": "ui-end-key-action",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_menu_set_item_availability",
+   "unit": "main",
+   "address": "0x00f0f2c8",
+   "ranges": [
+    [
+     "0x00f0f2c8",
+     "0x00f0f35c"
+    ]
+   ],
+   "sha256": "66e022c45fd59b542ad2d63998283251b8b8cb619e8e991428fbafc7db5b8c64",
+   "semantics": "menu-item-availability",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_ui_open_picker",
+   "unit": "main",
+   "address": "0x00f10df0",
+   "ranges": [
+    [
+     "0x00f10df0",
+     "0x00f10e10"
+    ]
+   ],
+   "sha256": "3752ffd2988e01bdebdaac452ae8be2f88fc4086ab3bee9965a46576da542a66",
+   "semantics": "ui-open-picker",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_drive_menu_allowed",
+   "unit": "main",
+   "address": "0x00f15dfc",
+   "ranges": [
+    [
+     "0x00f15dfc",
+     "0x00f15fbc"
+    ]
+   ],
+   "sha256": "2ef1eee683f3bb079628c3f6a44c8258cfdea01154ef61482c3c793ee530345f",
+   "semantics": "drive-menu-allowed",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_menu_cursor_move",
+   "unit": "main",
+   "address": "0x00f1dbdc",
+   "ranges": [
+    [
+     "0x00f1dbdc",
+     "0x00f1dc54"
+    ],
+    [
+     "0x00f1dd2c",
+     "0x00f1df80"
+    ]
+   ],
+   "sha256": "d31dd272d73079ea58c6a245d5615fcf8ed9cb8ea6c589cc44ae6d5f57815abf",
+   "semantics": "menu-cursor-move",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_menu_cursor_change_level",
+   "unit": "main",
+   "address": "0x00f2041c",
+   "ranges": [
+    [
+     "0x00f2041c",
+     "0x00f205f4"
+    ]
+   ],
+   "sha256": "934fb1cddccf6f515213a2a4b49a71a63a9758347651172b29f497056b579ad8",
+   "semantics": "menu-cursor-change-level",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_film_load_chroma",
+   "unit": "main",
+   "address": "0x00f2d384",
+   "ranges": [
+    [
+     "0x00f2d384",
+     "0x00f2d404"
+    ]
+   ],
+   "sha256": "fb6d95925b3a2c5a5e119d12ba92d5cf5d6578a7d20f578d2e1e656a12424a7d",
+   "semantics": "film-chroma-matrix-load",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_film_load_matrix",
+   "unit": "main",
+   "address": "0x00f32ef8",
+   "ranges": [
+    [
+     "0x00f32ef8",
+     "0x00f32fcc"
+    ]
+   ],
+   "sha256": "96fce3ed2513f32a07eeb972e9756e4dbedc5ddb31550bb261cbe935ab27bed6",
+   "semantics": "film-rgb-matrix-load",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_noise_reduction_build_block",
+   "unit": "main",
+   "address": "0x00f34aec",
+   "ranges": [
+    [
+     "0x00f34aec",
+     "0x00f350a0"
+    ]
+   ],
+   "sha256": "4ee6cc7707794933d6746772cfeea21eb0f414e72909c46d795fa193428639a2",
+   "semantics": "noise-reduction-parameter-block",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_display_request_redraw",
+   "unit": "main",
+   "address": "0x00f7c4c4",
+   "ranges": [
+    [
+     "0x00f7c4c4",
+     "0x00f7c500"
+    ]
+   ],
+   "sha256": "cb3335f34a77b0b54ef0bb8efe52c80b9acfb5ad47f0f700955888b3e412fbf3",
+   "semantics": "display-request-redraw",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_card_format_step",
+   "unit": "main",
+   "address": "0x010ab490",
+   "ranges": [
+    [
+     "0x010ab490",
+     "0x010ab4e0"
+    ]
+   ],
+   "sha256": "a9b1efe7602bf2fd708ea09db3ff9ea33d8765e81e15529d3a73b63f4ba7e55c",
+   "semantics": "card-format-step",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_dispatch_message",
+   "unit": "main",
+   "address": "0x014267d8",
+   "ranges": [
+    [
+     "0x014267d8",
+     "0x01426944"
+    ]
+   ],
+   "sha256": "3c85a8c58875de4a98eec32b5f86f5629bad2b0dd6f457bb422e92af12a0d7f6",
+   "semantics": "osd-dispatch-message",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_draw_image_scaled",
+   "unit": "main",
+   "address": "0x01432cac",
+   "ranges": [
+    [
+     "0x01432cac",
+     "0x01432ec4"
+    ]
+   ],
+   "sha256": "04973c5ec5f1346cdb66ca5b387ce881a9cdafe05998dee818dffa091c786bdb",
+   "semantics": "osd-draw-image-scaled-to-pixels",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_draw_image",
+   "unit": "main",
+   "address": "0x014333f0",
+   "ranges": [
+    [
+     "0x014333f0",
+     "0x0143340c"
+    ]
+   ],
+   "sha256": "e5f30e34bd54b01401f04ec875efe94e447d7f8cbe0b925da07d33852ab71735",
+   "semantics": "osd-draw-image-at-pixel",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_histogram_image",
+   "unit": "main",
+   "address": "0x01457e94",
+   "ranges": [
+    [
+     "0x01457e94",
+     "0x014586ec"
+    ]
+   ],
+   "sha256": "c973f6df291e48b88c0fad0bb70da1dda26600bfb7edfd9e5c98f6c21836179b",
+   "semantics": "osd-histogram-image",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_finder_image",
+   "unit": "main",
+   "address": "0x0145a260",
+   "ranges": [
+    [
+     "0x0145a260",
+     "0x0145aa2c"
+    ]
+   ],
+   "sha256": "44c68bc69b72d4a66e216035af0d9a0d78fa808845eac3d452b8ed40c09fa9bb",
+   "semantics": "osd-finder-image-variant",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_draw_aperture",
+   "unit": "main",
+   "address": "0x014642a4",
+   "ranges": [
+    [
+     "0x014642a4",
+     "0x01464574"
+    ]
+   ],
+   "sha256": "37231bec1f71c46644a805983e3c8b8fba3d37bb12e8c4b89a39f3f11d19fc4c",
+   "semantics": "osd-draw-aperture",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_draw_shutter",
+   "unit": "main",
+   "address": "0x01464578",
+   "ranges": [
+    [
+     "0x01464578",
+     "0x01464910"
+    ]
+   ],
+   "sha256": "3a12aaed46d44a1aa78b68db3738a3dd0aa9184e02311b30ee6c9057c81f3525",
+   "semantics": "osd-draw-shutter-speed",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_draw_exposure_scale",
+   "unit": "main",
+   "address": "0x014654c8",
+   "ranges": [
+    [
+     "0x014654c8",
+     "0x01465bc8"
+    ]
+   ],
+   "sha256": "e96cc64f5528b2ac155dfec92b564c10fe94e6f13592704263aa0a5b058f9368",
+   "semantics": "osd-draw-exposure-scale",
+   "review": "reviewed"
+  },
+  {
+   "name": "xpro1_osd_custom_setting_text",
+   "unit": "main",
+   "address": "0x01470038",
+   "ranges": [
+    [
+     "0x01470038",
+     "0x01470310"
+    ]
+   ],
+   "sha256": "d0e67761b4f5b787bd2630252bbd6cfbdd92093335d63e1bef7aca9798b0957a",
+   "semantics": "osd-custom-setting-value-text",
+   "review": "reviewed"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "description": "Completed live-view sources and private display plane scheduling",
+  "layer": "pure",
+  "cold_text_sources": ["schedule.c"],
+  "tests": ["tests/test_live_schedule.py"]
+}

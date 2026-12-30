@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "description": "Pinned quirc QR detector for full-resolution luma frames.",
+  "sources": ["scanner.c", "upstream_context.c", "upstream_identify.c", "upstream_decode.c", "upstream_versions.c", "math.c"],
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-std=gnu99 -ffreestanding -DQUIRC_MAX_REGIONS=1024",
+  "private_include_dirs": ["private"]
+}

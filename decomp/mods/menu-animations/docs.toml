@@ -1,0 +1,24 @@
+manual_page = 'menu-style'
+
+[[feature]]
+id = 'menu_animations'
+menu = 'menu_animations_item'
+group = 'system'
+order = 25
+icon = 'animation'
+summary = 'Choose whether menu entry and exit animations play.'
+[[feature.controls]]
+menu = 'menu_animations_item'
+primary = true
+choices = ['ON', 'OFF']
+
+[[card]]
+menu = 'menu_animations_item'
+summary = 'Choose whether FocalUI pages and panels slide into place and whether stock menu slides and confirmation blinks play.'
+[card.choices]
+'ON' = 'Play menu transitions.'
+'OFF' = 'Skip these transitions.'
+
+[[manual_row]]
+path = ['SET-UP', 'SCREEN SET-UP', 'MENU ANIMATIONS']
+page = 'menu-style'

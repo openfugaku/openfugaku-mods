@@ -1,0 +1,7 @@
+{
+  "block": {
+    "sources": ["lz4_test.c", "../encoder.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror", "-Wno-unused-function"]
+  }
+}

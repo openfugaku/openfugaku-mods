@@ -1,0 +1,4 @@
+{
+  "prefix": "color_chrome",
+  "generate": [{"script": "generate.py", "target": true, "ninja_plan": "asset_inputs.py"}]
+}

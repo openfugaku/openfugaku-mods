@@ -1,0 +1,57 @@
+{
+  "description": "FILM SIMULATION (UI_SETP_FILM_SIM) stock option lists for I.Q., My Menu, Fn and Q on X100F, X-T20, X-T2 and X-E3. The custom-setting editor stays stock. ../README.md.",
+  "targets": ["x100f-212", "xt20-211", "xt2-441", "xe3-132", "xpro2-511"],
+  "target_libs": {
+    "x100f-212": [],
+    "xt20-211": [],
+    "xt2-441": [],
+    "xe3-132": ["menu-stock-choices/custom-editor"],
+    "xpro2-511": []
+  },
+  "xpp": {
+    "audit": {
+      "stock_reads": [
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_option_info_read_7"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_value_resource_read_4"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_row_availability_read_2"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_stock_film_menu_records",
+          "reader": "menu_value_resource_read_3"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_value_resource_read_2"
+        },
+        {
+          "data": "xpp_stock_film_menu_rows",
+          "reader": "menu_value_resource_read_8"
+        }
+      ]
+    }
+  }
+}

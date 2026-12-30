@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Stock's open needs no mounted drive",
+  "flags": "-Os",
+  "stock_package": "target"
+}

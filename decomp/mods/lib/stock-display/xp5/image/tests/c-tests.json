@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_image": {
+    "sources": ["check.c", "../image.c"],
+    "includes": ["../../../include", "stub"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

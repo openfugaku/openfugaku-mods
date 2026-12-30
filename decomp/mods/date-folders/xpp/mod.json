@@ -1,0 +1,42 @@
+{
+  "name": "date-folders-xt20",
+  "description": "Prototype: one numbered DCIM folder per shooting day, named by the camera date (101_1029); stock numbering, names and playback",
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "x100f-212"
+  ],
+  "libs": [
+    "menu-save-data",
+    "save-data"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "PLAY",
+      "SETUP_REC",
+      "SETUP_PLAY"
+    ],
+    "persistent_writes": [
+      "file_number_counters",
+      "settings_bank0",
+      "settings_bank_slots"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": ["menu-save-data", "save-data", "xpp-icons/stock-feel"],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "file_number_counters"
+        ]
+      }
+    }
+  }
+}

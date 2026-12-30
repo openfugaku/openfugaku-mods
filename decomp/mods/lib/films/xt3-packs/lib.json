@@ -1,0 +1,5 @@
+{
+  "description": "X-T3 5.11 FILM ICONS pack data: every icon pack's picker (36x36), Q (80x48) and badge (150x42) GVFF for the X-T3's films, precomputed at build time into the data region. generate.py writes them; no extracted bytes are committed.",
+  "targets": ["xt3-511"],
+  "assets": true
+}

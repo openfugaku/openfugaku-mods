@@ -1,0 +1,37 @@
+{
+  "plane-rotate": {
+    "sources": [
+      "plane_rotate_check.c",
+      "../plane_rotate.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": [
+      "m"
+    ]
+  },
+  "plane-mirror": {
+    "sources": [
+      "mirror_check.c",
+      "../plane_rotate.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

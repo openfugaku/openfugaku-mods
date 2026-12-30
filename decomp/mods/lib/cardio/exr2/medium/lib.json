@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "Which SD card is mounted: follows stock's debounced SD card contact and its storage device, and compares the SD card with the one before it at every mount",
+  "flags": "-Os",
+  "stock_package": "target",
+  "target_fields": [
+    "sd_card_detect_state_address",
+    "sd_card_identity_address"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Append mod rows to the native SET-UP > POWER MANAGEMENT submenu (after AUTO POWER OFF and HIGH PERFORMANCE)",
+  "libs": [
+    "menu",
+    "menu/card-pages",
+    "event"
+  ]
+}

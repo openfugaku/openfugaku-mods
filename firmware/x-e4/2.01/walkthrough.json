@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "firmware_id": "xe4-201",
+  "firmware_sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+  "body_id": "xe4",
+  "implementations": {
+    "camera": "emulator.viewer.xe4_201.walkthrough:XE4Camera",
+    "inventory": "emulator.viewer.xt3_511.card:CardBuild"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xe4-201-handoff",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "back": "DISP_B",
+      "quick": "K_Q"
+    },
+    "gpio": {
+      "kind": "xp4_gpio",
+      "base": "0xfff41000",
+      "bank_stride": 64,
+      "data_register": "0x14",
+      "banks": 16,
+      "pins": [
+        {
+          "port": 7,
+          "pin": 6,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "K_PLAY"
+        },
+        {
+          "port": 0,
+          "pin": 0,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "S1"
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "S2"
+        },
+        {
+          "port": 7,
+          "pin": 8,
+          "active_level": false,
+          "idle": 1,
+          "debug_key": "K_Q"
+        }
+      ],
+      "levels": [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        448,
+        0,
+        0,
+        4,
+        6,
+        0,
+        0,
+        0,
+        3
+      ],
+      "basis": "reviewed"
+    },
+    "stock_lens_scene": {
+      "picture": "bars",
+      "picture_focus": "75%",
+      "basis": "reviewed"
+    },
+    "unsupported": {
+      "autofocus": "The adapter selects AF-S and manual focus through the Q menu FOCUS MODE row and the declared front command dial, holding the Q contact until the scanner reports the press because one execution step ends before that sample. Each selection is checked against its recorded Q-menu crop fingerprint in observation.focus_quick. AF-C is one dial step back from AF-S and has a recorded crop, but it is not declared."
+    },
+    "dials": {
+      "command_dials": {
+        "mechanism": "countdown_timer_quadrature",
+        "dials": [
+          {
+            "control": "front_command_dial",
+            "channel": 4,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          }
+        ],
+        "basis": "reviewed"
+      },
+      "countdown_dials": {
+        "dials": [
+          {
+            "control": "front_command_dial",
+            "channel": 4,
+            "phase_ticks": 54000,
+            "rest_phase": 0
+          }
+        ],
+        "basis": "reviewed"
+      }
+    },
+    "still_develop": {
+      "basis": "reviewed",
+      "optical_black": [
+        24,
+        36
+      ],
+      "min_lines": 1024,
+      "file_site": [
+        0,
+        0
+      ],
+      "sensor_daylight": [
+        302,
+        617,
+        486
+      ],
+      "statistics_cell_samples": 756,
+      "still_statistics_cell_samples": 1548,
+      "optical_black_level": 512
+    },
+    "raw_conversion_dma": {
+      "basis": "reviewed",
+      "channels": [
+        1
+      ]
+    },
+    "gpio_interrupts": {
+      "basis": "reviewed",
+      "routes": [
+        {
+          "port": 0,
+          "pin": 0,
+          "line": 167,
+          "active_high": false
+        },
+        {
+          "port": 0,
+          "pin": 1,
+          "line": 168,
+          "active_high": false
+        }
+      ]
+    }
+  },
+  "stock_budget": {
+    "guest_seconds": 60,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "execution": {
+    "max_render_instructions": 1000000000,
+    "step_instructions": 5000000,
+    "quiet_instructions": 150000000,
+    "page_quiet_instructions": 300000000,
+    "scheduling_quantum": 64,
+    "walkthrough_cpu_seconds": 14400
+  },
+  "boot": {
+    "budget": 1000000000,
+    "rec_hold_until": 0,
+    "basis": "reviewed"
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5
+  },
+  "guides": {
+    "fujimod": "decomp/mods/fujimod/walkthroughs/bodies/xe4_menu.py",
+    "focalized-ui": "decomp/mods/focalized-ui/xe4/walkthroughs",
+    "recipes": "decomp/mods/recipes/walkthroughs/keypad/menu.py",
+    "film-sims": "decomp/mods/film-sims/walkthroughs/bodies/xe4_menu.py",
+    "hide-films": "decomp/mods/hide-films/walkthroughs/bodies/xe4_menu.py",
+    "sd-autostart": "decomp/mods/sd-autostart/xe4/walkthroughs",
+    "noise-reduction": "decomp/mods/noise-reduction/walkthroughs/bodies/xe4_menu.py",
+    "date-folders-xp4": "decomp/mods/date-folders/xe4/walkthroughs",
+    "sd-volume-name-xp4": "decomp/mods/sd-volume-name/xe4/walkthroughs",
+    "aspect-ratio": "decomp/mods/aspect-ratio/walkthroughs/bodies/xe4_menu.py",
+    "surround-view": "decomp/mods/surround-view/walkthroughs/bodies/xe4_menu.py",
+    "framing-guideline": "decomp/mods/framing-guideline/walkthroughs/bodies/xe4_menu.py",
+    "desqueeze": "decomp/mods/desqueeze/walkthroughs/bodies/xe4_menu.py",
+    "lib-menu": {
+      "none": "its guides open stock SHOOTING and SET-UP menu rows and value popouts through X70 stock menu nodes; on the X-E4, as on the X-T3, Focalized UI consumes MENU/OK and the stock REC menu does not open (lib/menu/xpp/README.md, Pages on the I.Q. list)"
+    },
+    "lib-cardio": {
+      "none": "its guides power on with an X70 recipe and dial-binding card (x70-110 stock actions), time the X70 boot pump and check the stock SHOOTING MENU; the X-E4 links lib-cardio/unpaced"
+    },
+    "lib-features": {
+      "none": "its guides read X70 stock menu nodes (struct x70_menu_node) and stock rows, which the X-Processor 4 stock menu tables do not have"
+    },
+    "lib-screen-cache": {
+      "none": "its guides need the X70 control-mod stock choices and board HDMI profiles; the X-E4 OVERLAY RENDERING row is walked by fujimod/xe4_menu/overlay_rendering"
+    }
+  },
+  "observation": {
+    "ui_mode": 28243672,
+    "menu_cursor_row": 27030220,
+    "menu_open": 27033160,
+    "menu_node": 27030212,
+    "basis": "reviewed",
+    "focus_quick": {
+      "frame": [
+        900,
+        600
+      ],
+      "box": [
+        288,
+        424,
+        388,
+        476
+      ],
+      "afs_sha256": "0c2afb861304f6b151adfa791942ed7ec213db334ca04295e09c1c738f3a8356",
+      "mf_sha256": "99c875c9ccd786db7e9e38652a03ab5901699c098f6525ce6b532d3518159833",
+      "afc_sha256": "0b449c0d5318dcaeaeeb36b6691d99dc3e9e99298055245d680003e28ab25128",
+      "basis": "reviewed"
+    },
+    "focus_result": {
+      "address": 26025966,
+      "width": 1,
+      "focused": [
+        2
+      ],
+      "basis": "reviewed"
+    },
+    "playback_pages": {
+      "page_presses": 4,
+      "histogram_box": [
+        460,
+        50,
+        820,
+        470
+      ],
+      "histogram_share": 0.5,
+      "basis": "reviewed"
+    }
+  }
+}

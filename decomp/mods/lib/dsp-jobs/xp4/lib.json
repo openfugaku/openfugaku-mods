@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 (CEVA-XM4) dsp-jobs provider: composes a build-declared program in a borrowed stock row under the stock DSP semaphore.",
+  "prefix": "FM_DspJobs",
+  "stock_package": "target",
+  "target_fields": [
+    "dsp_borrowed_program_row",
+    "dsp_stock_semaphore",
+    "dsp_completion_irq",
+    "dsp_program_backup_offset",
+    "flag_wait_timeout_unit_us"
+  ]
+}

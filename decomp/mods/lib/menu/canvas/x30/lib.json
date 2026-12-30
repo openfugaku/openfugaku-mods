@@ -1,0 +1,7 @@
+{
+  "description": "Canvas text styles for lib/menu/canvas on X30 1.03, which builds its film-picker packets on the stack instead of a table; styles.c gives the packets canvas_text.c reads.",
+  "libs": [
+    "menu"
+  ],
+  "allow_raw": true
+}

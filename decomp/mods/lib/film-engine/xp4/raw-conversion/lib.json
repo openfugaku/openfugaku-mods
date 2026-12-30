@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: a RAW CONVERSION develops with its session's film, never with the one chosen for shooting.",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

@@ -1,0 +1,218 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "halation_settings": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/halation/include",
+      "../../lib/features/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_HALO_STRENGTH=0",
+      "-DFM_HALO_COLOR=0",
+      "-DFM_HALO_SIZE=0"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-DFM_HALO_STRENGTH=0",
+        "-DFM_HALO_COLOR=0",
+        "-DFM_HALO_SIZE=0",
+        "-DA7_CARD_TARGET=1",
+        "-DFM_HALATION_HALF=0"
+      ]
+    }
+  },
+  "halation_settings_speed": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/halation/include",
+      "../../lib/features/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_HALO_STRENGTH=0",
+      "-DFM_HALO_COLOR=0",
+      "-DFM_HALO_SIZE=0"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-DFM_HALO_STRENGTH=0",
+        "-DFM_HALO_COLOR=0",
+        "-DFM_HALO_SIZE=0",
+        "-DA7_CARD_TARGET=1",
+        "-DFM_HALATION_HALF=1"
+      ]
+    }
+  },
+  "halation_settings_discs": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/halation/include",
+      "../../lib/features/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/xp5/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_HALO_STRENGTH=0",
+      "-DFM_HALO_COLOR=0",
+      "-DFM_HALO_SIZE=0",
+      "-Wno-unknown-pragmas"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-DFM_HALO_STRENGTH=0",
+        "-DFM_HALO_COLOR=0",
+        "-DFM_HALO_SIZE=0",
+        "-DA7_CARD_TARGET=1",
+        "-DFM_HALATION_HALF=0",
+        "-Wno-unknown-pragmas"
+      ]
+    }
+  },
+  "halation_settings_glow": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/halation/include",
+      "../../lib/features/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_HALO_STRENGTH=0",
+      "-DFM_HALO_COLOR=0",
+      "-DFM_HALO_SIZE=0"
+    ],
+    "source_flags": {
+      "settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-DFM_HALO_STRENGTH=0",
+        "-DFM_HALO_COLOR=0",
+        "-DFM_HALO_SIZE=0",
+        "-DA7_CARD_TARGET=1",
+        "-DFM_HALATION_HALF=0",
+        "-DFM_STILL_LIGHT_GLOW=1"
+      ]
+    }
+  },
+  "mist_settings": {
+    "sources": [
+      "mist_settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/mist/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function"
+    ],
+    "source_flags": {
+      "mist_settings.c": [
+        "-std=gnu11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-DA7_CARD_TARGET=1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prefix": "recipe_exif",
+  "backends": [
+    "arm32",
+    "xpp"
+  ],
+  "actions": {
+    "recipe_exif.menu.icon": {
+      "resource": "recipe_exif_icon"
+    }
+  }
+}

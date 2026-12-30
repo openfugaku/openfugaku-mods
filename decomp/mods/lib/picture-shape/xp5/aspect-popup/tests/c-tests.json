@@ -1,0 +1,18 @@
+{
+  "xp5_aspect_popup": {
+    "sources": [
+      "popup.c",
+      "../../stock-aspect/geometry.c"
+    ],
+    "includes": [
+      "../include",
+      "../../stock-aspect/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

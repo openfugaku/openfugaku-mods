@@ -1,0 +1,882 @@
+{
+  "schema": 1,
+  "firmware_id": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "implementation": "emulator.viewer.x70_110.menu_parity:X70MenuParity",
+  "style": {
+    "stock": 0,
+    "gl": 5,
+    "settings_file": "FUJIMOD/SETTINGS.JSN",
+    "initial_settings": {
+      "menu": {
+        "style": "stock"
+      }
+    },
+    "generation": {
+      "symbol": "x70_menu_settings",
+      "offset": 92
+    }
+  },
+  "roots": [
+    {
+      "id": "shooting",
+      "entry": "shooting_menu",
+      "stock_menu": 1
+    },
+    {
+      "id": "setup",
+      "entry": "setup_menu",
+      "stock_menu": 73
+    },
+    {
+      "id": "playback",
+      "entry": "playback",
+      "stock_menu": 55
+    }
+  ],
+  "inputs": [
+    {
+      "id": "half-press",
+      "kind": "half_press"
+    },
+    {
+      "id": "Q",
+      "kind": "key",
+      "name": "q"
+    },
+    {
+      "id": "DISP-BACK",
+      "kind": "key",
+      "name": "back"
+    },
+    {
+      "id": "playback",
+      "kind": "key",
+      "name": "play"
+    },
+    {
+      "id": "MENU-OK",
+      "kind": "key",
+      "name": "menu"
+    },
+    {
+      "id": "command-control-",
+      "kind": "turn",
+      "control": "command_control",
+      "steps": -1
+    },
+    {
+      "id": "command-control+",
+      "kind": "turn",
+      "control": "command_control",
+      "steps": 1
+    },
+    {
+      "id": "control-ring-",
+      "kind": "turn",
+      "control": "control_ring",
+      "steps": -1
+    },
+    {
+      "id": "control-ring+",
+      "kind": "turn",
+      "control": "control_ring",
+      "steps": 1
+    },
+    {
+      "id": "command-push",
+      "kind": "press_control",
+      "control": "command_control"
+    },
+    {
+      "id": "shutter-speed-dial",
+      "kind": "position",
+      "control": "shutter_speed_dial",
+      "position": "4000"
+    },
+    {
+      "id": "aperture-ring",
+      "kind": "position",
+      "control": "aperture_ring",
+      "position": "2.8"
+    },
+    {
+      "id": "exposure-compensation+",
+      "kind": "position",
+      "control": "exposure_compensation_dial",
+      "position": "1/3"
+    },
+    {
+      "id": "exposure-compensation-",
+      "kind": "position",
+      "control": "exposure_compensation_dial",
+      "position": "-1/3"
+    }
+  ],
+  "protocol": {
+    "record_idle": {
+      "address": 22957896,
+      "width": 2,
+      "value": 4,
+      "system_mode": 1
+    },
+    "playback_idle_pages": [
+      240,
+      242,
+      243,
+      244,
+      246,
+      247,
+      248,
+      249,
+      252
+    ],
+    "phase": "Focalized_sessionPhase",
+    "pending_phases": [
+      1,
+      4
+    ],
+    "open_phase": 2,
+    "stock_phase": 3,
+    "input_read": "overflow_read",
+    "input_write": "overflow_write",
+    "root_pages": [
+      227,
+      379,
+      380
+    ],
+    "root_nodes": [
+      11127852,
+      11091936,
+      10994376,
+      11075980
+    ],
+    "diagnostic_symbols": [
+      "Focalized_sessionPhase",
+      "session_error",
+      "x70_menu_style_selected"
+    ],
+    "stock_flow": {
+      "symbol": "Focalized_stockRun",
+      "source": "decomp/mods/focalized-ui/session_x70_110.c",
+      "enum": "stock_flow",
+      "pending": [
+        "STOCK_IDLE",
+        "STOCK_POSITIONING",
+        "STOCK_PRESSING",
+        "STOCK_MENU_OPENING",
+        "STOCK_OPENING"
+      ],
+      "entered": [
+        "STOCK_SHOWN"
+      ]
+    }
+  },
+  "observation": {
+    "register_module": "fujimod.emulator.registers",
+    "return_register": "LR",
+    "byteorder": "little",
+    "code_aliases": [
+      "0x0",
+      "0x40000000"
+    ],
+    "cores": [
+      0,
+      1
+    ],
+    "readable_memory": [
+      [
+        "0x0",
+        "0x20000000"
+      ],
+      [
+        "0x40000000",
+        "0x60000000"
+      ]
+    ],
+    "calls": [
+      {
+        "name": "ui.machine.transition",
+        "category": "ui_state",
+        "address": "0x0103ddd8",
+        "arguments": ["R0", "R1", "R2"]
+      },
+      {
+        "name": "beep.request",
+        "category": "sound",
+        "symbol": "ui_request_system_beep",
+        "arguments": [
+          "R0"
+        ]
+      },
+      {
+        "name": "beep.submit",
+        "category": "sound",
+        "symbol": "beep_submit_1501",
+        "arguments": [
+          "R0",
+          "R1",
+          "R2"
+        ]
+      },
+      {
+        "name": "power.restart",
+        "category": "power_timer",
+        "symbol": "ui_restart_timer3_from_settings",
+        "arguments": []
+      },
+      {
+        "name": "power.cancel",
+        "category": "power_timer",
+        "symbol": "ui_cancel_timer3",
+        "arguments": []
+      },
+      {
+        "name": "timer.start",
+        "category": "power_timer",
+        "symbol": "ui_sys_start_timer",
+        "arguments": [
+          "R0",
+          "R1"
+        ],
+        "when": {
+          "R0": 271
+        }
+      },
+      {
+        "name": "timer.stop",
+        "category": "power_timer",
+        "symbol": "ui_sys_stop_timer",
+        "arguments": []
+      },
+      {
+        "name": "finder.close",
+        "category": "shutter",
+        "symbol": "finder_close_begin",
+        "arguments": []
+      },
+      {
+        "name": "finder.open",
+        "category": "shutter",
+        "symbol": "finder_open_transition",
+        "arguments": []
+      },
+      {
+        "name": "sensor.stop",
+        "category": "sensor",
+        "symbol": "sensor_processing_stop_mode",
+        "arguments": [
+          "R0"
+        ]
+      },
+      {
+        "name": "sensor.start",
+        "category": "sensor",
+        "symbol": "sensor_processing_start_mode",
+        "arguments": [
+          "R0"
+        ]
+      },
+      {
+        "name": "live_view.set",
+        "category": "live_view",
+        "symbol": "ui_input_set_live_view",
+        "arguments": [
+          "R0"
+        ]
+      },
+      {
+        "name": "settings.apply",
+        "category": "settings",
+        "symbol": "ui_apply_setting",
+        "arguments": [
+          "R0",
+          "R1"
+        ]
+      },
+      {
+        "name": "settings.apply",
+        "category": "settings",
+        "symbol": "x70_settings_apply_stock",
+        "arguments": [
+          "R0",
+          "R1"
+        ]
+      },
+      {
+        "name": "settings.request",
+        "category": "settings",
+        "symbol": "ui_setting_set_current_profile_value_forward",
+        "arguments": [
+          "R0",
+          "R1"
+        ]
+      },
+      {
+        "name": "settings.write",
+        "category": "settings",
+        "symbol": "ui_profile_setting_write",
+        "arguments": [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "key_arguments": [0, 2, 3],
+        "value_argument": 1,
+        "navigation_settings": [
+          5,
+          885
+        ]
+      },
+      {
+        "name": "ui.execution",
+        "category": "ui_state",
+        "symbol": "ui_set_execution",
+        "arguments": [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      {
+        "name": "menu.dispatch",
+        "category": "ui_state",
+        "symbol": "menu_cursor_dispatch_event",
+        "arguments": [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      {
+        "name": "record.command",
+        "category": "ui_state",
+        "address": "0x0106b530",
+        "arguments": [
+          "R0"
+        ]
+      },
+      {
+        "name": "calendar.write",
+        "category": "settings",
+        "symbol": "avout_write_calendar",
+        "arguments": [],
+        "payload": [
+          {
+            "name": "year",
+            "register": "R0",
+            "dereference": [
+              0
+            ],
+            "offset": 0,
+            "width": 2
+          },
+          {
+            "name": "month",
+            "register": "R0",
+            "dereference": [
+              0
+            ],
+            "offset": 2,
+            "width": 1
+          },
+          {
+            "name": "day",
+            "register": "R0",
+            "dereference": [
+              0
+            ],
+            "offset": 3,
+            "width": 1
+          },
+          {
+            "name": "hour",
+            "register": "R0",
+            "dereference": [
+              4
+            ],
+            "offset": 0,
+            "width": 1
+          },
+          {
+            "name": "minute",
+            "register": "R0",
+            "dereference": [
+              4
+            ],
+            "offset": 1,
+            "width": 1
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "name": "settings.record_mode",
+        "category": "settings",
+        "address": "0xca6cf0",
+        "width": 4
+      },
+      {
+        "name": "settings.record_function",
+        "category": "settings",
+        "address": "0xca6cf4",
+        "width": 4
+      },
+      {
+        "name": "settings.exposure_compensation",
+        "category": "settings",
+        "address": "0xca6d88",
+        "width": 4,
+        "signed": true
+      },
+      {
+        "name": "settings.aperture_ring",
+        "category": "settings",
+        "address": "0xca7398",
+        "width": 4
+      },
+      {
+        "name": "settings.af_area_x",
+        "category": "settings",
+        "address": "0xca6dbe",
+        "width": 1
+      },
+      {
+        "name": "settings.af_area_y",
+        "category": "settings",
+        "address": "0xca6dbf",
+        "width": 1
+      },
+      {
+        "name": "settings.af_area_width",
+        "category": "settings",
+        "address": "0xca6dc0",
+        "width": 1
+      },
+      {
+        "name": "settings.af_area_height",
+        "category": "settings",
+        "address": "0xca6dc1",
+        "width": 1
+      },
+      {
+        "name": "ui.mode",
+        "category": "ui_state",
+        "address": "0xcbd3e0",
+        "width": 4
+      },
+      {
+        "name": "ui.pending",
+        "category": "ui_state",
+        "address": "0xcbd3ec",
+        "width": 4
+      },
+      {
+        "name": "ui.busy",
+        "category": "ui_state",
+        "address": "0xcbf3a0",
+        "width": 4
+      },
+      {
+        "name": "execution.last_operation",
+        "category": "ui_state",
+        "address": "0xcb05d8",
+        "width": 4,
+        "compare": false
+      },
+      {
+        "name": "system.camera_mode",
+        "category": "ui_state",
+        "address": "0xcbd3e0",
+        "width": 4
+      },
+      {
+        "name": "live_view.requested",
+        "category": "live_view",
+        "address": "0xca7410",
+        "width": 4
+      },
+      {
+        "name": "sensor.standby_requested",
+        "category": "sensor",
+        "address": "0xca7380",
+        "width": 4
+      },
+      {
+        "name": "display.lcd_evf_mode",
+        "category": "display",
+        "address": "0xca6e14",
+        "width": 4
+      },
+      {
+        "name": "display.disp_mode",
+        "category": "display",
+        "address": "0xca6de0",
+        "width": 4
+      },
+      {
+        "name": "finder.open_requested",
+        "category": "shutter",
+        "address": "0xcbd6d4",
+        "width": 4
+      },
+      {
+        "name": "finder.close_requested",
+        "category": "shutter",
+        "address": "0xcc19d0",
+        "width": 4
+      },
+      {
+        "name": "menu.active",
+        "category": "ui_state",
+        "address": "0xc91c68",
+        "width": 4
+      },
+      {
+        "name": "power.timer_handle",
+        "category": "power_timer",
+        "address": "0xcbcba0",
+        "width": 4,
+        "compare": false
+      },
+      {
+        "name": "native_cursor.node",
+        "category": "ui_state",
+        "address": "0xc90900",
+        "width": 4,
+        "compare": false
+      },
+      {
+        "name": "native_cursor.row",
+        "category": "ui_state",
+        "address": "0xc90908",
+        "width": 4,
+        "compare": false
+      },
+      {
+        "name": "native_cursor.depth",
+        "category": "ui_state",
+        "address": "0xc91c60",
+        "width": 4,
+        "compare": false
+      }
+    ],
+    "devices": [
+      {
+        "name": "sensor.mode_register",
+        "category": "sensor",
+        "source": "device_state_values",
+        "kind": "exr2-isp-image-input",
+        "path": [
+          0,
+          "sensor",
+          "controls",
+          "state",
+          "registers",
+          0
+        ],
+        "mask": "0xff"
+      },
+      {
+        "name": "sensor.scan_horizontal",
+        "category": "sensor",
+        "source": "device_state_values",
+        "kind": "exr2-isp-image-input",
+        "path": [
+          0,
+          "sensor",
+          "controls",
+          "state",
+          "horizontal"
+        ]
+      },
+      {
+        "name": "sensor.scan_vertical",
+        "category": "sensor",
+        "source": "device_state_values",
+        "kind": "exr2-isp-image-input",
+        "path": [
+          0,
+          "sensor",
+          "controls",
+          "state",
+          "vertical"
+        ]
+      },
+      {
+        "name": "shutter.drive",
+        "category": "shutter",
+        "source": "device_state_values",
+        "kind": "exr2-isp-image-input",
+        "path": [
+          0,
+          "sensor",
+          "controls",
+          "state",
+          "shutter_drive"
+        ]
+      }
+    ],
+    "state_arrays": [
+      {
+        "prefix": "ui.machine.",
+        "category": "ui_state",
+        "address": "0x015e4ebc",
+        "width": 2,
+        "count": 165
+      }
+    ],
+    "pointer_width": 4
+  },
+  "tabs": {
+    "native_nodes": [
+      11075980
+    ],
+    "gl_keys_by_count": {
+      "8": [
+        200,
+        201,
+        202,
+        203,
+        204,
+        208,
+        209,
+        210
+      ],
+      "6": [
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ]
+    }
+  },
+  "exit_state_prefixes": [
+    "ui.machine.",
+    "menu.active"
+  ],
+  "exit_inputs": ["half-press", "Q", "DISP-BACK", "playback", "shutter-speed-dial", "aperture-ring"],
+  "exit_methods": [
+    {
+      "id": "BACK",
+      "kind": "key",
+      "name": "back"
+    },
+    {
+      "id": "half-press",
+      "kind": "half_press"
+    }
+  ],
+  "press_properties": [
+    {
+      "id": "operation-sound",
+      "category": "sound",
+      "controls": [
+        "selector.up",
+        "selector.down",
+        "selector.left",
+        "selector.right",
+        "menu_ok_button",
+        "disp_back_button",
+        "command_control.increase",
+        "command_control.decrease"
+      ],
+      "requests": [
+        "beep.request"
+      ],
+      "first_arguments": [
+        9,
+        10
+      ],
+      "expected": true
+    },
+    {
+      "id": "power-off-reset",
+      "category": "power_timer",
+      "controls": [],
+      "requests": [
+        "power.restart"
+      ],
+      "expected": true
+    }
+  ],
+  "editors": [
+    {
+      "node": 11103000,
+      "native_pages": [
+        412
+      ],
+      "native": {
+        "pointer_symbol": "ov48u_date_editor",
+        "fields": {
+          "year": {
+            "offset": 70616,
+            "width": 2
+          },
+          "month": {
+            "offset": 70618,
+            "width": 1
+          },
+          "day": {
+            "offset": 70619,
+            "width": 1
+          },
+          "hour": {
+            "offset": 70620,
+            "width": 1
+          },
+          "minute": {
+            "offset": 70621,
+            "width": 1
+          }
+        },
+        "cursor_offset": 70623,
+        "cursor_width": 1,
+        "cursor_modulo": 6,
+        "probe_cursor": 0
+      },
+      "gl": {
+        "definition_symbol": "Focalized_Editor_dateTime_x70_110",
+        "format_index": 5,
+        "date_indices": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "hour_index": 3,
+        "minute_index": 4,
+        "ampm_index": 6,
+        "format": "date"
+      },
+      "probe_field": "year"
+    },
+    {
+      "node": 11100808,
+      "probe_field": "hours",
+      "native_pages": [
+        422
+      ],
+      "native": {
+        "pointer_symbol": "ov48u_time_zone",
+        "fields": {
+          "negative": {
+            "offset": 70640,
+            "width": 4
+          },
+          "hours": {
+            "offset": 70644,
+            "width": 1
+          },
+          "quarter_hours": {
+            "offset": 70645,
+            "width": 1
+          }
+        },
+        "cursor_offset": 69920,
+        "cursor_width": 4,
+        "cursor_modulo": 6,
+        "probe_cursor": 1
+      },
+      "gl": {
+        "format": "fields",
+        "definition_symbol": "Focalized_timeDifferenceEditor_x70_110",
+        "fields": {
+          "negative": 0,
+          "hours": 1,
+          "quarter_hours": 2
+        }
+      }
+    },
+    {
+      "node": 11097148,
+      "probe_field": "seconds",
+      "native_pages": [
+        399
+      ],
+      "native": {
+        "pointer_symbol": "ov48u_clock_picker_parameters",
+        "fields": {
+          "hours": {
+            "address": 13221990,
+            "width": 1
+          },
+          "minutes": {
+            "address": 13221991,
+            "width": 1
+          },
+          "seconds": {
+            "address": 13221992,
+            "width": 1
+          },
+          "times": {
+            "address": 13221640,
+            "width": 2
+          }
+        },
+        "cursor_offset": 70588,
+        "cursor_width": 1,
+        "cursor_modulo": 4,
+        "probe_cursor": 2
+      },
+      "gl": {
+        "format": "fields",
+        "definition_symbol": "Focalized_intervalEditor_x70_110",
+        "fields": {
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 2,
+          "times": 3
+        }
+      }
+    }
+  ],
+  "editor_intents": [
+    {
+      "screen": 11103000,
+      "field": "year",
+      "delta": 1
+    },
+    {
+      "screen": 11100808,
+      "field": "hours",
+      "delta": 1,
+      "minimum": 0,
+      "maximum": 23
+    },
+    {
+      "screen": 11097148,
+      "field": "seconds",
+      "delta": 1,
+      "minimum": 0,
+      "maximum": 59
+    }
+  ],
+  "editor_nodes": [
+    11103000,
+    11100808,
+    11097148
+  ],
+  "playback": {
+    "record_pointer": 26245264,
+    "path_offset": 32,
+    "path_bytes": 64
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "stock_display_xp5_screen": {
+    "sources": [
+      "check.c",
+      "../screen.c",
+      "../../items/item.c"
+    ],
+    "includes": [
+      "../../../include",
+      "../../items/include",
+      "../../chain/include",
+      "../../items/tests/stub"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

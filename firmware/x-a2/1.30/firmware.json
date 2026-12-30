@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "xa2-130",
+  "model": "X-A2",
+  "model_slug": "x-a2",
+  "version": "1.30",
+  "generation": {
+    "sensor": "APS-C CMOS",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb not assessed)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x-a2/1.30/original/FWUP0006.DAT",
+    "filename": "FWUP0006.DAT",
+    "size": 38405156,
+    "sha256": "1fcde48563d31bf387f65e326592ecff0eb3eebf14f6ba5a8b4145b9cfc722bf",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-a2-130-oqijkawt/FWUP0006.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-a2/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2017-11-21",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdae0",
+        "entry_point": "0x40020",
+        "sha256": "21366ffff7cebc6176b8a8125bf3a9974835a51070a58ea325f7eed8aabd8882"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdaa0",
+        "entry_point": "0xd0020",
+        "sha256": "8fb0c322a22443a3783cdab9071db17212a5629f6375646218ac1e043dc672ec"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1302071,
+        "decoded_size": 2452832,
+        "sha256": "de93659e222385b8a9d262ea27b796400ff7f6aef7e96990929c2a67bae18061",
+        "header_word_bits": 32,
+        "base": "0x61c400",
+        "initialized_size": "0x256d88",
+        "executable": true
+      },
+      {
+        "name": "stream-002a025c",
+        "dat_offset": "0x2a025c",
+        "packed_size": 2937168,
+        "decoded_size": 5223968,
+        "sha256": "6df82f4459d258bec28f22b5483dd6af4b797d38b4298c4e26a195e97dae23bf",
+        "header_word_bits": 32,
+        "base": "0xbc94e0",
+        "initialized_size": "0x4fb620",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x61c000",
+      "size": "0x400",
+      "sha256": "ab79bc97961f9696d4251451210afb997449a8bb362d06004bef89921edac1e0",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay44",
+          "logical_id": 0,
+          "semaphore": "0x44",
+          "address": "0x10e0000",
+          "size": "0xacd80",
+          "dat_offset": "0x58025c",
+          "sha256": "6c706fe83d81ba800dba3a4cf2b58633e6398d9e8c1bde3f1eaf4a43b6f3dd0e"
+        },
+        {
+          "name": "overlay46",
+          "logical_id": 2,
+          "semaphore": "0x46",
+          "address": "0x11a0000",
+          "size": "0x1cc40",
+          "dat_offset": "0x64025c",
+          "sha256": "8aa5074a59957402a82ba763fd473c28fa05969918baab4a1476cfbeadfdb02d"
+        },
+        {
+          "name": "overlay47",
+          "logical_id": 3,
+          "semaphore": "0x47",
+          "address": "0x11c0000",
+          "size": "0x26a640",
+          "dat_offset": "0x66025c",
+          "sha256": "d330957f52d2f92e04b7043920706518b38040b57277d32d0e66386ab70d0592"
+        }
+      ]
+    }
+  },
+  "boot_reference": "x70-110",
+  "paths": {
+    "mapped": ".tools/firmware/xa2-130"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "xa2-130",
+    "private_overlays": [
+      "xa2-130-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "xa2-130"
+}

@@ -1,0 +1,22 @@
+{
+  "configurable": {"FM_CAPTURE_PROGRESS": {"values": [0, 1], "default": 0}},
+  "description": "Station Wi-Fi control over the stock WLAN service: start, active scan, one station join, DHCP lease with DNS, leave, full teardown, and FUJIMOD/NETWORKS.JSN saved networks.",
+  "sources": [
+    "wifi_control.c",
+    "wifi_networks.c",
+    "stock_wifi.c",
+    "cardio_networks.c"
+  ],
+  "flags": "-std=gnu99 -O2",
+  "libs": [
+    "trace-format",
+    "wifi-events",
+    "settings",
+    "sd-boot-v2-documents",
+    "cardio",
+    "libc"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

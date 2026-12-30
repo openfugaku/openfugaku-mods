@@ -1,0 +1,6 @@
+{
+  "generate": [
+    {"script": "gen_distance_table.py", "ninja_plan": "distance_table_inputs.py"},
+    {"script": "../../../resources/native-state/generate.py", "target": true}
+  ]
+}

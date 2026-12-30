@@ -1,0 +1,7 @@
+{
+  "description": "Focal banners raised by topic and placed over the shooting display",
+  "libs": ["elapsed", "libc", "focal/ui", "focal-host"],
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces",
+  "architectures": ["arm32", "aarch64"],
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"}
+}

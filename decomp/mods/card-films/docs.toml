@@ -1,0 +1,10 @@
+manual_page = 'film-simulation'
+
+[[feature]]
+id = 'card_films'
+hidden = true
+name = 'Card Films'
+group = 'recipes'
+order = 21
+icon = 'film'
+summary = 'Load film simulations from FUJIMOD/FILMS on the SD card, with LEICA X built in.'

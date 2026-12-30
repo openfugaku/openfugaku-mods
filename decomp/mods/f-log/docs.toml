@@ -1,0 +1,15 @@
+manual_page = 'movie-recording'
+
+[[feature]]
+id = 'f_log'
+menu = 'f_log_recording_item'
+group = 'videography'
+order = 10
+icon = 'movie'
+summary = 'Record movies in F-Log format.'
+[[card]]
+menu = 'f_log_recording_item'
+summary = 'Record movies in F-Log format. NOTE: Suffers from 8-bit clipping. We recommend ETERNA instead.'
+[card.choices]
+'OFF' = 'Use the selected picture settings.'
+'ON' = 'Use F-Log movie processing.'

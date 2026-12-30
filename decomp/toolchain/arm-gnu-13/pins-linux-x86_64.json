@@ -1,0 +1,9 @@
+{
+  "bin/arm-none-eabi-gcc": "725420a3769300df85578fe0ca78de9cdc842be6fe6e31f53b5b2a4b68a9b4d9",
+  "bin/arm-none-eabi-as": "76553f475da23cfe45cf2f886ff1b359573b4d744b929aee41a95b1a500bd110",
+  "bin/arm-none-eabi-ld": "77b68ab871434abaa4846f7e9e1f4a608dbba55f89d1db9eccb3b3dcd635d0de",
+  "bin/arm-none-eabi-nm": "bdd5bca64f898749157b82a4ce096f28f8eb26c08b277f4b194091c72f39776e",
+  "bin/arm-none-eabi-objcopy": "689ba74d8d2969e68fb61e06fae8f56de9435729c91fcb1ac0d55af76128c84c",
+  "libexec/gcc/arm-none-eabi/13.2.1/cc1": "905339a6e4e185940475179228c882962375bf14c61b738a8f5bd0dbd2af36ca",
+  "arm-none-eabi/bin/as": "76553f475da23cfe45cf2f886ff1b359573b4d744b929aee41a95b1a500bd110"
+}

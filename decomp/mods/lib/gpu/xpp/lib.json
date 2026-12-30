@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "stock_package": "target",
+  "description": "Read the stock texture mapping and submit synchronous tiled copy jobs.",
+  "flags": "-O2 -std=gnu99"
+}

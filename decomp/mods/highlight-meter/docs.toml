@@ -1,0 +1,28 @@
+manual_page = 'metering'
+
+[[feature]]
+id = 'highlight_metering'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x14
+title = 'PHOTOMETRY'
+group = 'photography'
+order = 10
+icon = 'highlight'
+summary = 'Choose HIGHLIGHT to reduce exposure when bright areas dominate the scene.'
+inspired_by = ['Ricoh GRIII']
+[[feature.controls]]
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x14
+primary = true
+choices = ['MULTI', 'SPOT', 'AVERAGE', 'HIGHLIGHT']
+stock = ['MULTI', 'SPOT', 'AVERAGE']
+
+[[card]]
+id = 'photometry'
+stock_menu = 'ui_shooting_menu_node'
+stock_key = 0x14
+manual = 'menu_shooting/photometry'
+changes = 'Adds HIGHLIGHT and RAW HIGHLIGHT metering modes, which expose for detail in the brightest areas.'
+related = [['raw_view', 'see how close the brightest areas are to losing detail in RAW file while shooting']]
+[card.choices]
+HIGHLIGHT = 'Meters exposure in multiple areas of the frame with emphasis on the bright areas.'

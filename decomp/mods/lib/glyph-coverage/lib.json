@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Crop and convert four-bit glyph coverage, preserve spacing and scale pictograms for the display.",
+  "flags": "-O2"
+}

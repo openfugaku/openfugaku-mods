@@ -1,0 +1,5 @@
+{
+  "name": "card-values-fixture",
+  "description": "Sparse C1/C7 mod opener records and cached parent value dispatch.",
+  "libs": ["event", "menu-custom-set", "menu/card-pages"]
+}

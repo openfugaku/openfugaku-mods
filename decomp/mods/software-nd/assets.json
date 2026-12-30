@@ -1,0 +1,35 @@
+{
+  "prefix": "software_nd",
+  "backends": [
+    "arm32"
+  ],
+  "actions": {
+    "software_nd.menu.icon": {
+      "svg": "icons/software_nd.svg"
+    },
+    "software_nd.qtile.icon": {
+      "reuse": "software_nd.menu.icon"
+    },
+    "software_nd.qbadge.icon": {
+      "stock": "0xff0005c7"
+    },
+    "software_nd.off.qtile.icon": {
+      "stock": "0xff00052c"
+    },
+    "software_nd.auto.qtile.icon": {
+      "stock": "0xff000526"
+    },
+    "software_nd.nd2.qtile.icon": {
+      "stock": "0xff000525"
+    },
+    "software_nd.nd4.qtile.icon": {
+      "stock": "0xff0004ff"
+    },
+    "software_nd.nd8.qtile.icon": {
+      "svg": "icons/q_value_8.svg"
+    },
+    "software_nd.nd16.qtile.icon": {
+      "svg": "icons/q_value_16.svg"
+    }
+  }
+}

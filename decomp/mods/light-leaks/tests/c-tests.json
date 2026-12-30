@@ -1,0 +1,131 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "light-leaks-settings": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/actions/include",
+      "../../lib/film-effects/include",
+      "../../lib/film-effects/exr2/include",
+      "../../lib/light-leaks/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_LEAK_LOOK=0"
+    ]
+  },
+  "light-leaks-settings-random-model": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/actions/include",
+      "../../lib/film-effects/include",
+      "../../lib/film-effects/xpp/include",
+      "../../lib/light-leaks/xpp/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_LEAK_LOOK=0"
+    ]
+  },
+  "light-leaks-settings-one-row": {
+    "sources": [
+      "settings.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/event/include",
+      "../../lib/actions/include",
+      "../../lib/film-effects/include",
+      "../../lib/film-effects/xp5/include",
+      "../../lib/light-leaks/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-DFM_LEAK_LOOK=0"
+    ]
+  },
+  "light-leaks-pass": {
+    "sources": [
+      "pass.c",
+      "../pass.c",
+      "../../lib/light-leaks/light_leaks.c"
+    ],
+    "includes": [
+      "../../lib/color/include",
+      "../../lib/light-leaks/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-strict-aliasing"
+    ]
+  },
+  "light-leaks-pass-random-model": {
+    "sources": [
+      "pass.c",
+      "../pass.c",
+      "../../lib/light-leaks/xpp/light_leaks_regs.c"
+    ],
+    "includes": [
+      "../../lib/color/include",
+      "../../lib/light-leaks/xpp/include",
+      "../../lib/still-passes/include",
+      "../../lib/still-passes/host/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-strict-aliasing",
+      "-D__SOFTFP__",
+      "-Wno-unknown-pragmas"
+    ]
+  }
+}

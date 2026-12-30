@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Bounds-checked count-1 SHORT/LONG reader for little-endian MakerNote IFDs (x70_makernote_short_value, x70_makernote_long_value).",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

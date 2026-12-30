@@ -1,0 +1,6 @@
+{
+  "prefix": "multiple_exposure_control",
+  "icons": {
+    "multiple_exposure_control_item.menu.icon": {"svg": "icons/multiple_exposure.svg"}
+  }
+}

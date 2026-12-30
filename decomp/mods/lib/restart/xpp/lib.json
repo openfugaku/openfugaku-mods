@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Park the X-Processor Pro in WFI on a resident patch failure.",
+  "prefix": "FM_RestartProvider"
+}

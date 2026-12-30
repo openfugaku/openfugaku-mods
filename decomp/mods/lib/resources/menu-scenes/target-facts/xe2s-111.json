@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "menu_scenes_command": {
+      "symbol": "overlay_event_table",
+      "value": 24,
+      "kind": "stock-layout"
+    }
+  }
+}

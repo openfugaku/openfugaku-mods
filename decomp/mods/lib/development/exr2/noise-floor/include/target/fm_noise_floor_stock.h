@@ -1,0 +1,4 @@
+#ifndef FM_NOISE_FLOOR_STOCK_H
+#define FM_NOISE_FLOOR_STOCK_H
+#define FM_NOISE_FLOOR_STOCK (-2)
+#endif

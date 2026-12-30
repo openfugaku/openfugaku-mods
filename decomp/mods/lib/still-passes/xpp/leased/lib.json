@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The chain on a body that leases the passes' memory for each run",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

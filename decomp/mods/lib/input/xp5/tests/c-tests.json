@@ -1,0 +1,46 @@
+{
+  "input_xp5_keys": {
+    "sources": [
+      "check.c",
+      "../keys.c",
+      "../idle.c",
+      "../keys-only/provider.c",
+      "../keys-only/no_touch.c",
+      "../../input.c"
+    ],
+    "includes": [
+      "..",
+      "../../include",
+      "stub"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "input_xp5_send": {
+    "sources": [
+      "send_check.c",
+      "../keys.c",
+      "../idle.c",
+      "stub/idle_stand_in.c",
+      "../keys-only/provider.c",
+      "../keys-only/no_touch.c",
+      "../arch/aarch64/send.c",
+      "../../input.c"
+    ],
+    "includes": [
+      "..",
+      "../../include",
+      "stub"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

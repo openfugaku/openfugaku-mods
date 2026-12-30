@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bodies whose other grid callers are not traced: the grid callers of the REC and half-press screens, the information-off screens and the pickers (X100T 1.11).",
+  "prefix": "FM_Exr2Framing",
+  "stock_package": "target"
+}

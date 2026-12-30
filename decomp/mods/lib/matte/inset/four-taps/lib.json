@@ -1,0 +1,10 @@
+{
+  "layer": "pure",
+  "tests": [
+    "tests/test_lanes.py",
+    "tests/test_lanes_arm.py"
+  ],
+  "description": "Shrink a packed still picture in place with four samples each way: the row filter of matte/inset, and the same picture shared out between processors (xp4/lanes.c) or planned in bands for a resize engine (xp4/bands.c)",
+  "prefix": "FM_Matte",
+  "flags": "-O2"
+}

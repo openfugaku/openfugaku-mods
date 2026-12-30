@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: ULTRAFINE in place of stock's FINE artwork, on the shooting, information, Fn and playback displays.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

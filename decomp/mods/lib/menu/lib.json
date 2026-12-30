@@ -1,0 +1,1954 @@
+{
+  "description": "Mod rows, enum popups and declarative stock card pages; shared live-overlay, input and cursor hooks. Card pages opt into menu/card-pages. README.md.",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "sources": [
+    "arch/arm32/core.c",
+    "arch/arm32/input.c",
+    "arch/arm32/setting_generation.c",
+    "arch/arm32/popup.c",
+    "arch/arm32/values.c",
+    "arch/arm32/feature_hidden.c",
+    "arch/arm32/overlay.c",
+    "arch/arm32/foreground.c",
+    "arch/arm32/cards.c",
+    "arch/arm32/page_roots.c",
+    "arch/arm32/menu_hooks.S",
+    "arch/arm32/artwork.c",
+    "arch/arm32/post.c",
+    "arch/arm32/range.c",
+    "arch/arm32/children.c"
+  ],
+  "libs": [
+    "elapsed",
+    "input",
+    "event",
+    "stock-settings",
+    "settings",
+    "libc",
+    "menu-text",
+    "resources",
+    "resources/settings",
+    "resources/menu-scenes",
+    "resources/native-state",
+    "menu/roots",
+    "uilib-callback",
+    "lifetime",
+    "log",
+    "menu-kind"
+  ],
+  "layout_fields": [
+    "MENU_CALLBACK_ICONS",
+    "MENU_RESOURCE_0002F0"
+  ],
+  "target_libs": {
+    "x100s-121": [
+      "menu/read-return-x70"
+    ],
+    "x100t-111": [
+      "menu/read-return-x70",
+      "menu/stock-calls"
+    ],
+    "x100vi-131": [
+      "menu/read-return-x70"
+    ],
+    "x20-103": [
+      "menu/read-return-x70"
+    ],
+    "x30-103": [
+      "menu/read-return-x30",
+      "menu/close-completion"
+    ],
+    "x70-110": [
+      "menu/read-return-x70",
+      "menu/stock-calls",
+      "menu/activity"
+    ],
+    "xa1-150": [
+      "menu/read-return-x70"
+    ],
+    "xa2-130": [
+      "menu/read-return-x70"
+    ],
+    "xe5-112": [],
+    "xs20-330": [
+      "menu/xp5-registry"
+    ],
+    "xe2-411": [
+      "menu/read-return-x70",
+      "menu/stock-calls",
+      "menu/activity"
+    ],
+    "xe2s-111": [
+      "menu/read-return-x70",
+      "menu/stock-calls",
+      "menu/activity"
+    ],
+    "xm1-150": [
+      "menu/read-return-x70",
+      "menu/activity"
+    ],
+    "xm5-130": [
+      "menu/read-return-x70"
+    ],
+    "xq1-121": [
+      "menu/read-return-x70"
+    ],
+    "xq2-101": [
+      "menu/read-return-x70"
+    ],
+    "xt1-552-usb-select": [
+      "menu/read-return-x70"
+    ],
+    "xt1-552": [
+      "menu/read-return-x70"
+    ],
+    "xt10-131": [
+      "menu/read-return-x70"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "xpp/menu_entries.c",
+      "xpp/function_assignments.c",
+      "xpp/post.c",
+      "xpp/input.c",
+      "xp4/key_poster.c",
+      "xpp/footer_hints.c"
+    ],
+    "target_sources": {
+      "xpro2-511": [
+        "xpp/icon_descriptors.c"
+      ],
+      "xt2-441": [
+        "xpp/my_menu.c",
+        "xpp/xt2-441/function_list.c"
+      ],
+      "xt20-211": [
+        "xpp/setup_layout.c",
+        "xpp/my_menu.c",
+        "xpp/function_dispatch.c",
+        "xpp/activity.c"
+      ],
+      "xe3-132": [
+        "xpp/my_menu.c"
+      ],
+      "xh1-215": [
+        "xpp/my_menu.c"
+      ]
+    },
+    "include": "xpp/include",
+    "target_fields": [
+      "ui_message_size"
+    ],
+    "libs": [
+      "elapsed",
+      "input",
+      "event",
+      "resources",
+      "xpp-settings",
+      "libc",
+      "menu-kind"
+    ],
+    "target_libs": {
+      "xpro2-511": [
+        "resources",
+        "xpp-settings",
+        "menu/xpp-layout"
+      ],
+      "xe3-132": [
+        "resources",
+        "xpp-settings",
+        "menu/xpp-layout",
+        "xpp-icons/stock-feel"
+      ],
+      "x100f-212": [
+        "resources",
+        "xpp-settings"
+      ],
+      "xt2-441": [
+        "resources",
+        "xpp-settings",
+        "menu/xpp-layout",
+        "xpp-icons/stock-feel"
+      ],
+      "xh1-215": [
+        "resources",
+        "xpp-settings",
+        "menu/xpp-layout",
+        "xpp-icons/stock-feel"
+      ],
+      "xt20-211": [
+        "resources",
+        "xpp-settings",
+        "menu/xpp-layout",
+        "xpp-icons/stock-feel",
+        "event",
+        "input"
+      ]
+    },
+    "audit": {
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ],
+      "stock_reads": [
+        {
+          "data": "xpp_menu_entries_func_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_quick_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_selectable_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_setup_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_menu_image_resources",
+          "reader": "menu_row_resource_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_4"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_value_resource_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_availability_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_option_info_read_3"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_option_info_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_row_info_read_8"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_info_read_4"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_info_read_5"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_option_info_read_5"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_option_info_read_6"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_count_read_1"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_info_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_setup_root_rows",
+          "reader": "menu_row_info_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_navigation_key_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_initialize_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_last_available_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_initialize_read_1"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_current_row_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_current_row_child_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_current_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_previous_key_read"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_count_read_2"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_row_count_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_3"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_4"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_5"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_6"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_8"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_cursor_table_read_9"
+        },
+        {
+          "data": "xpp_menu_labels",
+          "reader": "overlay_aux_text_read_1"
+        },
+        {
+          "data": "xpp_menu_labels",
+          "reader": "overlay_aux_text_read_2"
+        },
+        {
+          "data": "xpp_menu_labels",
+          "reader": "string_length_read_1"
+        },
+        {
+          "data": "xpp_menu_labels",
+          "reader": "string_length_read_2"
+        },
+        {
+          "data": "xpp_menu_setup_option_resources",
+          "reader": "menu_value_resource_read_3"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_value_resource_read_2"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_value_resource_read_8"
+        },
+        {
+          "data": "xpp_menu_values_used",
+          "reader": "menu_value_resource_read_8"
+        },
+        {
+          "data": "xpp_menu_image_resources",
+          "reader": "menu_value_resource_read_7"
+        },
+        {
+          "data": "save_resources",
+          "reader": "menu_value_resource_read_7"
+        },
+        {
+          "data": "xpp_menu_entries_image_rows",
+          "reader": "menu_value_resource_read_5"
+        },
+        {
+          "data": "xpp_menu_entries_setup_rows",
+          "reader": "menu_value_resource_read_5"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_value_resource_read_4"
+        },
+        {
+          "data": "xpp_menu_value_rows",
+          "reader": "menu_row_availability_read_2"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_value_resource_read_12"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_value_resource_read_13"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_value_resource_read_14"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_value_resource_read_15"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_availability_read_3"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_availability_read_4"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_availability_read_5"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_row_availability_read_6"
+        },
+        {
+          "data": "xpp_menu_setup_options",
+          "reader": "menu_item_record_read_1"
+        }
+      ]
+    },
+    "compile_flags": [
+      "-Os"
+    ]
+  },
+  "xpp_targets": {
+    "xpro2-511": {
+      "audit": {
+        "stock_reads": []
+      }
+    },
+    "xt20-211": {
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "FM_Menu_screenRows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "FM_Menu_raw_conversionRows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "FM_Menu_raw_conversionRows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "FM_Menu_raw_conversionRows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "FM_Menu_raw_conversionRows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "FM_Menu_afmfResources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_shootingResources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_raw_conversionResources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "FM_Menu_afmfRows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "FM_Menu_shootingRows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_row_read_1"
+          },
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_row_read_2"
+          },
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_row_read_3"
+          },
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_row_read_4"
+          },
+          {
+            "data": "FM_Menu_userRows",
+            "reader": "menu_table_row_read_5"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_option_info_read_7"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_option_info_read_5"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_option_info_read_6"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_value_resource_read_15"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_availability_read_6"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_option_info_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_func_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_quick_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_selectable_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_image_resources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_option_info_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_info_read_4"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_info_read_5"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_option_info_read_5"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_option_info_read_6"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_count_read_1"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_last_available_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_menu_labels",
+            "reader": "overlay_aux_text_read_1"
+          },
+          {
+            "data": "xpp_menu_labels",
+            "reader": "overlay_aux_text_read_2"
+          },
+          {
+            "data": "xpp_menu_labels",
+            "reader": "string_length_read_1"
+          },
+          {
+            "data": "xpp_menu_labels",
+            "reader": "string_length_read_2"
+          },
+          {
+            "data": "xpp_menu_setup_option_resources",
+            "reader": "menu_value_resource_read_3"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_value_resource_read_2"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_value_resource_read_8"
+          },
+          {
+            "data": "xpp_menu_values_used",
+            "reader": "menu_value_resource_read_8"
+          },
+          {
+            "data": "xpp_menu_image_resources",
+            "reader": "menu_value_resource_read_7"
+          },
+          {
+            "data": "save_resources",
+            "reader": "menu_value_resource_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_value_resource_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_value_resource_read_5"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "xpp_menu_value_rows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_value_resource_read_12"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_value_resource_read_13"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_value_resource_read_14"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_value_resource_read_15"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_availability_read_3"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_availability_read_4"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_availability_read_5"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_row_availability_read_6"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_item_record_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_option_info_read_7"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_row_count_read_1"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_option_info_read_5"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_option_info_read_6"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_option_info_read_8"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_row_info_read_4"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_row_info_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_option_info_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_row_read_9"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_cursor_last_available_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_table_row_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_option_info_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "FM_Menu_setupRootResources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_1"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_2"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_3"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_4"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_5"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_6"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_7"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_8"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_9"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_10"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_11"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_12"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_13"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_14"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_15"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_16"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_17"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_18"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_19"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_20"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_21"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_22"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_23"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_24"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_25"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_26"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_27"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_28"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_29"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_30"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_31"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_32"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_33"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_34"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_35"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_38"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_39"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_40"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_41"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_42"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_43"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_value_resource_read_12"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_value_resource_read_15"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_44"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_45"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_46"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_47"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_48"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_49"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_row_availability_read_3"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_row_availability_read_6"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_50"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_51"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_52"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_53"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_54"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_55"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_56"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_57"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_58"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_59"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_60"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_61"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_62"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_63"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_64"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_65"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_66"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_67"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_68"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_69"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_70"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_71"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_72"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_73"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_74"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_75"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_76"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_77"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_78"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_79"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_80"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_81"
+          },
+          {
+            "data": "xpp_menu_pages",
+            "reader": "menu_table_header_read_82"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_3"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_4"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_5"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_row_availability_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_navigation_key_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_8"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_table_row_read_9"
+          },
+          {
+            "data": "xpp_menu_page_rows",
+            "reader": "menu_cursor_last_available_read_1"
+          },
+          {
+            "data": "FM_Menu_pageResources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_table_row_read_7"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_value_resource_read_2"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_value_resource_read_4"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "FM_Menu_captionRows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_item_record_read_1"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_info_read_4"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_info_read_5"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_table_header_read_36"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_table_header_read_37"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_value_resource_read_12"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_value_resource_read_13"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_value_resource_read_14"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_availability_read_3"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_availability_read_4"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_availability_read_5"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_table_header_read_54"
+          },
+          {
+            "data": "FM_Menu_pageCaptions",
+            "reader": "menu_row_count_read_1"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_table_header_read_44"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_table_header_read_50"
+          },
+          {
+            "data": "xpp_menu_setup_options",
+            "reader": "menu_table_header_read_54"
+          }
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots"
+        ]
+      }
+    },
+    "x100f-212": {
+      "audit": {
+        "stock_reads": []
+      }
+    },
+    "xh1-215": {
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_row_count_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_current_row_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_current_row_child_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_cursor_current_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_cursor_previous_key_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_count_read_3"
+          },
+          {
+            "data": "xpp_menu_image_resources",
+            "reader": "menu_row_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_value_resource_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_availability_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_option_info_read_3"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_4"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_5"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_info_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_row_info_read_6"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_initialize_read_2"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_last_available_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_7"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_8"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_table_read_9"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_cursor_initialize_read_1"
+          },
+          {
+            "data": "xpp_menu_entries_selectable_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_root_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_setup_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_quick_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_func_rows",
+            "reader": "menu_table_boot_row_read"
+          },
+          {
+            "data": "xpp_menu_entries_image_rows",
+            "reader": "menu_row_child_test_read"
+          }
+        ]
+      }
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xpp/menu_entries.c",
+      "xpp/property_keep_open.c",
+      "xpp/post.c",
+      "xpp/input.c",
+      "xp4/function_assignments.c",
+      "xp4/function_list.c",
+      "xp4/function_dispatch.c",
+      "xp4/list_resync.c",
+      "xp4/key_poster.c"
+    ],
+    "target_sources": {
+      "gfx100s-213": [
+        "xp4/footer_hints.c"
+      ],
+      "xe4-201": [
+        "xpp/footer_hints.c"
+      ],
+      "xpro3-200-xp4": [
+        "xpp/footer_hints.c",
+        "xp4/xpro3-200/fn_keys.c"
+      ],
+      "xt3-511": [
+        "xp4/footer_hints.c",
+        "xp4/custom_save.c"
+      ],
+      "xt4-212": [
+        "xp4/footer_hints.c"
+      ],
+      "xs10-311": [
+        "xp4/footer_hints.c"
+      ],
+      "xt30-201": [
+        "xpp/footer_hints.c"
+      ],
+      "xt30ii-204": [
+        "xpp/footer_hints.c",
+        "xp4/playback.c"
+      ]
+    },
+    "include": "xpp/include",
+    "target_fields": [
+      "ui_message_size"
+    ],
+    "libs": [
+      "input",
+      "elapsed",
+      "libc",
+      "resources",
+      "xpp-settings",
+      "menu/xpp-layout",
+      "menu/xp4-text",
+      "bulk-zero",
+      "osd-image",
+      "libc",
+      "event",
+      "menu-kind"
+    ],
+    "target_libs": {
+      "gfx100s-213": [],
+      "xe4-201": [],
+      "xpro3-200-xp4": [
+        "event"
+      ],
+      "xt3-511": [],
+      "xt30-201": [],
+      "xt30ii-204": [],
+      "xt4-212": [
+        "xpp-icons"
+      ],
+      "xs10-311": []
+    }
+  }
+}

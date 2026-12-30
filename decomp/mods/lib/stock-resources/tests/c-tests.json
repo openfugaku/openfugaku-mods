@@ -1,0 +1,12 @@
+{
+  "conformance": {
+    "sources": ["../stock_resources.c", "conformance.c"],
+    "includes": [".", "../include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "font_conformance": {
+    "sources": ["font_fake.c", "font_conformance.c"],
+    "includes": ["../include", "../../glyphs/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

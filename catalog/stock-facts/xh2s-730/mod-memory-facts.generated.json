@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "firmware_id": "xh2s-730",
+ "firmware_sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b",
+ "region": {
+  "address": 2097152,
+  "size": 65536
+ },
+ "allocator": {
+  "base_address": 673152,
+  "count_address": 673160,
+  "free_list_address": 673144,
+  "page_size": 4096,
+  "cap": 1024,
+  "region_threshold": 322
+ },
+ "observation": {
+  "date": "2026-11-24",
+  "mode": "normal-movie-standby",
+  "base": 778240,
+  "count": 44,
+  "free_list_head": 0,
+  "next_page": 958464,
+  "nonzero_bytes": 0,
+  "mapping": {
+   "l1_entry_address": 778240,
+   "l2_entry_address": 790536,
+   "address": 2097152,
+   "size": 2097152,
+   "memory_type": "normal-write-back",
+   "el1_writable": true,
+   "el1_executable": true
+  },
+  "veneer_probe": {
+   "address": 4177920,
+   "size": 16384,
+   "region_threshold": 830,
+   "nonzero_bytes": 0
+  }
+ }
+}

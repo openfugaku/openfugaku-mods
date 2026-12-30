@@ -1,0 +1,8 @@
+{
+  "contract": {
+    "sources": ["startup_check.c", "../startup.c", "../host/startup_host.c"],
+    "includes": ["../include", "..", "../host/include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

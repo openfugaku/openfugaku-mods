@@ -1,0 +1,14 @@
+{
+  "address": 28256264,
+  "movie": 45,
+  "still": 33,
+  "movie_extension": [
+    ".MOV",
+    ".MP4"
+  ],
+  "lever": {
+    "control": "still_movie_mode_dial",
+    "position": "MOVIE"
+  },
+  "basis": "reviewed"
+}

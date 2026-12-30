@@ -1,0 +1,12 @@
+{
+  "conformance": {
+    "sources": ["../tasks.c", "conformance.c"],
+    "includes": [".", "../include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "xpp-provider": {
+    "sources": ["../xpp/provider.c", "provider_xpp.c"],
+    "includes": [".", "../include", "../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DFM_TASK_CORE_MASK=0xfu", "-DFM_TASKS_HOST_TEST", "-DXP4_TARGET"]
+  }
+}

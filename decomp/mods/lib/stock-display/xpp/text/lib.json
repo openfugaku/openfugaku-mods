@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: lines of stock's text object over the display stock is drawing.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "EXR II half-press that finds no focus: where stock drives the lens and what it reports.",
+  "events": [
+    "FM_FocusPressStarting",
+    "FM_FocusMissed",
+    "FM_FocusMissReported",
+    "FM_FocusPressEnding"
+  ],
+  "prefix": "FM_FocusExr2",
+  "stock_package": "target"
+}

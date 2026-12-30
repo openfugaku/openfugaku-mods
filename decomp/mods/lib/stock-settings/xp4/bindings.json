@@ -1,0 +1,665 @@
+{
+  "xt3-511": [
+    {
+      "id": "ImageQuality",
+      "stock_name": "UI_SETP_QUALITY",
+      "tab": "I.Q.",
+      "row": "IMAGE QUALITY",
+      "saved_names": {
+        "0": "fine",
+        "1": "normal",
+        "2": "fine_raw",
+        "3": "normal_raw",
+        "4": "raw"
+      },
+      "apply": true
+    },
+    {
+      "id": "ShutterType",
+      "stock_name": "UI_SETP_SHUTTER_TYPE",
+      "tab": "SHOOTING",
+      "row": "SHUTTER TYPE",
+      "saved_names": {
+        "0": "mechanical",
+        "1": "electronic",
+        "2": "electronic_front_curtain",
+        "3": "mechanical_electronic",
+        "4": "front_curtain_mechanical",
+        "5": "front_curtain_mechanical_electronic"
+      },
+      "apply": true
+    },
+    {
+      "id": "WhiteBalance",
+      "stock_name": "UI_SETP_WB",
+      "tab": "I.Q.",
+      "row": "WHITE BALANCE",
+      "saved_names": {
+        "0": "auto",
+        "1": "custom_1",
+        "2": "custom_2",
+        "3": "custom_3",
+        "4": "kelvin",
+        "5": "daylight",
+        "6": "shade",
+        "7": "fluorescent_1",
+        "8": "fluorescent_2",
+        "9": "fluorescent_3",
+        "10": "incandescent",
+        "11": "underwater"
+      },
+      "apply": true
+    },
+    {
+      "id": "Color",
+      "stock_name": "UI_SETP_STILLCOLOR",
+      "tab": "I.Q.",
+      "row": "COLOR",
+      "saved_names": {
+        "8": "minus_4",
+        "7": "minus_3",
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "8": -40,
+        "7": -30,
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "HighlightTone",
+      "stock_name": "UI_SETP_HIGHLIGHT",
+      "tab": "I.Q.",
+      "row": "HIGHLIGHT TONE",
+      "saved_names": {
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "ShadowTone",
+      "stock_name": "UI_SETP_SHADOW",
+      "tab": "I.Q.",
+      "row": "SHADOW TONE",
+      "saved_names": {
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "Sharpness",
+      "stock_name": "UI_SETP_SHARPNESS",
+      "tab": "I.Q.",
+      "row": "SHARPNESS",
+      "saved_names": {
+        "8": "minus_4",
+        "7": "minus_3",
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "8": -40,
+        "7": -30,
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "NoiseReduction",
+      "stock_name": "UI_SETP_NR",
+      "tab": "I.Q.",
+      "row": "NOISE REDUCTION",
+      "saved_names": {
+        "0": "minus_4",
+        "1": "minus_3",
+        "2": "minus_2",
+        "3": "minus_1",
+        "4": "zero",
+        "5": "plus_1",
+        "6": "plus_2",
+        "7": "plus_3",
+        "8": "plus_4"
+      },
+      "value_form": "FM_SETTING_NOISE_REDUCTION_STEPS",
+      "values": {
+        "0": -4,
+        "1": -3,
+        "2": -2,
+        "3": -1,
+        "4": 0,
+        "5": 1,
+        "6": 2,
+        "7": 3,
+        "8": 4
+      },
+      "apply": true
+    },
+    {
+      "id": "DynamicRange",
+      "stock_name": "UI_SETP_DRANGE",
+      "tab": "I.Q.",
+      "row": "DYNAMIC RANGE",
+      "saved_names": {
+        "0": "auto",
+        "1": "dr100",
+        "2": "dr200",
+        "3": "dr400"
+      },
+      "choice_forms": {
+        "1": "FM_SETTING_PERCENT",
+        "2": "FM_SETTING_PERCENT",
+        "3": "FM_SETTING_PERCENT"
+      },
+      "values": {
+        "1": 100,
+        "2": 200,
+        "3": 400
+      },
+      "raw_labels": {
+        "0": "AUTO",
+        "1": "\uf065\ue131\ue130\ue130\ue125",
+        "2": "\uf066\ue132\ue130\ue130\ue125",
+        "3": "\uf067\ue134\ue130\ue130\ue125"
+      },
+      "apply": true
+    },
+    {
+      "id": "WhiteBalanceTemperature",
+      "stock_name": "UI_SETP_WB_KELVIN",
+      "conversion_form": "FM_SETTING_KELVIN",
+      "apply": true
+    },
+    {
+      "id": "WhiteBalanceRed",
+      "stock_name": "UI_SETP_WB_TUNING_R",
+      "conversion_form": "FM_SETTING_WB_RED_SHIFT",
+      "apply": true
+    },
+    {
+      "id": "WhiteBalanceBlue",
+      "stock_name": "UI_SETP_WB_TUNING_B",
+      "conversion_form": "FM_SETTING_WB_BLUE_SHIFT",
+      "apply": true
+    },
+    {
+      "id": "FilmSimulation",
+      "stock_name": "UI_SETP_FILM_SIM",
+      "tab": "I.Q.",
+      "row": "FILM SIMULATION",
+      "film_ids": {
+        "0": 0,
+        "3": 3,
+        "1": 1,
+        "14": 13,
+        "13": 12,
+        "12": 11,
+        "15": 14,
+        "17": 20,
+        "19": 21,
+        "18": 22,
+        "20": 23,
+        "8": 7,
+        "10": 9,
+        "9": 8,
+        "11": 10,
+        "5": 5
+      },
+      "child_stock_names": [
+        "UI_SETP_FILM_SIM_ACROS",
+        "UI_SETP_FILM_SIM_MONO"
+      ],
+      "apply": true
+    },
+    {
+      "id": "GrainEffect",
+      "stock_name": "UI_SETP_GRAIN",
+      "tab": "I.Q.",
+      "row": "GRAIN EFFECT",
+      "saved_names": {
+        "0": "strong",
+        "1": "weak",
+        "2": "off"
+      },
+      "apply": true
+    },
+    {
+      "id": "ColorChrome",
+      "stock_name": "UI_SETP_SHADOWING",
+      "tab": "I.Q.",
+      "row": "COLOR CHROME EFFECT",
+      "saved_names": {
+        "0": "off",
+        "1": "weak",
+        "2": "strong"
+      },
+      "apply": true
+    }
+  ],
+  "xt4-212": [
+    {
+      "id": "ImageQuality",
+      "stock_name": "UI_SETP_QUALITY",
+      "tab": "I.Q.",
+      "row": "IMAGE QUALITY",
+      "saved_names": {
+        "1": "fine",
+        "2": "normal",
+        "4": "fine_raw",
+        "5": "normal_raw",
+        "6": "raw"
+      },
+      "apply": true
+    },
+    {
+      "id": "ShutterType",
+      "stock_name": "UI_SETP_SHUTTER_TYPE",
+      "tab": "SHOOTING",
+      "row": "SHUTTER TYPE",
+      "saved_names": {
+        "0": "mechanical",
+        "1": "electronic",
+        "2": "electronic_front_curtain",
+        "3": "mechanical_electronic",
+        "4": "front_curtain_mechanical",
+        "5": "front_curtain_mechanical_electronic"
+      },
+      "apply": true
+    },
+    {
+      "id": "WhiteBalance",
+      "stock_name": "UI_SETP_WB",
+      "tab": "I.Q.",
+      "row": "WHITE BALANCE",
+      "choice_source": "child_rows",
+      "saved_names": {
+        "1": "auto_white_priority",
+        "0": "auto",
+        "2": "auto_ambience_priority",
+        "3": "custom_1",
+        "4": "custom_2",
+        "5": "custom_3",
+        "6": "kelvin",
+        "7": "daylight",
+        "8": "shade",
+        "9": "fluorescent_1",
+        "10": "fluorescent_2",
+        "11": "fluorescent_3",
+        "12": "incandescent",
+        "13": "underwater"
+      },
+      "apply": true
+    },
+    {
+      "id": "Color",
+      "stock_name": "UI_SETP_STILLCOLOR",
+      "tab": "I.Q.",
+      "row": "COLOR",
+      "saved_names": {
+        "8": "minus_4",
+        "7": "minus_3",
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "8": -40,
+        "7": -30,
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "HighlightTone",
+      "stock_name": "UI_SETP_HIGHLIGHT",
+      "tab": "I.Q.",
+      "row": "TONE CURVE",
+      "parent_stock_name": "UI_SETP_TONE",
+      "field_index": 0,
+      "saved_names": {
+        "12": "minus_2",
+        "11": "minus_1_5",
+        "10": "minus_1",
+        "9": "minus_0_5",
+        "8": "zero",
+        "7": "plus_0_5",
+        "6": "plus_1",
+        "5": "plus_1_5",
+        "4": "plus_2",
+        "3": "plus_2_5",
+        "2": "plus_3",
+        "1": "plus_3_5",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "12": -20,
+        "11": -15,
+        "10": -10,
+        "9": -5,
+        "8": 0,
+        "7": 5,
+        "6": 10,
+        "5": 15,
+        "4": 20,
+        "3": 25,
+        "2": 30,
+        "1": 35,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "ShadowTone",
+      "stock_name": "UI_SETP_SHADOW",
+      "tab": "I.Q.",
+      "row": "TONE CURVE",
+      "parent_stock_name": "UI_SETP_TONE",
+      "field_index": 1,
+      "saved_names": {
+        "12": "minus_2",
+        "11": "minus_1_5",
+        "10": "minus_1",
+        "9": "minus_0_5",
+        "8": "zero",
+        "7": "plus_0_5",
+        "6": "plus_1",
+        "5": "plus_1_5",
+        "4": "plus_2",
+        "3": "plus_2_5",
+        "2": "plus_3",
+        "1": "plus_3_5",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "12": -20,
+        "11": -15,
+        "10": -10,
+        "9": -5,
+        "8": 0,
+        "7": 5,
+        "6": 10,
+        "5": 15,
+        "4": 20,
+        "3": 25,
+        "2": 30,
+        "1": 35,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "Sharpness",
+      "stock_name": "UI_SETP_SHARPNESS",
+      "tab": "I.Q.",
+      "row": "SHARPNESS",
+      "saved_names": {
+        "8": "minus_4",
+        "7": "minus_3",
+        "6": "minus_2",
+        "5": "minus_1",
+        "4": "zero",
+        "3": "plus_1",
+        "2": "plus_2",
+        "1": "plus_3",
+        "0": "plus_4"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "8": -40,
+        "7": -30,
+        "6": -20,
+        "5": -10,
+        "4": 0,
+        "3": 10,
+        "2": 20,
+        "1": 30,
+        "0": 40
+      },
+      "apply": true
+    },
+    {
+      "id": "NoiseReduction",
+      "stock_name": "UI_SETP_NR",
+      "tab": "I.Q.",
+      "row": "HIGH ISO NR",
+      "saved_names": {
+        "0": "minus_4",
+        "1": "minus_3",
+        "2": "minus_2",
+        "3": "minus_1",
+        "4": "zero",
+        "5": "plus_1",
+        "6": "plus_2",
+        "7": "plus_3",
+        "8": "plus_4"
+      },
+      "value_form": "FM_SETTING_NOISE_REDUCTION_STEPS",
+      "values": {
+        "0": -4,
+        "1": -3,
+        "2": -2,
+        "3": -1,
+        "4": 0,
+        "5": 1,
+        "6": 2,
+        "7": 3,
+        "8": 4
+      },
+      "apply": true
+    },
+    {
+      "id": "DynamicRange",
+      "stock_name": "UI_SETP_DRANGE",
+      "tab": "I.Q.",
+      "row": "DYNAMIC RANGE",
+      "saved_names": {
+        "0": "auto",
+        "1": "dr100",
+        "2": "dr200",
+        "3": "dr400"
+      },
+      "choice_forms": {
+        "1": "FM_SETTING_PERCENT",
+        "2": "FM_SETTING_PERCENT",
+        "3": "FM_SETTING_PERCENT"
+      },
+      "values": {
+        "1": 100,
+        "2": 200,
+        "3": 400
+      },
+      "raw_labels": {
+        "0": "AUTO",
+        "1": "\uf065\ue131\ue130\ue130\ue125",
+        "2": "\uf066\ue132\ue130\ue130\ue125",
+        "3": "\uf067\ue134\ue130\ue130\ue125"
+      },
+      "apply": true
+    },
+    {
+      "id": "WhiteBalanceRed",
+      "stock_name": "UI_SETP_WB_TUNING_R",
+      "conversion_form": "FM_SETTING_WB_RED_SHIFT",
+      "apply": true
+    },
+    {
+      "id": "WhiteBalanceBlue",
+      "stock_name": "UI_SETP_WB_TUNING_B",
+      "conversion_form": "FM_SETTING_WB_BLUE_SHIFT",
+      "apply": true
+    },
+    {
+      "id": "FilmSimulation",
+      "stock_name": "UI_SETP_FILM_SIM",
+      "tab": "I.Q.",
+      "row": "FILM SIMULATION",
+      "film_ids": {
+        "0": 0,
+        "3": 3,
+        "1": 1,
+        "14": 13,
+        "13": 12,
+        "12": 11,
+        "15": 15,
+        "16": 14,
+        "17": 16,
+        "19": 20,
+        "21": 21,
+        "20": 22,
+        "22": 23,
+        "8": 7,
+        "10": 9,
+        "9": 8,
+        "11": 10,
+        "5": 5
+      },
+      "child_stock_names": [
+        "UI_SETP_FILM_SIM_ACROS",
+        "UI_SETP_FILM_SIM_MONO"
+      ],
+      "apply": true
+    },
+    {
+      "id": "GrainEffect",
+      "stock_name": "UI_SETP_GRAIN",
+      "tab": "I.Q.",
+      "row": "GRAIN EFFECT",
+      "parent_stock_name": "UI_SETP_GRAIN_SETTING",
+      "field_index": 0,
+      "saved_names": {
+        "0": "strong",
+        "1": "weak",
+        "2": "off"
+      },
+      "apply": true
+    },
+    {
+      "id": "ColorChrome",
+      "stock_name": "UI_SETP_SHADOWING",
+      "tab": "I.Q.",
+      "row": "COLOR CHROME EFFECT",
+      "saved_names": {
+        "0": "off",
+        "1": "weak",
+        "2": "strong"
+      },
+      "apply": true
+    },
+    {
+      "id": "ColorChromeBlue",
+      "stock_name": "UI_SETP_BLUE_EFFECT",
+      "tab": "I.Q.",
+      "row": "COLOR CHROME FX BLUE",
+      "saved_names": {
+        "0": "off",
+        "1": "weak",
+        "2": "strong"
+      },
+      "apply": true
+    },
+    {
+      "id": "Clarity",
+      "stock_name": "UI_SETP_CLARITY",
+      "tab": "I.Q.",
+      "row": "CLARITY",
+      "saved_names": {
+        "10": "minus_5",
+        "9": "minus_4",
+        "8": "minus_3",
+        "7": "minus_2",
+        "6": "minus_1",
+        "5": "zero",
+        "4": "plus_1",
+        "3": "plus_2",
+        "2": "plus_3",
+        "1": "plus_4",
+        "0": "plus_5"
+      },
+      "value_form": "FM_SETTING_STEP_TENTHS",
+      "values": {
+        "10": -50,
+        "9": -40,
+        "8": -30,
+        "7": -20,
+        "6": -10,
+        "5": 0,
+        "4": 10,
+        "3": 20,
+        "2": 30,
+        "1": 40,
+        "0": 50
+      },
+      "apply": true
+    }
+  ]
+}

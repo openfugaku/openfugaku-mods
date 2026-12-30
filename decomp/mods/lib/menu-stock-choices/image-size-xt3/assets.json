@@ -1,0 +1,16 @@
+{
+  "prefix": "shape_image_size",
+  "backends": [
+    "arm32"
+  ],
+  "generate": [
+    {
+      "script": "generate_stock_ids.py",
+      "target": true
+    },
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

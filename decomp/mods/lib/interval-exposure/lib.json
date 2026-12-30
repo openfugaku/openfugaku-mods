@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Interval timer shooting's exposure arithmetic: smooth the metered brightness against the frames taken, and the slowest shutter speed that fits an interval.",
+  "prefix": "FM_IntervalExposure",
+  "flags": "-std=gnu99 -ffreestanding"
+}

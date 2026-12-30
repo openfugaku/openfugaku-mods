@@ -1,0 +1,5 @@
+{
+  "name": "canvas-adapter",
+  "description": "Step-1 slots inside an existing overlay: body, selection, colors, alpha, order and budget; no chrome or consumer port.",
+  "libs": ["menu-shooting", "menu/canvas"]
+}

@@ -1,0 +1,17 @@
+{
+  "xp4-spare-memory": {
+    "sources": ["spare_check.c", "../spare_memory.c"],
+    "includes": ["host", "../../../../include", "../../../caches/include", "../../../core1-caches/include"],
+    "flags": ["-std=gnu11", "-O1", "-fno-pie", "-Wall", "-Wextra", "-Werror"],
+    "libraries": [
+      "-no-pie",
+      "-Wl,--defsym=__x70mod_region_start=0x00110000",
+      "-Wl,--defsym=__x70mod_region_end=0x00118000",
+      "-Wl,--defsym=__x70mod_text_region_start=0x00200000",
+      "-Wl,--defsym=__x70mod_text_region_end=0x00201000",
+      "-Wl,--defsym=__x70mod_bulk_region_start=0x00130000",
+      "-Wl,--defsym=__x70mod_bulk_region_end=0x00131000"
+    ],
+    "platforms": ["linux"]
+  }
+}

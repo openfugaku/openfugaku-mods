@@ -1,0 +1,12 @@
+{
+  "codec": {
+    "sources": ["../json.c", "codec.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation"]
+  },
+  "codec_parent_links": {
+    "sources": ["../json.c", "codec.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation", "-DFM_JSON_PARENT_LINKS"]
+  }
+}

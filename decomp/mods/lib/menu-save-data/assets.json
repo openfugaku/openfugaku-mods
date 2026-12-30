@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_save_data",
+  "generate": [{"script": "menu_save_data.py", "target": true}]
+}

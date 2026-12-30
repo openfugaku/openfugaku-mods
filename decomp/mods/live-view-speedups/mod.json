@@ -1,0 +1,5 @@
+{
+  "name": "live-view-speedups",
+  "layer": "feature",
+  "description": "Faster equivalents of stock live-view exposure routines."
+}

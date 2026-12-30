@@ -1,0 +1,24 @@
+{
+  "corner_mask": {
+    "sources": [
+      "corner_mask_check.c",
+      "../corner_raster.c",
+      "../corner_analytic.c",
+      "../rim_mask.generated.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-math-errno"
+    ],
+    "libraries": [
+      "m"
+    ]
+  }
+}

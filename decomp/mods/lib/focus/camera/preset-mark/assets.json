@@ -1,0 +1,15 @@
+{
+  "prefix": "snap",
+  "images": [
+    {"name": "row_cyan", "solid": "#70c4f5", "width": 160, "external": true},
+    {"name": "row_dark", "solid": "#0a1016", "alpha": 175, "width": 160, "external": true},
+    {"name": "row_red", "solid": "#e23a30", "width": 160, "external": true},
+    {"name": "icon_cyan", "file": "assets/icon.png", "tint": "#70c4f5", "external": true},
+    {"name": "icon_ink", "file": "assets/icon.png", "tint": "#0e1820", "external": true},
+    {"name": "icon_white", "file": "assets/icon.png", "tint": "#fafafa", "external": true},
+    {"name": "tri_hollow", "file": "assets/tri_hollow.png", "external": true},
+    {"name": "tri_filled", "file": "assets/tri_filled.png", "external": true},
+    {"name": "font_mask", "file": "assets/glyphs.png", "coverage": true, "glyphs": "assets/glyphs.json"}
+  ],
+  "glyph_table": {"name": "glyphs", "from": "font_mask", "capacity": 20}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "interval-timer",
+  "layer": "feature",
+  "description": "INTERVAL TIMER SHOOTING number of times ∞, INTERVAL PRIORITY MODE and EXPOSURE SMOOTHING, after the X100VI",
+  "flags": "-std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 330
+  }
+}

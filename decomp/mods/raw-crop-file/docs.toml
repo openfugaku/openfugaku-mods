@@ -1,0 +1,6 @@
+manual_page = 'image-size-and-image-quality'
+
+[[manual_row]]
+path = ['SET-UP', 'SAVE DATA SET-UP', 'RAW CROP FILE']
+page = 'image-size-and-image-quality'
+summary = "Save a separate crop description for the RAW image."

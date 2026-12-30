@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "Replace one of stock's own routines, named neutrally, with an equivalent: stock's software divides through the processor's UDIV, and its live-view exposure steps with fewer instructions."
+}

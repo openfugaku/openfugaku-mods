@@ -1,0 +1,19 @@
+/* Menu options a dial, lever or command dial can set: the saved action, the
+ * option's identity in lib/menu, the name the pages show. An option whose mod
+ * is not on the card is not offered. Values are saved by their label. */
+MENU_OPTION(ASPECT_RATIO, "shape_aspect_item", "ASPECT RATIO")
+MENU_OPTION(SELECT_RECIPE, "recipes_list", "RECIPE")
+MENU_OPTION(FILM_GRAIN, "film_grain_graininess_item", "FILM GRAIN")
+MENU_OPTION(CLARITY, "clarity_item", "CLARITY")
+MENU_OPTION(COLOR_CHROME_EFFECT, "color_chrome_effect_item", "COLOR CHROME EFFECT")
+MENU_OPTION(COLOR_CHROME_FX_BLUE, "color_chrome_blue_item", "COLOR CHROME FX BLUE")
+MENU_OPTION(TONE_CURVE, "FM_ToneCurve_quick", "TONE CURVE")
+MENU_OPTION(D_RANGE_PRIORITY, "d_range_priority_item", "D RANGE PRIORITY")
+MENU_OPTION(HIGHLIGHT_ROLLOFF, "tone_rolloff_item", "HIGHLIGHT ROLLOFF")
+MENU_OPTION(VIGNETTE, "tone_vignette_item", "VIGNETTE")
+MENU_OPTION(FILM_FRAME, "film_frame_quick", "FILM FRAME")
+MENU_OPTION(LIGHT_LEAKS, "light_leaks_level_item", "LIGHT LEAK")
+MENU_OPTION(FRAMING_GUIDELINE, "shape_guideline_item", "FRAMING GUIDELINE")
+MENU_OPTION(SURROUND_VIEW, "shape_surround_item", "OUTSIDE FRAME")
+MENU_OPTION(RAW_VIEW_ASSIST, "raw_view_assist_item", "RAW VIEW ASSIST")
+MENU_OPTION(SNAP_FOCUS_DISTANCE, "snap_focus_distance_item", "SNAP DISTANCE")

@@ -1,0 +1,14 @@
+{
+  "prefix": "bindings",
+  "generate": [{
+    "script": "gen_catalog.py",
+    "target": true,
+    "generated_inputs": {
+      "--action-catalog": {
+        "owner": "lib-actions",
+        "file": "fm_assignment_catalog.generated.json",
+        "backends": ["xpp", "xp4"]
+      }
+    }
+  }]
+}

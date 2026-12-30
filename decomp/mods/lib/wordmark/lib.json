@@ -1,0 +1,17 @@
+{
+  "layer": "feature",
+  "description": "The FujiMod wordmark as a Focal element, set as a word of type. include/fm_wordmark.h.",
+  "libs": [
+    "clay",
+    "focal/layer-layout",
+    "focal/ui",
+    "libc",
+    "rect"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"}
+}

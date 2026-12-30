@@ -1,0 +1,686 @@
+{
+  "schema": 1,
+  "snapshot_bytes": 1024,
+  "bodies": {
+    "x70-110": {
+      "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+      "options": 22414848,
+      "routines": {
+        "scan_compute_base_coefficients": {
+          "address": 17401016,
+          "size": 1064,
+          "ranges": [
+            [
+              17401016,
+              17402080
+            ]
+          ],
+          "sha256": "7f42d47368b3e19740a76e27aa29ec6b2d77974b1ad88ec7efa5526598198cc5"
+        },
+        "scan_compute_configuration_matrix": {
+          "address": 17419420,
+          "size": 928,
+          "ranges": [
+            [
+              17419420,
+              17419832
+            ],
+            [
+              17419884,
+              17420348
+            ]
+          ],
+          "sha256": "1213851edc275a0652c56c729e01de3ed05a7787076e26de62129e7cd302b260"
+        },
+        "scan_compute_paired_coefficients": {
+          "address": 17403724,
+          "size": 516,
+          "ranges": [
+            [
+              17403724,
+              17404240
+            ]
+          ],
+          "sha256": "bb432793b7c2878fde6eb5581775057d59d20060fe5439118ffce092c5c085ea"
+        },
+        "scan_compute_blended_curve": {
+          "address": 17420400,
+          "size": 948,
+          "ranges": [
+            [
+              17420400,
+              17421180
+            ],
+            [
+              17421200,
+              17421348
+            ]
+          ],
+          "sha256": "3b7d2d434b828cecdf5e658a99b4b4c75d29517d83a1fca518347f1666a922fb"
+        },
+        "scan_serialize_configuration48": {
+          "address": 17427724,
+          "size": 1340,
+          "ranges": [
+            [
+              17427724,
+              17428084
+            ],
+            [
+              17428104,
+              17429064
+            ]
+          ],
+          "sha256": "df8433711ebe4461c274e05be9c3b005ede44c1bff9bf79b6123bc7ce3d833f0"
+        },
+        "scan_compute_export_value": {
+          "address": 17426548,
+          "size": 256,
+          "ranges": [
+            [
+              17426548,
+              17426804
+            ]
+          ],
+          "sha256": "1a105fb42435d0e7070264e819a2e6620eafac42168de1c8fb8e940b9dedd85b"
+        },
+        "record_current_process_planes": {
+          "address": 18353012,
+          "size": 1820,
+          "ranges": [
+            [
+              18353012,
+              18353736
+            ],
+            [
+              18353796,
+              18354068
+            ],
+            [
+              18354096,
+              18354832
+            ]
+          ],
+          "sha256": "416353e5068af56cb563d31ead54eb042e5b0e0c1c10326023e28a4ad08e04ee"
+        },
+        "build_saved_request": {
+          "address": 18294312,
+          "size": 488,
+          "ranges": [
+            [
+              18294312,
+              18294800
+            ]
+          ],
+          "sha256": "73bc0d65f0fdb927e62b052fa07cd2360d3840c88a9540477e82c65bc41d6516"
+        },
+        "record_stage_submit_saved_request": {
+          "address": 18294800,
+          "size": 20,
+          "ranges": [
+            [
+              18294800,
+              18294820
+            ]
+          ],
+          "sha256": "79a05718c7290439a9d5980110d7b6667d39e9b447b1d931b28a132e0f461bea"
+        },
+        "scan_convert_template": {
+          "address": 17456896,
+          "size": 116,
+          "ranges": [
+            [
+              17456896,
+              17457012
+            ]
+          ],
+          "sha256": "1a6034ab48c2d89636bc3aade90eccc9f8afb0f7eae05b99f77449c6064dc697"
+        }
+      }
+    },
+    "xe2-411": {
+      "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+      "options": 22542844,
+      "routines": {
+        "scan_compute_base_coefficients": {
+          "address": 17489128,
+          "size": 1064,
+          "ranges": [
+            [
+              17489128,
+              17490192
+            ]
+          ],
+          "sha256": "d2ac1f503c80156a6a405c0f45dbbe183c3bfb55e22c2f9fbfa636c419da3179"
+        },
+        "scan_compute_configuration_matrix": {
+          "address": 17507532,
+          "size": 928,
+          "ranges": [
+            [
+              17507532,
+              17507944
+            ],
+            [
+              17507996,
+              17508460
+            ]
+          ],
+          "sha256": "5a9fd7df15fcf039bba9dc172c9fcb69f1777d3196840d080f4a0e8f9222564a"
+        },
+        "scan_compute_paired_coefficients": {
+          "address": 17491836,
+          "size": 516,
+          "ranges": [
+            [
+              17491836,
+              17492352
+            ]
+          ],
+          "sha256": "c5dbcd7218be30695899a71619c438afac25d007771212e1635fd3c5addfc382"
+        },
+        "scan_compute_blended_curve": {
+          "address": 17508512,
+          "size": 948,
+          "ranges": [
+            [
+              17508512,
+              17509292
+            ],
+            [
+              17509312,
+              17509460
+            ]
+          ],
+          "sha256": "fe138ca4255e06cc0226cd16e50b05d4b582e3f64df15f55994f8f27776ba74d"
+        },
+        "scan_serialize_configuration48": {
+          "address": 17515848,
+          "size": 1340,
+          "ranges": [
+            [
+              17515848,
+              17516208
+            ],
+            [
+              17516228,
+              17517188
+            ]
+          ],
+          "sha256": "63bb8b3c9e88e5f0c9729821422678e39a5aae96efdc2b3ae00bb951c4517ad0"
+        },
+        "scan_compute_export_value": {
+          "address": 17514672,
+          "size": 256,
+          "ranges": [
+            [
+              17514672,
+              17514928
+            ]
+          ],
+          "sha256": "1ad1d704f62d55dd6c0d45f0a142506acfab26e30911590f409b7d9c54dfb298"
+        },
+        "record_current_process_planes": {
+          "address": 18465624,
+          "size": 1820,
+          "ranges": [
+            [
+              18465624,
+              18466348
+            ],
+            [
+              18466408,
+              18466680
+            ],
+            [
+              18466708,
+              18467444
+            ]
+          ],
+          "sha256": "3415156b4fac51e3c722cb1a73622edbf5289c17ea2f32dcfa697013f5372557"
+        },
+        "build_saved_request": {
+          "address": 18406336,
+          "size": 488,
+          "ranges": [
+            [
+              18406336,
+              18406824
+            ]
+          ],
+          "sha256": "8da0001698c7cb4e35dd1b1996579e40cd005f60c78d2cca79413f3d39288918"
+        },
+        "record_stage_submit_saved_request": {
+          "address": 18406824,
+          "size": 20,
+          "ranges": [
+            [
+              18406824,
+              18406844
+            ]
+          ],
+          "sha256": "a888bea9683d956f5ee35dfd3f9cac6742bcf1b5539bdf8e94cad182f5c08381"
+        },
+        "scan_convert_template": {
+          "address": 17544972,
+          "size": 116,
+          "ranges": [
+            [
+              17544972,
+              17545088
+            ]
+          ],
+          "sha256": "42c87e7e17b8f8ded437c7ff1e607950c14ed738eca8fca69b5d9f34cc50564e"
+        }
+      }
+    },
+    "xe2s-111": {
+      "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+      "options": 22613272,
+      "routines": {
+        "scan_compute_base_coefficients": {
+          "address": 17549636,
+          "size": 1064,
+          "ranges": [
+            [
+              17549636,
+              17550700
+            ]
+          ],
+          "sha256": "1b5fe72486a0d5c382813190d3646ab5b937d11428798b7650be3c424e660662"
+        },
+        "scan_compute_configuration_matrix": {
+          "address": 17568040,
+          "size": 928,
+          "ranges": [
+            [
+              17568040,
+              17568452
+            ],
+            [
+              17568504,
+              17568968
+            ]
+          ],
+          "sha256": "ed1880b750505c78da5ec458f3b9d66f5dc3c9edced68d2eb6a3a9f2ac01e63b"
+        },
+        "scan_compute_paired_coefficients": {
+          "address": 17552344,
+          "size": 516,
+          "ranges": [
+            [
+              17552344,
+              17552860
+            ]
+          ],
+          "sha256": "79e29397f2ec002ae15681152b86e1752fa53b6c7d1ff45f12fac34b27eb93c1"
+        },
+        "scan_compute_blended_curve": {
+          "address": 17569020,
+          "size": 948,
+          "ranges": [
+            [
+              17569020,
+              17569800
+            ],
+            [
+              17569820,
+              17569968
+            ]
+          ],
+          "sha256": "f9d1372628b31892bb7068a7577b2fed18569a4bf68f2c29d5325d6a108d8c24"
+        },
+        "scan_serialize_configuration48": {
+          "address": 17576356,
+          "size": 1340,
+          "ranges": [
+            [
+              17576356,
+              17576716
+            ],
+            [
+              17576736,
+              17577696
+            ]
+          ],
+          "sha256": "e67efe282ce27c4f896ad9d8f3f3363787f1ba28130b71f95822e487e7921a92"
+        },
+        "scan_compute_export_value": {
+          "address": 17575180,
+          "size": 256,
+          "ranges": [
+            [
+              17575180,
+              17575436
+            ]
+          ],
+          "sha256": "3fbb5d32652581f356eb06ccf7ef1fa1104b54ba47169907340a22be8407a96e"
+        },
+        "record_current_process_planes": {
+          "address": 18526136,
+          "size": 1820,
+          "ranges": [
+            [
+              18526136,
+              18526860
+            ],
+            [
+              18526920,
+              18527192
+            ],
+            [
+              18527220,
+              18527956
+            ]
+          ],
+          "sha256": "cd42500fd5fc0e7cd89d6a2309bdcc3168c8bc1636a37098a2161923b95073ed"
+        },
+        "build_saved_request": {
+          "address": 18466848,
+          "size": 488,
+          "ranges": [
+            [
+              18466848,
+              18467336
+            ]
+          ],
+          "sha256": "4fe6cf85044f6a5ca44f83e359c3e6d9d7442570edf737f948e75f18b606d9d1"
+        },
+        "record_stage_submit_saved_request": {
+          "address": 18467336,
+          "size": 20,
+          "ranges": [
+            [
+              18467336,
+              18467356
+            ]
+          ],
+          "sha256": "f89660280aa1461938c791fbbb5f576980721002c7309a87c50d266820c783e6"
+        },
+        "scan_convert_template": {
+          "address": 17605480,
+          "size": 116,
+          "ranges": [
+            [
+              17605480,
+              17605596
+            ]
+          ],
+          "sha256": "6dab826da78ca529d8a6785e22c74b4a03f209d1957afa4801e8c6bc39efc533"
+        }
+      }
+    },
+    "x30-103": {
+      "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+      "options": 22681172,
+      "routines": {
+        "scan_compute_base_coefficients": {
+          "address": 17633544,
+          "size": 1064,
+          "ranges": [
+            [
+              17633544,
+              17634608
+            ]
+          ],
+          "sha256": "9b8e2729e9ef2595002893ad2f15fa16bc85ac0f9a2a70f01907056d9b621be8"
+        },
+        "scan_compute_configuration_matrix": {
+          "address": 17651948,
+          "size": 928,
+          "ranges": [
+            [
+              17651948,
+              17652360
+            ],
+            [
+              17652412,
+              17652876
+            ]
+          ],
+          "sha256": "1f9d6b06123bdd973724e97ad8e4775c67b050b162eec6097c8222f8a9a10cc8"
+        },
+        "scan_compute_paired_coefficients": {
+          "address": 17636252,
+          "size": 516,
+          "ranges": [
+            [
+              17636252,
+              17636768
+            ]
+          ],
+          "sha256": "7ec954c9476207425577d563ebfc891c51aee6ee981b935f6a9131f381335b9c"
+        },
+        "scan_compute_blended_curve": {
+          "address": 17652928,
+          "size": 948,
+          "ranges": [
+            [
+              17652928,
+              17653708
+            ],
+            [
+              17653728,
+              17653876
+            ]
+          ],
+          "sha256": "d85bf046f0c1bcfae0fd0513f329ca5276bb78f5a86d95b02fe055e3b7cea7aa"
+        },
+        "scan_serialize_configuration48": {
+          "address": 17660252,
+          "size": 1340,
+          "ranges": [
+            [
+              17660252,
+              17660612
+            ],
+            [
+              17660632,
+              17661592
+            ]
+          ],
+          "sha256": "2f7eba2db710ef88f7db624d77f92d3e679266abd62deea4ae8b51674237fe74"
+        },
+        "scan_compute_export_value": {
+          "address": 17659076,
+          "size": 256,
+          "ranges": [
+            [
+              17659076,
+              17659332
+            ]
+          ],
+          "sha256": "47f26bebf96d08301cc94702d8c9ecd4c6d52dbd2eab04a8b5af0bf605c34413"
+        },
+        "record_current_process_planes": {
+          "address": 18598848,
+          "size": 1808,
+          "ranges": [
+            [
+              18598848,
+              18599572
+            ],
+            [
+              18599632,
+              18599904
+            ],
+            [
+              18599932,
+              18600656
+            ]
+          ],
+          "sha256": "4d826f4415708cac550cc933c4827de4801c04dce123ae9216a1a1847a1fb517"
+        },
+        "build_saved_request": {
+          "address": 18539468,
+          "size": 488,
+          "ranges": [
+            [
+              18539468,
+              18539956
+            ]
+          ],
+          "sha256": "87a7f86257b02d4460ecdfe58d0fa64bc911422059a035107cabf201670cf894"
+        },
+        "record_stage_submit_saved_request": {
+          "address": 18539956,
+          "size": 20,
+          "ranges": [
+            [
+              18539956,
+              18539976
+            ]
+          ],
+          "sha256": "7fd54515439c33651c832d2abfa5da913473f34dfdcd77a5410735c191b67a1a"
+        },
+        "scan_convert_template": {
+          "address": 17689364,
+          "size": 116,
+          "ranges": [
+            [
+              17689364,
+              17689480
+            ]
+          ],
+          "sha256": "a588fa794c3c1f08513329802b9f75994a5bc8085ef70f1c006a0d523033fb01"
+        }
+      }
+    },
+    "x100t-111": {
+      "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+      "options": 22502524,
+      "routines": {
+        "build_saved_request": {
+          "address": 18278472,
+          "size": 488,
+          "ranges": [
+            [
+              18278472,
+              18278960
+            ]
+          ],
+          "sha256": "e241e4a2c1bd26d9efa1135cffe030f694937df0d9cf35218718a6f474b8776e"
+        },
+        "record_current_process_planes": {
+          "address": 18337140,
+          "size": 1820,
+          "ranges": [
+            [
+              18337140,
+              18337864
+            ],
+            [
+              18337924,
+              18338196
+            ],
+            [
+              18338224,
+              18338960
+            ]
+          ],
+          "sha256": "8f7bddab453d11958a2c05d7e77cb036235ffb0c7262b0daa79bf26dc7c55e77"
+        },
+        "record_stage_submit_saved_request": {
+          "address": 18278960,
+          "size": 20,
+          "ranges": [
+            [
+              18278960,
+              18278980
+            ]
+          ],
+          "sha256": "ba72924dff2c731492281aa577abf1e3ff6459583292070fa8447d87dca332d1"
+        },
+        "scan_compute_base_coefficients": {
+          "address": 17390912,
+          "size": 1064,
+          "ranges": [
+            [
+              17390912,
+              17391976
+            ]
+          ],
+          "sha256": "b8a366c515c659b0770c584676b139167d67d559a8fc87511984f15c99d6dc80"
+        },
+        "scan_compute_blended_curve": {
+          "address": 17410296,
+          "size": 948,
+          "ranges": [
+            [
+              17410296,
+              17411076
+            ],
+            [
+              17411096,
+              17411244
+            ]
+          ],
+          "sha256": "a0eae80c2377efecd60499627340b39b0cfdebaccfb224a09ebb2166e66f4ef9"
+        },
+        "scan_compute_configuration_matrix": {
+          "address": 17409316,
+          "size": 928,
+          "ranges": [
+            [
+              17409316,
+              17409728
+            ],
+            [
+              17409780,
+              17410244
+            ]
+          ],
+          "sha256": "6294b7a3de1dffaebcaa4a5ab1ffbf05ea9eee044e7e6e3e1078af27263fd6b1"
+        },
+        "scan_compute_export_value": {
+          "address": 17416444,
+          "size": 256,
+          "ranges": [
+            [
+              17416444,
+              17416700
+            ]
+          ],
+          "sha256": "7205d233d9a24556a5f230ed84091b4235123cf45d7e2405cac053e5ff1b4050"
+        },
+        "scan_compute_paired_coefficients": {
+          "address": 17393620,
+          "size": 516,
+          "ranges": [
+            [
+              17393620,
+              17394136
+            ]
+          ],
+          "sha256": "ab54bad12bb8c5e51f8cad5886c8967505eb618387928e17b047479053c27a85"
+        },
+        "scan_convert_template": {
+          "address": 17446732,
+          "size": 116,
+          "ranges": [
+            [
+              17446732,
+              17446848
+            ]
+          ],
+          "sha256": "b4431c0b0d10825c2a06836294e39155418f8a4123eabbbb49de24b1adc0050d"
+        },
+        "scan_serialize_configuration48": {
+          "address": 17417620,
+          "size": 1340,
+          "ranges": [
+            [
+              17417620,
+              17417980
+            ],
+            [
+              17418000,
+              17418960
+            ]
+          ],
+          "sha256": "a6e82fa486f6a013766f1739e8de7d26eca4da9b11dd7e316ceae58f4ff4fe86"
+        }
+      }
+    }
+  }
+}

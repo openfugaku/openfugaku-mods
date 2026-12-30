@@ -1,0 +1,9 @@
+{
+  "description": "Task execution messages consumed at stock OSAL receive and poll boundaries",
+  "sources": ["ui.c"],
+  "flags": "-Os",
+  "xpp": {
+    "sources": ["xpp/ui.c"],
+    "libs": ["menu"]
+  }
+}

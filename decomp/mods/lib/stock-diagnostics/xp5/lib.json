@@ -1,0 +1,24 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 records for stock-diagnostics: the kernel's page allocator cell and pool, a task's own stack from its kernel record and the kernel's fill byte, the SD card loader's status, times and page-table guard, the shooting screen's state word and the UI loop's wait mark, and this image's bounds, install nonce and the end of the loader's window. Only reads. A body's wiring selects it once its target has these facts.",
+  "prefix": "FM_StockDiagnostics",
+  "stock_package": "target",
+  "tests": [
+    "tests/test_xp5.py"
+  ],
+  "target_fields": [
+    "stock_page_count",
+    "stock_page_pool",
+    "stock_page_bytes",
+    "stock_page_limit",
+    "stock_task_table",
+    "stock_task_entry_bytes",
+    "stock_task_stack_bounds",
+    "stock_task_stack_size",
+    "stock_task_stack_fill",
+    "card_loader_status",
+    "mod_load_window_end",
+    "stock_setting_screen_state",
+    "ui_loop_waiting"
+  ]
+}

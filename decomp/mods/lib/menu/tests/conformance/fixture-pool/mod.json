@@ -1,0 +1,6 @@
+{
+  "name": "menu-conformance-pool-fixture",
+  "description": "Two 48-entry dynamic catalogs plus three 16-entry lists: text-pool lifetime stress within the two-large-list limit.",
+  "flags": "-DCF_POOL_STRESS",
+  "libs": ["menu-shooting", "menu-setup", "menu-custom-set", "menu/card-pages", "menu-dialog"]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: a small enlargement or reduction by NEON on the calling core, with four source pixels in each direction. Stock's resizer places pictures by whole source pixels, not about their center.",
+  "prefix": "FM_ImageScaleXpp",
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=neon"
+}

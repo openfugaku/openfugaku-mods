@@ -1,0 +1,40 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: stock's key messages on the UI task, after the UI loop receives one and before stock reads it; the key filter chain decides, and a key stock never saw pressed stays away from stock until its release; a kept key restarts stock's inactivity timer as a key stock reads does; the states of the body in stock's key table (eye sensor, cables, cards, selector and dial positions) always go on to stock. A mod can post stock a whole key (press and release) through the same chain.",
+  "prefix": "FM_Input",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "ui_key_receive_site",
+    "ui_key_receive_word",
+    "ui_key_receive_again",
+    "ui_key_receive_leave",
+    "ui_loop_waiting",
+    "ui_event_send",
+    "ui_idle_timer",
+    "ui_idle_restart",
+    "ui_key_table",
+    "ui_key_table_rows",
+    "ui_key_states",
+    "ui_key_menu_ok",
+    "ui_key_disp_back",
+    "ui_key_play",
+    "ui_key_q",
+    "ui_key_shutter_half",
+    "ui_key_stick_up",
+    "ui_key_stick_right",
+    "ui_key_stick_down",
+    "ui_key_stick_left",
+    "ui_key_stick_push",
+    "ui_key_rear_dial_left",
+    "ui_key_rear_dial_right",
+    "ui_key_rear_dial_push",
+    "ui_key_front_dial_left",
+    "ui_key_front_dial_right",
+    "ui_key_front_dial_push",
+    "ui_key_ae_lock",
+    "ui_key_movie_rec"
+  ]
+}

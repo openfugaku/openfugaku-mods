@@ -1,0 +1,7 @@
+{
+  "writes": {
+    "sources": ["card_result_test.c", "../card_result.c", "../../checksum/crc32.c"],
+    "includes": ["../include", "../../fatfs/include", "../../checksum/include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

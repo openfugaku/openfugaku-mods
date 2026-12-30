@@ -1,0 +1,21 @@
+{
+  "layer": "implementation",
+  "description": "EXR II memory over the body's checked fixed ranges",
+  "stock_package": "target",
+  "target_fields": [
+    "uncached_alias",
+    "memory_spare_start_0",
+    "memory_spare_end_0",
+    "memory_spare_start_1",
+    "memory_spare_end_1",
+    "memory_spare_start_2",
+    "memory_spare_end_2"
+  ],
+  "weak_calls": {
+    "__x70mod_region_start": "the image link script defines the mod region bound; the provider never hands out bytes inside it.",
+    "__x70mod_region_end": "the image link script defines the mod region bound; the provider never hands out bytes inside it.",
+    "__x70mod_spill_ranges_start": "the image link script defines the spill range table; the provider skips every spill window the image has.",
+    "__x70mod_spill_ranges_end": "the image link script defines the spill range table; the provider skips every spill window the image has."
+  },
+  "flags": "-Os"
+}

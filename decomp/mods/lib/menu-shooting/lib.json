@@ -1,0 +1,44 @@
+{
+  "description": "lib/menu binding for the shooting menu node (ui_shooting_menu_node): owns its child/record table words and appends the X70_MENU_ITEM rows that name it. stock-names/ renames a stock row for its owner, on the bodies whose wiring selects it.",
+  "architectures": ["arm32", "aarch64"],
+  "sources": [
+    "arch/arm32/shooting.c"
+  ],
+  "libs": [
+    "event",
+    "menu"
+  ],
+  "weak_calls": {
+    "x70_menu_shooting_order": "menu-order is a mod over this library: it links lib/menu-shooting and supplies the optional row order, so naming it in \"libs\" would be a cycle.",
+    "x70_menu_shooting_order_count": "menu-order is a mod over this library: it links lib/menu-shooting and supplies the optional row order, so naming it in \"libs\" would be a cycle."
+  },
+  "events": [
+    "FM_MenuShootingBound"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/shooting.c"
+    ],
+    "libs": [
+      "menu"
+    ]
+  },
+  "configurable": {
+    "FM_MENU_SHOOTING_EXTRA_ROWS": {
+      "values": [
+        15,
+        21
+      ],
+      "default": 15
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xpp/shooting.c"
+    ],
+    "libs": [
+      "menu",
+      "xpp-settings"
+    ]
+  }
+}

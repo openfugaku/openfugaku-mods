@@ -1,0 +1,8 @@
+{
+  "name": "usb-debug",
+  "description": "USB debugging setting",
+  "architectures": ["arm32", "aarch64"],
+  "libs": [
+    "usb-debug-menu"
+  ]
+}

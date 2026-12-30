@@ -1,0 +1,9 @@
+{
+  "name": "ae-bkt-setting",
+  "layer": "feature",
+  "description": "AE BKT SETTING: FRAMES/STEP SETTING and SEQUENCE SETTING for the stock AE BKT drive, after the X100VI",
+  "flags": "-std=gnu99 -ffreestanding",
+  "feature": {
+    "key": 320
+  }
+}

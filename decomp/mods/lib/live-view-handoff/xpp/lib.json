@@ -1,0 +1,17 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro live-view handoff at stock display preparation.",
+  "owns_stock": [
+    "lv_display_prepare"
+  ],
+  "stock_package": "target",
+  "weak_calls": {
+    "xpp_live_view_present": "The presenter is a feature over this library (false-color/xpp): it links lib/live-view-handoff and supplies the presentation, so naming it in \"libs\" would be a cycle.",
+    "xpp_live_view_paint": "The painter is a feature over this library (focus-peaking/xpp): it links lib/live-view-handoff and supplies the paint, so naming it in \"libs\" would be a cycle."
+  },
+  "events": [
+    "FM_XppLiveViewObserved",
+    "FM_XppLiveViewStream",
+    "FM_XppLiveViewGrayAsked"
+  ]
+}

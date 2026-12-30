@@ -1,0 +1,7 @@
+{
+  "one_touch_movie_xp4_phases": {
+    "sources": ["check.c", "../phases.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

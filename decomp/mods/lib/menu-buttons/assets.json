@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_buttons",
+  "generate": [{"script": "menu_buttons.py", "target": true}]
+}

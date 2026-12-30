@@ -1,0 +1,27 @@
+{
+  "description": "FUJIMOD SET-UP's state (include/fm_setup.h; lib/fujimod-setup-page/DESIGN.md, Backend) and this build's identity. Its jobs come with the mods that provide them: boot/ (BOOT SETUP and backup) with sd-boot-v2-stage1-internal-flash-install, updates/ (Wi-Fi, check and download) with ota-update.",
+  "sources": [
+    "state.c",
+    "build.c",
+    "text.c"
+  ],
+  "libs": [
+    "libc",
+    "event"
+  ],
+  "aarch64": {
+    "libs": [
+      "libc",
+      "event",
+      "build-info"
+    ]
+  },
+  "events": [
+    "FM_SetupChanged"
+  ],
+  "flags": "-g2",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

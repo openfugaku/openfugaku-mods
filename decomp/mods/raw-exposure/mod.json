@@ -1,0 +1,11 @@
+{
+  "name": "raw-exposure",
+  "layer": "feature",
+  "description": "RAW HIGHLIGHT photometry",
+  "feature": {
+    "key": 240
+  },
+  "requires_mods": [
+    "highlight-meter"
+  ]
+}

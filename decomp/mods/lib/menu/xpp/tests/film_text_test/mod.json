@@ -1,0 +1,10 @@
+{
+  "name": "film-text-test",
+  "description": "X-T20 test mod for lib/menu's X-T20 engine: a three-line text in the stock FILM SIMULATION picker's description box",
+  "targets": [
+    "xt20-211"
+  ],
+  "libs": [
+    "menu"
+  ]
+}

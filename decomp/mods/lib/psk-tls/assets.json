@@ -1,0 +1,5 @@
+{
+  "generate": [
+    {"script": "generate.py", "ninja_plan": "generate.py"}
+  ]
+}

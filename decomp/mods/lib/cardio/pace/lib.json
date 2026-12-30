@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "When SD card loaders run at power-on: one at a time around idle REC and stock's own work. A body without checked gates compiles none of it",
+  "flags": "-Os"
+}

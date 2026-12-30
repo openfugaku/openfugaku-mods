@@ -1,0 +1,10 @@
+{
+  "description": "Opt-in native stock card/popup dialog presentation; UI input and copied prompts remain consumer-owned.",
+  "libs": [
+    "menu-dialog",
+    "menu/card-pages"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

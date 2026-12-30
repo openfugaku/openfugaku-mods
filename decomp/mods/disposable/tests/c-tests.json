@@ -1,0 +1,27 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "roll": {
+    "sources": ["roll_check.c", "../roll.c", "../keys.c"],
+    "includes": [".."],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "settings": {
+    "sources": ["settings_check.c", "../roll.c", "../settings.c", "../../lib/settings/json.c", "../../lib/json/json.c",
+                "$settings/actions.c", "$settings/bindings.c"],
+    "includes": ["..", "$settings", "../../lib/settings/include", "../../lib/json/include", "../../lib/event/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Wno-unused-function", "-Wno-misleading-indentation"]
+  },
+  "session": {
+    "sources": ["session_check.c", "../roll.c", "../keys.c", "../../lib/event/dispatch.c", "../../lib/recipe-in-use/recipe_slots.c",
+                "../../lib/decimal/decimal.c"],
+    "includes": ["host", "..", "$settings", "../../lib/event/include", "../../lib/work/include", "../../lib/input/include",
+                 "../../lib/camera-state/include", "../../lib/capture-sequence/include", "../../lib/cardio/include",
+                 "../../lib/decimal/include", "../../lib/recipe-in-use/include", "../../lib/still-passes/include",
+                 "../../lib/stock-display/include", "../../lib/settings/include", "../../lib/json/include",
+                 "../../lib/actions/include", "../../lib/menu-tree/include", "../../lib/menu-kind/include",
+                 "../../lib/stock-menu/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Wno-unused-function", "-Wno-misleading-indentation"]
+  }
+}

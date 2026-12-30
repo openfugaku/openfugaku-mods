@@ -1,0 +1,35 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the kept GLES session on stock VGLIB's EGL display. Finds the EGL and GL routines in the firmware's graphics name table, and calls the session before stock paints an output and after stock's painting of it is finished, on stock's composing task under the display lock. It tells the session when stock ends its own EGL objects, which memory a new output surface would take, and what the driver's graphics pool and C heap have free.",
+  "prefix": "FM_GpuSessionXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_compose_paint_site",
+    "stock_compose_paint_word",
+    "stock_compose_copy_site",
+    "stock_compose_copy_word",
+    "stock_image_lock",
+    "stock_image_unlock",
+    "stock_image_handle_offset",
+    "stock_vglib_egl_display",
+    "stock_graphics_names",
+    "stock_graphics_name_count",
+    "stock_page_count",
+    "stock_vglib_end_site",
+    "stock_vglib_end_word",
+    "stock_graphics_alias_memory_word",
+    "stock_graphics_pool_list",
+    "stock_graphics_pool_nodes",
+    "stock_graphics_pool_nodes_end",
+    "stock_heap_break_word",
+    "stock_heap_top_word",
+    "stock_heap_first",
+    "stock_heap_limit",
+    "stock_ui_key_down",
+    "ui_key_power",
+    "stock_display_open_count"
+  ]
+}

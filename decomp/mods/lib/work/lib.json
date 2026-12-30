@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "Deferred work on one stock one-shot timer: merge, delay, cancel and boot-phase gating.",
+  "tests": [
+    "tests/test_work.py"
+  ]
+}

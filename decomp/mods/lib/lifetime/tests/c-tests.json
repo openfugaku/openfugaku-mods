@@ -1,0 +1,40 @@
+{
+  "registry": {
+    "sources": [
+      "../lifetime.c",
+      "registry_check.c"
+    ],
+    "includes": [
+      "../include",
+      "host/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DFM_LIFETIME_HOST_TEST",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_PROVIDED_HEAP",
+      "-DX70_LIFETIME_CAPACITY=8"
+    ]
+  },
+  "timers": {
+    "sources": [
+      "timer_check.c"
+    ],
+    "includes": [
+      "../include",
+      "host/include",
+      "timer-stub"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_HOST_TEST"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "layer": "pure",
+  "tests": [
+    "tests/test_host.py",
+    "tests/test_lanes.py",
+    "tests/test_lanes_arm.py",
+    "tests/test_reference.py"
+  ],
+  "description": "Light-source halation on packed YYCbCr rasters: highlight extraction, surround-weighted source, orange core and red halo spreads in linear light, lit-tile compositing. Caller owns rasters, workspace, cores and caches.",
+  "sources": [
+    "halation.c",
+    "arch/arm32/extract_row.S",
+    "arch/arm32/pairs.S",
+    "setting.c"
+  ],
+  "flags": "-O2 -fno-strict-aliasing",
+  "configurable": {
+    "FM_HALATION_HALF": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "FM_HALATION_EVEN": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  },
+  "libs": [
+    "color",
+    "libc",
+    "row-crew"
+  ],
+  "aliases": {},
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only -Oz"},
+  "aarch64": {
+    "sources": ["halation.c", "disc.c", "arch/aarch64/extract_row.c", "setting.c"]
+  },
+  "xpp": {
+    "sources": [
+      "xpp/halation_regs.c",
+      "arch/arm32/extract_row.S",
+      "arch/arm32/pairs.S"
+    ],
+    "arm_fast_path": true
+  },
+  "xp4": {
+    "sources": [
+      "xpp/halation_regs.c",
+      "arch/arm32/extract_row.S",
+      "arch/arm32/pairs.S"
+    ],
+    "include": "include",
+    "libs": [
+      "color",
+      "libc"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: a feature's counter and notice over the shooting display, from a small glyph sheet on dark plates.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

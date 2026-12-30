@@ -1,0 +1,9 @@
+{
+  "prefix": "hide_films",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "hide_films_item.menu.icon": {
+      "library": "hide-films.generated"
+    }
+  }
+}

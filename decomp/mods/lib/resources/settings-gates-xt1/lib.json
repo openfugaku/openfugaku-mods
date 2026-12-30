@@ -1,0 +1,5 @@
+{
+  "description": "X-T1 5.52 registered mod setting entry gates: current value (gate.S) and availability (assembly header for settings_hooks.S).",
+  "libs": ["resources"],
+  "architectures": ["arm32"]
+}

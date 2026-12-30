@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 AF-C Phase-1 defocus scaling: call hooks at the two reads of configuration byte 0x519f.",
+  "prefix": "FM_FocusDefocusScaleXp5",
+  "events": ["FM_FocusDefocusScaleAsked"],
+  "stock_package": "target",
+  "flags": "-std=gnu99 -mgeneral-regs-only"
+}

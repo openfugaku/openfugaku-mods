@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://fujimod.com/schemas/ota-networks.schema.json",
+  "x-c-id": "ota_networks",
+  "title": "FujiMod saved Wi-Fi networks",
+  "description": "NETWORKS.JSN is the station credential list owned by lib/wifi-control. Stock's ten-record access-point backup and its WPS working table are not read or written. Entries are matched by SSID; a duplicate replaces the old entry. A WEP key is 5 or 13 bytes, or 10 or 26 hex digits. A WPA or WPA2 passphrase is 8 to 63 bytes, or a 64-digit PSK.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "networks"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1,
+      "default": 1,
+      "description": "Document format version. The only defined value is 1."
+    },
+    "networks": {
+      "type": "array",
+      "maxItems": 8,
+      "default": [],
+      "description": "Saved station networks, in first-added order.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ssid",
+          "security"
+        ],
+        "properties": {
+          "ssid": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32,
+            "description": "Network name as a JSON string. A binary SSID that is not valid UTF-8 cannot be persisted."
+          },
+          "security": {
+            "type": "string",
+            "enum": [
+              "open",
+              "wep",
+              "wpa",
+              "wpa2"
+            ],
+            "description": "Station security mode."
+          },
+          "passphrase": {
+            "type": "string",
+            "maxLength": 64,
+            "default": "",
+            "description": "WEP key or WPA/WPA2 passphrase or PSK. Omitted for an open network."
+          }
+        }
+      }
+    }
+  }
+}

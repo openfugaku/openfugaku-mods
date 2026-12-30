@@ -1,0 +1,32 @@
+{
+  "frame-pacer": {
+    "sources": [
+      "frame_pacer_check.c",
+      "../frame_pacer.c"
+    ],
+    "includes": [
+      "host",
+      "../include",
+      "../../../xpp/include",
+      "../../../include",
+      "../../../../focal/ui/include",
+      "../../../../focal/motion/include",
+      "../../../../rect/include",
+      "../../../../clay/include",
+      "../../../../gpu/include",
+      "../../../../screen/include",
+      "../../../../input/include",
+      "../../../../timer-clock/include",
+      "../../../../elapsed/include",
+      "../../../../../include",
+      "../../../../../../../repos/clay",
+      "../../../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

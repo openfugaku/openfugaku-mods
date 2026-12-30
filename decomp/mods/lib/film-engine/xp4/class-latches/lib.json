@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "The film stage of a body with one live profile: a latched look for it and one for the still",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

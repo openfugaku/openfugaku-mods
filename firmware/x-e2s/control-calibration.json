@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "nand_configuration": {
+    "xe2s-111": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "0221c3d264f074da19407b0434087c4ed293735c54a58c9cdacdb4b89b4cf53d"
+    }
+  },
+  "basis": "The stock firmware loads its configuration from NAND byte 0xe0000 of the NAND base the browser graph presents (the registry DAT), as on the X-E2 4.11, whose declared hash the same read reproduces. In these bytes the shutter speed dial's configuration_u16 windows at offsets 14080-14138 are fifteen contiguous 10-bit bands from 40 (A) to 1023 (B), in dial order. Generated host observations verify every used ADC window word against the running firmware before pressing a contact. These are update-image values, not a measured unit calibration."
+}

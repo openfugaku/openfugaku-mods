@@ -1,0 +1,102 @@
+{
+  "layouts": {
+    "sources": [
+      "layouts_check.c",
+      "../layouts.c",
+      "../editing.c"
+    ],
+    "includes": [
+      "..",
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "session": {
+    "sources": [
+      "session_check.c",
+      "../text_entry.c",
+      "../layouts.c",
+      "../editing.c"
+    ],
+    "includes": [
+      "session",
+      "..",
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "presenter": {
+    "sources": [
+      "presenter_check.c",
+      "../text_entry.c",
+      "../layouts.c",
+      "../editing.c"
+    ],
+    "includes": [
+      "session",
+      "..",
+      "../include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "text_page": {
+    "sources": [
+      "text_page_check.c",
+      "../xpp/text_page.c",
+      "../text_entry.c",
+      "../layouts.c",
+      "../editing.c",
+      "../../shape-state/catalog.c",
+      "../../shape-state/aspect_ratio.c",
+      "../../shape-state/geometry.c",
+      "../../json/json.c",
+      "../../settings/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "$settings/screen.c"
+    ],
+    "includes": [
+      "text-page-host",
+      "$settings",
+      "session",
+      "../include",
+      "../../menu/xpp/include",
+      "../../menu-kind/include",
+      "../../menu/include",
+      "../../shape-state/include",
+      "../../capture-crop/include",
+      "../../settings/include",
+      "../../json/include",
+      "../../event/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-DX70_SETTINGS_HOST",
+      "-DXPP_MENU_HEADER_H",
+      "-DXPP_MENU_DYNAMIC",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Wno-misleading-indentation"
+    ]
+  }
+}

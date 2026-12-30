@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: a second pass of the defect unit with further pixels after each factory pass of a still.",
+  "prefix": "FM_Development",
+  "stock_package": "target"
+}

@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_menu_abi",
+  "generate": [{"script": "generate.py", "target": true}]
+}

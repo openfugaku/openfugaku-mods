@@ -1,0 +1,3 @@
+{
+  "roots": ["decomp/app", "decomp/kernel", "decomp/mods"]
+}

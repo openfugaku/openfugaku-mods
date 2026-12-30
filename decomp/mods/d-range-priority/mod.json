@@ -1,0 +1,17 @@
+{
+  "name": "d-range-priority",
+  "layer": "feature",
+  "description": "D RANGE PRIORITY using stock dynamic range, soft highlight/shadow tone settings and the X100VI STRONG gain table",
+  "feature": {
+    "key": 43
+  },
+  "configurable": {
+    "FM_D_RANGE_PRIORITY_DR_PAGE": {
+      "values": [
+        0,
+        1
+      ],
+      "default": 0
+    }
+  }
+}

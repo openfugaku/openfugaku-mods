@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_headroom",
+  "generate": [{"script": "generate.py", "ninja_plan": "asset_inputs.py", "target": true}]
+}

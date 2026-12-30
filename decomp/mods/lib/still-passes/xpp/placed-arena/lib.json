@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The leased memory: one buffer the linker places in the mods' memory",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

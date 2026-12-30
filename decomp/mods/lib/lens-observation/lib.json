@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Mount-scoped references to reports from an electronic lens.",
+  "prefix": "FM_LensObservation"
+}

@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 camera mode: the pending mode published into ui_frame_mode by ui_commit_pending_frame_mode (NOTES.md).",
+  "prefix": "FM_CameraStateXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "camera_mode_publish_site",
+    "camera_mode_publish_word"
+  ]
+}

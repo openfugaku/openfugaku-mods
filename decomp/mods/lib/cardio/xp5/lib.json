@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "Stock's storage requests over a worker thread, for bodies whose file calls complete in the caller",
+  "stock_package": "target",
+  "target_fields": [
+    "sd_drive_index"
+  ]
+}

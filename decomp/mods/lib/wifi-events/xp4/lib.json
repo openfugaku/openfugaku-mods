@@ -1,0 +1,10 @@
+{
+  "description": "X-T30 2.01 supplicant binding for wifi-events: the key-refusal log is the second wpa_msg call in wpa_supplicant_event_disassoc, in overlay bank 3. SYMBOLS.md records the located addresses.",
+  "aliases": {
+    "wpa_supplicant_event_disassoc": "supplicant_events:wpa_supplicant_event_disassoc"
+  },
+  "symbols": [
+    "supplicant_events:wpa_supplicant_event_disassoc",
+    "wpa_msg"
+  ]
+}

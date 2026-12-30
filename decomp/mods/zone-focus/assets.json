@@ -1,0 +1,13 @@
+{
+  "prefix": "zone",
+  "actions": {
+    "set_hyperfocal.menu.icon": {
+      "resource": "zone_focus_icon"
+    }
+  },
+  "icons": {
+    "zone_focus_item.menu.icon": {
+      "resource": "zone_focus_icon"
+    }
+  }
+}

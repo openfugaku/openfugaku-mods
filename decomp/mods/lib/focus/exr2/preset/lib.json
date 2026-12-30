@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "EXR II focus presets with the built-in 18.5 mm lens: its distance model, stock's MF request and AF-L handlers, and the place of the mark.",
+  "stock_package": "target",
+  "configurable": {
+    "FM_SNAP_FOCUS_LENS_DIRECTION": {"values": [236, 328], "default": 236},
+    "FM_SNAP_FOCUS_LENS_POSITION": {"values": [244, 336], "default": 244},
+    "FM_SNAP_FOCUS_LENS_MOTION": {"values": [288, 400], "default": 288},
+    "FM_SNAP_FOCUS_RING_GATE": {"values": [58192, 53732], "default": 58192},
+    "FM_SNAP_FOCUS_REVERSAL_OFFSET": {"values": [21, 16], "default": 21}
+  }
+}

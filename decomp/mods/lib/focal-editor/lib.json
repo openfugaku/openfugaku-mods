@@ -1,0 +1,10 @@
+{
+  "layer": "feature",
+  "description": "Focal editor recipes (the resident part); the view, model and session in page/ load with the focal-playback extension on the X-T20",
+  "compile_flags": [
+    "-Wno-missing-braces"
+  ],
+  "data_text_sources": [
+    "editor_recipe.c"
+  ]
+}

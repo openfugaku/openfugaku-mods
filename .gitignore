@@ -1,0 +1,17 @@
+# Local installations, caches and output
+.tools/
+/.venv
+out/
+/state/
+target/
+/build/
+__pycache__/
+*.py[cod]
+.DS_Store
+/decomp/mods/lib/resources/*/gen/
+
+# Fujifilm's update files and what is unpacked from them
+/firmware/original/
+/firmware/*/*/original/
+/firmware/mapped/
+/firmware/.mapped.lock

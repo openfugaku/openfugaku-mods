@@ -1,0 +1,41 @@
+{
+  "description": "Selected native append-only Q/Fn tables, physical selectors and typed function-slot policy.",
+  "sources": [
+    "../qfn_native.c",
+    "../qfn_native_buttons.c"
+  ],
+  "flags": "-Os",
+  "libs": [
+    "event",
+    "resources/qfn-menu"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "xpp": {
+    "include": "xpp/include",
+    "sources": [
+      "xpp/qfn_native.c"
+    ],
+    "libs": [
+      "resources",
+      "menu"
+    ]
+  },
+  "stock_fallbacks": [
+    {
+      "tables": ["ui_qfn_code_table"],
+      "values": "run-time",
+      "stock": "nothing stored",
+      "targets": {
+        "x70-110": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "xe2-411": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "xe2s-111": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "xt10-131": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "x100t-111": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "x30-103": "Static: decomp/mods/lib/resources/QFN.md, stock storage.",
+        "xt1-552": "Static: decomp/mods/lib/resources/QFN.md, stock storage."
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "record-rendering-test",
+  "description": "Offline native capture rendering retention checks",
+  "libs": ["record-rendering/x70-110"]
+}

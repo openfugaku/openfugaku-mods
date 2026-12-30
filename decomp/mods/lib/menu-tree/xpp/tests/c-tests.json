@@ -1,0 +1,10 @@
+{
+  "projection": {
+    "sources": ["../fm_projection.c", "../../fm_mod_menu.c", "../../fm_menu.c", "../../fm_menu_back.c", "../../../event/dispatch.c", "../../../actions/fm_action.c",
+                "../../../actions/fm_mod_action.c", "../../../actions/fm_menu_revision.c", "projection_check.c"],
+    "includes": ["../include", "host", "../../include", "../../../menu/xpp/include", "../../../menu-kind/include",
+                 "../../../../include", "../../../actions/include", "../../../event/include", "../../../stock-menu/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-unused-parameter", "-Wno-missing-field-initializers",
+              "-Wno-pointer-to-int-cast", "-DFM_MENU_HAS_BODY=0"]
+  }
+}

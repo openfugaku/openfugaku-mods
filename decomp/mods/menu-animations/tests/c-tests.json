@@ -1,0 +1,19 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "starts_on": {
+    "sources": ["start_check.c", "../../lib/settings/json.c", "../../lib/json/json.c",
+                "$settings/animations.generated.c", "$settings/actions.c", "$settings/bindings.c"],
+    "includes": ["host", "$settings", "../../include", "../../lib/settings/include", "../../lib/json/include",
+                 "../../lib/event/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wno-misleading-indentation", "-DSTART_ON=1"]
+  },
+  "starts_off": {
+    "sources": ["start_check.c", "../../lib/settings/json.c", "../../lib/json/json.c",
+                "$settings/animations.generated.c", "$settings/actions.c", "$settings/bindings.c"],
+    "includes": ["host", "$settings", "../../include", "../../lib/settings/include", "../../lib/json/include",
+                 "../../lib/event/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wno-misleading-indentation", "-DSTART_ON=0", "-DFOCAL_XT3_REDUCED_MOTION=0x1"]
+  }
+}

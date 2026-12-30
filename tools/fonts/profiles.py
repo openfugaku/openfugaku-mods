@@ -1,0 +1,18 @@
+"""Stock font identities and flash locations."""
+FONT_PROFILES = {
+    0: ("FONT_ARABIC.FDL", 0x02100000, 0x5e47e,
+        "68744c2e18350eb089d32dd5d1516cf30c71de12e874639a544e19cf692ee501"),
+    1: ("FONT_BIG5.FDL", 0x02160000, 0x13755f,
+        "0ef9c12e88db6bf5de1955d259343e69b2f52238fa400f92808b2c4a2f48666b"),
+    2: ("FONT_GB.FDL", 0x022c0000, 0xc5cbf,
+        "1d081190a867bf7f3c9dadbf2c302c8b077d3279d0704997d4703a5860be900c"),
+    3: ("FONT_JIS.FDL", 0x023a0000, 0xca205,
+        "4b6e814df6de09dabdb54c66156682137fd738dd887e6f591d295017d2fd8fa7"),
+    4: ("FONT_KSC.FDL", 0x02480000, 0xd5eea,
+        "6f487faf9efd0bb610a9e5e240171c0aa27e3f4cb5e11979ab4e995ad0cdb25e"),
+    5: ("FONT_LATIN.FDL", 0x02560000, 0x30806,
+        "4b539faf71ce04b8428951f3828723bf5843098da1f4c48cb8b2c2cb5023756f"),
+    6: ("FONT_THAI.FDL", 0x025a0000, 0x13212,
+        "1c20e57f7eb030b4028dd41c6b572fbd7fe40e6051b1762cd02286adb05df6ca"),
+}
+DEFAULT_FONT_CLASS = 5

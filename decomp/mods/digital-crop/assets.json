@@ -1,0 +1,7 @@
+{
+  "prefix": "digital_crop",
+  "backends": ["arm32"],
+  "actions": {
+    "digital_crop.menu.icon": {"svg": "icons/digital_crop.svg"}
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "description": "XPP implementation of the shared GL session and frame interface",
+  "sources": [
+    "gl.c"
+  ],
+  "libs": [
+    "gpu", "screen",
+    "xpp-gl-session",
+    "xpp-osd-publish",
+    "allocators",
+    "menu",
+    "libc",
+    "tasks",
+    "event"
+  ],
+  "weak_calls": {
+    "Focalized_xt3MemRecordNote": "lib/focal-host renders over this library and links it, so naming it in \"libs\" would be a cycle; the weak call notes the memory record it keeps.",
+    "FM_XppFocal_setupEntryCover": "Focalized UI can request an empty stock OSD during a shooting-to-setup transition. It uses this library to present the replacement, so the hook reads the optional request through a weak call."
+  },
+  "target_libs": {
+    "xt20-211": [
+      "xpp-gl-session/xt20-211",
+      "xpp-gl/xt20-211",
+      "spare-memory",
+      "lifetime",
+      "event"
+    ],
+    "xt2-441": [
+      "xpp-gl-session/xt20-211",
+      "xpp-gl/xt20-211",
+      "spare-memory",
+      "lifetime",
+      "event"
+    ],
+    "xt3-511": [
+      "xpp-gl-session/xt3-511",
+      "xpp-gl-ack-deferred",
+      "bulk-zero",
+      "memory",
+      "lifetime",
+      "event"
+    ],
+    "xt4-212": [
+      "xpp-gl-session/xt3-511",
+      "xpp-gl-ack-deferred",
+      "bulk-zero",
+      "memory",
+      "lifetime",
+      "event"
+    ],
+    "xt30-201": [
+      "xpp-gl-session/xt3-511",
+      "xpp-gl-ack-deferred",
+      "bulk-zero",
+      "memory",
+      "lifetime",
+      "event"
+    ],
+    "xe3-132": [
+      "xpp-gl-session/xt20-211",
+      "xpp-gl/xt20-211",
+      "spare-memory",
+      "lifetime",
+      "event"
+    ],
+    "xs10-311": [
+      "xpp-gl-session/xt3-511",
+      "xpp-gl-ack-deferred",
+      "bulk-zero",
+      "memory",
+      "lifetime",
+      "event"
+    ]
+  },
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "xt3-511",
+    "xt4-212",
+    "xt30-201",
+    "xe3-132",
+    "xs10-311"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "xpp": {
+    "arm_fast_path": true,
+    "target_fields": [
+      "set_mode_entry_word",
+      "pool_reset_entry_word",
+      "stock_rec_start_screen",
+      "stock_rec_active_first",
+      "stock_menu_cover_first",
+      "stock_menu_cover_last",
+      "stock_quick_menu_first",
+      "stock_quick_menu_last"
+    ],
+    "libs": [
+      "gpu", "screen",
+      "xpp-gl-session",
+      "xpp-osd-publish",
+      "allocators",
+      "menu",
+      "libc",
+      "tasks",
+      "gpu/xpp",
+      "spare-memory",
+      "lifetime",
+      "event",
+      "screen"
+    ],
+    "sources": [
+      "gl.c",
+      "mode.c",
+      "vglib.c",
+      "window.c"
+    ],
+    "target_sources": {
+      "xt20-211": [
+        "xt20-211/commit.c"
+      ],
+      "xt2-441": [
+        "xt20-211/commit.c"
+      ],
+      "xe3-132": [
+        "xt20-211/commit.c"
+      ]
+    }
+  },
+  "xp4": {
+    "libs": [
+      "gpu", "screen",
+      "xpp-gl-session",
+      "xpp-osd-publish",
+      "allocators",
+      "menu",
+      "libc",
+      "tasks",
+      "xpp-gl-session/xt3-511",
+      "xpp-gl-ack-deferred",
+      "bulk-zero",
+      "memory",
+      "lifetime",
+      "event"
+    ],
+    "sources": [
+      "xp4/gl.c"
+    ]
+  },
+  "xp4_targets": {
+    "xt4-212": {
+      "compile_flags": [
+        "-DFM_VIEWPORT_WIDTH=900u",
+        "-DFM_VIEWPORT_HEIGHT=600u",
+        "-DFM_BACKING_WIDTH=912u",
+        "-DFM_BACKING_HEIGHT=600u"
+      ]
+    }
+  },
+  "symbols": [
+    "disp_osd_present_request",
+    "dispatch_current_task",
+    "ui_mode",
+    "ui_commit_pending_frame_mode"
+  ],
+  "owns_stock": [
+    "xpp_display_commit",
+    "disp_frame_isr",
+    "ui_commit_running_frame_mode_call",
+    "ui_camera_mode_set",
+    "graphics_pool_reset",
+    "vglib_receive_message_call"
+  ],
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": [
+        "gpu", "screen",
+        "xpp-gl-session",
+        "xpp-osd-publish",
+        "allocators",
+        "menu",
+        "libc",
+        "tasks",
+        "gpu/xpp",
+        "xpp-gl/scanout",
+        "spare-memory",
+        "lifetime",
+        "event",
+        "screen"
+      ]
+    },
+    "xt2-441": {
+      "libs": [
+        "gpu", "screen",
+        "xpp-gl-session",
+        "xpp-osd-publish",
+        "allocators",
+        "menu",
+        "libc",
+        "tasks",
+        "gpu/xpp",
+        "xpp-gl/scanout",
+        "spare-memory",
+        "lifetime",
+        "event",
+        "screen"
+      ]
+    },
+    "xe3-132": {
+      "libs": [
+        "gpu", "screen",
+        "xpp-gl-session",
+        "xpp-osd-publish",
+        "allocators",
+        "menu",
+        "libc",
+        "tasks",
+        "gpu/xpp",
+        "xpp-gl/scanout",
+        "spare-memory",
+        "lifetime",
+        "event",
+        "screen"
+      ]
+    }
+  },
+  "events": [
+    "FM_XppGraphicsAvailable"
+  ]
+}

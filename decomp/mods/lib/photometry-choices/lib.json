@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "The exposure modes mods add to PHOTOMETRY, HIGHLIGHT and RAW HIGHLIGHT, as metering policies see them.",
+  "prefix": "FM_PhotometryChoices"
+}

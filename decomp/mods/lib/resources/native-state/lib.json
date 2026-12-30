@@ -1,0 +1,20 @@
+{
+  "description": "Checked selected-firmware native UI state views from located stock accessor instructions.",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "symbols": [
+    "ui_set_execution",
+    "ui_input_set_focus_mode",
+    "ui_input_set_shutter_speed",
+    "ui_input_set_disp_mode",
+    "ui_setting_mode_flag_clear",
+    "ui_setting_mode_flag_is_set",
+    "ui_setting_bitset_word_index",
+    "ui_setting_bitset_bit_mask",
+    "ui_commit_pending_frame_mode",
+    "frame_policy",
+    "ui_input_settings"
+  ]
+}

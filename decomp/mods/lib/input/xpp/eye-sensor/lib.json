@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro and 4 bodies with an eye sensor: the eye task's own key calls are held and confirmed.",
+  "prefix": "FM_Input",
+  "stock_package": "target"
+}

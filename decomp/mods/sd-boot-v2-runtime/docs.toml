@@ -1,0 +1,10 @@
+manual_page = 'boot-setup'
+
+[[feature]]
+id = 'boot_confirmation'
+name = 'BOOT RESILIENCE'
+group = 'system'
+order = 90
+icon = 'boot-resilience'
+path = ['SYSTEM CHANGES']
+summary = 'Detect faults during custom firmware start-up, and restart to working firmware.'

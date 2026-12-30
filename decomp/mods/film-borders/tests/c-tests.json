@@ -1,0 +1,85 @@
+{
+ "$inputs": {
+  "settings": "../../lib/settings/host_inputs.py"
+ },
+ "film-borders-settings": {
+  "sources": [
+   "settings.c",
+   "../../lib/settings/json.c",
+   "../../lib/json/json.c",
+   "$settings/actions.c",
+   "$settings/bindings.c"
+  ],
+  "includes": [
+   "$settings",
+   "../../lib/settings/include",
+   "../../lib/json/include",
+   "../../lib/event/include",
+   "../../lib/actions/include",
+   "../../lib/film-effects/include",
+   "../../lib/film-effects/exr2/include",
+   "../../lib/film-border/include"
+  ],
+  "flags": [
+   "-std=gnu11",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-misleading-indentation",
+   "-Wno-unused-function",
+   "-DFM_BORDER_STYLE=0"
+  ]
+ },
+ "film-borders-settings-one-row": {
+  "sources": [
+   "settings.c",
+   "../../lib/settings/json.c",
+   "../../lib/json/json.c",
+   "$settings/actions.c",
+   "$settings/bindings.c"
+  ],
+  "includes": [
+   "$settings",
+   "../../lib/settings/include",
+   "../../lib/json/include",
+   "../../lib/event/include",
+   "../../lib/actions/include",
+   "../../lib/film-effects/include",
+   "../../lib/film-effects/xp5/include",
+   "../../lib/film-border/include"
+  ],
+  "flags": [
+   "-std=gnu11",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-misleading-indentation",
+   "-Wno-unused-function",
+   "-DFM_BORDER_STYLE=0"
+  ]
+ },
+ "film-negative-settings": {
+  "sources": [
+   "negative_settings.c",
+   "../../lib/settings/json.c",
+   "../../lib/json/json.c",
+   "$settings/actions.c",
+   "$settings/bindings.c"
+  ],
+  "includes": [
+   "$settings",
+   "../../lib/settings/include",
+   "../../lib/json/include",
+   "../../lib/event/include",
+   "../../lib/actions/include"
+  ],
+  "flags": [
+   "-std=gnu11",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-misleading-indentation",
+   "-Wno-unused-function"
+  ]
+ }
+}

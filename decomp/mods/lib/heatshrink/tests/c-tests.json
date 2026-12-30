@@ -1,0 +1,7 @@
+{
+  "codec": {
+    "sources": ["heatshrink_test.c", "../encode.c", "../decode.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

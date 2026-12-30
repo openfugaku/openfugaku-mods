@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "id": "x100t-111",
+  "model": "X100T",
+  "model_slug": "x100t",
+  "version": "1.11",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state; Cortex-R4F",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x100t/1.11/original/FPUPDATE.DAT",
+    "filename": "FPUPDATE.DAT",
+    "size": 53086984,
+    "sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x100t18A10xk7/FPUPDATE.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x100t/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2015-08-27",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1738809,
+        "decoded_size": 3399968,
+        "sha256": "b9593278a28d90c9f8b079e7f98d3dc08b627158493071fcdee632aa9da65c52",
+        "header_word_bits": 32,
+        "base": "0x8a0400",
+        "initialized_size": "0x33e148",
+        "executable": true
+      },
+      {
+        "name": "stream-0032025c",
+        "dat_offset": "0x32025c",
+        "packed_size": 3358703,
+        "decoded_size": 6108768,
+        "sha256": "5d4a1dbc3197e646b251d421236f7764d304deb2dfbcfd8bd4f0ea95b7f468d9",
+        "header_word_bits": 32,
+        "base": "0xf52b00",
+        "initialized_size": "0x5d3660",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x8a0000",
+      "size": "0x400",
+      "sha256": "a63bae5142afd2813ac91c5527c176024a71d29179e0f6c02f693ad709a9dd30",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay48",
+          "logical_id": 0,
+          "semaphore": "0x48",
+          "address": "0x1980000",
+          "size": "0x312400",
+          "dat_offset": "0x66025c",
+          "sha256": "97a5e47a6f944c31f5ffc406e8a1bc379a2e8c38ee45e4949a732d24954a901e"
+        },
+        {
+          "name": "overlay4a",
+          "logical_id": 2,
+          "semaphore": "0x4a",
+          "address": "0x1ca0000",
+          "size": "0x1d360",
+          "dat_offset": "0x98025c",
+          "sha256": "39dc727004fab02ebc999c44927a042533ed732c0634d0d16ba4acbe93f48bec"
+        },
+        {
+          "name": "overlay4b",
+          "logical_id": 3,
+          "semaphore": "0x4b",
+          "address": "0x1cc0000",
+          "size": "0x27a1e0",
+          "dat_offset": "0x9a025c",
+          "sha256": "627534f2af1b58e01b016f7f4c533c1fc6e322fda6efa2509f7fe024d08f2b76"
+        }
+      ]
+    }
+  },
+  "paths": {
+    "mapped": ".tools/firmware/x100t-111",
+    "fujimod_selection": "decomp/mods/selections/x100t-111.json"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "x100t-111",
+    "private_overlays": [
+      "x100t-111-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "x100t-111",
+  "boot_reference": "x70-110",
+  "browser_displays": [
+    1,
+    0
+  ]
+}

@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "firmware": "xm1-150",
+ "records": {
+  "firmware/xm1-150/xm1-150": {
+   "subject": {
+    "kind": "firmware",
+    "id": "xm1-150",
+    "profile_id": "xm1-150"
+   },
+   "input_manifest": {
+    "path": ".tools/firmware/xm1-150/manifest.json",
+    "sha256": "618b50085c3f1a283cc65d0a02f16190aa58c443b99dc5909de5557fc82a413e"
+   },
+   "boot_unit_manifests": {
+    "kernel0": {
+     "path": ".tools/firmware/xm1-150/raw/kernel0/manifest.json",
+     "sha256": "3c3c56426f8e253e2d5ba198615aac97fb748dc894b506f4aaf335e188b74461"
+    },
+    "kernel1": {
+     "path": ".tools/firmware/xm1-150/raw/kernel1/manifest.json",
+     "sha256": "f64987e3414e4810635805eb82cdeffb103126723d183832334f4da08fb155f9"
+    }
+   }
+  },
+  "firmware/xm1-150/xm1-150-service-session": {
+   "subject": {
+    "kind": "firmware",
+    "id": "xm1-150",
+    "profile_id": "xm1-150-service-session"
+   },
+   "input_manifest": {
+    "path": ".tools/firmware/xm1-150/manifest.json",
+    "sha256": "618b50085c3f1a283cc65d0a02f16190aa58c443b99dc5909de5557fc82a413e"
+   },
+   "boot_unit_manifests": {
+    "kernel0": {
+     "path": ".tools/firmware/xm1-150/raw/kernel0/manifest.json",
+     "sha256": "3c3c56426f8e253e2d5ba198615aac97fb748dc894b506f4aaf335e188b74461"
+    },
+    "kernel1": {
+     "path": ".tools/firmware/xm1-150/raw/kernel1/manifest.json",
+     "sha256": "f64987e3414e4810635805eb82cdeffb103126723d183832334f4da08fb155f9"
+    }
+   }
+  },
+  "firmware_view/xm1-150/storage-fixtures-xm1-150": {
+   "subject": {
+    "kind": "firmware_view",
+    "id": "xm1-150",
+    "profile_id": "storage-fixtures-xm1-150"
+   },
+   "storage_signature": {
+    "offset": 514,
+    "bytes": [
+     85,
+     170
+    ]
+   },
+   "nondefault_records": {
+    "wireless_record": [
+     {
+      "offset": 4,
+      "bytes": [
+       69,
+       77,
+       85,
+       76,
+       65,
+       84,
+       69,
+       68,
+       45,
+       80,
+       69,
+       69,
+       82
+      ]
+     },
+     {
+      "offset": 1088,
+      "bytes": [
+       69,
+       77,
+       85,
+       76,
+       65,
+       84,
+       69,
+       68,
+       45,
+       83,
+       83,
+       73,
+       68
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

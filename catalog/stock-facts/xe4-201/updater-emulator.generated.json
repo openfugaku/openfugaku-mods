@@ -1,0 +1,152 @@
+{
+ "schema": 1,
+ "firmware_id": "xe4-201",
+ "serial_flash_word": {
+  "value": 8
+ },
+ "mapped_read_states": [
+  {
+   "control": [
+    "0xffffffff",
+    "0x800000c9"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x1"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0xffffffff",
+    "0x800080c9"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x1"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0x00780071",
+    "0x00080041"
+   ],
+   "clock": "0x0a0220ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x5",
+    "0x7",
+    "0x9",
+    "0xb",
+    "0xd",
+    "0xf",
+    "0x11",
+    "0x13"
+   ],
+   "pad": true
+  },
+  {
+   "control": [
+    "0xffffffff",
+    "0x800800c1"
+   ],
+   "clock": "0x0a0228ec",
+   "mode": "0x00101003",
+   "samples": [
+    "0x5"
+   ],
+   "pad": true
+  }
+ ],
+ "card_contact": {
+  "source": "catalog"
+ },
+ "updater_peer": {
+  "uart_base": "0xfff39000",
+  "irq": 253,
+  "rl78_flash_bytes": 49152
+ },
+ "held_key": {
+  "kind": "adc",
+  "channel": 3,
+  "sample": 448
+ },
+ "dialog": {
+  "frame": [
+   900,
+   600
+  ],
+  "title": {
+   "box": [
+    27,
+    30,
+    873,
+    92
+   ],
+   "sha256": "493c3d6adb849c75a89c9303efe6e74082e31e2a78b40f6976e51171fcd30edf"
+  },
+  "footer": {
+   "box": [
+    27,
+    514,
+    475,
+    562
+   ],
+   "opening": "b5c03c33ecbd7d610091207856345b1e69a58a4d313316e056d566e1a3e6bff6",
+   "choice": "74a102eec7827500a203e61f08bac0d346d7c0f37f304c435246edce7b6ecf11"
+  },
+  "choices": {
+   "box": [
+    197,
+    269,
+    759,
+    450
+   ],
+   "body": "e80507d3c2e33770e628124b6abfe36354c13e1606563042a121d1725dec330b",
+   "cancel": "29bde97b5510f7c58cc59262eae572ca89a9e6da0e0e98350f699faa125c9462",
+   "ok": "847758b3d217bf24bace6a627159b6f7e65d926d98417248527586c30ca8ab4d"
+  },
+  "steps": [
+   {
+    "prompt": "opening",
+    "kind": "adc",
+    "channel": 3,
+    "sample": 2048
+   },
+   {
+    "prompt": "body",
+    "kind": "adc",
+    "channel": 3,
+    "sample": 2048
+   },
+   {
+    "prompt": "cancel",
+    "kind": "adc",
+    "channel": 2,
+    "sample": 1569
+   },
+   {
+    "prompt": "ok",
+    "kind": "adc",
+    "channel": 3,
+    "sample": 2048
+   },
+   {
+    "prompt": "opening",
+    "kind": "adc",
+    "channel": 3,
+    "sample": 2048
+   }
+  ],
+  "release_sample": 4095,
+  "pulse_ticks": 3000000,
+  "idle_ticks": 3000000
+ },
+ "error_frame_sha256": "94c90b583d024f4ad87fd0bef97e3e7dd90cf891c1cab5ada19d1feb2f9cdab2",
+ "erased_unit": "9",
+ "install_budget": 18000000000,
+ "cold_budget": 650000000
+}

@@ -1,0 +1,13 @@
+{
+  "interval_smoothing": {
+    "sources": ["smoothing_check.c", "../interval_exposure.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "interval_priority": {
+    "sources": ["priority_check.c", "../interval_exposure.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"],
+    "libraries": ["m"]
+  }
+}

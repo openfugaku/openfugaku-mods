@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Playback catalog, grid geometry, culling and navigation",
+  "flags": "-Os -std=gnu99"
+}

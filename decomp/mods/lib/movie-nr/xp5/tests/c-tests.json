@@ -1,0 +1,7 @@
+{
+  "movie_nr_xp5_rules": {
+    "sources": ["check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

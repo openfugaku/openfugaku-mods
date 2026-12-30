@@ -1,0 +1,12 @@
+{
+  "saved_grain_by_profile": {
+    "sources": ["../../../../json/json.c", "../by-profile/store.c", "saved_grain_check.c"],
+    "includes": ["host", "../../../../json/include", "../../../../settings/include", "../../../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation", "-DBY_PROFILE"]
+  },
+  "saved_grain_in_use": {
+    "sources": ["../../../../json/json.c", "../in-use/store.c", "saved_grain_check.c"],
+    "includes": ["host", "../../../../json/include", "../../../../settings/include", "../../../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation"]
+  }
+}

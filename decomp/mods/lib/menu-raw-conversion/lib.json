@@ -1,0 +1,13 @@
+{
+  "description": "lib/menu binding for playback RAW CONVERSION (ui_raw_conversion_node): owns its child/record table words and appends the X70_MENU_ITEM rows that name it.",
+  "libs": ["event", "menu"],
+  "symbols": ["ui_raw_conversion_node", "ui_raw_conversion_children", "ui_raw_conversion_records", "record_transition_state"],
+  "xpp": {
+    "sources": [],
+    "libs": []
+  },
+  "xp4": {
+    "sources": [],
+    "libs": []
+  }
+}

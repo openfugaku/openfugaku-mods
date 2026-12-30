@@ -1,0 +1,91 @@
+{
+  "name": "ota-update",
+  "description": "Run one FujiMod OTA update over Wi-Fi with no UI",
+  "feature": {
+    "key": 230
+  },
+  "runtime_teardown": "complete",
+  "requires_mods": ["sd-boot-v2-runtime", "sd-boot-v2-stage1-internal-flash-install"],
+  "xpp": {
+    "requires_mods": ["fujimod", "sd-boot-v2-runtime"],
+    "libs": [
+      "event",
+      "settings",
+      "fujimod-setup",
+      "extension",
+      "lifetime",
+      "power-hold",
+      "text-entry",
+      "wifi-events",
+      "libc",
+      "features",
+      "sd-boot-v2-restart/xpp",
+      "stack-budget"
+    ]
+  },
+  "sources": ["settings.c", "updates.c"],
+  "libs": [
+    "event",
+    "settings",
+    "fujimod-setup",
+    "extension",
+    "lifetime",
+    "power-hold",
+    "text-entry",
+    "wifi-events",
+    "libc",
+    "features",
+    "stack-budget"
+  ],
+  "target_sources": {
+    "xt10-131": ["menu_stock.c"]
+  },
+  "target_libs": {
+    "xt10-131": ["menu", "menu-dialog/card-pages", "work", "lifetime/work", "camera-state"]
+  },
+  "extension": {
+    "name": "updates",
+    "sources": ["ota_update.c", "camera_platform.c", "camera_card.c", "psa_sha256.c", "exports.c"],
+    "libs": [
+      "extension",
+      "power-hold",
+      "fujimod-setup",
+      "wifi-control",
+      "net-platform",
+      "net-worker",
+      "nuttx-net",
+      "corehttp",
+      "ota-client",
+      "sd-boot-v2-store",
+      "sd-boot-v2-documents",
+      "tls-roots",
+      "cardio",
+      "fujimod-setup/updates",
+      "compiler-runtime",
+      "caches",
+      "stack-budget"
+    ],
+    "flags": "-std=gnu99 -O2 -DMBEDTLS_CONFIG_FILE=\\\"fm_tls_config.h\\\" -Imodinc/../lib/mbedtls/private -Imodinc/../lib/mbedtls/include -Imodinc/../../../repos/mbedtls/include",
+    "architecture_flags": {
+      "arm32": "-Imodinc/../lib/mbedtls/include/freestanding -Imodinc/../lib/nuttx-net/private -Imodinc/../lib/nuttx-net/private/arm -Imodinc/../lib/nuttx-net/include"
+    }
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": [
+        "event",
+        "settings",
+        "fujimod-setup",
+        "extension",
+        "lifetime",
+        "power-hold",
+        "text-entry",
+        "wifi-events",
+        "libc",
+        "features",
+        "sd-boot-v2-restart/xpp",
+        "stack-budget"
+      ]
+    }
+  }
+}

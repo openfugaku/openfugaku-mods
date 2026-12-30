@@ -1,0 +1,15 @@
+{
+  "layer": "implementation",
+  "description": "The film stage of a body that builds live view and stills on different cores: a latched look per profile",
+  "prefix": "FM_FilmXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99",
+  "target_fields": [
+    "film_profile_special",
+    "film_profile_identity_matrix",
+    "film_profile_scale_mode",
+    "film_profile_scale_on",
+    "film_profile_scale_step",
+    "film_profile_scale_own"
+  ]
+}

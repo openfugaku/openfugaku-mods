@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "drive_modes_saved_node_byte0": {
+      "value": 0,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_saved_node_byte1": {
+      "value": 1,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_saved_node_byte2": {
+      "value": 2,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_saved_node_byte3": {
+      "value": 3,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_saved_page_byte0": {
+      "value": 8,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_saved_page_byte1": {
+      "value": 9,
+      "kind": "stock-layout",
+      "symbol": "g_00c978f8"
+    },
+    "drive_modes_cursor_row": {
+      "value": 132,
+      "kind": "stock-layout",
+      "symbol": "menu_cache"
+    },
+    "drive_modes_root_slot": {
+      "value": 512,
+      "kind": "stock-layout",
+      "symbol": "menu_tree_roots"
+    },
+    "drive_modes_panel_font": {
+      "value": 0,
+      "kind": "stock-layout",
+      "symbol": "ov48u_panel_font"
+    },
+    "drive_modes_highlight_packet": {
+      "value": 10672,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    },
+    "drive_modes_packet_0_artwork": {
+      "value": 4,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    },
+    "drive_modes_packet_158_artwork": {
+      "value": 14540,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    },
+    "drive_modes_packet_160_artwork": {
+      "value": 14724,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    },
+    "drive_modes_packet_218_artwork": {
+      "value": 20060,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    },
+    "drive_modes_packet_221_artwork": {
+      "value": 20336,
+      "kind": "stock-layout",
+      "symbol": "x70_drive_packets"
+    }
+  }
+}

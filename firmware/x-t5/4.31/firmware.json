@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "xt5-431",
+  "model": "X-T5",
+  "model_slug": "x-t5",
+  "version": "4.31",
+  "generation": {
+    "sensor": "X-Trans CMOS 5 HR",
+    "sensor_id": "x-trans-5-hr",
+    "processor": "X-Processor 5",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "aarch64",
+    "isa": "ARMv8-A AArch64",
+    "ghidra_language": "AARCH64:LE:64:v8A",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-t5/4.31/original/FWUP0030.DAT",
+    "filename": "FWUP0030.DAT",
+    "size": 109365284,
+    "sha256": "790d6deecf26766188b0e506e40645e6b816addfeba39a52334349405421724e",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t5-431-a7wr26ib/FWUP0030.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-t5/",
+    "outer_type": 6,
+    "downloaded_at": "2026-10-12",
+    "release_date": "2025-07-26"
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "raw_regions": [
+      {
+        "name": "loader-00060274",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "size": "0x1e280",
+        "base": "0x40000",
+        "header_word_bits": 64,
+        "entry_point": "0x58420",
+        "executable": true,
+        "sha256": "84a2cfa813d6ce289a4dbd86488da73d943bc22661d72ef14d305a8a35f5f8d3"
+      }
+    ],
+    "streams": [
+      {
+        "name": "stream-00300274",
+        "dat_offset": "0x300274",
+        "packed_size": 5354712,
+        "decoded_size": 11743456,
+        "sha256": "fd5f899217a833552f135d719d22e025aea2e0780b2fd1f8c66b353ead969724",
+        "header_word_bits": 64,
+        "base": "0x1101000",
+        "initialized_size": "0xb34000",
+        "executable": true
+      },
+      {
+        "name": "stream-00820274",
+        "dat_offset": "0x820274",
+        "packed_size": 7328205,
+        "decoded_size": 15446016,
+        "sha256": "d74dba337fe4078a6ee15ca5fddba7e502bdefb980825a09a15f9b13a01eb350",
+        "header_word_bits": 64,
+        "base": "0x28eb000",
+        "initialized_size": "0xebb000",
+        "executable": true
+      },
+      {
+        "name": "stream-00f20274",
+        "dat_offset": "0xf20274",
+        "packed_size": 7537337,
+        "decoded_size": 14499840,
+        "sha256": "33343cac94b4390f1dd8258b663a048be8f0c87243e7e4d9d1fb67b3d11f9132",
+        "executable": false,
+        "lazy_unit": {
+          "base": "0x4e70000",
+          "descriptor": "0x377d138",
+          "basis": "stock load map"
+        }
+      },
+      {
+        "name": "stream-024a0274",
+        "dat_offset": "0x24a0274",
+        "packed_size": 3763342,
+        "decoded_size": 7336440,
+        "sha256": "bc4ed69b2d6781da36146a73a720a72cdd8a1fcc976a77167763540cedaf20e5"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt5-431"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null,
+  "walkthrough": {
+    "path": "firmware/x-t5/4.31/walkthrough.json",
+    "sha256": "d2ed8dba9e0a8cb2e20003e91c33c0df179c878da802e29afaefcce455e96d9d"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "movie_film": {
+    "sources": ["movie_film.c", "../../lib/films/films.c", "../../lib/films/movie.c", "../../lib/films/names.c",
+                "../../lib/film-engine/film_engine.c", "../../lib/film-engine/host/film_engine_host.c",
+                "../../lib/event/dispatch.c", "../../lib/settings/json.c", "../../lib/json/json.c",
+                "$settings/actions.c", "$settings/bindings.c", "../../lib/settings/generated/movie.generated.c"],
+    "includes": ["host", "$settings", "../../lib/films/include", "../../lib/film-engine/include", "../../lib/film-engine/host/include",
+                 "../../lib/film-lists/include", "../../lib/movie-films/include", "../../lib/event/include", "../../lib/still-passes/include",
+                 "../../lib/actions/include", "../../lib/menu-tree/include", "../../lib/menu-kind/include",
+                 "../../lib/stock-menu/include", "../../lib/settings/include", "../../lib/json/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Wno-unused-function", "-Wno-misleading-indentation"]
+  }
+}

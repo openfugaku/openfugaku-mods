@@ -1,0 +1,34 @@
+{
+  "row_bounds": {
+    "sources": [
+      "../row_bounds.c",
+      "generations.c",
+      "row_bounds_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../menu-kind/include",
+      "../../../stock-menu/exr2/abi/include",
+      "../../../../include",
+      "../../../event/include",
+      "../../../settings/include",
+      "../../../json/include",
+      "../../../../../../repos/utest.h",
+      "../../../resources/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "generated": [
+      {
+        "script": "../../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

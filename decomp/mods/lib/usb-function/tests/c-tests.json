@@ -1,0 +1,19 @@
+{
+  "usb-function-connection": {
+    "sources": ["connection_test.c"],
+    "includes": ["host", "../include"],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_MENU_USB_CABLE_KEY=0xd",
+      "-DXP4_PC_CONNECTION_MODE_PROPERTY=0x1a8",
+      "-DXP4_PC_CONNECTION_MODE_USB_TETHER_AUTO=2",
+      "-DXP4_PC_SHOOTING_RECORD_PROPERTY=0x6f5",
+      "-DXP4_PC_SHOOTING_RECORD_CARD_TOO=3",
+      "-DXP4_UI_PHOTO_TO_CARD_TOO=1",
+      "-DXP4_UI_PC_SHOOTING_USB=0x12e"
+    ]
+  }
+}

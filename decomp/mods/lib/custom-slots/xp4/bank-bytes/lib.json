@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Custom setting banks for an XP4 body whose save copies the live settings into the selected bank and whose edit page loads that bank (the X-E4 2.01 and the X-S10 3.11). The body has no bank-into-live copy, so this part opens no recall moment. The bank count, an optional second save entry, the movie-mode selection byte and the edit page's entry word come from the target's defines (banks.c), with the X-E4's values as defaults. Provides the interface of the enclosing xp4 part.",
+  "prefix": "FM_CustomSlotsXp4",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99 -mlong-calls"
+}

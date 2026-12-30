@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Hyperfocal distance from focal length, F-number and circle of confusion, rounded conservatively so the far limit stays at infinity, and the near and far limits of depth of field.",
+  "tests": ["tests/test_distance.py"]
+}

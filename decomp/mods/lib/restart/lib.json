@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Restart from any boot stage or stop safely when a cold restart is unavailable.",
+  "prefix": "FM_Restart"
+}

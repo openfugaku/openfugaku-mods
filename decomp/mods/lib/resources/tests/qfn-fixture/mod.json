@@ -1,0 +1,9 @@
+{
+  "name": "resource-qfn-fixture",
+  "description": "Q/Fn receiver prototype; stock tables and controller calls, explicit dispatch adapter until settings owner integrates receivers.",
+  "libs": [
+    "event",
+    "resources/qfn"
+  ],
+  "allow_raw": true
+}

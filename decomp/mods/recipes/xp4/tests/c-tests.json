@@ -1,0 +1,122 @@
+{
+  "$inputs": {
+    "settings": "../../../lib/settings/host_inputs.py"
+  },
+  "catalog": {
+    "sources": [
+      "catalog_check.c",
+      "../../upgrade.c",
+      "../../../lib/tone-effects/text/tone_text.c",
+      "../../../lib/settings/json.c",
+      "../../../lib/json/json.c",
+      "$settings/recipe.c",
+      "$settings/stock_choices.generated.c",
+      "$settings/recipes.c",
+      "$settings/actions.c",
+      "$settings/bindings.c",
+      "../../../lib/recipe-files/names.c",
+      "../../../lib/recipe-files/listing.c",
+      "../../../lib/recipe-files/places.c",
+      "../../../lib/recipe-files/document.c",
+      "../../../lib/recipe-codes/recipe_codes.c"
+    ],
+    "includes": [
+      "$settings",
+      "..",
+      "../../../lib/settings/include",
+      "../../../lib/tone-effects/text/include",
+      "../../../lib/json/include",
+      "../../../lib/cardio/include",
+      "../../../lib/lifetime/include",
+      "../../../lib/event/include",
+      "../../../lib/work/include",
+      "../../../lib/settings/tests/host",
+      "../../../lib/recipe-files/include",
+      "../../../lib/recipe-codes/include"
+    ],
+    "generated": [{"script": "../../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xt3-511"}],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Wno-misleading-indentation"
+    ],
+    "source_flags": {
+      "catalog_check.c": [
+        "-DA7_CARD_TARGET"
+      ]
+    }
+  },
+  "chooser": {
+    "sources": [
+      "chooser_check.c"
+    ],
+    "includes": [
+      "chooser_stubs",
+      ".."
+    ],
+    "generated": [{"script": "../../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xt3-511"}],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra"
+    ]
+  },
+  "recall": {
+    "sources": [
+      "recall_check.c"
+    ],
+    "includes": [
+      "chooser_stubs",
+      "recall_stubs",
+      "..",
+      "../../../lib/work/include"
+    ],
+    "generated": [{"script": "../../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xt3-511"}],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra"
+    ]
+  },
+  "recall_native": {
+    "sources": [
+      "recall_check.c"
+    ],
+    "includes": [
+      "chooser_stubs",
+      "recall_stubs",
+      "..",
+      "../../../lib/work/include"
+    ],
+    "generated": [{"script": "../../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xt30ii-204"}],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra"
+    ]
+  },
+  "loaded_name": {
+    "sources": [
+      "loaded_name_check.c",
+      "../../../lib/recipe-codes/recipe_codes.c"
+    ],
+    "includes": [
+      "..",
+      "../../../lib/recipe-codes/include"
+    ],
+    "generated": [{"script": "../../../lib/stock-settings/xp4/recipe-ids/generate.py", "firmware": "xs10-311"}],
+    "flags": [
+      "-std=gnu99",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-pthread",
+      "-DRECIPES_XP4_HOST"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_ui_input_fields",
+  "generate": [{"script": "generate.py", "target": true}]
+}

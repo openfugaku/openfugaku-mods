@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "stock_package": "target",
+  "description": "Caller-owned EXR II blocks from the graphics pool, cached where proven, then the stock heap"
+}

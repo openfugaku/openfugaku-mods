@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X30 shot-time log: one line in FUJIMOD/TIMING.TXT for each still run (its total and every pass's milliseconds), written once the shot is saved; the file starts over past about 64 KB",
+  "flags": "-Os -std=gnu99",
+  "stock_package": "target"
+}

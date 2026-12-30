@@ -1,0 +1,9 @@
+{
+  "name": "cardio-pace-fixture",
+  "description": "Boot pacing tests: three fake loaders.",
+  "libs": [
+    "event",
+    "cardio",
+    "cardio/pace"
+  ]
+}

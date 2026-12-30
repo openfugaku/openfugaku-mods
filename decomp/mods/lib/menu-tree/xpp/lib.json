@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "The menu tree in X-Processor Pro and 4 stock menus: the native row records the build writes for declared nodes, read and applied through their actions.",
+  "declaration_tables": true
+}

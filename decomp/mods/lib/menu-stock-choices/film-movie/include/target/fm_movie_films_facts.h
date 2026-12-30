@@ -1,0 +1,7 @@
+/* MOVIE SETTING > FILM SIMULATION is the camera's own. */
+#ifndef FM_MOVIE_FILMS_FACTS_H
+#define FM_MOVIE_FILMS_FACTS_H
+
+#define FM_MOVIE_FILMS_CAMERA_LIST 1
+
+#endif

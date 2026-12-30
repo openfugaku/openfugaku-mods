@@ -1,0 +1,37 @@
+{
+ "about": "Fitted parameters of the COLOR CHROME EFFECT / FX BLUE sector law (law.py), which stock films' sRGB codes take; the node law on working codes has none. The X100VI's own tables are read from its update (firmware_tables.py). Every value here is chosen from X100VI pairs, not decoded.",
+ "assumed": {
+  "row_sectors": [
+   0,
+   5,
+   4,
+   3,
+   2,
+   1
+  ],
+  "row_sectors_source": "Row r covers sector row_sectors[r] (sector s starts at decoded boundary s): rows 0..5 = [47,83), [347,47), [286,347), [194,286), [156,194), [83,156). FX Blue's active range 284..87 degrees; three other orders are within 0.03 RMS, so not unique.",
+  "planes": {
+   "chrome": {
+    "triples": [
+     0,
+     3
+    ],
+    "order": "cb_cr",
+    "sign": -1
+   },
+   "blue": {
+    "triples": [
+     1
+    ],
+    "order": "cr_cb",
+    "sign": 1
+   }
+  },
+  "planes_source": "Header triples as chroma half-plane normals: FX Blue triple 1 read as (Cr, Cb) coefficients; Color Chrome triples 0 and 3 read as (Cb, Cr), negated (the best of the eight sign/order readings, 0.385 vs free planes 0.299). Third entries unused (no luma dependence found).",
+  "kappa": {
+   "chrome": 0.000452,
+   "blue": 0.00116
+  },
+  "source": "kappa per family, luma levels per header plane unit at row gain 1, fitted 2026-11-14 by least squares per family on X100VI developments of one photo (PROVIA and REALA ACE, REALA ACE as differences from its OFF / OFF); training luma RMS 0.57."
+ }
+}

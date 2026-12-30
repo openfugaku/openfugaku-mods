@@ -1,0 +1,91 @@
+{
+ "format_version": 2,
+ "firmware_id": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "controls": [
+  {
+   "id": "ae_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 37,
+   "name": "KEY_AE_LOCK",
+   "record": "0xaf55a4"
+  },
+  {
+   "id": "af_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 527,
+   "name": "KEY_AF_LOCK",
+   "record": "0xaf5588"
+  },
+  {
+   "id": "delete_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 555,
+   "name": "KEY_DELETE",
+   "record": "0xaf55f8"
+  },
+  {
+   "id": "disp_back_button",
+   "kind": "button",
+   "bindable": false,
+   "key": 9,
+   "name": "KEY_DISP_BACK",
+   "record": "0xaf54e0"
+  },
+  {
+   "id": "fn1_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 548,
+   "name": "KEY_FUNCTION2",
+   "record": "0xaf5614"
+  },
+  {
+   "id": "movie_record_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 52,
+   "name": "KEY_MOVIE_REC"
+  },
+  {
+   "id": "playback_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 11,
+   "name": "KEY_PLAY",
+   "record": "0xaf55dc"
+  },
+  {
+   "id": "quick_menu_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 50,
+   "name": "KEY_Q",
+   "record": "0xaf5518"
+  },
+  {
+   "id": "view_mode_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 38,
+   "name": "KEY_EVF_LCD"
+  },
+  {
+   "id": "rear_command_dial",
+   "kind": "turning",
+   "bindable": true,
+   "decrease": {
+    "key": 44,
+    "name": "KEY_CMDL_LEFT"
+   },
+   "increase": {
+    "key": 45,
+    "name": "KEY_CMDL_RIGHT"
+   }
+  }
+ ],
+ "assignment_settings": []
+}

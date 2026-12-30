@@ -1,0 +1,21 @@
+{
+  "exif-dimensions": {
+    "sources": ["dimensions_check.c", "../exif_dimensions.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  },
+  "exif-orientation": {
+    "sources": ["orientation_check.c", "../exif_orientation.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "metadata": {
+    "sources": ["metadata_check.c", "../plan.c"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  },
+  "maker_note": {
+    "sources": ["maker_note_check.c", "../maker_note.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

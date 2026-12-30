@@ -1,0 +1,7 @@
+{
+  "invitation": {
+    "sources": ["../pairing.c", "../../base64url/decode.c", "../../base64url/encode.c", "check.c"],
+    "includes": ["../include", "../../base64url/include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

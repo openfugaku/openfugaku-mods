@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "firmware_id": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "facts": {
+    "runtime_memory_uncached_alias": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_low": {
+      "value": 33554432,
+      "kind": "mpu"
+    },
+    "runtime_memory_cached_high": {
+      "value": 1073741824,
+      "kind": "mpu"
+    },
+    "runtime_memory_pool_base": {
+      "value": 1125412864,
+      "kind": "stock-heap"
+    },
+    "runtime_memory_pool_bytes": {
+      "value": 5242880,
+      "kind": "stock-heap"
+    }
+  }
+}

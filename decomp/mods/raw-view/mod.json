@@ -1,0 +1,8 @@
+{
+  "name": "raw-view",
+  "layer": "feature",
+  "description": "Experimental display-only RAW headroom view",
+  "feature": {
+    "key": 250
+  }
+}

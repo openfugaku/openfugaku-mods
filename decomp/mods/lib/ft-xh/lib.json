@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Control an attached Fujifilm FT-XH file transmitter over PCIe ISGC: power lifecycle, framed /dev/isgc0 commands, chunked root shell, and direct /dev/isgc1..15 channels without changing stock's local Linux transport.",
+  "prefix": "FM_FtXh",
+  "flags": "-std=gnu11 -Os -mgeneral-regs-only"
+}

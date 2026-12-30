@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "firmware_id": "xs10-311",
+ "firmware_sha256": "141e8c3882dd456d3b954fd1dd3681b86e7d001f617dca2fb8d8dfd4f7eede53",
+ "fields": {
+  "CPU_WORKER_SEMAPHORES": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "INPUT_RECORD_MODE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_CALLBACK_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0002F0": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_SETUP_CHILDREN": {
+   "constants": {
+    "SOURCE_BASE": 11070316,
+    "BASE": 24707552,
+    "STOCK_ROWS": 7,
+    "ROOT_INDEX": 99,
+    "NODE_BYTES": 32,
+    "CHILDREN_OFFSET": 20,
+    "RECORDS_OFFSET": 24,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 48,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_NODE": {
+   "constants": {
+    "SOURCE_BASE": 11091936,
+    "BASE": 24718464,
+    "STOCK_ROWS": 7,
+    "ROOT_INDEX": 99,
+    "NODE_BYTES": 32,
+    "CHILDREN_OFFSET": 20,
+    "RECORDS_OFFSET": 24,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 48,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_RECORDS": {
+   "constants": {
+    "SOURCE_BASE": 11104668,
+    "BASE": 24707616,
+    "STOCK_ROWS": 7,
+    "ROOT_INDEX": 99,
+    "NODE_BYTES": 32,
+    "CHILDREN_OFFSET": 20,
+    "RECORDS_OFFSET": 24,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 48,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "RAW_TELECONVERTER_COMPATIBILITY": {
+   "constants": {},
+   "status": "incomplete"
+  }
+ }
+}

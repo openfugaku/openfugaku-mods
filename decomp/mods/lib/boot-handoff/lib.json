@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "The boot patch's resident outcome record, shared by the resident apply code and the runtime mod that reports it (header only)."
+}

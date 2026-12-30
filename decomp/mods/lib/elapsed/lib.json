@@ -1,0 +1,8 @@
+{
+  "description": "Wrap-safe elapsed time and deadlines on unsigned millisecond and tick clocks, and the deadline of work posted to another task's queue: no clock reads, no I/O",
+  "layer": "pure",
+  "flags": "-std=gnu99",
+  "tests": [
+    "tests/test_raw_time_subtraction.py"
+  ]
+}

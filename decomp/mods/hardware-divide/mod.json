@@ -1,0 +1,5 @@
+{
+  "name": "hardware-divide",
+  "layer": "feature",
+  "description": "Stock software divides (64-bit with 32-bit operands, and the exposure history's 32-bit ones) through the camera's hardware UDIV instruction."
+}

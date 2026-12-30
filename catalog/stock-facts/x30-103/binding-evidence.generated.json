@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "firmware": "x30-103",
+ "rows": [
+  {
+   "name": "overlay_menu_option170_matches_when_not_mode4",
+   "verdict": "confirmed",
+   "other_unit": "overlay47",
+   "other_address": "0x1a4636c"
+  }
+ ]
+}

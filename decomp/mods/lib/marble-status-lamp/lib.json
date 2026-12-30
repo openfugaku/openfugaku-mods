@@ -1,0 +1,5 @@
+{
+  "description": "Masked MARBLE GPIO status-lamp writes with explicit board pin bindings",
+  "architectures": ["aarch64"],
+  "libs": []
+}

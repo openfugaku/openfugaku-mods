@@ -1,0 +1,24 @@
+{
+  "targets": {
+    "xt1-552": {
+      "evidence": "Located code table for setting 0x19a: ui_film_conversion_slot 0xae7c00 -> 0x9fd264, 14 rows and a 0xffff terminator (facts menu_symbol_tables.code.401, tools.bringup.locators.menu_data.tables). The X-T1 keeps its image-processing film codes in menu order, so the row index and the two code columns differ; the appended mod films stay at the rows their codes name.",
+      "rows": [
+        [0, 0],
+        [1, 1],
+        [2, 2],
+        [3, 3],
+        [8, 6],
+        [9, 11],
+        [10, 12],
+        [11, 4],
+        [4, 8],
+        [5, 9],
+        [6, 10],
+        [7, 7],
+        [12, 5],
+        [13, 13]
+      ],
+      "sha256": "ac46b6ba0b4fee857d84420a3da666a1679e65b1c47e88dc425647200e72fb7a"
+    }
+  }
+}

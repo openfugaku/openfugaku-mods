@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "xpro2-511",
+  "model": "X-Pro2",
+  "model_slug": "x-pro2",
+  "version": "5.11",
+  "generation": {
+    "sensor": "X-Trans CMOS III",
+    "sensor_id": "x-trans-iii",
+    "processor": "X-Processor Pro",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-pro2/5.11/original/FWUP0008.DAT",
+    "filename": "FWUP0008.DAT",
+    "size": 53543908,
+    "sha256": "6f9792e53a776ee116732a6df4425b0f5393ad2f53655f573924afe9c61dc54d",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-pro2-511-c11o28bm/FWUP0008.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro2/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2024-11-28",
+    "outer_type": 4
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0023025c",
+        "dat_offset": "0x23025c",
+        "packed_size": 1956593,
+        "decoded_size": 4075500,
+        "sha256": "7c2feecc2656954dd137c5dc25c7c16de696e668d01da92e8a13046fc6983e87",
+        "header_word_bits": 32,
+        "base": "0xa51000",
+        "initialized_size": "0x3e3000",
+        "executable": true
+      },
+      {
+        "name": "stream-0041025c",
+        "dat_offset": "0x41025c",
+        "packed_size": 3876851,
+        "decoded_size": 6815744,
+        "sha256": "17701d89a3c4ac6a6b1ec08b8abc12bcb27faec94d7ec6ec1fd5ffe6789312fd",
+        "header_word_bits": 32,
+        "base": "0x1263000",
+        "initialized_size": "0x680000",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x107025c",
+        "base": "0x1e0000",
+        "size": "0x43e004",
+        "sha256": "4a41b6f18c3f839d14e6f5e4c2201c746fb610616dd02f8bcc2470429c29f7af",
+        "executable": false,
+        "basis": "Initialized data in loader section-table row 1 in update-load-map.json. The descriptor gives the load address and initialized size."
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x163025c",
+        "base": "0x6f0000",
+        "size": "0x90330",
+        "sha256": "1767b5a2896fb32b294c1252b99ac302cb886d71a4c8ae4951114ec45d0af294",
+        "executable": false,
+        "basis": "Initialized data in loader section-table row 2 in update-load-map.json. The initialized bytes match the X-T2 FDL font bank exactly."
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x13025c",
+        "base": "0x950400",
+        "size": "0x2cdc0",
+        "sha256": "b5d73f7a8554f6ded5ac4fec966ac0852325a284073df084c264b161c17ec1bc",
+        "executable": true,
+        "basis": "Resident module in loader section-table row 3 in update-load-map.json. The descriptor gives the load address and initialized size."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1b025c",
+        "base": "0x9d0400",
+        "size": "0x2cdc0",
+        "sha256": "4aa00dc52dc8d94b9b42b059bb80c5a603843d79047a0b1f14a0ba8d2f1fa530",
+        "executable": true,
+        "basis": "Resident module in loader section-table row 4 in update-load-map.json. The descriptor gives the load address and initialized size."
+      }
+    ],
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "extent",
+        "dat_offset": "0x6025c",
+        "base": "0x40000",
+        "initialized_size": "0x1b9e0",
+        "entry_point": "0x57978",
+        "sha256": "29108d027635ccd86a44a0a35bfbdad597ad1f310995aa49aa2ee9ffdf8742f9",
+        "executable": true,
+        "basis": "Loader section-table row 0 supplies the load address and initialized size. The stock loader handoff identifies the kernel entry. Both facts are recorded in update-load-map.json."
+      }
+    ],
+    "entry_point": "0xba90a8",
+    "flash_dat_bias": "0x25c"
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xpro2-511"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": {
+    "target": null
+  },
+  "emulator": null,
+  "boot_rom": {
+    "address": 4293918720,
+    "content": {
+      "size": 65536,
+      "sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6"
+    }
+  }
+}

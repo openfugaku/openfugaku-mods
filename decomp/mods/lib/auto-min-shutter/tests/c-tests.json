@@ -1,0 +1,7 @@
+{
+  "auto_min_shutter": {
+    "sources": ["auto_min_shutter_check.c", "../auto_min_shutter.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

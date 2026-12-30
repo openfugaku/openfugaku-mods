@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_word_access.py"],
+  "description": "Unchecked little-endian 16-bit and 32-bit word access for on-card and memory formats.",
+  "architectures": ["arm32", "aarch64"]
+}

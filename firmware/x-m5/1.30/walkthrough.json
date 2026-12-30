@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "firmware_id": "xm5-130",
+  "firmware_sha256": "0ee53160737b770ca9927b11885140228df1142d2694ba2e8e32b127f205c03c",
+  "body_id": "xm5",
+  "implementations": {
+    "camera": "emulator.viewer.xp5.walkthrough:XP5Camera",
+    "inventory": "emulator.viewer.xp5.mod_build:ModBuild"
+  },
+  "profile": {
+    "kind": "configuration",
+    "configuration_id": "xm5-130",
+    "overlays": [
+      "xm5-130-setup-start",
+      "xm5-130-unicorn-execution"
+    ]
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5,
+    "play": 4
+  },
+  "inputs": {
+    "bindings": {
+      "drive_delete_button": "DRIVE",
+      "quick_menu_button": "Q",
+      "playback_button": "PLAY",
+      "ael_afl_button": "AEL",
+      "menu_ok_button": "MENU",
+      "disp_back_bluetooth_button": "BACK",
+      "focus_stick": "STICK_PUSH",
+      "movie_recording_button": "MOVIE_REC"
+    },
+    "pads": {
+      "focus_stick": {
+        "up": "STICK_UP",
+        "down": "STICK_DOWN",
+        "left": "STICK_LEFT",
+        "right": "STICK_RIGHT"
+      },
+      "front_command_dial": {
+        "press": "FRONT_PUSH"
+      }
+    },
+    "turns": {
+      "rear_command_dial": {
+        "increase": "REAR+",
+        "decrease": "REAR-"
+      },
+      "front_command_dial": {
+        "increase": "FRONT+",
+        "decrease": "FRONT-"
+      }
+    },
+    "positions": {
+      "mode_dial": {
+        "dial": "mode",
+        "positions": {
+          "AUTO": "AUTO",
+          "P": "P",
+          "S": "S",
+          "A": "A",
+          "M": "M",
+          "C1": "C1",
+          "C2": "C2",
+          "C3": "C3",
+          "C4": "C4",
+          "FILTER": "FILTER",
+          "F": "F",
+          "Vlog": "Vlog"
+        }
+      },
+      "film_simulation_dial": {
+        "dial": "film",
+        "positions": {
+          "PROVIA/STANDARD": "PROVIA/STANDARD",
+          "C": "C",
+          "FS3": "FS3",
+          "FS2": "FS2",
+          "FS1": "FS1",
+          "ACROS": "ACROS",
+          "NOSTALGIC Neg.": "NOSTALGIC Neg.",
+          "CLASSIC Neg.": "CLASSIC Neg.",
+          "REALA ACE": "REALA ACE",
+          "CLASSIC CHROME": "CLASSIC CHROME",
+          "ASTIA/SOFT": "ASTIA/SOFT",
+          "Velvia/VIVID": "Velvia/VIVID"
+        }
+      }
+    },
+    "menu_keys": {
+      "selector_left_button": "STICK_LEFT",
+      "selector_right_button": "STICK_RIGHT",
+      "selector_up_button": "STICK_UP",
+      "selector_down_button": "STICK_DOWN"
+    },
+    "routes": {
+      "capture_mode": {
+        "still": {
+          "control": "mode_dial",
+          "position": "P"
+        },
+        "movie": {
+          "control": "mode_dial",
+          "position": "Vlog"
+        }
+      },
+      "focus_mode": {
+        "setting": {
+          "address": 43620497,
+          "width": 1
+        },
+        "route": {
+          "id": "focus-mode",
+          "tab_down": 1,
+          "rows": [
+            1
+          ]
+        },
+        "values": {
+          "afs": 1,
+          "afc": 0,
+          "mf": 2
+        },
+        "basis": "reviewed"
+      }
+    },
+    "key_hold_seconds": 0.15,
+    "shutter": {
+      "half": [
+        0,
+        0
+      ],
+      "full": [
+        0,
+        1
+      ],
+      "pressed_high": false,
+      "basis": "reviewed"
+    },
+    "acceptance": {
+      "keys": {
+        "DRIVE": 87,
+        "Q": 89,
+        "PLAY": 88,
+        "AEL": 90,
+        "MENU": 91,
+        "BACK": 92,
+        "STICK_UP": 99,
+        "STICK_DOWN": 94,
+        "STICK_LEFT": 95,
+        "STICK_RIGHT": 97,
+        "STICK_PUSH": 93,
+        "FRONT+": 79,
+        "FRONT-": 80,
+        "REAR+": 102,
+        "REAR-": 103,
+        "FRONT_PUSH": 81,
+        "MOVIE_REC": 177
+      },
+      "positions": {
+        "mode": {
+          "AUTO": [
+            164,
+            1,
+            32
+          ],
+          "P": [
+            165,
+            1,
+            33
+          ],
+          "S": [
+            166,
+            1,
+            34
+          ],
+          "A": [
+            167,
+            1,
+            35
+          ],
+          "M": [
+            168,
+            1,
+            36
+          ],
+          "C1": [
+            169,
+            1,
+            37
+          ],
+          "C2": [
+            170,
+            1,
+            38
+          ],
+          "C3": [
+            171,
+            1,
+            39
+          ],
+          "C4": [
+            172,
+            1,
+            40
+          ],
+          "FILTER": [
+            174,
+            1,
+            41
+          ],
+          "F": [
+            173,
+            1,
+            42
+          ],
+          "Vlog": [
+            175,
+            1,
+            43
+          ]
+        },
+        "film": {
+          "PROVIA/STANDARD": [
+            34,
+            1,
+            20
+          ],
+          "C": [
+            33,
+            1,
+            21
+          ],
+          "FS3": [
+            32,
+            1,
+            22
+          ],
+          "FS2": [
+            31,
+            1,
+            23
+          ],
+          "FS1": [
+            30,
+            1,
+            24
+          ],
+          "ACROS": [
+            38,
+            1,
+            25
+          ],
+          "NOSTALGIC Neg.": [
+            29,
+            1,
+            26
+          ],
+          "CLASSIC Neg.": [
+            28,
+            1,
+            27
+          ],
+          "REALA ACE": [
+            37,
+            1,
+            28
+          ],
+          "CLASSIC CHROME": [
+            27,
+            1,
+            29
+          ],
+          "ASTIA/SOFT": [
+            36,
+            1,
+            30
+          ],
+          "Velvia/VIVID": [
+            35,
+            1,
+            31
+          ]
+        }
+      },
+      "scanner": {
+        "base": 31608896,
+        "stride": 48,
+        "stable_offset": 33
+      },
+      "basis": "reviewed",
+      "position_state": {
+        "film": {
+          "address": 31612196,
+          "basis": "reviewed"
+        }
+      }
+    },
+    "unsupported": {
+      "battery_chamber_cover_latch": "Mechanical latch; no native input.",
+      "battery_latch": "Mechanical latch; no native input.",
+      "lens_release_button": "Mechanical button; no native input."
+    },
+    "key_hold_basis": "reviewed",
+    "key_basis": "reviewed",
+    "position_basis": "reviewed",
+    "control_input": {
+      "wiring": "physical_ladders",
+      "playback": "playback_button",
+      "basis": "reviewed"
+    },
+    "lens_ring": {
+      "control": "aperture_ring",
+      "initial": "A",
+      "word": {
+        "address": 42210624,
+        "width": 2
+      },
+      "lenses": [
+        "xf18-55-lens",
+        "xf50mmf1.0-r-wr-lens"
+      ],
+      "basis": "reviewed"
+    }
+  },
+  "execution": {
+    "max_render_instructions": 1500000000,
+    "step_instructions": 10000000,
+    "scheduling_quantum": 100,
+    "engine": "unicorn",
+    "execution_policy": "exact",
+    "basis": "reviewed",
+    "drawn_rec_timeout_seconds": 8
+  },
+  "stock_budget": {
+    "guest_seconds": 75,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "boot": {
+    "picture": "bars",
+    "picture_focus": "25%",
+    "budget": 12000000000,
+    "rec_settle_seconds": 10.0,
+    "ready_seconds": 20,
+    "camera_settings": {
+      "setup": "done",
+      "language": "en"
+    },
+    "positions": {},
+    "run_defaults": {
+      "mode_dial": "Vlog",
+      "film_simulation_dial": "PROVIA/STANDARD"
+    },
+    "environment": {},
+    "card_files": {
+      "FUJIMOD.TXT": "FujiMod X-M5 stock walkthrough SD card\n"
+    },
+    "second_card_files": {},
+    "ready_basis": "reviewed",
+    "basis": "reviewed"
+  },
+  "observation": {
+    "display_output": 1,
+    "jpeg_decoder": "xp5-jpeg-decoder",
+    "movie_extension": ".MOV",
+    "card_slots": {
+      "nodes": [
+        "0xff9b0000"
+      ]
+    },
+    "key_event": {
+      "entry": 22117168,
+      "arguments": [
+        "x0",
+        "x1"
+      ],
+      "basis": "reviewed",
+      "bytes": 296,
+      "sha256": "9d107884ef0e2d78c0866909176246dc80bdb7a33fd858219ed3fdb3bf1b8324"
+    },
+    "basis": "reviewed",
+    "playback": {
+      "page": {
+        "address": 43620991,
+        "width": 1
+      },
+      "pages": {
+        "standard": 0,
+        "information_off": 1,
+        "information": 2
+      },
+      "osd_layers": {
+        "device": "lcdc",
+        "index": 1,
+        "register": 8,
+        "bits": [
+          20,
+          16
+        ]
+      },
+      "basis": "reviewed"
+    },
+    "movie_playback": {
+      "state": {
+        "address": 77032768,
+        "width": 4
+      },
+      "descriptor": {
+        "address": 77032816,
+        "width": 8,
+        "states": {
+          "standby": 57698432,
+          "playing": 57698552,
+          "paused": 57698600
+        }
+      },
+      "states": {
+        "standby": 0,
+        "playing": 2,
+        "paused": 4
+      },
+      "codec": "xp5-codec",
+      "stream": {
+        "bank0": 89664,
+        "bank_size": 89696,
+        "high_index": 3
+      },
+      "image_banks": 89824,
+      "keys": {
+        "play": "down",
+        "pause": "down",
+        "stop": "up"
+      },
+      "standby_seconds": 5,
+      "play_seconds": 1.0,
+      "hold_seconds": 0.3,
+      "step_instructions": 1000000,
+      "basis": "reviewed"
+    },
+    "raw_conversion": {
+      "settle_seconds": 1.0,
+      "create_seconds": 1.5,
+      "save_seconds": 10,
+      "basis": "reviewed"
+    },
+    "menu": {
+      "settle_seconds": 0.6,
+      "basis": "reviewed",
+      "ready_seconds": 1.0,
+      "reopens_in_list": true
+    },
+    "image_quality": {
+      "raw": {
+        "address": 43619912,
+        "width": 4,
+        "raw_with_jpeg": [
+          2
+        ]
+      },
+      "quality": {
+        "address": 43620356,
+        "width": 1
+      },
+      "fine_raw": 2,
+      "route": {
+        "id": "image-quality",
+        "tab_down": 0,
+        "rows": [
+          1
+        ]
+      },
+      "basis": "reviewed"
+    },
+    "focus_result": {
+      "address": 90608272,
+      "width": 4,
+      "focused": [
+        0,
+        1
+      ],
+      "target": {
+        "address": 90608276,
+        "width": 2,
+        "signed": true
+      },
+      "basis": "reviewed"
+    },
+    "lens": {
+      "device": "xp5-x-mount-lens",
+      "identification": {
+        "address": 43575460,
+        "bytes": 128,
+        "code_bytes": 8,
+        "registration": [
+          8,
+          16
+        ]
+      },
+      "focus_position": {
+        "address": 38568712,
+        "width": 2,
+        "signed": false
+      },
+      "basis": "reviewed",
+      "data": {
+        "store_pointer": 36406504,
+        "aperture_index": 9168384,
+        "f_numbers": 9094448,
+        "aperture_code_count": 9088898,
+        "zoom_step": 0,
+        "basis": "reviewed"
+      },
+      "aperture_command": {
+        "entry": 23614996,
+        "focus_mode": "afs"
+      },
+      "aperture_read_back": {
+        "address": 43560897,
+        "width": 1
+      },
+      "focus_commands": {
+        "target_entry": 23367440,
+        "stop_entry": 23367260
+      },
+      "af_result": {
+        "entry": 52256212,
+        "timeout_seconds": 3.0,
+        "evaluation_entry": 55326092
+      },
+      "basis_aperture": "reviewed",
+      "basis_focus": "reviewed"
+    },
+    "dial_event": {
+      "entry": 22123984,
+      "arguments": [
+        "x0",
+        "x1"
+      ],
+      "basis": "reviewed"
+    },
+    "movie_button": {
+      "settle_seconds": 2.0,
+      "basis": "reviewed"
+    }
+  }
+}

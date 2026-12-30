@@ -1,0 +1,38 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock settings platform part: the settings stock's still menu lists by name (FILM SIMULATION, WHITE BALANCE, DYNAMIC RANGE). The offered choices are the rows of stock's own menu list, the value is the one stock's menu shows, and an apply goes through stock's own setting change of the shooting display, whose replies stock's shooting display handles itself.",
+  "prefix": "FM_StockSettings",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "setting_film_simulation",
+    "setting_film_simulation_row",
+    "setting_white_balance",
+    "setting_white_balance_row",
+    "setting_dynamic_range",
+    "setting_dynamic_range_row",
+    "stock_setting_menu_page",
+    "stock_setting_menu_page_setting",
+    "stock_setting_list_info",
+    "stock_setting_row",
+    "stock_setting_value_get",
+    "stock_setting_change",
+    "stock_setting_change_source",
+    "stock_setting_change_run",
+    "stock_setting_change_state",
+    "stock_setting_command",
+    "stock_setting_screen_state",
+    "stock_setting_screen_shooting",
+    "stock_menu_availability",
+    "stock_setting_change_plain",
+    "stock_setting_change_plain_movie",
+    "stock_setting_change_source_other",
+    "setting_iso",
+    "stock_menu_iso_auto",
+    "stock_menu_iso_auto_key",
+    "stock_record_mode",
+    "stock_record_mode_movie"
+  ]
+}

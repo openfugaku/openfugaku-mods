@@ -1,0 +1,8 @@
+manual_page = 'focus'
+
+[[card]]
+menu = 'af_after_miss_item'
+summary = 'Choose where the lens goes when AF finds nothing to focus on.'
+[card.choices]
+'STOCK' = 'The lens goes to the default distance of the camera, which can be infinity.'
+'BEFORE PRESS' = 'The lens goes back to where it was before you pressed the shutter button.'

@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the empty cell in the guide of the MULTIPLE EXPOSURE review page (X-E2S 1.11).",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

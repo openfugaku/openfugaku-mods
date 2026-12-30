@@ -1,0 +1,48 @@
+{
+  "description": "lib/film-tables' still pass and its build's read-only per-film tables (../README.md), on bodies with lib/lut3d's YCbCr kernel.",
+  "events": ["FM_FilmTableLiveChanged"],
+  "libs": [
+    "event",
+    "work",
+    "tasks",
+    "stack-budget",
+    "lifetime/tasks",
+    "camera-state",
+    "still-passes",
+    "film-engine",
+    "films/picker",
+    "films/toe",
+    "lut3d",
+    "color-chrome",
+    "custom-settings",
+    "spare-memory",
+    "film-derive",
+    "color-space",
+    "lz4",
+    "settings",
+    "stock-settings"
+  ],
+  "long_computations": ["film_tables_unpack", "resident_work"],
+  "flags": "-O2",
+  "sources": ["film_tables.c", "packed.c", "resident.c"],
+  "xpp": {
+    "sources": ["xpp.c", "resident.c"],
+    "data_text_sources": ["resident.c"],
+    "assets": true,
+    "libs": [
+      "event",
+      "work",
+      "lifetime/work",
+      "lifetime",
+      "memory/xpp/native-heap",
+      "still-passes",
+      "films/picker",
+      "film-recipe",
+      "lut3d",
+      "film-derive",
+      "luts",
+      "xpp-still/xt20-211-conversion"
+    ]
+  },
+  "architectures": ["arm32"]
+}

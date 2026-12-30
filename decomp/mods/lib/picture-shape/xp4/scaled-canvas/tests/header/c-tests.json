@@ -1,0 +1,36 @@
+{
+  "scaled-canvas-header": {
+    "sources": [
+      "header_check.c",
+      "../../canvas.c",
+      "../../../../../event/dispatch.c",
+      "../../../../../matte/inset/frame.c",
+      "../../../../../matte/inset/inset.c",
+      "../../../../../matte/inset/four-taps/four_taps.c"
+    ],
+    "includes": [
+      ".",
+      "../..",
+      "../../include",
+      "../../../../../picture-shape/include",
+      "../../../../../capture-crop/include",
+      "../../../../../matte/inset/include",
+      "../../../../../matte/inset/four-taps/include",
+      "../../../../../row-crew/include",
+      "../../../../../still-passes/include",
+      "../../../../../xpp-osd-publish/include",
+      "../../../../../event/host/include",
+      "../../../../../event/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-DFM_SCALED_CANVAS_HOST_TEST=1",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

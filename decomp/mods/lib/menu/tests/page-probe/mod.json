@@ -1,0 +1,5 @@
+{
+  "name": "menu-page-probe",
+  "description": "Stock card page fixture: action, enum popup and nested page. PROBE_SCROLL adds five rows for an eight-row scrolling card.",
+  "libs": ["menu-shooting", "menu/card-pages"]
+}

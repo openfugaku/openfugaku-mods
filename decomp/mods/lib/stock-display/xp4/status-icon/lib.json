@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: a mod's status icon drawn into the display's frame.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

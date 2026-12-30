@@ -1,0 +1,18 @@
+# Picture metadata still using a legacy provider or adapter.
+# The approved contract records each binding and its firmware evidence.
+
+clarity 0x1f03 xe2-411 xe2s-111: selected source not verified
+clarity 0x1f03 xt20-211: packet 2
+film-grain 0x1f01 0x1047 0x104c EXR II: legacy MakerNote registrations
+films 0x1401 EXR II: native FilmMode extension and conversion reader
+highlight-meter 0x9207 x70-110 XPP: native metering and encoder adapters
+jpeg-max 0x1000 EXR II: stock quality writer and parser mutation before playback decode
+monochromatic-color 0x1f02 EXR II: legacy MakerNote registrations
+capture-crop RAF geometry x70-110 xe2s-111: aspect-ratio and raw-teleconverter; registered RAF transform at record_initialize_capture_output_context+0x50; records 0x115 and 0x117-0x119, legacy 0xc000 rewrite
+picture-shape EXR II x70-110 xe2s-111 xe2-411: shaped-capture EXIF dimensions 0xa002/0xa003 and embedded preview; matte composed-canvas precedence; aspect-ratio and desqueeze-jpeg geometry
+picture-shape XPP xt20-211 x100f-212: aspect-ratio raf_info_prepare inputs (0x115); X100F metadata_write_raf_tags rewrites 0xc000; aspect-ratio and desqueeze-jpeg preview geometry
+picture-shape XP4 xt3-511: aspect-ratio EXIF dimensions at still_header_build+0x120 and RAF-info at raf_info_build+0x80
+smooth-skin 0x1f05 x70-110: legacy MakerNote registrations
+software-nd exposure duration and Tv x70-110: stock record metadata observer
+tone-steps 0x1f04 EXR II: legacy MakerNote registrations
+tone-steps 0x1f04 xt20-211: packet 2 provider adapter

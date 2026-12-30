@@ -1,0 +1,7 @@
+{
+  "transport": {
+    "sources": ["../arch/arm32/provider.c", "../../lens_link.c", "../../../event/dispatch.c", "transport_check.c"],
+    "includes": ["include", "../../include", "../../../lens-observation/include", "../../../event/include", "../../../critical-sections/include", "../../tests"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "event_sections.h", "-DFM_TEST_CLIENTS=1"]
+  }
+}

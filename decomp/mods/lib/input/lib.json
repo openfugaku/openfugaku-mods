@@ -1,0 +1,10 @@
+{
+  "description": "The camera's physical controls and touch panel as raw events, with take and give.",
+  "layer": "interface",
+  "weak_calls": {
+    "fm_feature_hidden": "lib/features links this library for its own page, so naming it in \"libs\" would make a cycle; a filter's feature hiding is optional and lib/features answers it when linked."
+  },
+  "events": [
+    "FM_MovieActionAsked"
+  ]
+}

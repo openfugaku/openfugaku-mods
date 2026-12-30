@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "What a film editor does to a film's recipe: copy a group, tone curve, color, saturation by tone and channel controls over a neutral film",
+  "flags": "-std=gnu99 -Os"
+}

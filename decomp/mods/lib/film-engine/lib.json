@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "The camera's own engine develops stills, live view, movies and RAW CONVERSION with a film's look, and says what a still was developed with.",
+  "prefix": "FM_Film",
+  "flags": "-Os -std=gnu99",
+  "events": ["FM_FilmStillNext", "FM_FilmMovieModeChanged", "FM_FilmLiveDeveloping", "FM_FilmLiveGradeAsked"]
+}

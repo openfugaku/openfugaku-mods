@@ -1,0 +1,8 @@
+{
+  "matte-four-taps": {
+    "sources": ["four_taps_check.c", "../four_taps.c", "../../inset.c", "../../frame.c"],
+    "includes": ["../../include", "../../../../capture-crop/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-O2"],
+    "libraries": ["-lm"]
+  }
+}

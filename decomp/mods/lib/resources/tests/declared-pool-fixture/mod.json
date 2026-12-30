@@ -1,0 +1,1 @@
+{"name":"resource-declared-pool-fixture","description":"Two 48-choice catalogs, three 16-choice lists and sixteen aliases with declaration-sized storage","libs":["event", "menu/card-pages"],"options":{"POOL_DECLARED_MAX":48}}

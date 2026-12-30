@@ -1,0 +1,4 @@
+{
+  "layer": "interface",
+  "description": "How often stock's electronic level measures the camera's tilt and how much it smooths the result."
+}

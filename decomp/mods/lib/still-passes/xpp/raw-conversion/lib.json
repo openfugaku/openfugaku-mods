@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Runs the chain on a RAW CONVERSION's developed plane before stock resizes it",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

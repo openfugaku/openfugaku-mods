@@ -1,0 +1,6 @@
+{
+  "name": "yuv-overlay-rgb565-fixture",
+  "description": "Entry point for focused YUV overlay execution and instruction counts.",
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-Os"
+}

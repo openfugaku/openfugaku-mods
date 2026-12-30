@@ -1,0 +1,8 @@
+#ifndef FM_STILL_EXR2_NEGATIVE_PACKED_H
+#define FM_STILL_EXR2_NEGATIVE_PACKED_H
+
+#define FM_NEGATIVE_PACKED 9232
+#define FM_NEGATIVE_UNPACKED 21376
+extern const unsigned char FM_StillNegative_packed[FM_NEGATIVE_PACKED];
+
+#endif

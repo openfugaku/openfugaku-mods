@@ -1,0 +1,92 @@
+{
+  "flash": {
+    "sources": [
+      "flash_check.c",
+      "../sd_autostart_flash.c",
+      "../../lib/checksum/crc32.c"
+    ],
+    "includes": [
+      "..",
+      "../../lib/checksum/include",
+      "../../include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": []
+  },
+  "card": {
+    "sources": ["card_check.c", "../sd_autostart_card.c", "../../lib/checksum/crc32.c"],
+    "includes": ["..", "../../lib/cardio/include", "../../lib/checksum/include", "../../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  },
+  "install": {
+    "sources": ["install_check.c", "../sd_autostart.c", "../sd_autostart_backup.c", "../sd_autostart_flash.c",
+                "../../lib/checksum/crc32.c"],
+    "includes": ["..", "../../lib/cardio/include", "../../lib/checksum/include", "../../lib/event/include",
+                 "../../lib/json/include", "../../lib/lifetime/include",
+                 "../../lib/settings/include", "../../lib/menu/screen-overlays/include", "../../lib/menu/screen-overlays/xp4/include", "../../lib/menu/xp4/include",
+                 "../../include", "../../../app",
+                 "../../internal-data-backup/tests/host"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror", "-DFM_INTERNAL_STORAGE_BYTES=0x4000000u",
+              "-DFM_SD_AUTOSTART_MESSAGE_REQUIRED=0"],
+    "libraries": []
+  },
+  "install_message_required": {
+    "sources": ["install_check.c", "../sd_autostart.c", "../sd_autostart_backup.c", "../sd_autostart_flash.c",
+                "../../lib/checksum/crc32.c"],
+    "includes": ["..", "../../lib/cardio/include", "../../lib/checksum/include", "../../lib/event/include",
+                 "../../lib/json/include", "../../lib/lifetime/include",
+                 "../../lib/settings/include", "../../lib/menu/screen-overlays/include", "../../lib/menu/screen-overlays/xp4/include", "../../lib/menu/xp4/include",
+                 "../../include", "../../../app",
+                 "../../internal-data-backup/tests/host"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror", "-DFM_INTERNAL_STORAGE_BYTES=0x4000000u",
+              "-DFM_SD_AUTOSTART_MESSAGE_REQUIRED=1"],
+    "libraries": []
+  },
+  "battery": {
+    "sources": ["battery_check.c", "../sd_autostart_battery.c"],
+    "includes": ["..", "../../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  },
+  "xpp-flash": {
+    "sources": [
+      "xpp_flash_check.c",
+      "../sd_autostart_flash.c",
+      "../../lib/checksum/crc32.c"
+    ],
+    "includes": [
+      "..",
+      "../../lib/checksum/include",
+      "../../include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_TARGET",
+      "-DSD_AUTOSTART_TEST"
+    ],
+    "libraries": []
+  },
+  "xpp_failed_dma": {
+    "sources": ["xpp_failed_dma.c", "../sd_autostart_flash.c", "../../lib/checksum/crc32.c"],
+    "includes": ["..", "../../lib/checksum/include", "../../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror", "-DXPP_TARGET"],
+    "libraries": []
+  },
+  "xpp_restore": {
+    "sources": ["xpp_restore.c", "../sd_autostart_flash.c", "../../lib/checksum/crc32.c"],
+    "includes": ["..", "../../lib/checksum/include", "../../include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror", "-DXPP_TARGET"],
+    "libraries": []
+  }
+}

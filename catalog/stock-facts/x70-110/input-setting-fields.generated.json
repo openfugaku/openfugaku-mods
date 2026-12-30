@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "firmware": "x70-110",
+ "base_symbol": "ui_input_settings",
+ "fields": {
+  "media_write": {
+   "offset": "0x71c"
+  },
+  "view_mode": {
+   "offset": "0xe8"
+  },
+  "color_space": {
+   "offset": "0x654"
+  }
+ }
+}

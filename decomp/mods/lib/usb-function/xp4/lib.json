@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 USB function: the stock USB stack's class driver and protocol object, the GET_DESCRIPTOR builder calls and five standard request table entries, hooked so a claimed tether connection presents the offered function; the one call of stock's settings getter, hooked so the camera sets a tether connection up while the function wants the port, with the user's stored connection mode untouched; and the six calls with which stock's UI announces a photo to the computer or puts that off, hooked so a photo of the function's connection is on the memory card and not kept for the computer.",
+  "stock_package": "target"
+}

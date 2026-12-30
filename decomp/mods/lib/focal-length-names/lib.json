@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "DIGITAL FOCAL LENGTH's names on stock's own teleconverter row, on the bodies whose row the mod renames.",
+  "prefix": "FM_FocalLengthNames"
+}

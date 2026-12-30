@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Pure AF-C Phase-1 defocus scaling policy (key 0x519f bypass outside the focused deadband): no firmware address, no I/O",
+  "flags": "-std=gnu99"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "snap-focus",
+  "layer": "feature",
+  "description": "MF snap-focus trigger and preset distance choice, bindable through the shared control framework; tap snaps, hold runs instant AF, and double tap sets the distance.",
+  "feature": {"key": 200}
+}

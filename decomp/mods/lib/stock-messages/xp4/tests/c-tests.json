@@ -1,0 +1,7 @@
+{
+  "xp4-stock-messages": {
+    "sources": ["wait_check.c", "../wait.c"],
+    "includes": ["host", "../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

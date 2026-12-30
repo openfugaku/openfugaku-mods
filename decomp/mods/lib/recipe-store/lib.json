@@ -1,0 +1,10 @@
+{
+  "layer": "feature",
+  "description": "The card's recipes as the editor uses them: every recipe's packed look, name and lock, the C1..C7 slots that point at them, and the one save or assignment under way. RECIPES' catalog fills it and does the card work.",
+  "compile_flags": [
+    "-Wno-missing-braces"
+  ],
+  "data_text_sources": [
+    "recipe_store.c"
+  ]
+}

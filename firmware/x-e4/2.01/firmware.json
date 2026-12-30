@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "xe4-201",
+  "model": "X-E4",
+  "model_slug": "x-e4",
+  "version": "2.01",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7 ARM state (Thumb unobserved in reviewed code)",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-e4/2.01/original/FWUP0026.DAT",
+    "filename": "FWUP0026.DAT",
+    "size": 50136328,
+    "sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-e4-201-eajp6k15/FWUP0026.DAT",
+    "outer_type": 6,
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-e4/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2023-06-15"
+  },
+  "unpack": {
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "sha256": "54fe07ac2df616b58606261cf521d1ec8ff9ac810f6b07e639a981cb107b5bcd",
+        "header_word_bits": 32,
+        "base": "0x1021000",
+        "initialized_size": "0x69d000",
+        "executable": true
+      },
+      {
+        "name": "stream-005a0274",
+        "dat_offset": "0x5a0274",
+        "sha256": "8092a07c96c29a8d04b31fedd1da08d2f08cc2d97201e013f2c3b48986a065ef",
+        "header_word_bits": 32,
+        "base": "0x1d85000",
+        "initialized_size": "0x8c3000",
+        "executable": true
+      },
+      {
+        "name": "stream-00aa0274",
+        "dat_offset": "0xaa0274",
+        "sha256": "c7c2d9f69496a7ddd48a4b40500885875fdfebb8b29482c96cdf2ab96269a29e"
+      },
+      {
+        "name": "stream-01a00274",
+        "dat_offset": "0x1a00274",
+        "sha256": "1f8681ead9a37a178b8dfbf03676d83ae7a4f003caa697d6718632d8bd016576"
+      }
+    ],
+    "flash_dat_bias": "0x274",
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": 393844,
+        "header_word_bits": 32,
+        "base": 262144,
+        "initialized_size": 111328,
+        "entry_point": 358592,
+        "sha256": "73377e4a729e4de0329cc41db81417b2c5c8ac0faba7b3e158cb8437390487a4",
+        "executable": true
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x160274",
+        "base": "0xe20400",
+        "size": "0x240e0",
+        "sha256": "f124568609578906c681c5e4c6090c21530c4035f9d1e0d45d5b9e142c1759a4",
+        "executable": true,
+        "basis": "Section-table unit 3 (descriptor at DAT0x140344) gives load 0xe20400, declared size 147680 (0x240e0), flash 0x160000, uncompressed, with its BSS at 0xe444e0 directly after the body; common DAT bias 0x274 puts the body at DAT0x160274. This is the same row the X-T3 and X-T4 register as resident-module-0 (0xd20400, 0xe20400). update-load-map.json load_map unit 3 records the same address, declared size and flash offset."
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1e0274",
+        "base": "0xf20400",
+        "size": "0x240e0",
+        "sha256": "5c28f677e93c3e7a1a980a3ab4537be69af08594224c44991491814dd9c59cf4",
+        "executable": true,
+        "basis": "Section-table unit 4 (descriptor at DAT0x140368) gives load 0xf20400, declared size 147680 (0x240e0), flash 0x1e0000, uncompressed, BSS at 0xf444e0. That is module 3 relocated by 0x100000, as on the X-T3 and X-T4; update-load-map.json load_map unit 4 records the same address, declared size and flash offset."
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xe4-201"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "configuration_id": "xe4-201-handoff",
+  "boot_reference": "xs10-311",
+  "boot_reference_basis": "The X-E4 read of the 32768-byte boot ROM window matches the registered X-S10 boot ROM byte for byte (SHA-256 2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4).",
+  "walkthrough": {
+    "path": "firmware/x-e4/2.01/walkthrough.json",
+    "size": 6804,
+    "sha256": "c6cf658334c778b90ae6da3016683f6d1dcb124a373d95eb78fabc64a9e07696"
+  }
+}

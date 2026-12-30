@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Stock's unmount of the SD card at a power-off waits until a write that has begun has ended, for at most a second",
+  "flags": "-Os",
+  "stock_package": "target"
+}

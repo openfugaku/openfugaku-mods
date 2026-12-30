@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_owner",
+  "x-output-basename": "owner.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "The camera owner's name: the author of recipes made on this camera and the remixed_by of its remixes.",
+      "type": "string",
+      "maxLength": 63,
+      "default": ""
+    },
+    "url": {
+      "description": "The owner's web address, saved beside the name in recipes: author_url and remixed_by_url.",
+      "type": "string",
+      "maxLength": 63,
+      "default": ""
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

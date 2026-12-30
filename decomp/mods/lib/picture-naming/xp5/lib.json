@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the five characters of a new picture's folder, set with stock's own setter just before stock numbers the picture (NOTES.md).",
+  "prefix": "FM_PictureNamingXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "dcf_numbers",
+    "dcf_created",
+    "still_prefix",
+    "still_series_number",
+    "movie_record_state"
+  ]
+}

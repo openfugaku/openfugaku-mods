@@ -1,0 +1,41 @@
+{
+  "share": {
+    "sources": [
+      "share_check.c",
+      "../recipe_share.c",
+      "../../base64url/encode.c",
+      "../../base64url/decode.c",
+      "../../heatshrink/decode.c"
+    ],
+    "includes": [
+      "../include",
+      "../../base64url/include",
+      "../../heatshrink/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": []
+  },
+  "bundle-json": {
+    "sources": [
+      "bundle_json_check.c",
+      "../bundle_json.c"
+    ],
+    "includes": [
+      "../include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "libraries": []
+  }
+}

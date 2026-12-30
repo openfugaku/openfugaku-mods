@@ -1,0 +1,6 @@
+{
+  "description": "Core 1's start of a job without a whole-cache walk: clean+invalidate by line of FujiMod's own cached memory (the mod region's data and BSS, its spill BSS, and every range its owners register: the held effect arena, each cached spare-memory lease), so no stock line on core 1 is written back.",
+  "libs": ["caches"],
+  "target_fields": ["uncached_alias"],
+  "flags": "-O2"
+}

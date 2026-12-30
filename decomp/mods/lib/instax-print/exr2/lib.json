@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II instax PRINTER PRINT steps and the printer's socket.",
+  "prefix": "FM_InstaxPrintExr2",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

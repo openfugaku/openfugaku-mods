@@ -1,0 +1,46 @@
+#ifndef FM_STOCK_MENU_XP4_FACTS_H
+#define FM_STOCK_MENU_XP4_FACTS_H
+
+#define FM_STOCK_MENU_XP4_NO_KEY 0xffffffffu
+#define FM_STOCK_MENU_XP4_ROW_END 0x7ffffffeu
+#define FM_STOCK_MENU_XP4_KEY_LIST 0u
+#define FM_STOCK_MENU_XP4_TABLE_ARRAY 0u
+#define FM_STOCK_MENU_XP4_MODE_ADDRESS 0u
+#define FM_STOCK_MENU_XP4_MODE_REC 3u
+#define FM_STOCK_MENU_XP4_MODE_PLAY 4u
+#define FM_STOCK_MENU_XP4_MODE_SETUP_REC 5u
+#define FM_STOCK_MENU_XP4_MODE_SETUP_PLAY 6u
+
+#define FM_STOCK_MENU_XP4_REC_TAB_KEY 0x58u
+#define FM_STOCK_MENU_XP4_SETUP_TAB_KEY 0x5cu
+#define FM_STOCK_MENU_XP4_PLAYBACK_TAB_KEY 0x64u
+#define FM_STOCK_MENU_XP4_MOVIE_TAB_KEY 0x5eu
+
+#define FM_STOCK_MENU_XP4_PAGE_KINDS 0x88u
+
+#define FM_STOCK_MENU_XP4_STOCK_ONLY_PROPERTIES(X) \
+    X(0x301u) \
+    X(0x302u) \
+    X(0x303u) \
+    X(0x304u)
+
+#define FM_STOCK_MENU_XP4_PLACES(X) \
+    X(FM_STOCK_MENU_PLACE_SHOOTING, 0x5au, 0u, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY) \
+    X(FM_STOCK_MENU_PLACE_SETUP, 0x5cu, 0u, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY) \
+    X(FM_STOCK_MENU_PLACE_PLAYBACK, 0x64u, 0u, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY) \
+    X(FM_STOCK_MENU_PLACE_SCREEN_SETUP, 0x5cu, 1u, 0x98u, FM_STOCK_MENU_XP4_NO_KEY, FM_STOCK_MENU_XP4_NO_KEY) \
+    X(FM_STOCK_MENU_PLACE_AE_AF_LOCK_MODE, 0x5cu, 2u, 0x7du, 0x15eu, FM_STOCK_MENU_XP4_NO_KEY) \
+    X(FM_STOCK_MENU_PLACE_FILM_SIMULATION_BKT, 0x5au, 3u, 0x60u, 0x61u, 0x62u)
+
+#define FM_STOCK_MENU_XP4_TEST_RESET 1
+
+struct FM_StockMenuXp4KeyEntry;
+extern const struct FM_StockMenuXp4KeyEntry *fixture_key_entries(void);
+extern unsigned int fixture_mode;
+extern int fixture_menucom_request(unsigned int property, unsigned int key);
+
+#define FM_STOCK_MENU_XP4_KEY_ENTRIES() fixture_key_entries()
+#define FM_STOCK_MENU_XP4_MODE() fixture_mode
+#define FM_STOCK_MENU_XP4_AVAILABILITY(property, key) fixture_menucom_request((property), (key))
+
+#endif

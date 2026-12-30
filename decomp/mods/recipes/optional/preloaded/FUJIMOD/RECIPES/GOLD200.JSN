@@ -1,0 +1,43 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodak Gold 200 (X-T30)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/04/16/my-fujifilm-x-t30-kodak-gold-200-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr_auto",
+  "grain": {
+    "roughness": "strong",
+    "size": "small"
+  },
+  "white_balance": {
+    "mode": "daylight",
+    "shift_red": 4,
+    "shift_blue": -5
+  },
+  "highlight": -2,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: Grain size not given -> Small (X-Trans III grain); NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation +2/3 to +1 1/3"
+}

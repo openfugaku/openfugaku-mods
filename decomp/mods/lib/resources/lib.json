@@ -1,0 +1,240 @@
+{
+  "description": "Mod text resources (README.md): ids are declaration addresses, with capacity-owned pools, on every architecture; the X70 family's overlay renderer draws them through stock and owns the menu tree's row-label call to overlay_draw_grid_resource_with_mode.",
+  "sources": [
+    "resources.c"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "libs": []
+  },
+  "target_sources": {
+    "x100s-121": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "x100t-111": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "x20-103": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "x30-103": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "x70-110": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xa1-150": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xa2-130": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xe2-411": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xe2s-111": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xm1-150": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xq1-121": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xq2-101": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xt1-552": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks_xt1.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ],
+    "xt10-131": [
+      "overlay_x70.c",
+      "action_resources.c",
+      "translate_hooks.S",
+      "translate_hooks.c",
+      "bitmaps.c",
+      "bitmap_rectangles.c"
+    ]
+  },
+  "libs": [
+    "event",
+    "libc",
+    "menu-text"
+  ],
+  "layout_fields": [
+    "MENU_CALLBACK_ICONS"
+  ],
+  "xpp": {
+    "sources": [],
+    "libs": [
+      "resources/qfn-types-xpp"
+    ]
+  },
+  "target_libs": {
+    "x100s-121": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "x100t-111": [
+      "menu-text",
+      "resources/item-record-x30"
+    ],
+    "x100vi-131": [
+      "resources/item-record-x70"
+    ],
+    "x20-103": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "x30-103": [
+      "menu-text",
+      "resources/item-record-x30"
+    ],
+    "x70-110": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xa1-150": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xa2-130": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xe2-411": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xe2s-111": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xm1-150": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xm5-130": [
+      "resources/item-record-x70",
+      "resources/xp5-text"
+    ],
+    "xq1-121": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xq2-101": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xt1-552": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xt10-131": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xt30-201": [
+      "menu-text",
+      "resources/item-record-x70"
+    ],
+    "xe5-112": [
+      "resources/xp5-text"
+    ],
+    "xs20-330": [
+      "resources/xp5-text"
+    ],
+    "xh2s-730": [
+      "menu/node-xh2s"
+    ],
+    "gfx100rf-114": [],
+    "xh2-530": [],
+    "xh2-533": [],
+    "xt5-431": [],
+    "xt5-432": []
+  },
+  "soc_libs": {
+    "exr2": [
+      "stock-menu/exr2/abi"
+    ],
+    "exrpro": [],
+    "ev9xes": [],
+    "xpp": [],
+    "xp4": [],
+    "xp5": []
+  },
+  "weak_calls": {
+    "x70_picker_catalog": "lib/menu defines it and depends on lib/resources; naming it in libs would be a cycle",
+    "x70_resources_tree_value_icon": "lib/films defines it and depends on lib/resources; naming it in libs would be a cycle",
+    "x70_menu_setting_return_value": "lib/menu defines it and depends on lib/resources; naming it in libs would be a cycle",
+    "__x70mod_spill_ranges_start": "the image link script defines it; the spill range table is written by the build for the target",
+    "__x70mod_spill_ranges_end": "the image link script defines it; the spill range table is written by the build for the target",
+    "x70_bitmap_data_alias": "lib/films/icon-packs defines it and depends on lib/resources; a build without it keeps the stock bitmap"
+  }
+}

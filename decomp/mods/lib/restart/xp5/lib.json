@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 restart request: stock's power-off sender with a wake deadline, after the registered settings flush, and the same power-off run by the caller when core 0 is dead",
+  "prefix": "FM_CameraRestart",
+  "target_fields": [
+    "restart_sender",
+    "restart_power_off",
+    "restart_power_off_parameters"
+  ]
+}

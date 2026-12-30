@@ -1,0 +1,4 @@
+#ifndef SCREEN_TEST_X70MOD_H
+#define SCREEN_TEST_X70MOD_H
+#define X70_SHARED
+#endif

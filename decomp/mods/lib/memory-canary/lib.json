@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Canary words over unused RAM: fill, and count the words something else overwrote.",
+  "flags": "-Os"
+}

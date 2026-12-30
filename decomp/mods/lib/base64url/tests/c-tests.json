@@ -1,0 +1,7 @@
+{
+  "roundtrip": {
+    "sources": ["base64url_test.c", "../encode.c", "../decode.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

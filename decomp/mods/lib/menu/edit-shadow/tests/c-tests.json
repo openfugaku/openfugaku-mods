@@ -1,0 +1,7 @@
+{
+  "append": {
+    "sources": ["append_check.c", "../shadow.c", "../../xp5-tree/tree.c", "../../../menu-row-order/menu_row_order.c"],
+    "includes": ["../include", "../../xp5-tree/include", "../../../menu-row-order/include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

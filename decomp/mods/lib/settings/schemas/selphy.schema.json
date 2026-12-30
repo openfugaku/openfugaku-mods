@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_selphy",
+  "x-output-basename": "selphy.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ssid": {"type": "string", "maxLength": 32, "default": ""},
+    "printer_ip": {"type": "string", "minLength": 1, "maxLength": 15, "default": "192.168.0.1"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "SD card presence from stock's device context",
+  "flags": "-Os",
+  "stock_package": "target"
+}

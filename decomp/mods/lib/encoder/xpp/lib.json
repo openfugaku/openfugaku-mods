@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro still JPEG encoding mechanisms.",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target"
+}

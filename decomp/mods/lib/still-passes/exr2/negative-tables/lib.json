@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "The C-41 inversion's tables, linked packed and unpacked into memory the caller owns.",
+  "flags": "-O2"
+}

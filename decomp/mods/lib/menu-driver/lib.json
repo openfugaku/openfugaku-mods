@@ -1,0 +1,16 @@
+{
+  "description": "Moves stock's menu to a page and row, sends it keys and reports arrival, for an app switching to stock; and switches stock's menu roots. include/x70_menu_driver.h.",
+  "aliases": {
+    "ui_menu_context": "g_00cbd3e0",
+    "record_dispatch_state": "g_015e4ebc",
+    "ui_big_state": "g_00c61390"
+  },
+  "target_libs": {
+    "x70-110": [],
+    "xe2-411": [],
+    "xe2s-111": []
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

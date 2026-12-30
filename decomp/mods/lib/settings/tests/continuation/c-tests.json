@@ -1,0 +1,12 @@
+{
+  "native_completion": {
+    "sources": ["../../settings.c", "../../camera/card.c", "../../camera/storage.c", "../../xpp/gate.c", "../../../critical-sections/critical.c", "../../../json/json.c", "../../../event/dispatch.c", "runtime_check.c"],
+    "includes": ["../../include", "../../camera/include", "../host/engine", "../host", "../../../critical-sections/include", "../../../cardio/include", "../../../cardio/xpp/include", "../../../cardio/pace/include", "../../../safe-files/include", "../../../json/include", "../../../event/include", "../../../event/host/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-Wno-misleading-indentation", "-DX70_SETTINGS_HOST", "-DA7_CARD_TARGET", "-DXPP_TARGET", "-include", "fm_event_host.h"]
+  },
+  "completion_adapters": {
+    "sources": ["adapters_check.c"],
+    "includes": ["../../../cardio/include", "../../../work/include", "../../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

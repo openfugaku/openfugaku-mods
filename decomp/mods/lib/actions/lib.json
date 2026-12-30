@@ -1,0 +1,20 @@
+{
+  "layer": "interface",
+  "description": "Read and apply actions shared by menus and physical control bindings.",
+  "declaration_tables": true,
+  "flags": "-std=gnu99 -Os",
+  "events": [
+    "FM_MenuChanged"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "weak_calls": {
+    "__fm_action_artwork_start": "the build's link script defines the section bound; the artwork table is compiled from the mods that declare it",
+    "__fm_action_artwork_end": "the build's link script defines the section bound; the artwork table is compiled from the mods that declare it"
+  }
+}

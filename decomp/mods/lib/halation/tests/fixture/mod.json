@@ -1,0 +1,6 @@
+{
+  "name": "halation-quality-reference",
+  "description": "Offline compiled pixel reference; no hooks, init, device calls or camera runner.",
+  "flags": "-O2",
+  "allow_raw": false
+}

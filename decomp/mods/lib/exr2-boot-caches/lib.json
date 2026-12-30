@@ -1,0 +1,8 @@
+{
+  "libs": [],
+  "description": "MPU and caches for EXR II boot programs that run before the stock loader enables them.",
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-std=gnu99 -O2"
+}

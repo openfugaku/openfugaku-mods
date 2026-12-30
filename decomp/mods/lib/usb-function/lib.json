@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_UsbFunction",
+  "description": "A USB device function of a mod's own on the camera's USB port, in place of stock's for one cable connection: its descriptors, its control requests and transfers on the bulk IN endpoint, and having the camera set up the kind of connection it can claim without changing the user's setting. The camera's USB controller, endpoints and enumeration stay stock's."
+}

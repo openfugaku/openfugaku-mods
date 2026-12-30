@@ -1,0 +1,8 @@
+{
+  "shared_storage": {
+    "sources": ["shared_check.c"],
+    "includes": [".."],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

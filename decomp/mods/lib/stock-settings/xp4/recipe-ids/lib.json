@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "The stock setting ids of a recipe's fields on an X-Processor 4 body: recipes_xp4_ids.generated.h, generated from the firmware's menu_setting_names fact and property_ids.json; header only.",
+  "public_generated": true
+}

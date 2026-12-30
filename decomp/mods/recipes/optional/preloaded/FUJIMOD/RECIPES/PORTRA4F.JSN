@@ -1,0 +1,35 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodak Portra 400 (X100F)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2018/05/30/my-fujifilm-x100f-kodak-portra-400-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "strong",
+    "size": "small"
+  },
+  "white_balance": {
+    "mode": "custom_1",
+    "shift_red": 2,
+    "shift_blue": -5
+  },
+  "highlight": -1,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 1,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: Grain size not given -> Small (X-Trans III grain); Custom white balance must be measured on the camera; NR -3 -> -2. Typical exposure compensation +1 to +1-1/3"
+}

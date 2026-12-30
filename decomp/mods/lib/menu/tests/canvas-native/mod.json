@@ -1,0 +1,4 @@
+{
+  "name": "canvas-native-fixture",
+  "libs": ["menu-shooting", "menu/tests/canvas-native/stock"]
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-S10: where the standard shooting display's battery and film simulation are, and the corners they move to, for stock-display/xpp/corners.",
+  "stock_package": "target"
+}

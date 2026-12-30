@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "instax SHARE messages, printer capabilities and the uncompressed square picture an SP-3 prints",
+  "prefix": "FM_InstaxShare",
+  "flags": "-std=gnu99 -ffreestanding -Os"
+}

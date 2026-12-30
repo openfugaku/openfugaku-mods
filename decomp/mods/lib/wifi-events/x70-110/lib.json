@@ -1,0 +1,6 @@
+{
+  "description": "X70 1.10 supplicant binding for wifi-events",
+  "aliases": {
+    "fm_wifi_supplicant_disassoc": "supplicant_events:wpa_supplicant_event_disassoc"
+  }
+}

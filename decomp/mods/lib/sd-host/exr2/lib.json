@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Polled SD0 controller with bounded early read and DMA transfer variants.",
+  "flags": "-std=gnu99 -O2"
+}

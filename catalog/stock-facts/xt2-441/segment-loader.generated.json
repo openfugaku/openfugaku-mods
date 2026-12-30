@@ -1,0 +1,45 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt2-441",
+ "source_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+ "stage2": {
+  "dat_offset": 131676,
+  "size": 65536,
+  "sha256": "b9f797c2816166bbbd9b25d2f51a62e718aa78706038ef9637c51a6628d9ede6",
+  "kernel_jump": {
+   "address": 380,
+   "word": 3785420803
+  },
+  "boot_source_flag": {
+   "address": 59768,
+   "value": 1
+  }
+ },
+ "ffsys": {
+  "dat_offset": 1132,
+  "size": 2048,
+  "sha256": "b1e52216d083b43b430b2abcb880ebf72ca055c0ff9623d23bc03bddcb539351"
+ },
+ "payload": {
+  "address": 135360,
+  "end": 262144
+ },
+ "early_units": [
+  0,
+  3,
+  4,
+  5
+ ],
+ "hooks": {
+  "unit6_loaded": {
+   "unit": 6,
+   "address": 13517736,
+   "word": 3904735728
+  },
+  "unit7_map": {
+   "unit": 7,
+   "address": 13594860,
+   "call": 13574400
+  }
+ }
+}

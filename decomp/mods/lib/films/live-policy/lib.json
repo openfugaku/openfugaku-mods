@@ -1,0 +1,8 @@
+{
+  "xpp": {"arm_fast_path": true},
+  "description": "Processor-independent registration and arbitration for live-image word policies",
+  "sources": [
+    "live_policy.c"
+  ],
+  "architectures": ["arm32", "aarch64"]
+}

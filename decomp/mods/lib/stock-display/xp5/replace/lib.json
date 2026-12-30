@@ -1,0 +1,23 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: a stock item that shows a value, replaced by a painter's boxes in every picture stock shows it with (the Classic Display exposure needle on its narrow and wide scales and off the scale, recognized by the body's located values), and the color of the display that item belongs to while stock draws it (needs the part update, which counts stock's display updates).",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_exposure_needle_kind",
+    "stock_exposure_needle_width",
+    "stock_exposure_needle_height",
+    "stock_exposure_needle_center",
+    "stock_exposure_needle_reach",
+    "stock_exposure_needle_wide_center",
+    "stock_exposure_needle_wide_reach",
+    "stock_exposure_needle_off_scale",
+    "stock_exposure_needle_position",
+    "stock_exposure_needle_deviation_base",
+    "stock_exposure_needle_deviation_offset",
+    "stock_classic_display_color"
+  ]
+}

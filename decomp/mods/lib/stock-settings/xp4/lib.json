@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 stock property application and publication.",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -mlong-calls",
+  "firmware_target_fields": {
+    "xs10-311": ["setp_property_limit"],
+    "xt30ii-204": ["setp_property_limit"],
+    "xt3-511": ["setp_property_limit", "dual_display_property"],
+    "xt4-212": ["setp_property_limit", "setp_menu_open_bit"]
+  },
+  "weak_calls": {
+    "rec_setparam": "a stock routine only the X-T3 has located; a body without it has no checked bindings, so no apply reaches the call",
+    "rec_setparam_blocked": "a stock routine only the X-T3 has located; a body without it has no checked bindings, so no apply reaches the call"
+  }
+}

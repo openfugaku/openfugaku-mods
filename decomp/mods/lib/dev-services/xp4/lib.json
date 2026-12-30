@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 provider of the developer mailbox service (X-T4 2.12): the boot-step and UI-loop hooks and the stock calls",
+  "stock_package": "xt4-212"
+}

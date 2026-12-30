@@ -1,0 +1,194 @@
+{
+  "vglib-queue": {
+    "sources": [
+      "vglib_queue_check.c"
+    ],
+    "includes": [
+      "include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "resolve-rectangles": {
+    "sources": [
+      "resolve_rectangles_check.c"
+    ],
+    "includes": [
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "renderer-retry": {
+    "sources": [
+      "renderer_retry_check.c"
+    ],
+    "includes": [
+      "include",
+      "../include",
+      "../../../include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include",
+      "../../xpp-gl-session/api/include",
+      "../../caches/include",
+      "../../spare-memory/include",
+      "../../memory/include",
+      "../../xpp-osd-publish/include",
+      "../../tasks/include",
+      "../../allocators/include",
+      "../../event/include",
+      "../../lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET"
+    ]
+  },
+  "evf-back-buffer": {
+    "sources": [
+      "renderer_retry_check.c"
+    ],
+    "includes": [
+      "include",
+      "../include",
+      "../../../include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include",
+      "../../xpp-gl-session/api/include",
+      "../../caches/include",
+      "../../spare-memory/include",
+      "../../memory/include",
+      "../../xpp-osd-publish/include",
+      "../../tasks/include",
+      "../../allocators/include",
+      "../../event/include",
+      "../../lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DXPP_GL_EVF_DOUBLE_BUFFER=1"
+    ]
+  },
+  "evf-software-opacity": {
+    "sources": [
+      "renderer_retry_check.c"
+    ],
+    "includes": [
+      "include",
+      "../include",
+      "../../../include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include",
+      "../../xpp-gl-session/api/include",
+      "../../caches/include",
+      "../../spare-memory/include",
+      "../../memory/include",
+      "../../xpp-osd-publish/include",
+      "../../tasks/include",
+      "../../allocators/include",
+      "../../event/include",
+      "../../lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DXPP_GL_EVF_DOUBLE_BUFFER=1",
+      "-DXPP_GL_HARDWARE_MENU_OPACITY=0"
+    ]
+  },
+  "window-policy": {
+    "sources": [
+      "window_policy_check.c"
+    ],
+    "includes": [
+      ".."
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "playback-cover": {
+    "sources": [
+      "playback_cover_check.c"
+    ],
+    "includes": [
+      ".."
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "cached-scanout": {
+    "sources": [
+      "scanout_check.c",
+      "../scanout/scanout.c"
+    ],
+    "includes": [
+      "include",
+      "../../caches/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "scanout_test_target.h"
+    ]
+  },
+  "xp4-presentation": {
+    "sources": [
+      "xp4_presentation_check.c"
+    ],
+    "includes": [
+      "include",
+      "../include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include",
+      "../../xpp-gl-session/api/include",
+      "../../xpp-osd-publish/include",
+      "../../tasks/include",
+      "../../allocators/include",
+      "../../memory/include",
+      "../../lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET"
+    ]
+  }
+}

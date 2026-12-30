@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "tests": ["tests/test_light_lanes.py"],
+  "description": "The light pass on four cores, on threads that live for the shot, with the plain pass behind it",
+  "flags": "-fno-tree-loop-distribute-patterns",
+  "stock_package": "target"
+}

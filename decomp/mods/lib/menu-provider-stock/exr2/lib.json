@@ -1,0 +1,13 @@
+{
+  "description": "EXR II stock rows as portable names (identity.c), generated from the body's stock occurrences.",
+  "sources": [
+    "identity.c"
+  ],
+  "libs": [
+    "stock-menu",
+    "menu-tree"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

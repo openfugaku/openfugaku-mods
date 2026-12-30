@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Baked glyphs as filled pages of lib/glyphs' cache, referenced in place: no rasterizer, no scratch and no page memory",
+  "prefix": "FM_BakedPages",
+  "flags": "-O2 -std=gnu99"
+}

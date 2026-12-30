@@ -1,0 +1,7 @@
+/* The host check's stand-in for the body's generated target header. */
+#ifndef SETTINGS_XP5_LOCATED_TARGET_GENERATED_H
+#define SETTINGS_XP5_LOCATED_TARGET_GENERATED_H
+#define SETTINGS_XP5_LOCATED_SETTINGS_IDLE_STATUSES_COUNT 1
+static const unsigned int SETTINGS_XP5_LOCATED_SETTINGS_IDLE_STATUSES[] = {4};
+#define SETTINGS_XP5_LOCATED_SETTINGS_WORKER_AT_START 1
+#endif

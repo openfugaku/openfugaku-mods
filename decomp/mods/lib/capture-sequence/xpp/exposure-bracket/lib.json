@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro: the exposures of stock's AE BKT, after the routine that plans a press's frames.",
+  "prefix": "FM_CaptureSequence",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -ffreestanding"
+}

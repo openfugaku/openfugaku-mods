@@ -1,0 +1,36 @@
+{
+  "film-effects-form-rows": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "film-effects-form-native-wording": {
+    "sources": [
+      "../../tests/form_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../include",
+      "../../../actions/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DXPP_MENU_IQ_PAGES",
+      "-DXPP_FILM_EFFECTS_NATIVE_WORDING"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "firmware": "gfx100rf-114",
+  "firmware_sha256": "414a5ddec3c858c24e0193f0a1c0e7720b95dc6f7d47422b60030c06a165db84",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "gfx100rf-114": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/gfx100rf-114/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/gfx100rf-114/symbols.generated.tsv"
+      }
+    }
+  }
+}

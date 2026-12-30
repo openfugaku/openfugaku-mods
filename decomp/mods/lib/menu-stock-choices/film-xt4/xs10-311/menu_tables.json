@@ -1,0 +1,84 @@
+{
+  "firmware": "xs10-311",
+  "property": "0x446",
+  "extra_rows": 14,
+  "extra_rows_note": "4 added films (lib/films/xt4 XT4_FILM_COUNT) + 10 card films (XT4_FILM_CARDS), keys 0x20 up (lib/films/three-film-choice FILM_BODY_FIRST); the X-S10's stock keys run 0..0x17",
+  "choice_codec": "film",
+  "choice_codec_note": "SETTINGS.JSN names a card film by its file number (card_201), as the X-T20's binding does (film/film.c): its picker key is its place among the files on the card",
+  "lists": {
+    "menu": {
+      "stem": "recmenu_fsim",
+      "headers": [
+        "recmenu_fsim_table",
+        "recmenu_fsim_alt_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "recmenu_fsim_acros_table",
+          "property": "0x447"
+        },
+        "0x7": {
+          "table": "recmenu_fsim_mono_table",
+          "property": "0x448"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": 1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image: header 0x153c7c0 (id 0x179) and the alternate header 0x153c7e0 (id 0xea), property 0x446 (UI_SETP_FILM_SIM, menu_setting_names), share rows 0x153bf28 (13 rows: keys 17 0 3 1 e d c f 10 11 12 7 5; key 0x12 ACROS child 0x153bde8 id 0x24a property 0x447, key 7 MONO child 0x153c488 id 0x24b property 0x448) and 0x30-byte records at 0x153bf98: the X-T4 2.12's rows with key 0x17 first. Key 0x17 is the last row of the property's setting-code table (setp_conv_tables slot 0x446, 0x14e4c44), which maps it to stored film 0xff; keys f, 10 and 11 map to stored 19, 18 and 20 as on the X-T4. Records, words 0..4: title 0x2d0 in every row; word 1 list badge ff000a41..; word 2 name (0xcba for key 0x17, 0x2f3.. after); word 3 description; word 4 picker icon ff00082d..: the X-T4's record pattern. Read by tests/test_menu_tables.py."
+    },
+    "fn": {
+      "stem": "fn_fsim",
+      "headers": [
+        "fn_fsim_table"
+      ],
+      "children": {
+        "0x12": {
+          "table": "fn_fsim_acros_table",
+          "property": "0x447"
+        },
+        "0x7": {
+          "table": "fn_fsim_mono_table",
+          "property": "0x448"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image: header 0x150f850 (id 0x15, parent 0), property 0x446, rows 0x150eef0 (the same 13 keys; key 0x12 child 0x150eed0 id 0xc7 property 0x447, key 7 child 0x150f450 id 0xc8 property 0x448), records 0x150ef60; words as the I.Q. picker except word 1 is zero in every row (the X-T4 2.12 Fn pattern)."
+    },
+    "quick": {
+      "stem": "quickmenu_fsim",
+      "headers": [
+        "quickmenu_fsim_table"
+      ],
+      "children": {},
+      "words": {
+        "text": -1,
+        "second": -1,
+        "icon": -1,
+        "tile": 4,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-S10 3.11 image: header 0x152a720 (id 0x94, parent 0x15279f0), property 0x446, rows 0x1529e78 (19 flat keys: 17 0 3 1 e d c f 10 11 13 15 14 16 8 a 9 b 5), records 0x1529f18. Word 0 is the title 0x7f4 in every row and word 4 a distinct icon ID ff000909.. per row, as in the X-T4 2.12's Q list."
+    }
+  },
+  "excluded": {},
+  "related_unlocated": {
+    "csave_fsim_table": "custom-setting editor: no X-S10 sibling row in firmware/x-s10/3.11/facts.json; the X-T3 binding excludes it",
+    "bkt_fsim1_table": "film bracket picker: no X-S10 sibling row; bracket lists are not bound on the X-T3 either",
+    "bkt_fsim2_table": "film bracket picker: no X-S10 sibling row",
+    "bkt_fsim3_table": "film bracket picker: no X-S10 sibling row"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "firmware_id": "xt10-131",
+  "firmware_sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+  "anchors": {
+    "shooting_film_simulation": {
+      "page": "shooting",
+      "key": "0x16"
+    },
+    "raw_film_simulation": {
+      "page": "raw_conversion",
+      "key": "2"
+    },
+    "highlight_tone": {
+      "page": "shooting",
+      "key": "0x1d"
+    },
+    "shadow_tone": {
+      "page": "shooting",
+      "key": "0x1e"
+    },
+    "noise_reduction": {
+      "page": "shooting",
+      "key": "0x20"
+    },
+    "raw_sharpness": {
+      "page": "raw_conversion",
+      "key": "6"
+    },
+    "dynamic_range": {
+      "page": "shooting",
+      "key": "0x18"
+    },
+    "image_size": {
+      "page": "shooting",
+      "key": "0x3b"
+    },
+    "image_quality": {
+      "page": "shooting",
+      "key": "0x3d"
+    }
+  }
+}

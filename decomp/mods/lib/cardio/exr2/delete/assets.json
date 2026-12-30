@@ -1,0 +1,9 @@
+{
+  "prefix": "cardio_delete",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

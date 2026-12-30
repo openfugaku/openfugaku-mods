@@ -1,0 +1,266 @@
+{
+  "x70-110": {
+    "runtime": 22103456,
+    "anchor": 22111640,
+    "layout": {
+      "cursor_offset": 4924,
+      "count_offset": 4925,
+      "primary_samples_offset": 4788,
+      "primary_average_offset": 2540
+    },
+    "retained_relative": 5328,
+    "count_read_relative": 1676,
+    "bodies": {
+      "history": {
+        "firmware": "x70-110",
+        "unit": "main",
+        "address": 19562768,
+        "ranges": [
+          [
+            19562768,
+            19565220
+          ],
+          [
+            19565244,
+            19568812
+          ],
+          [
+            19568832,
+            19569412
+          ],
+          [
+            19569432,
+            19571356
+          ]
+        ],
+        "sha256": "f66a29865e343b2064cfde640d30b9cf4985f834b905812bfffddedfb1781f1b",
+        "span_sha256": "2b66d932d95b28c2487f6b2e5d78f1bc5e03eea74ed89a21bb0d8c8d6cf383cf"
+      },
+      "calculate": {
+        "firmware": "x70-110",
+        "unit": "main",
+        "address": 19596760,
+        "ranges": [
+          [
+            19596760,
+            19600400
+          ],
+          [
+            19600420,
+            19600972
+          ],
+          [
+            19600992,
+            19602708
+          ],
+          [
+            19602748,
+            19611224
+          ]
+        ],
+        "sha256": "dfb79881dfae6cfc0d1168a15d263c15137f156e90a6a7a96ef1f26a94b4ab12",
+        "span_sha256": "928d22143588ee9431297794d55de76a83d3e3aac85f671e170c28172c0f864e"
+      }
+    },
+    "average_origin": "literal-plus12",
+    "averaging_stop_relative": 1912
+  },
+  "xe2-411": {
+    "runtime": 22238728,
+    "anchor": 22246912,
+    "layout": {
+      "cursor_offset": 4908,
+      "count_offset": 4909,
+      "primary_samples_offset": 4776,
+      "primary_average_offset": 2528
+    },
+    "retained_relative": 5416,
+    "count_read_relative": 1672,
+    "bodies": {
+      "history": {
+        "firmware": "xe2-411",
+        "unit": "main",
+        "address": 19681744,
+        "ranges": [
+          [
+            19681744,
+            19684196
+          ],
+          [
+            19684220,
+            19687876
+          ],
+          [
+            19687896,
+            19688476
+          ],
+          [
+            19688496,
+            19690380
+          ]
+        ],
+        "sha256": "8a67227fc027cf404de8e6a895dd349d508b987d488fe9a2737315090226d147",
+        "span_sha256": "641b25fad419b570a2ecabe12f113da1ea589069f066a8238c14afc18388caab"
+      },
+      "calculate": {
+        "firmware": "xe2-411",
+        "unit": "main",
+        "address": 19715708,
+        "ranges": [
+          [
+            19715708,
+            19719328
+          ],
+          [
+            19719348,
+            19719900
+          ],
+          [
+            19719920,
+            19725176
+          ],
+          [
+            19725212,
+            19730132
+          ]
+        ],
+        "sha256": "cbc94792c9b5f3737192f51a6043053628e4b6a29415fcf21217bee56df0e0de",
+        "span_sha256": "ae246c07fd4dfb48f5ceb14b6f2d0d6ad172eefa030cc0af4bdaf71ba16547cc"
+      }
+    },
+    "average_origin": "runtime-plusoffset",
+    "averaging_stop_relative": 1920
+  },
+  "xe2s-111": {
+    "runtime": 22299624,
+    "anchor": 22307808,
+    "layout": {
+      "cursor_offset": 4908,
+      "count_offset": 4909,
+      "primary_samples_offset": 4776,
+      "primary_average_offset": 2528
+    },
+    "retained_relative": 5416,
+    "count_read_relative": 1672,
+    "bodies": {
+      "history": {
+        "firmware": "xe2s-111",
+        "unit": "main",
+        "address": 19742636,
+        "ranges": [
+          [
+            19742636,
+            19745088
+          ],
+          [
+            19745112,
+            19748768
+          ],
+          [
+            19748788,
+            19749368
+          ],
+          [
+            19749388,
+            19751272
+          ]
+        ],
+        "sha256": "731c9914678922d7e5c1fb74515d69b0a1f0720eebc7935249f5512bf3b93839",
+        "span_sha256": "bb95cc78684a93ef4bdb9601ad06fb77cb0322f446af1f7fb8c8e64650c440bf"
+      },
+      "calculate": {
+        "firmware": "xe2s-111",
+        "unit": "main",
+        "address": 19776600,
+        "ranges": [
+          [
+            19776600,
+            19780220
+          ],
+          [
+            19780240,
+            19780792
+          ],
+          [
+            19780812,
+            19786068
+          ],
+          [
+            19786104,
+            19791024
+          ]
+        ],
+        "sha256": "a9583de99e1e6c62e09e61ce8e4aee1049445ffbf7e8f3324aec3d0bb40a6de3",
+        "span_sha256": "f04305955e764d292974b374865ac69c13a32f94d2dfb9f0e599ce69f5108da7"
+      }
+    },
+    "average_origin": "runtime-plusoffset",
+    "averaging_stop_relative": 1920
+  },
+  "xt10-131": {
+    "runtime": 22280936,
+    "anchor": 22289120,
+    "layout": {
+      "cursor_offset": 4908,
+      "count_offset": 4909,
+      "primary_samples_offset": 4776,
+      "primary_average_offset": 2528
+    },
+    "retained_relative": 5416,
+    "count_read_relative": 1672,
+    "bodies": {
+      "history": {
+        "firmware": "xt10-131",
+        "unit": "main",
+        "address": 19727864,
+        "ranges": [
+          [
+            19727864,
+            19730316
+          ],
+          [
+            19730340,
+            19733996
+          ],
+          [
+            19734016,
+            19734596
+          ],
+          [
+            19734616,
+            19736500
+          ]
+        ],
+        "sha256": "7ecdadfdcfa2f96adb507ea18e874f852207814b9dc4f615d8fe12ece1869d79",
+        "span_sha256": "de93901002be58610d609daf6d0fe5e1ac26374dbb081eac1a905f08d895769e"
+      },
+      "calculate": {
+        "firmware": "xt10-131",
+        "unit": "main",
+        "address": 19761828,
+        "ranges": [
+          [
+            19761828,
+            19765448
+          ],
+          [
+            19765468,
+            19766020
+          ],
+          [
+            19766040,
+            19771296
+          ],
+          [
+            19771332,
+            19776252
+          ]
+        ],
+        "sha256": "dbc25f1d9263c4f4d0eb79aefe455e9c0c3d3f004639a4a09b0f3d50daeae64f",
+        "span_sha256": "2f3bf0588ba29f55a83c4ca2dbbebb47ff730f2567fd9c93601ef0af898d64e2"
+      }
+    },
+    "average_origin": "runtime-plusoffset",
+    "averaging_stop_relative": 1920
+  }
+}

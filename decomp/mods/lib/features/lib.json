@@ -1,0 +1,42 @@
+{
+  "description": "HIDE FEATURES: the persisted set of hidden mod features (mods.hidden), its defaults from the build's profile, and the SHOW/HIDE page under SHOOTING MENU > FUJIMOD (SET UP > HIDE FEATURES on X-Processor 4 bodies)",
+  "architectures": ["arm32", "aarch64"],
+  "sources": ["arch/arm32/features.c"],
+  "architecture_flags": {"aarch64": "-mgeneral-regs-only"},
+  "libs": [
+    "event",
+    "menu",
+    "settings",
+    "visibility"
+  ],
+  "events": [
+    "FM_FeaturesChanged"
+  ],
+  "xpp": {
+    "sources": [
+      "arch/arm32/features.c"
+    ],
+    "assets": false,
+    "libs": [
+      "event",
+      "menu",
+      "settings",
+      "visibility",
+      "menu-save-data"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "arch/arm32/features.c"
+    ],
+    "assets": false,
+    "libs": [
+      "event",
+      "menu",
+      "settings",
+      "visibility",
+      "menu-save-data",
+      "menu-setup"
+    ]
+  }
+}

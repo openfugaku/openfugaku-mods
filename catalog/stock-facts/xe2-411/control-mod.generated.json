@@ -1,0 +1,309 @@
+{
+ "format_version": 2,
+ "firmware_id": "xe2-411",
+ "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+ "controls": [
+  {
+   "id": "ae_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 36,
+   "name": "KEY_AE_LOCK",
+   "record": "0xb84718"
+  },
+  {
+   "id": "af_lock_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 48,
+   "name": "KEY_AF_LOCK",
+   "record": "0xb84750"
+  },
+  {
+   "id": "disp_back_button",
+   "kind": "button",
+   "bindable": false,
+   "key": 9,
+   "name": "KEY_DISP_BACK",
+   "record": "0xb84734"
+  },
+  {
+   "id": "drive_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 38,
+   "name": "KEY_ISO",
+   "record": "0xb8476c"
+  },
+  {
+   "id": "fn7_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 39,
+   "name": "KEY_FUNCTION",
+   "record": "0xb84884"
+  },
+  {
+   "id": "menu_ok_button",
+   "kind": "button",
+   "bindable": false,
+   "key": 1,
+   "name": "KEY_OK",
+   "record": "0xb846fc"
+  },
+  {
+   "id": "playback_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 11,
+   "name": "KEY_PLAY",
+   "record": "0xb847a4"
+  },
+  {
+   "id": "quick_menu_button",
+   "kind": "button",
+   "bindable": true,
+   "key": 49,
+   "name": "KEY_Q",
+   "record": "0xb847c0"
+  },
+  {
+   "id": "exposure_compensation_dial",
+   "kind": "position",
+   "bindable": true,
+   "flag_group": {
+    "symbol": "ui_flag_group_4",
+    "address": "0x1388d94"
+   },
+   "notches": [
+    {
+     "key": 815,
+     "name": "KEY_EXP_DIAL_P2",
+     "record": "0xb84d00"
+    },
+    {
+     "key": 816,
+     "name": "KEY_EXP_DIAL_P5_3",
+     "record": "0xb84ce4"
+    },
+    {
+     "key": 817,
+     "name": "KEY_EXP_DIAL_P4_3",
+     "record": "0xb84cc8"
+    },
+    {
+     "key": 818,
+     "name": "KEY_EXP_DIAL_P1",
+     "record": "0xb84cac"
+    },
+    {
+     "key": 819,
+     "name": "KEY_EXP_DIAL_P2_3",
+     "record": "0xb84c90"
+    },
+    {
+     "key": 820,
+     "name": "KEY_EXP_DIAL_P1_3",
+     "record": "0xb84c74"
+    },
+    {
+     "key": 821,
+     "name": "KEY_EXP_DIAL_0",
+     "record": "0xb84c58"
+    },
+    {
+     "key": 822,
+     "name": "KEY_EXP_DIAL_M1_3",
+     "record": "0xb84c3c"
+    },
+    {
+     "key": 823,
+     "name": "KEY_EXP_DIAL_M2_3",
+     "record": "0xb84c20"
+    },
+    {
+     "key": 824,
+     "name": "KEY_EXP_DIAL_M1",
+     "record": "0xb84c04"
+    },
+    {
+     "key": 825,
+     "name": "KEY_EXP_DIAL_M4_3",
+     "record": "0xb84be8"
+    },
+    {
+     "key": 826,
+     "name": "KEY_EXP_DIAL_M5_3",
+     "record": "0xb84bcc"
+    },
+    {
+     "key": 827,
+     "name": "KEY_EXP_DIAL_M2",
+     "record": "0xb84bb0"
+    }
+   ]
+  },
+  {
+   "id": "focus_mode_selector",
+   "kind": "position",
+   "bindable": true,
+   "flag_group": {
+    "symbol": "ui_flag_group_0",
+    "address": "0x1388cf8"
+   },
+   "notches": [
+    {
+     "key": 30,
+     "name": "KEY_FOCUS_AF",
+     "record": "0xb84814"
+    },
+    {
+     "key": 31,
+     "name": "KEY_FOCUS_CAF",
+     "record": "0xb84830"
+    },
+    {
+     "key": 32,
+     "name": "KEY_FOCUS_MF",
+     "record": "0xb847f8"
+    }
+   ]
+  },
+  {
+   "id": "power_switch",
+   "kind": "position",
+   "bindable": false,
+   "flag_group": {
+    "symbol": "ui_flag_group_2",
+    "address": "0x1388d18"
+   },
+   "notches": [
+    {
+     "key": 6,
+     "name": "KEY_POWER",
+     "record": "0xb8484c"
+    }
+   ]
+  },
+  {
+   "id": "shutter_speed_dial",
+   "kind": "position",
+   "bindable": true,
+   "flag_group": {
+    "symbol": "ui_numeric_flag_group_a",
+    "address": "0xac66d8"
+   },
+   "notches": [
+    {
+     "key": 795,
+     "name": "KEY_SHUTTER_DIAL_A",
+     "record": "0xb84b40",
+     "value": 0
+    },
+    {
+     "key": 796,
+     "name": "KEY_SHUTTER_DIAL_1_4000",
+     "record": "0xb84b24",
+     "value": 400000
+    },
+    {
+     "key": 797,
+     "name": "KEY_SHUTTER_DIAL_1_2000",
+     "record": "0xb84b08",
+     "value": 200000
+    },
+    {
+     "key": 798,
+     "name": "KEY_SHUTTER_DIAL_1_1000",
+     "record": "0xb84aec",
+     "value": 100000
+    },
+    {
+     "key": 799,
+     "name": "KEY_SHUTTER_DIAL_1_500",
+     "record": "0xb84ad0",
+     "value": 50000
+    },
+    {
+     "key": 800,
+     "name": "KEY_SHUTTER_DIAL_1_250",
+     "record": "0xb84ab4",
+     "value": 25000
+    },
+    {
+     "key": 801,
+     "name": "KEY_SHUTTER_DIAL_1_180",
+     "record": "0xb84a98",
+     "value": 18000
+    },
+    {
+     "key": 802,
+     "name": "KEY_SHUTTER_DIAL_1_125",
+     "record": "0xb84a7c",
+     "value": 12500
+    },
+    {
+     "key": 803,
+     "name": "KEY_SHUTTER_DIAL_1_60",
+     "record": "0xb84a60",
+     "value": 6000
+    },
+    {
+     "key": 804,
+     "name": "KEY_SHUTTER_DIAL_1_30",
+     "record": "0xb84a44",
+     "value": 3000
+    },
+    {
+     "key": 805,
+     "name": "KEY_SHUTTER_DIAL_1_15",
+     "record": "0xb84a28",
+     "value": 1500
+    },
+    {
+     "key": 806,
+     "name": "KEY_SHUTTER_DIAL_1_8",
+     "record": "0xb84a0c",
+     "value": 800
+    },
+    {
+     "key": 807,
+     "name": "KEY_SHUTTER_DIAL_1_4",
+     "record": "0xb849f0",
+     "value": 400
+    },
+    {
+     "key": 810,
+     "name": "KEY_SHUTTER_DIAL_T",
+     "record": "0xb849d4",
+     "value": 4294967096
+    },
+    {
+     "key": 811,
+     "name": "KEY_SHUTTER_DIAL_B",
+     "record": "0xb849b8",
+     "value": 4294967295
+    }
+   ]
+  },
+  {
+   "id": "command_dial",
+   "kind": "turning",
+   "bindable": true,
+   "decrease": {
+    "key": 43,
+    "name": "KEY_CMDL_LEFT"
+   },
+   "increase": {
+    "key": 44,
+    "name": "KEY_CMDL_RIGHT"
+   },
+   "push": {
+    "key": 42,
+    "name": "KEY_CMDL_PUSH",
+    "record": "0xb848a0"
+   }
+  }
+ ],
+ "assignment_settings": []
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Canvas text styles for lib/menu/canvas on X-T10 1.31, whose film-picker packet table differs from the X70's only in resource ids; styles.c gives the packets canvas_text.c reads, from the X-T10 table's own bytes. X100T 1.11 shares it: its ov48_draw_status_panel (0x01c1cab8) builds the same packets on the stack, differing only in the title resource id, which canvas_text.c does not read.",
+  "sources": [
+    "styles.c"
+  ],
+  "libs": [
+    "menu"
+  ],
+  "allow_raw": true
+}

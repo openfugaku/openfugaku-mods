@@ -1,0 +1,125 @@
+{
+  "description": "XPP OSD frame staging, sequence handoff and output composition: XPP VGLIB output hook and XP4 stock-present screen-overlay painter",
+  "sources": [
+    "publish.c",
+    "output_handoff.c",
+    "vglib_output_hook.c"
+  ],
+  "libs": [
+    "event"
+  ],
+  "events": [
+    "FM_XppOSDOutput",
+    "FM_ModPageChanged",
+    "FM_XppOSDLayoutChanging"
+  ],
+  "xp4": {
+    "sources": [
+      "xp4/publish.c",
+      "xp4/recheck.c",
+      "xp4/stretch.c",
+      "output_handoff.c",
+      "xp4/output_hook_common.c",
+      "xp4/vg_skip_common.c"
+    ],
+    "libs": [
+      "osd-image",
+      "xpp-cache-va",
+      "menu/screen-overlays",
+      "event",
+      "mod-pages",
+      "lifetime"
+    ],
+    "target_sources": {
+      "xt3-511": [
+        "xp4/output_hook.c",
+        "xp4/vg_skip.c",
+        "xp4/scanout_pixmap.c"
+      ],
+      "xt4-212": [
+        "xp4/output_hook_xt4_212.c",
+        "xp4/vg_skip_xt4_212.c",
+        "xp4/scanout_xt4_212.c",
+        "xp4/frame_window_xt4_212.c"
+      ],
+      "xt30-201": [
+        "xp4/output_hook_xt30_201.c",
+        "xp4/vg_skip_xt30_201.c",
+        "xp4/scanout_pixmap.c"
+      ],
+      "xe4-201": [
+        "xp4/scanout_pixmap.c"
+      ],
+      "xs10-311": [
+        "xp4/output_hook_sites.c",
+        "xp4/vg_skip_sites.c",
+        "xp4/scanout_pixmap.c"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xt4-212": {
+      "libs": [
+        "osd-image",
+        "xpp-cache-va",
+        "menu/screen-overlays",
+        "event",
+        "mod-pages",
+        "lifetime",
+        "libc"
+      ]
+    }
+  },
+  "target_libs": {
+    "xt20-211": [
+      "spare-memory"
+    ],
+    "xt2-441": [
+      "spare-memory"
+    ],
+    "xt3-511": [
+      "xpp-gl-session/xt3-511"
+    ],
+    "xt4-212": [
+      "xpp-gl-session/xt4-212"
+    ],
+    "xt30-201": [
+      "xpp-gl-session/xt3-511"
+    ],
+    "xe3-132": [
+      "spare-memory"
+    ],
+    "xs10-311": [
+      "xpp-gl-session/xt3-511"
+    ]
+  },
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "xt3-511",
+    "xt4-212",
+    "xt30-201",
+    "xs10-311",
+    "xe3-132"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-O2 -std=gnu99",
+  "xpp": {
+    "libs": [
+      "spare-memory",
+      "event"
+    ]
+  },
+  "firmware_target_fields": {
+    "xt20-211": [
+      "playback_screen_first",
+      "playback_screen_last"
+    ],
+    "xe3-132": [
+      "playback_screen_first",
+      "playback_screen_last"
+    ]
+  }
+}

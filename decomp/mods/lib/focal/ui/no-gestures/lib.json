@@ -1,0 +1,11 @@
+{
+  "description": "Bodies without a touch panel: no recognizers and no touch objects",
+  "flags": "-Os -fomit-frame-pointer -std=gnu99 -Wno-missing-braces",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  }
+}

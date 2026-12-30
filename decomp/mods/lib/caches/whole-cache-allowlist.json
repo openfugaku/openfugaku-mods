@@ -1,0 +1,85 @@
+{
+  "description": "Every call site in decomp/mods of a whole-cache routine: a stock walk, or a FM_Caches_transfer/FM_Caches_claim with FM_CACHES_MAY_WALK (the provider's bulk routine at its bulk size). Only sources built solely for X-Processor Pro or X-Processor 4 may have one, each with its justification; tests/test_whole_cache_allowlist.py refuses any other (README \"Whole-cache walks\"). EXR II has no whole-cache operation.",
+  "sites": [
+    {
+      "path": "decomp/mods/lib/picture-shape/xpp/stretched-still/stretched_still.c",
+      "function": "stretch_encoder_input",
+      "calls": [
+        "FM_Caches_transferEnclosing"
+      ],
+      "reason": "X-Processor Pro, the encoder input at the 2 MiB bulk size: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/gyrolog/xp4/gyrolog.c",
+      "function": "chunk_flush",
+      "calls": [
+        "xpp_dcache_clean_invalidate_both"
+      ],
+      "reason": "X-Processor 4, a gyro chunk before the SD card write: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/lib/dsp-jobs/xp4/provider.c",
+      "function": "xp4_hw_caches_clean_invalidate_both",
+      "calls": [
+        "xpp_dcache_clean_invalidate_both"
+      ],
+      "reason": "X-Processor 4, stock DSP submit's own step: every stock DSP job makes this both-core clean+invalidate (xpp_dcache_clean_invalidate_both) before go, on any core; the job's program and mailbox reach the DSP only after it."
+    },
+    {
+      "path": "decomp/mods/lib/raw-conversion-samples/xpp/samples.c",
+      "function": "syncBuffer",
+      "calls": [
+        "FM_Caches_transferEnclosing"
+      ],
+      "reason": "X-Processor Pro, a RAW CONVERSION's input samples and its output buffer, about 50 MB each, between SD card DMA, the merge task and the still engines: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/lib/still-passes/xpp/leased/chain.c",
+      "function": "maintain",
+      "calls": [
+        "FM_Caches_transferEnclosing"
+      ],
+      "reason": "X-Processor Pro still chain strips in leased memory at the 2 MiB bulk size: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/lib/still-passes/xpp/held/chain.c",
+      "function": "maintain",
+      "calls": [
+        "FM_Caches_transferEnclosing"
+      ],
+      "reason": "Still chain strips in held memory at the 2 MiB bulk size: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/lib/capture-sequence/xpp/burst-average/arch/arm32/place.c",
+      "function": "FM_BurstAverage_placeReference",
+      "calls": [
+        "xpp_dcache_clean_invalidate_both"
+      ],
+      "reason": "X-Processor Pro, a whole developed frame the CPU reads and writes between two of stock's still engines: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/lib/capture-sequence/xpp/burst-average/arch/arm32/place.c",
+      "function": "FM_BurstAverage_place",
+      "calls": [
+        "xpp_dcache_clean_invalidate_both"
+      ],
+      "reason": "X-Processor Pro, a whole developed frame the CPU reads and writes between two of stock's still engines: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    },
+    {
+      "path": "decomp/mods/quick-start/xpp/deep_doze.c",
+      "function": "sleep_once",
+      "calls": [
+        "far_cpu_dcache_clean_invalidate_all"
+      ],
+      "reason": "X-Processor Pro deep sleep entry, a quiescent phase: stock's own whole-cache routine before the power state, as stock does."
+    },
+    {
+      "path": "decomp/mods/raw-halation/xt3-511/raw_halation_xt3.c",
+      "function": "raw_halo_before_recc",
+      "calls": [
+        "xpp_dcache_clean_invalidate_both"
+      ],
+      "reason": "X-T3 (X-Processor 4), the sensor and IIFP DMA samples before Pass 1 and the written raster after it: stock's both-core clean+invalidate (xpp_dcache_clean_invalidate_both), the body's only coherent bulk routine; it maintains both cores' caches, as stock's own bulk transfers do."
+    }
+  ]
+}

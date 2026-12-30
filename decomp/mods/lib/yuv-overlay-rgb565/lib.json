@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "BT.601 full-range YUYV video and straight-alpha ABGR overlay composition into RGB565 pixels",
+  "flags": "-std=gnu99 -O2 -fno-strict-aliasing",
+  "architectures": ["arm32", "aarch64"]
+}

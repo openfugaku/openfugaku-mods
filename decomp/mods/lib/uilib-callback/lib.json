@@ -1,0 +1,31 @@
+{
+  "description": "Bounded callbacks through the stock UILIB event dispatcher",
+  "sources": [
+    "arch/arm32/post.c"
+  ],
+  "target_sources": {
+    "xe5-112": [
+      "xp5/post.c",
+      "xe5-112/dispatch.c"
+    ],
+    "xh2s-730": [
+      "xp5/post.c",
+      "xh2s-730/dispatch.c"
+    ]
+  },
+  "xpp": {
+    "sources": [
+      "xpp/post.c"
+    ],
+    "target_fields": [
+      "uilib_queue",
+      "uilib_noop_event",
+      "uilib_command",
+      "uilib_source"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

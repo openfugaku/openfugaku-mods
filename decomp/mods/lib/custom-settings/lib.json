@@ -1,0 +1,53 @@
+{
+  "description": "Settings a mod owns that CUSTOM SETTINGS carries: the owners' registry, the SETTING CONTROL choice for each (the setting_control section of FUJIMOD/SETTINGS.JSN) and capture, apply, compare and preview restore over all of them.",
+  "sources": [
+    "custom_setting.c"
+  ],
+  "libs": [
+    "event",
+    "settings",
+    "libc"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "soc_libs": {
+    "exr2": [
+      "custom-settings/exr2"
+    ],
+    "exrpro": [
+      "custom-settings/exrpro"
+    ],
+    "xp4": [
+      "custom-settings/xp4"
+    ],
+    "xp5": [
+      "custom-settings/xp5"
+    ],
+    "xpp": [
+      "custom-settings/xpp"
+    ]
+  },
+  "xpp": {
+    "libs": [
+      "event",
+      "settings",
+      "libc",
+      "custom-settings/xpp"
+    ]
+  },
+  "xp4": {
+    "sources": [
+      "custom_setting.c",
+      "carry.c"
+    ],
+    "libs": [
+      "event",
+      "settings",
+      "libc",
+      "custom-settings/xp4",
+      "custom-setting-extras"
+    ]
+  }
+}

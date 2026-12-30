@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: flat boxes anywhere on the display stock is drawing, as records sent through the filter chain.",
+  "prefix": "FM_StockDisplay",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

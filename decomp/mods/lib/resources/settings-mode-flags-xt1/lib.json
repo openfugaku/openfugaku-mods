@@ -1,0 +1,9 @@
+{
+  "description": "X-T1 5.52 registered mod IDs bypass stock mode-flag mutation.",
+  "libs": ["resources"],
+  "architectures": ["arm32"],
+  "symbols": [
+    "ui_setting_mode_flag_set",
+    "ui_setting_mode_flag_clear"
+  ]
+}

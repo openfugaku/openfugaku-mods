@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_dev_tools",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "build_overlay": {
+      "type": "boolean",
+      "default": false
+    },
+    "overlay_rendering": {
+      "type": "string",
+      "enum": [
+        "compositor",
+        "copy",
+        "off"
+      ],
+      "default": "copy"
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-T4 2.12: sends the camera state once as with a menu open and once as with it closed",
+  "stock_package": "xt4-212",
+  "events": [
+    "FM_MovieRestartNeeded"
+  ]
+}

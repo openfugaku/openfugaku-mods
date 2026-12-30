@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_recipe_editor",
+  "x-output-basename": "recipe_editor.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "divider": {"type": "boolean", "default": false},
+    "separators": {"type": "boolean", "default": false},
+    "rounded": {"type": "boolean", "default": true},
+    "uppercase": {"type": "boolean", "default": false},
+    "material": {"type": "string", "enum": ["glass", "high-contrast", "fujimod"], "default": "glass"},
+    "glass_effects": {"type": "boolean", "default": true},
+    "glass_opacity": {"type": "integer", "minimum": 0, "maximum": 100, "default": 35},
+    "glass_contrast": {"type": "integer", "minimum": 0, "maximum": 150, "default": 60},
+    "glass_lightness": {"type": "integer", "minimum": 0, "maximum": 100, "default": 50}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

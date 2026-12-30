@@ -1,0 +1,8 @@
+{
+  "name": "highlight-meter",
+  "layer": "feature",
+  "description": "HIGHLIGHT photometry: exposure for the bright areas of the frame",
+  "feature": {
+    "key": 150
+  }
+}

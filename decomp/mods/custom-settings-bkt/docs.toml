@@ -1,0 +1,24 @@
+manual_page = 'custom-settings-bkt'
+
+[[feature]]
+id = 'custom_settings_bkt'
+name = 'CUSTOM SETTINGS BKT'
+group = 'photography'
+order = 16
+icon = 'recipes'
+path = ['DRIVE']
+where = 'custom_settings_bkt_drive_item'
+summary = 'For each shutter release, create up to 3 JPEGs with different CUSTOM SETTINGS recipes.'
+
+[[card]]
+menu = 'custom_settings_bkt_item'
+summary = 'Choose up to five custom settings to bracket. Shown in the CUSTOM SETTINGS BKT drive mode.'
+
+[[hide]]
+menu = 'custom_settings_bkt_select'
+
+[[hide]]
+menu = 'custom_settings_bkt_page'
+
+[[hide]]
+menu = 'custom_settings_bkt_drive_item'

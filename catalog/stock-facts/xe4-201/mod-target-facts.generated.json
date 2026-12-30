@@ -1,0 +1,622 @@
+{
+ "format_version": 2,
+ "firmware_id": "xe4-201",
+ "firmware_sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+ "facts": {
+  "mod_symbols": {
+   "value": {
+    "symbols": {
+     "__aeabi_uldivmod": {
+      "address": 372520,
+      "unit": "kernel",
+      "reference_address": 12416560,
+      "kind": "function",
+      "grade": "same-code"
+     },
+     "software_timer_cancel": {
+      "address": 19320752,
+      "unit": "main",
+      "reference_address": 9688756,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "software_timer_start": {
+      "address": 19320128,
+      "unit": "main",
+      "reference_address": 9688252,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "dispatch_get_milliseconds": {
+      "address": 19437504,
+      "unit": "main",
+      "reference_address": 10237316,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "kernel_task_blocks": {
+      "address": 415684,
+      "unit": "kernel",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 415588,
+      "locator": "xp4_kernel_names",
+      "reference_unit": "kernel"
+     },
+     "nor_flash_ready": {
+      "address": 24189468,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 22390428,
+      "locator": "xp4_nor_flash"
+     },
+     "nor_flash_sector_size": {
+      "address": 24189488,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 22390448,
+      "locator": "xp4_nor_flash"
+     },
+     "nor_flash_read": {
+      "address": 18645128,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 17258096,
+      "locator": "xp4_sibling_symbols"
+     },
+     "nor_flash_write": {
+      "address": 18643408,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 17256376,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_display_off_policy": {
+      "address": 32552544,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30091388,
+      "locator": "xp4_sibling_symbols"
+     },
+     "menu_setparam": {
+      "address": 33109360,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30597416,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_exe_record": {
+      "address": 18106652,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 16752736,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_setp_publish_after_apply": {
+      "address": 33143880,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30625896,
+      "locator": "xp4_sibling_symbols"
+     },
+     "dispatch_current_task": {
+      "address": 19433012,
+      "unit": "main",
+      "reference_address": 10230240,
+      "kind": "function",
+      "grade": "call-site"
+     },
+     "storage_send_request_packet": {
+      "address": 14887032,
+      "unit": "main",
+      "kind": "function",
+      "grade": "weak",
+      "reference_address": 10070304,
+      "locator": "xp4_media_rows",
+      "other_ranges": [
+       [
+        "0xe32878",
+        "0xe328c8"
+       ]
+      ],
+      "other_sha256": "78438790bc8e64f318bae5cbd7f8d501c8445669eaeee4eb9c895f83f6b87ee5"
+     },
+     "storage_media_queue": {
+      "address": 15216005,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 14189786,
+      "locator": "xp4_media_rows"
+     },
+     "storage_context_slot": {
+      "address": 15216000,
+      "unit": "main",
+      "kind": "data",
+      "grade": "reference-verified",
+      "reference_address": 12943100,
+      "locator": "xp4_media_rows"
+     },
+     "storage_media_ready": {
+      "address": 14880496,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 13846924,
+      "locator": "xp4_media_rows",
+      "other_ranges": [
+       [
+        "0xe30ef0",
+        "0xe30f50"
+       ]
+      ],
+      "other_sha256": "e3c83471bcab0a2267ab707105ec78ee9a3326aa83f35c7d12e8da7c0997980e"
+     },
+     "touch_panel_dispatch_record": {
+      "address": 19043536,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_unit": "main",
+      "reference_address": 17668576,
+      "locator": "xp4_sibling_symbols"
+     },
+     "avail_is_allowed": {
+      "address": 18099812,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 16745728,
+      "locator": "xp4_sibling_symbols"
+     },
+     "flash_unit_record": {
+      "address": 27534800,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 25264620,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_allocation_override": {
+      "address": 28851300,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531452,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_cpu_base": {
+      "address": 28851260,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531412,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_extents": {
+      "address": 28851280,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531432,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_free_allocations": {
+      "address": 28851232,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531384,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_free_extents": {
+      "address": 28851244,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531396,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_pool_allocate_raw": {
+      "address": 20729508,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 19357752,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_pool_base": {
+      "address": 28851256,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531408,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_pool_bytes": {
+      "address": 28851268,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 26531420,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_pool_release": {
+      "address": 20730508,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 19358752,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_semaphore_give": {
+      "address": 19435044,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 18041324,
+      "locator": "xp4_sibling_symbols"
+     },
+     "graphics_semaphore_take": {
+      "address": 19434964,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 18041244,
+      "locator": "xp4_sibling_symbols"
+     },
+     "menu_row_child_by_key": {
+      "address": 31018484,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 28696052,
+      "locator": "xp4_sibling_symbols"
+     },
+     "menu_row_resource": {
+      "address": 31018744,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 28696312,
+      "locator": "xp4_sibling_symbols"
+     },
+     "menu_value_resource": {
+      "address": 31018868,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 28696436,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_activity_reset": {
+      "address": 32551500,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30090596,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_af_api_cancel": {
+      "address": 32817956,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30335588,
+      "locator": "xp4_sibling_symbols"
+     },
+     "ui_af_gate_count": {
+      "address": 28247116,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 25988208,
+      "locator": "xp4_sibling_symbols"
+     },
+     "xpp_native_heap_allocate": {
+      "address": 20801812,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 19430052,
+      "locator": "xp4_sibling_symbols"
+     },
+     "xpp_native_heap_release": {
+      "address": 20801844,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 19430084,
+      "locator": "xp4_sibling_symbols"
+     },
+     "disp_osd_present_request": {
+      "address": 19046216,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 17671096,
+      "locator": "xp4_sibling_symbols"
+     },
+     "input_record_mode": {
+      "name": "input_record_mode",
+      "address": 27721812,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 25431004,
+      "locator": "xe4_focal_bringup"
+     },
+     "backup_get": {
+      "name": "backup_get",
+      "address": 17986344,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 16677256,
+      "locator": "xe4_focal_bringup"
+     },
+     "conv_lookup": {
+      "name": "conv_lookup",
+      "address": 16920600,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 15869916,
+      "locator": "xe4_focal_bringup"
+     },
+     "input_sync_from_settings": {
+      "name": "input_sync_from_settings",
+      "address": 18321560,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 16951928,
+      "locator": "xe4_focal_bringup"
+     },
+     "setp_get_string": {
+      "name": "setp_get_string",
+      "address": 16912776,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 15864096,
+      "locator": "xe4_focal_bringup"
+     },
+     "setp_set_string": {
+      "name": "setp_set_string",
+      "address": 16912760,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 15864080,
+      "locator": "xe4_focal_bringup"
+     },
+     "pixel_size_rows": {
+      "name": "pixel_size_rows",
+      "address": 22314024,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 20740432,
+      "locator": "xe4_focal_bringup"
+     },
+     "menu_value_hidden": {
+      "name": "menu_value_hidden",
+      "address": 31021164,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 28698696,
+      "locator": "xe4_focal_bringup"
+     },
+     "rec_setparam": {
+      "name": "rec_setparam",
+      "address": 32616740,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30146772,
+      "locator": "xe4_focal_bringup"
+     },
+     "rec_setparam_blocked": {
+      "name": "rec_setparam_blocked",
+      "address": 32616244,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30146264,
+      "locator": "xe4_focal_bringup"
+     },
+     "ui_idle_timer_rearm": {
+      "name": "ui_idle_timer_rearm",
+      "address": 33017320,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30512944,
+      "locator": "xe4_focal_bringup"
+     },
+     "ui_s1_lock_keep_release": {
+      "name": "ui_s1_lock_keep_release",
+      "address": 32722908,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 30243156,
+      "locator": "xe4_focal_bringup"
+     },
+     "ui_af_gate_flag": {
+      "name": "ui_af_gate_flag",
+      "address": 27723199,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 25432383,
+      "locator": "xe4_focal_bringup"
+     },
+     "vglib_current_output_descriptor": {
+      "name": "vglib_current_output_descriptor",
+      "address": 24230832,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 22432464,
+      "locator": "xe4_focal_bringup"
+     },
+     "focal_font_active_handle": {
+      "name": "focal_font_active_handle",
+      "address": 59265788,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 52355400,
+      "locator": "xe4_focal_bringup"
+     },
+     "focal_font_colors": {
+      "name": "focal_font_colors",
+      "address": 59266025,
+      "unit": "main",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 52355637,
+      "locator": "xe4_focal_bringup"
+     },
+     "graphics_set_allocation_override": {
+      "name": "graphics_set_allocation_override",
+      "address": 20762372,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-call-site",
+      "reference_firmware": "xt3-511",
+      "reference_address": 19390616,
+      "locator": "xe4_focal_bringup"
+     },
+     "graphics_native_create_record": {
+      "name": "graphics_native_create_record",
+      "address": 20754872,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 12368384,
+      "locator": "xe4_focal_bringup"
+     },
+     "graphics_native_destroy_record": {
+      "name": "graphics_native_destroy_record",
+      "address": 20754932,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 12368448,
+      "locator": "xe4_focal_bringup"
+     },
+     "graphics_wait_render_buffer_adapter": {
+      "name": "graphics_wait_render_buffer_adapter",
+      "address": 20452240,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 12358976,
+      "locator": "xe4_focal_bringup"
+     },
+     "dispatch_delay_request": {
+      "address": 19433028,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 18039308,
+      "locator": "xp4_sibling_symbols"
+     },
+     "xpp_dcache_clean_invalidate_both": {
+      "address": 19445356,
+      "unit": "main",
+      "kind": "function",
+      "grade": "sibling-shape",
+      "reference_firmware": "xt3-511",
+      "reference_address": 18051636,
+      "locator": "xp4_sibling_symbols"
+     },
+     "xpp_l1_table_ptr": {
+      "address": 373420,
+      "unit": "kernel",
+      "kind": "data",
+      "grade": "sibling-data",
+      "reference_firmware": "xt3-511",
+      "reference_address": 373324,
+      "locator": "xp4_sibling_units",
+      "reference_unit": "kernel"
+     },
+     "ui_input_set_aspect": {
+      "name": "ui_input_set_aspect",
+      "address": 18124300,
+      "unit": "main",
+      "kind": "function",
+      "grade": "call-site",
+      "reference_address": 9420312,
+      "locator": "xp4_aspect_capture"
+     }
+    }
+   },
+   "locator": "mod_target.symbols",
+   "emulator_confirmed": false
+  }
+ }
+}

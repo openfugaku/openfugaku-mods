@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "firmware_id": "x70-110",
+  "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "body_id": "x70",
+  "implementations": {
+    "camera": "emulator.viewer.x70_110.walkthrough:X70Camera",
+    "stock": "emulator.viewer.catalog_resources:stock",
+    "menus": "emulator.viewer.stock_menu:StockMenus",
+    "resources": "emulator.viewer.catalog_resources:CatalogResources",
+    "frame_pixels": "emulator.viewer.x70_110.menu_pixels:selected_choice_pixels"
+  },
+  "symbols": {
+    "unit": "app"
+  },
+  "addresses": {
+    "ui_shooting_menu_node": 11127852,
+    "ui_setup_menu_node": 11091936,
+    "ui_menu_tabs_node": 11075980,
+    "ui_button_dial_menu_node": 11015012,
+    "ui_edit_quick_menu_node": 11004604,
+    "menu_cursor": 13175040
+  },
+  "menus": {
+    "roots_symbol": "menu_tree_roots",
+    "root_count": 188,
+    "roles": {
+      "shooting": "ui_shooting_menu_node",
+      "setup": "ui_setup_menu_node",
+      "tabs": "ui_menu_tabs_node",
+      "button_dial": "ui_button_dial_menu_node",
+      "edit_quick_menu": "ui_edit_quick_menu_node"
+    },
+    "root_titles": {
+      "1": 290,
+      "73": 277,
+      "2": 329
+    },
+    "root_routes": {
+      "1": {
+        "entry": "shooting_menu"
+      },
+      "73": {
+        "entry": "setup_menu",
+        "tab": 208
+      }
+    },
+    "page_tabs": {
+      "1": 200,
+      "73": 208
+    },
+    "navigation": {
+      "shooting_first_tab": 200,
+      "shooting_last_tab": 204,
+      "setup_first_tab": 208
+    },
+    "layout": {
+      "size": 32,
+      "fields": {
+        "menu_id": 0,
+        "type_code": 4,
+        "setting_id": 8,
+        "rows_per_page": 12,
+        "flags_word": 16,
+        "parent_pointer": 20,
+        "item_array": 24,
+        "handlers_pointer": 28
+      },
+      "row_size": 8,
+      "row_key": 0,
+      "row_child": 4,
+      "caption_words": 8,
+      "sentinel": 2147483646,
+      "max_kind": 12,
+      "nowrap_flags": 1
+    },
+    "cursor": {
+      "symbol": "menu_cursor",
+      "layout": {
+        "size": 32,
+        "fields": {
+          "pointer": 0,
+          "cursor": 8,
+          "subcursor": 12,
+          "visible_count": 16,
+          "value_cursor": 20,
+          "raw_count": 24,
+          "filtered_count": 28
+        },
+        "status_offset": 32,
+        "status_stride": 4,
+        "status_width": 4
+      }
+    }
+  },
+  "resources": {
+    "language_symbol": "ov48b_resource_catalog",
+    "supplementary_symbol": "ov48b_supplementary_resources",
+    "supplementary_first": 3552,
+    "last_caption": 3558,
+    "language_kind": "pointer",
+    "native_glyph": "tools.fdl:native_raster",
+    "bitmap_catalog": {
+      "fact": "menu_resources"
+    },
+    "raw_sections": []
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5
+  },
+  "q_grid": {
+    "rows": 4,
+    "columns": 4,
+    "menu_code": 173
+  },
+  "observation": {
+    "system_mode": 13272292,
+    "animation_enabled": 25477320,
+    "focus_mode": 13266244,
+    "focus_result": {
+      "address": 13213196,
+      "width": 4,
+      "focused": [
+        0
+      ],
+      "valid": {
+        "address": 13213192,
+        "width": 4
+      },
+      "target": {
+        "address": 13213200,
+        "width": 2,
+        "signed": true
+      },
+      "ui": {
+        "warning": {
+          "address": 12981704,
+          "width": 4
+        },
+        "result": {
+          "address": 12981724,
+          "width": 4
+        }
+      }
+    },
+    "lens": {
+      "af_result": {
+        "evaluation_entry": 19151704,
+        "timeout_seconds": 3.0,
+        "packet": {
+          "valid": 4,
+          "completion_class": 8
+        }
+      }
+    },
+    "fn_assignment_session": 167,
+    "q_display_session": 174,
+    "fn_popup_menu": 166,
+    "activation_events": [
+      16,
+      10,
+      11
+    ],
+    "dial_notification": {
+      "address": 18789660,
+      "positive": 44,
+      "negative": 43
+    },
+    "aperture_step": 13266353,
+    "shutter_speed": 13266336,
+    "shutter_numeric_codes": {
+      "4294967196": 28,
+      "200": 31,
+      "400": 34,
+      "800": 37,
+      "1500": 40,
+      "3000": 44,
+      "6000": 47,
+      "12500": 50,
+      "25000": 53,
+      "50000": 56,
+      "100000": 59,
+      "200000": 62,
+      "400000": 65
+    }
+  },
+  "execution": {
+    "max_render_instructions": 960000000
+  },
+  "boot": {
+    "image": {
+      "options": "tools/bringup/configurations/emulator/x70-110-rec/overlays/x70-110-recorded-sd.json",
+      "budget": 1000000000
+    },
+    "runtime": {
+      "options": "tools/bringup/configurations/emulator/x70-110-rec/overlays/x70-110-browser-camera-inputs.json",
+      "budget": 65000000
+    }
+  },
+  "scene": {
+    "asset": "fujimod/build/assets/default-scene.raf"
+  },
+  "inputs": {
+    "bindings": {
+      "menu": "EXE_M",
+      "ok": "EXE_M",
+      "back": "DISP_B",
+      "up": "UP",
+      "down": "DOWN",
+      "left": "LEFT",
+      "right": "RIGHT",
+      "q": "K_Q",
+      "fn": "FUNCTION",
+      "play": "K_PLAY"
+    }
+  },
+  "profile": {
+    "kind": "builder",
+    "configuration_id": "x70-110-rec",
+    "overlays": [
+      "x70-110-browser-camera"
+    ]
+  }
+}

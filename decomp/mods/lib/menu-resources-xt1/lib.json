@@ -1,0 +1,10 @@
+{
+  "description": "Narrow X-T1 5.52 SETUP tree and popup static ASCII text adapter.",
+  "architectures": ["arm32"],
+  "symbols": [
+    "overlay_draw_selection_tree",
+    "overlay_draw_grid_resource_with_mode",
+    "overlay_draw_selection_value",
+    "xt1_stock_text_draw_bytes"
+  ]
+}

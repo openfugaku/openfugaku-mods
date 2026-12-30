@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_stock_choices",
+  "x-output-basename": "stock_choices.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "values": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["setting"],
+        "properties": {
+          "setting": {"type": "string", "minLength": 1, "maxLength": 31},
+          "value": {"type": "string", "maxLength": 31, "default": ""},
+          "stock": {"type": "integer", "minimum": 0, "maximum": 65535, "default": 0, "js2cType": "int32_t"}
+        }
+      }
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

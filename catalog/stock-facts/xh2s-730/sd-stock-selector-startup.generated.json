@@ -1,0 +1,36 @@
+{
+ "firmware_sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b",
+ "stock_selector": {
+  "ram_edits": [
+   {
+    "address": 11932,
+    "old": 4181722112,
+    "new": 3533963264,
+    "what": "reviewed"
+   }
+  ],
+  "cleared": [
+   {
+    "address": 20842496,
+    "size": 221472,
+    "what": "reviewed"
+   },
+   {
+    "address": 83849216,
+    "size": 14823424,
+    "what": "reviewed"
+   }
+  ]
+ },
+ "evidence": {
+  "secondary_entry": {
+   "address": "0x21cc",
+   "selector_literal": "0x2450"
+  },
+  "section_decode": {
+   "address": "0x2e6c",
+   "section": 4,
+   "destination_load": "0x2e9c"
+  }
+ }
+}

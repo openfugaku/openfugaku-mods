@@ -1,0 +1,35 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "sd-card-changed": {
+    "sources": [
+      "sd_card_changed.c",
+      "../attempts.c",
+      "../../lib/sd-boot-v2-sd-card-store/store.c"
+    ],
+    "includes": [
+      "..",
+      "../../lib/sd-boot-v2-sd-card-store/tests/host",
+      "../../lib/sd-boot-v2-sd-card-store/include",
+      "../../lib/sd-boot-v2-sd-card-store",
+      "../../lib/cardio/include",
+      "../../lib/tasks/include",
+      "../../lib/sd-boot-v2-store/include",
+      "$settings",
+      "../../lib/settings/include",
+      "../../lib/json/include",
+      "../../lib/sd-boot-v2-documents/include",
+      "../../lib/sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

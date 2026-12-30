@@ -1,0 +1,7 @@
+{
+  "film_table_slots": {
+    "sources": ["../film_table_slots.c", "valid_check.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror"]
+  }
+}

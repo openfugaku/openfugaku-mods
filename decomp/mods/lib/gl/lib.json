@@ -1,0 +1,6 @@
+{
+  "description": "GL ES contexts and pixmap targets on the VGLIB task",
+  "libs": ["libc", "allocators", "gpu"],
+  "flags": "-O2",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"}
+}

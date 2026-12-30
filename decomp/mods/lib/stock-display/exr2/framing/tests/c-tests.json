@@ -1,0 +1,9 @@
+{
+  "stock_display_exr2_framing": {
+    "sources": ["framing_check.c", "../framing.c", "../../../framing.c", "../../../../event/dispatch.c"],
+    "includes": ["stub", "../include", "../../../include", "../../../camera/packet-typed/include",
+                 "../../../camera/canvas-guides/include", "../../../../event/include",
+                 "../../../../../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

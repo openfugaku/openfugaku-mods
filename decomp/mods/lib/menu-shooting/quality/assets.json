@@ -1,0 +1,9 @@
+{
+  "prefix": "menu_shooting_quality",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

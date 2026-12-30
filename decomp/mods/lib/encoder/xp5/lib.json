@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "Select the still JPEG profile for a cropped primary and the first attempt scale for FINE on X-Processor 5",
+  "prefix": "FM_StillJpeg",
+  "stock_package": "target",
+  "events": [
+    "FM_StillJpegFine"
+  ],
+  "flags": "-mgeneral-regs-only",
+  "target_fields": [
+    "jpeg_fine_slot"
+  ]
+}

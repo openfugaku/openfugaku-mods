@@ -1,0 +1,8 @@
+{
+  "name": "canvas-plates",
+  "libs": [
+    "menu-shooting",
+    "menu/canvas",
+    "menu/tests/canvas-plates/stock"
+  ]
+}

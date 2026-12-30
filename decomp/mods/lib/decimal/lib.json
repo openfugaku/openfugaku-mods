@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_decimal.py"],
+  "description": "Bounded decimal formatting for on-screen diagnostics without libgcc division helpers",
+  "architectures": ["arm32", "aarch64"]
+}

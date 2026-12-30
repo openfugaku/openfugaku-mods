@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Boot-flight snapshot: the per-record state fields of the boot flight recorder, filled by the platform provider for live camera state the shared recorder cannot read itself",
+  "prefix": "FM_FlightSnapshot"
+}

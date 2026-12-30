@@ -1,0 +1,10 @@
+{
+  "fit": {
+    "sources": [
+      "fit_check.c",
+      "../live_fit.c"
+    ],
+    "includes": ["..", "../../../../shape-state/include"],
+    "flags": ["-std=c99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "Film recipe arithmetic for stock's film builders: the matrix with stock's identity-row and scale adjustments, the chroma base row, the luma bands and tone curve knots."
+}

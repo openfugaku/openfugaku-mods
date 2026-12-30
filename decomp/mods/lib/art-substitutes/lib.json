@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Mod artwork answered in place of stock's: a feature gives the picture for a stock artwork id the camera looks up.",
+  "prefix": "FM_StockArt"
+}

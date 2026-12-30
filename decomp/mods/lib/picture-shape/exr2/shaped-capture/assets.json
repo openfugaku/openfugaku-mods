@@ -1,0 +1,9 @@
+{
+  "prefix": "picture_shape_capture",
+  "generate": [
+    {
+      "script": "../../../stock-settings/exr2/input-fields/generate.py",
+      "target": true
+    }
+  ]
+}

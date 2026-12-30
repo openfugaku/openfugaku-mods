@@ -1,0 +1,37 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Chris Classic",
+  "author": "Chris Rahim (@chris.rahim)",
+  "author_url": "https://instagram.com/chris.rahim",
+  "source_url": "https://filmsimrecipes.com/project/chris-classic/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 6300,
+    "shift_red": 0,
+    "shift_blue": 0
+  },
+  "highlight": -1,
+  "shadow": -1,
+  "color": 1,
+  "sharpness": 0,
+  "noise_reduction": 0,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 640,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: Kelvin 6500 -> 6300. Typical exposure compensation +1 to 0"
+}

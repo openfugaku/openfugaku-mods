@@ -1,0 +1,10 @@
+{
+  "name": "canvas-probe",
+  "description": "Candidate bounded canvas lifecycle, pane/palette isolation and key routing.",
+  "libs": [
+    "event",
+    "menu-shooting",
+    "menu/card-pages",
+    "menu/canvas"
+  ]
+}

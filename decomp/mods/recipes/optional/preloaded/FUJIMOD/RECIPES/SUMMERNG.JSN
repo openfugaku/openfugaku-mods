@@ -1,0 +1,37 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Summer Negative",
+  "author": "Jamie Chance",
+  "author_url": "https://instagram.com/Jamiechancetravels",
+  "source_url": "https://filmsimrecipes.com/project/summer-negative/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr200",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 2,
+    "shift_blue": -4
+  },
+  "highlight": -1.5,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": 2,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "highlight": -2
+    }
+  },
+  "description": "Typical exposure compensation 0 to +1"
+}

@@ -1,0 +1,9 @@
+{
+  "backends": ["arm32", "xpp", "xp4"],
+  "prefix": "digital_focal_length",
+  "actions": {
+    "digital_focal_length.menu.icon": {
+      "stock": "0xff00027a"
+    }
+  }
+}

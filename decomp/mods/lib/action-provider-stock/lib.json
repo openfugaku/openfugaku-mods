@@ -1,0 +1,52 @@
+{
+  "description": "The stock action provider: the camera's own settings and commands as actions, by the id of the menu row that shows each. include/fm_stock_action.h.",
+  "sources": [
+    "fm_stock_action.c",
+    "boot.c"
+  ],
+  "libs": [
+    "event",
+    "actions",
+    "menu",
+    "menu/rows",
+    "menu-tree",
+    "menu-provider-stock",
+    "stock-menu",
+    "resources",
+    "stock-resources",
+    "resources/qfn-stock",
+    "settings",
+    "stock-settings"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "target_libs": {
+    "x70-110": [
+      "action-provider-stock/exr2"
+    ],
+    "xe2-411": [
+      "action-provider-stock/exr2"
+    ],
+    "xe2s-111": [
+      "action-provider-stock/exr2"
+    ]
+  },
+  "xpp": {
+    "sources": [],
+    "libs": [
+      "action-provider-stock/xpp"
+    ],
+    "target_libs": {
+      "xt20-211": [
+        "action-provider-stock/xpp"
+      ],
+      "xt2-441": [
+        "action-provider-stock/xpp"
+      ],
+      "xe3-132": [
+        "action-provider-stock/xpp"
+      ]
+    }
+  }
+}

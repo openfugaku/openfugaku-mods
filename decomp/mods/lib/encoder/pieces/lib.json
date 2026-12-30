@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Which piece of a photo larger than the send buffer to load, and what part of a request it answers.",
+  "prefix": "FM_PhotoSend",
+  "flags": "-Os -std=gnu99"
+}

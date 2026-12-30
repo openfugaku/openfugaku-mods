@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "firmware": "xe2s-111",
+ "records": {
+  "firmware/xe2s-111/xe2s-111": {
+   "subject": {
+    "kind": "firmware",
+    "id": "xe2s-111",
+    "profile_id": "xe2s-111"
+   },
+   "input_manifest": {
+    "path": ".tools/firmware/xe2s-111/manifest.json",
+    "sha256": "f3bf16ceb86fc12d4a1be7ee0b4082fee887b238d958f1df2cd1126fcb636ed6"
+   },
+   "boot_unit_manifests": {
+    "kernel0": {
+     "path": ".tools/firmware/xe2s-111/raw/kernel0/manifest.json",
+     "sha256": "f932303664a54022580abee623cb47e1a1d23a0c53215d6701952cc233807919"
+    },
+    "kernel1": {
+     "path": ".tools/firmware/xe2s-111/raw/kernel1/manifest.json",
+     "sha256": "4c96fba74032a2d14f38044fe266fe66852bffee5a05b41323ce828f1dd9511f"
+    }
+   }
+  },
+  "firmware/xe2s-111/xe2s-111-service-session": {
+   "subject": {
+    "kind": "firmware",
+    "id": "xe2s-111",
+    "profile_id": "xe2s-111-service-session"
+   },
+   "input_manifest": {
+    "path": ".tools/firmware/xe2s-111/manifest.json",
+    "sha256": "f3bf16ceb86fc12d4a1be7ee0b4082fee887b238d958f1df2cd1126fcb636ed6"
+   },
+   "boot_unit_manifests": {
+    "kernel0": {
+     "path": ".tools/firmware/xe2s-111/raw/kernel0/manifest.json",
+     "sha256": "f932303664a54022580abee623cb47e1a1d23a0c53215d6701952cc233807919"
+    },
+    "kernel1": {
+     "path": ".tools/firmware/xe2s-111/raw/kernel1/manifest.json",
+     "sha256": "4c96fba74032a2d14f38044fe266fe66852bffee5a05b41323ce828f1dd9511f"
+    }
+   }
+  },
+  "firmware_view/xe2s-111/storage-fixtures-xe2s-111": {
+   "subject": {
+    "kind": "firmware_view",
+    "id": "xe2s-111",
+    "profile_id": "storage-fixtures-xe2s-111"
+   },
+   "storage_signature": {
+    "offset": 514,
+    "bytes": [
+     85,
+     170
+    ]
+   }
+  },
+  "firmware_view/xe2s-111/storage-fixtures-xe2s-111-service": {
+   "subject": {
+    "kind": "firmware_view",
+    "id": "xe2s-111",
+    "profile_id": "storage-fixtures-xe2s-111-service"
+   },
+   "storage_signature": {
+    "offset": 514,
+    "bytes": [
+     85,
+     170
+    ]
+   }
+  }
+ }
+}

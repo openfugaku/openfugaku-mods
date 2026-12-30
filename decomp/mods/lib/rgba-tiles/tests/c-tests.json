@@ -1,0 +1,7 @@
+{
+  "tiled-copy": {
+    "sources": ["tiled_copy_check.c", "../tiles.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

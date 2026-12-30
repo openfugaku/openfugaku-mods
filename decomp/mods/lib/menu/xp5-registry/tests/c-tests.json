@@ -1,0 +1,137 @@
+{
+  "xp5_tether_picker": {
+    "sources": [
+      "../../xp5-tree/tree.c",
+      "../../../menu-row-order/menu_row_order.c",
+      "../tether.c",
+      "tether.c"
+    ],
+    "includes": [
+      "../../xp5-tree/include",
+      "../../../menu-row-order/include",
+      "../../../resources/xp5-text/include",
+      ".."
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xp5_menu_choices": {
+    "sources": [
+      "../nodes.c",
+      "../../edit-shadow/choices.c",
+      "../../../lifetime/lifetime.c",
+      "choices.c"
+    ],
+    "includes": [
+      "choices-stub",
+      "../include",
+      "../choices/include",
+      "../../edit-shadow/include",
+      "../../xp5-tree/include",
+      "../../../patching/include",
+      "../../../lifetime/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_HOST_TEST"
+    ]
+  },
+  "xp5_menu_extensions": {
+    "sources": [
+      "../registry.c",
+      "../nodes.c",
+      "../../edit-shadow/shadow.c",
+      "../../xp5-tree/tree.c",
+      "../../../menu-row-order/menu_row_order.c",
+      "registry.c"
+    ],
+    "includes": [
+      "stub",
+      "..",
+      "../include",
+      "../../edit-shadow/include",
+      "../../xp5-tree/include",
+      "../../../menu-row-order/include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xp5_menu_position": {
+    "sources": [
+      "../position.c",
+      "position.c"
+    ],
+    "includes": [
+      "../../../lifetime/include",
+      "stub",
+      ".."
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET"
+    ]
+  },
+  "xp5_menu_position_unaligned_depth": {
+    "sources": [
+      "../position.c",
+      "position.c"
+    ],
+    "includes": [
+      "../../../lifetime/include",
+      "stub",
+      ".."
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DPOSITION_DEPTH_UNALIGNED"
+    ]
+  },
+  "xp5_menu_teardown": {
+    "sources": [
+      "../position.c",
+      "../registry.c",
+      "../nodes.c",
+      "../../edit-shadow/shadow.c",
+      "../../xp5-tree/tree.c",
+      "../../../menu-row-order/menu_row_order.c",
+      "../../../lifetime/lifetime.c",
+      "teardown.c"
+    ],
+    "includes": [
+      "../../../lifetime/include",
+      "stub",
+      "..",
+      "../include",
+      "../../edit-shadow/include",
+      "../../xp5-tree/include",
+      "../../../menu-row-order/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DA7_CARD_TARGET",
+      "-DFM_LIFETIME_HOST_TEST"
+    ]
+  }
+}

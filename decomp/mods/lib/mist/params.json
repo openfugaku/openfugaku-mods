@@ -1,0 +1,440 @@
+{
+  "model": "v2",
+  "v1": {
+    "downscale": 4,
+    "passes": 3,
+    "threshold": 0.32,
+    "knee": 0.24,
+    "types": {
+      "BLACK": {
+        "s": 0.14,
+        "r1": 0.009,
+        "r2": 0.04,
+        "w1": 0.45,
+        "w2": 0.55,
+        "black_lift": 0.0008,
+        "contrast": 1.0,
+        "saturation": 0.99,
+        "glow_tint": [
+          1,
+          1,
+          1
+        ],
+        "overall_tint": [
+          1,
+          1,
+          1
+        ],
+        "s_veil": 0
+      },
+      "WHITE": {
+        "s": 0.22,
+        "r1": 0.012,
+        "r2": 0.055,
+        "w1": 0.45,
+        "w2": 0.55,
+        "black_lift": 0.003,
+        "contrast": 1.0,
+        "saturation": 0.97,
+        "glow_tint": [
+          1,
+          1,
+          1
+        ],
+        "overall_tint": [
+          1,
+          1,
+          1
+        ],
+        "s_veil": 0.018
+      },
+      "WARM": {
+        "s": 0.2,
+        "r1": 0.012,
+        "r2": 0.05,
+        "w1": 0.45,
+        "w2": 0.55,
+        "black_lift": 0.002,
+        "contrast": 1.0,
+        "saturation": 0.98,
+        "glow_tint": [
+          1.1,
+          1.01,
+          0.84
+        ],
+        "overall_tint": [
+          1,
+          1,
+          1
+        ],
+        "s_veil": 0
+      }
+    },
+    "grades": {
+      "1/8": {
+        "s": 0.5,
+        "radii": 0.8,
+        "black_lift": 0.5
+      },
+      "1/4": {
+        "s": 1.0,
+        "radii": 1.0,
+        "black_lift": 1.0
+      },
+      "1/2": {
+        "s": 1.65,
+        "radii": 1.2,
+        "black_lift": 1.7
+      },
+      "1": {
+        "s": 2.5,
+        "radii": 1.45,
+        "black_lift": 2.8
+      }
+    }
+  },
+  "types": {
+    "BLACK": {
+      "1/8": {
+        "weights": [
+          0.017378003117939717,
+          0.050034277697923034,
+          0.013600000000000001
+        ],
+        "sigmas": [
+          0.00903184881220173,
+          0.030029443553792903,
+          0.05600000000000001
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 1.0,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.012355819344520569,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/4": {
+        "weights": [
+          0.03475600623587943,
+          0.10006855539584607,
+          0.027200000000000002
+        ],
+        "sigmas": [
+          0.00903184881220173,
+          0.030029443553792903,
+          0.05600000000000001
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 1.0,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.024711638689041138,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/2": {
+        "weights": [
+          0.05213400935381915,
+          0.1501028330937691,
+          0.0408
+        ],
+        "sigmas": [
+          0.00903184881220173,
+          0.030029443553792903,
+          0.05600000000000001
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 1.0,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.03706745803356171,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1": {
+        "weights": [
+          0.06951201247175887,
+          0.20013711079169214,
+          0.054400000000000004
+        ],
+        "sigmas": [
+          0.00903184881220173,
+          0.030029443553792903,
+          0.05600000000000001
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 1.0,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.049423277378082275,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      }
+    },
+    "WHITE": {
+      "1/8": {
+        "weights": [
+          0.01411962753332602,
+          0.06822856049716776,
+          0.01942857142857143
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.012355819344520569,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/4": {
+        "weights": [
+          0.02823925506665204,
+          0.13645712099433552,
+          0.03885714285714286
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.024711638689041138,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/2": {
+        "weights": [
+          0.04235888259997806,
+          0.20468568149150332,
+          0.058285714285714295
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.03706745803356171,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1": {
+        "weights": [
+          0.05647851013330408,
+          0.27291424198867104,
+          0.07771428571428572
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1,
+          1,
+          1
+        ],
+        "veil": 0.049423277378082275,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      }
+    },
+    "WARM": {
+      "1/8": {
+        "weights": [
+          0.01411962753332602,
+          0.0636799897973566,
+          0.017485714285714285
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1.03,
+          1,
+          0.94
+        ],
+        "veil": 0.012355819344520569,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/4": {
+        "weights": [
+          0.02823925506665204,
+          0.1273599795947132,
+          0.03497142857142857
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1.04,
+          1,
+          0.92
+        ],
+        "veil": 0.024711638689041138,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1/2": {
+        "weights": [
+          0.04235888259997806,
+          0.1910399693920698,
+          0.05245714285714285
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1.05,
+          1,
+          0.9
+        ],
+        "veil": 0.03706745803356171,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      },
+      "1": {
+        "weights": [
+          0.05647851013330408,
+          0.2547199591894264,
+          0.06994285714285714
+        ],
+        "sigmas": [
+          0.010537156947568686,
+          0.03695931514312973,
+          0.07840000000000003
+        ],
+        "knee": 0.84,
+        "core_gain": 16.0,
+        "core_radius_1280": 3,
+        "clip_window_radius": 0.03,
+        "chroma_ring_radius": 2,
+        "saturation": 0.99,
+        "gain": [
+          1.06,
+          0.99,
+          0.87
+        ],
+        "veil": 0.049423277378082275,
+        "lift": 0.0,
+        "shoulder_gain": 256.0,
+        "ring_chroma_power": 16.0,
+        "full_ring_source": true
+      }
+    }
+  }
+}

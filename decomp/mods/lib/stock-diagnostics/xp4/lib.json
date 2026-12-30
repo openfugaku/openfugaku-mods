@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4 records for stock-diagnostics: how often the focal-plane shutter has fired. Only reads. A body's wiring selects it once its target has the address.",
+  "prefix": "FM_StockDiagnostics",
+  "target_fields": [
+    "stock_shutter_count"
+  ]
+}

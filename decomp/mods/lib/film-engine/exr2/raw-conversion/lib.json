@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "Develops a RAW CONVERSION with an added film and opens it on the film the RAF was shot with",
+  "prefix": "FM_FilmExr2",
+  "stock_package": "target",
+  "allow_raw": true,
+  "flags": "-Os -std=gnu99"
+}

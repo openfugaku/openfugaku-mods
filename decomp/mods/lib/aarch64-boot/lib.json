@@ -1,0 +1,5 @@
+{
+  "description": "Stack-free physical byte copying and a published RAM-zero handoff gate.",
+  "architectures": ["aarch64"],
+  "libs": ["libc"]
+}

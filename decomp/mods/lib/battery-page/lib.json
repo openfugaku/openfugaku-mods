@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Battery page: capacity at full, battery health and time left, drawn through a caller-supplied canvas.",
+  "prefix": "FM_BatteryPage",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

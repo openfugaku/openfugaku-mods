@@ -1,0 +1,4 @@
+{
+  "description": "The X-E5 SD card bundle from the copy the SD boot v2 loader staged in DRAM: the look that decides between that copy and the SD card, and the copy's reads",
+  "layer": "pure"
+}

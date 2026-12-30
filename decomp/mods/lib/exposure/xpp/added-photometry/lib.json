@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro and 4: HIGHLIGHT and RAW HIGHLIGHT in stock's PHOTOMETRY setting, saved over stock MULTI.",
+  "prefix": "FM_Exposure",
+  "flags": "-O2",
+  "stock_package": "target",
+  "audit": {"persistent_writes": ["settings_bank0", "settings_bank_slots"]}
+}

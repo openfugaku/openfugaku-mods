@@ -1,0 +1,11 @@
+{
+  "prefix": "recipe_qr_import",
+  "icons": {
+    "recipe_qr_scan_item.menu.icon": {
+      "svg": "icons/qr_scanner.svg"
+    },
+    "recipe_qr_detect_when_item.menu.icon": {
+      "reuse": "recipe_qr_scan_item.menu.icon"
+    }
+  }
+}

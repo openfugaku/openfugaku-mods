@@ -1,0 +1,34 @@
+{
+  "upgrade": {
+    "sources": [
+      "upgrade_check.c",
+      "../../upgrade.c",
+      "../../../lib/settings/generated/recipe.c",
+      "../../../lib/settings/generated/stock_choices.generated.c",
+      "../../../lib/custom-settings/xpp/custom_settings.generated.c",
+      "../../../lib/settings/json.c",
+      "../../../lib/json/json.c",
+      "../../../lib/tone-effects/text/tone_text.c"
+    ],
+    "includes": [
+      ".",
+      "../..",
+      "../../..",
+      "../../../lib/settings/include",
+      "../../../lib/settings/generated",
+      "../../../lib/tone-effects/include",
+      "../../../lib/tone-effects/text/include",
+      "../../../lib/custom-settings/include",
+      "../../../lib/custom-settings/xpp/include",
+      "../../../include",
+      "../../../lib/json/include"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function"
+    ]
+  }
+}

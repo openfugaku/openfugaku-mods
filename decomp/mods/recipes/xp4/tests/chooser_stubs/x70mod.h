@@ -1,0 +1,5 @@
+#ifndef CHOOSER_STUBS_X70MOD_H
+#define CHOOSER_STUBS_X70MOD_H
+#define X70_SHARED
+#define X70_SHARED_READ
+#endif

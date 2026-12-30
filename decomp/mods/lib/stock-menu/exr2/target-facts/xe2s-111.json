@@ -1,0 +1,10 @@
+{
+  "firmware_id": "xe2s-111",
+  "facts": {
+    "stock_menu_playback_root": {
+      "value": 220,
+      "kind": "stock-index",
+      "symbol": "menu_tree_roots"
+    }
+  }
+}

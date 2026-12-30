@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 memory-map provider: the MMU is asked for a privileged load and store of each 4 KiB page (AT S1E1R, AT S1E1W) with interrupts masked and PAR_EL1 put back.",
+  "prefix": "FM_MemoryMap"
+}

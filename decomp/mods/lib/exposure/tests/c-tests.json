@@ -1,0 +1,17 @@
+{
+  "contract-test-provider": {
+    "sources": ["contract_check.c", "fake_exposure.c", "../plan/shutter_range.c", "../../event/dispatch.c"],
+    "includes": ["../include", "../plan/include", "../../event/include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  },
+  "contract-exr2-af-area": {
+    "sources": ["af_area_exr2.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  },
+  "contract-exr2": {
+    "sources": ["contract_check.c", "exr2_provider.c", "../plan/shutter_range.c", "../../event/dispatch.c"],
+    "includes": ["host", "../include", "../plan/include", "../../event/include", "../../../include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-include", "fm_event_host.h"]
+  }
+}

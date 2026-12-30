@@ -1,0 +1,11 @@
+{
+  "description": "Persistent show/hide sets over stable keys: N-bit bitmap, {\"hidden\":[keys]} codec, last-item guard and publish callback",
+  "libs": [
+    "json",
+    "hidden-set"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

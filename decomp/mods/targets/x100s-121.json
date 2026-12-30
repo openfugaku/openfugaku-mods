@@ -1,0 +1,67 @@
+{
+  "name": "x100s-121",
+  "library_wiring": "x100s-121",
+  "firmware": "x100s-121",
+  "firmware_sha256": "bd0530be00e22d9e807f295acb51693c1ede47e5ee6d276169a67c7beb7cf08d",
+  "log_ring_capacity": 960,
+  "unit": "app",
+  "cpu": "cortex-r4",
+  "settings_processor": "exr2",
+  "stock_units": [
+    "main",
+    "overlay42",
+    "overlay44",
+    "overlay45"
+  ],
+  "symbol_map": "firmware/x100s/1.21/facts.json",
+  "layout_map": "firmware/x100s/1.21/facts.json",
+  "regions": [
+    {
+      "name": "located-0",
+      "address": "0x438000",
+      "size": "0x24000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-1",
+      "address": "0x53c000",
+      "size": "0x80000",
+      "status": "reviewed"
+    },
+    {
+      "name": "located-2",
+      "address": "0x13a3000",
+      "size": "0x1d000",
+      "status": "reviewed"
+    }
+  ],
+  "region": null,
+  "bss_clears": [
+    {
+      "start": "0x885d40",
+      "end": "0xae7a40"
+    },
+    {
+      "start": "0x1580000",
+      "end": "0x17b41e0"
+    }
+  ],
+  "uncached_alias": "0x40000000",
+  "memory_spare_start_0": "0x02890800",
+  "memory_spare_end_0": "0x02990800",
+  "memory_spare_start_1": "0x1ffe2000",
+  "memory_spare_end_1": "0x20000000",
+  "memory_spare_start_2": "0x00000000",
+  "memory_spare_end_2": "0x00000000",
+  "region_status": "strict cold boot through REC; later modes unobserved",
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65",
+  "still_plane_max_width": 4896,
+  "still_plane_max_height": 3264,
+  "still_plane_max_pitch": 9792,
+  "still_raf_preview_width": 1920,
+  "still_cont_mode_offset": 12,
+  "still_ccd_raw_offset": 280,
+  "generated_by": "tools.bringup.mod_target"
+}

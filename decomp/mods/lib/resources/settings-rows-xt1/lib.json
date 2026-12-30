@@ -1,0 +1,5 @@
+{
+  "description": "X-T1 ordinary setting choices in native child and record tables.",
+  "libs": ["resources/settings", "resources/choice-records-xt1", "libc", "word-access"],
+  "architectures": ["arm32"]
+}

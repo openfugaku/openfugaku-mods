@@ -1,0 +1,7 @@
+{
+  "recovery": {
+    "sources": ["host/fm_safe_files.c", "host/fake_cardio.c", "recovery_check.c"],
+    "includes": [".", "host", "../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

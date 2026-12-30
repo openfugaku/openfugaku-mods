@@ -1,0 +1,7 @@
+{
+  "description": "X-T1 5.52 ordinary-choice records with the native 20-byte stride and verified word-1 label resource.",
+  "libs": ["libc", "word-access"],
+  "architectures": [
+    "arm32"
+  ]
+}

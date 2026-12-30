@@ -1,0 +1,5 @@
+{
+  "backends": ["arm32", "xp4", "xpp"],
+  "prefix": "fm_features",
+  "icons": {"fm_features_setup_row.menu.icon": {"library": "hide-features.generated"}, "fm_features_shooting_row.menu.icon": {"reuse": "fm_features_setup_row.menu.icon"}}
+}

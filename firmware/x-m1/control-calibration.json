@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "analog_levels": 1024,
+  "nand_configuration": {
+    "xm1-101": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "1c42a8e46e99e2bf86de1d13ae92e72e55e3cb3ed6fd5adef8f02fabecfc7b05"
+    },
+    "xm1-120": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "d256c722e1fb04f54552963179fa137b6ece2679d125707119697e13b8c86cdf"
+    },
+    "xm1-150": {
+      "offset": "0xe0000",
+      "size": "0x4000",
+      "sha256": "d256c722e1fb04f54552963179fa137b6ece2679d125707119697e13b8c86cdf"
+    }
+  },
+  "basis": "No camera capture holds this body's configuration words. The stock firmware loads its configuration from NAND byte 0xe0000 of the NAND base the browser graph presents (the registry DAT). A 2026-10-21 emulator boot to the first-start page held configuration RAM at 0x41acd800 equal to these 0x4000 bytes except runtime-written offsets 0xd8 and 0x204-0x205. Generated host observations verify every used ADC window word against the running firmware before pressing a contact. These are update-image values, not a measured unit calibration."
+}

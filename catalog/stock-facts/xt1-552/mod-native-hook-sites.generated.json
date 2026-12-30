@@ -1,0 +1,138 @@
+{
+ "format": "native-mod-symbols-v1",
+ "firmware": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "exports": [
+  {
+   "name": "xt1_rec_status_icons",
+   "unit": "overlay46",
+   "address": "0x019b4aa8",
+   "ranges": [
+    [
+     "0x019b4aa8",
+     "0x019b4c94"
+    ],
+    [
+     "0x019b4cc8",
+     "0x019b4ef8"
+    ],
+    [
+     "0x019b4f70",
+     "0x019b559c"
+    ],
+    [
+     "0x019b5610",
+     "0x019b5a08"
+    ]
+   ],
+   "sha256": "579d9a42cafd0a730bb3e2a32572dd3514173238e170fb51bbb6eaf5b29130cb",
+   "semantics": "xt1-rec-status-icons",
+   "insn_hooks": {
+    "0x220": "0xe3a08000"
+   },
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_info_film_icon",
+   "unit": "overlay46",
+   "address": "0x019bacf8",
+   "ranges": [
+    [
+     "0x019bacf8",
+     "0x019bad60"
+    ],
+    [
+     "0x019bad94",
+     "0x019bae44"
+    ]
+   ],
+   "sha256": "3dbe4cbb737fa665a713e663b4447ae761c14c03de50c58bec968ca779b99688",
+   "semantics": "xt1-info-film-icon",
+   "insn_hooks": {
+    "0x64": "0xea000036"
+   },
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_rec_grid",
+   "unit": "overlay46",
+   "address": "0x019ababc",
+   "ranges": [
+    [
+     "0x019ababc",
+     "0x019abcc4"
+    ]
+   ],
+   "sha256": "44e266ca715a450092c35b975d6e3bd35dbc1a2739a0b00c413d79375366f382",
+   "semantics": "xt1-rec-grid",
+   "insn_hooks": {
+    "0x1f4": "0xebffdbbf"
+   },
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_rec_grid_lines",
+   "unit": "overlay46",
+   "address": "0x019a2bb4",
+   "ranges": [
+    [
+     "0x019a2bb4",
+     "0x019a30e8"
+    ]
+   ],
+   "sha256": "1d0a7fcfe5fc54deadb9c39d9b9b81df1e153c58eaa72725275a516c54484e26",
+   "semantics": "xt1-rec-grid-lines",
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_ui_selector_mapped_code",
+   "unit": "main",
+   "address": "0x010770c8",
+   "ranges": [
+    [
+     "0x010770c8",
+     "0x010770f4"
+    ],
+    [
+     "0x01077f44",
+     "0x0107809c"
+    ],
+    [
+     "0x010780c4",
+     "0x0107819c"
+    ],
+    [
+     "0x010781c4",
+     "0x01079338"
+    ],
+    [
+     "0x01079394",
+     "0x0107a1c4"
+    ]
+   ],
+   "sha256": "0659e4392a727e305d376df007bff288aa07806da37d0b9cf15a07a0479f428a",
+   "semantics": "xt1-ui-selector-mapped-code",
+   "insn_hooks": {
+    "0x2e94": "0xebdc2153"
+   },
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_ui_rebuild_custom_setting_menu",
+   "unit": "main",
+   "address": "0x0106d5ac",
+   "ranges": [
+    [
+     "0x0106d5ac",
+     "0x0106d6a0"
+    ]
+   ],
+   "sha256": "d80f13a51274c01e8af30b44d5e4ff21b5e0a5d32cdc4619cf8ff2d4b6ea9218",
+   "semantics": "xt1-ui-rebuild-custom-setting-menu",
+   "insn_hooks": {
+    "0x40": "0xebdc4cca"
+   },
+   "review": "reviewed"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bounded stock worker submission, publication barriers, timed join and completion.",
+  "stock_package": "target",
+  "flags": "-O2"
+}

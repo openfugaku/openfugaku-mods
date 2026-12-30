@@ -1,0 +1,228 @@
+{
+ "schema": 1,
+ "firmware_id": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "fields": {
+  "CPU_WORKER_SEMAPHORES": {
+   "constants": {
+    "CORE0": 179,
+    "CORE1": 180
+   },
+   "status": "reviewed"
+  },
+  "FILM_BRACKET_STORES": {
+   "constants": {
+    "FIRST": 1804,
+    "COUNT": 3
+   },
+   "status": "reviewed"
+  },
+  "FILM_COMPATIBILITY": {
+   "constants": {
+    "RESOLVER": 0
+   },
+   "status": "reviewed"
+  },
+  "INPUT_RECORD_MODE": {
+   "constants": {
+    "OFFSET": 0,
+    "WIDTH": 32,
+    "SHIFT": 0,
+    "MASK": 4294967295
+   },
+   "status": "reviewed"
+  },
+  "KERNEL_TIMER": {
+   "constants": {
+    "RELOAD": 30000
+   },
+   "status": "reviewed"
+  },
+  "MATTE_COMPLETION": {
+   "constants": {
+    "NOTIFY": 18327420,
+    "HANDLES": 25032576
+   },
+   "status": "reviewed"
+  },
+  "MENU_CALLBACK_ICONS": {
+   "constants": {
+    "ROW_X": 100,
+    "ROW_Y": 9,
+    "ROW_WIDTH": 48,
+    "ROW_HEIGHT": 48,
+    "CHOICE_X": 266,
+    "CHOICE_WIDTH": 36,
+    "CHOICE_HEIGHT": 30,
+    "TRANSFORM_FLAGS": 1
+   },
+   "status": "reviewed"
+  },
+  "MENU_CURSOR_CLASSIFIER": {
+   "constants": {
+    "BASE": 12679552,
+    "NODE_OFFSET": 0,
+    "START_OFFSET": 8,
+    "SAVED_OFFSET": 4048,
+    "SAVED_STRIDE": 4,
+    "SAVED_COUNT": 185,
+    "DEPTH_OFFSET": 4948,
+    "ACTIVE_OFFSET": 4956
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002F0": {
+   "constants": {
+    "ID": 4278190346,
+    "PIXEL_WIDTH": 20,
+    "PIXEL_HEIGHT": 48,
+    "KIND": 2
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_CHILDREN": {
+   "constants": {
+    "SOURCE_BASE": 11070316,
+    "BASE": 10577788,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 71,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 20,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_NODE": {
+   "constants": {
+    "SOURCE_BASE": 11091936,
+    "BASE": 10603352,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 71,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 20,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_RECORDS": {
+   "constants": {
+    "SOURCE_BASE": 11104668,
+    "BASE": 10563384,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 71,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 20,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_TREE_STATE": {
+   "constants": {
+    "SOURCE_BASE": 25457544,
+    "BASE": 25034748,
+    "PAGES_OFFSET": 4,
+    "ROOT_OFFSET": 28,
+    "PAGE_OFFSET": 55,
+    "PAGE_BYTES": 1
+   },
+   "status": "reviewed"
+  },
+  "RAF_PREVIEW": {
+   "constants": {
+    "WIDTH": 1920
+   },
+   "status": "reviewed"
+  },
+  "RAF_TAGS": {
+   "constants": {
+    "COUNT": 10
+   },
+   "status": "reviewed"
+  },
+  "RAW_CONVERSION_PICKER_STEP": {
+   "constants": {
+    "OFFSET": 286
+   },
+   "status": "reviewed"
+  },
+  "RAW_TELECONVERTER_COMPATIBILITY": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "RECORD_TRANSITION_STATE": {
+   "constants": {
+    "BASE": 23079244,
+    "ELEMENT_BYTES": 2,
+    "RECORD_OFFSET": 148,
+    "MENU_OFFSET": 150,
+    "SHOOTING_DISPLAY": 4,
+    "MENU": 25,
+    "QUICK_MENU": 46
+   },
+   "status": "reviewed"
+  },
+  "SETTINGS_TRANSLATE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "STILL_ENCODE": {
+   "constants": {
+    "SEMAPHORE": 106
+   },
+   "status": "reviewed"
+  },
+  "STILL_INPUT_SETTINGS": {
+   "constants": {
+    "CONT_MODE": 12,
+    "CCD_RAW": 228
+   },
+   "status": "reviewed"
+  },
+  "STILL_PLANE": {
+   "constants": {
+    "MAX_WIDTH": 4896,
+    "MAX_HEIGHT": 3264,
+    "MAX_PITCH": 9888
+   },
+   "status": "reviewed"
+  },
+  "STOCK_OCCURRENCES": {
+   "constants": {
+    "RAW_CONVERSION__FILM_SIMULATION": 2,
+    "RAW_CONVERSION__SHARPNESS": 6,
+    "SETUP__BUTTON_DIAL_SETTING": 98,
+    "SETUP__POWER_MANAGEMENT": 130,
+    "SETUP__SAVE_DATA_SET_UP": 75,
+    "SETUP__SCREEN_SET_UP": 129,
+    "SHOOTING__COLOR": 3,
+    "SHOOTING__DYNAMIC_RANGE": 24,
+    "SHOOTING__EDIT_CUSTOM_SETTING": 112,
+    "SHOOTING__FILM_SIMULATION": 22,
+    "SHOOTING__HIGHLIGHT_TONE": 29,
+    "SHOOTING__IMAGE_QUALITY": 70,
+    "SHOOTING__IMAGE_SIZE": 68,
+    "SHOOTING__INTERLOCK_SPOT_AE_FOCUS_AREA": 156,
+    "SHOOTING__INTERVAL_TIMER_SHOOTING": 152,
+    "SHOOTING__LONG_EXPOSURE_NR": 109,
+    "SHOOTING__MF_ASSIST": 138,
+    "SHOOTING__NOISE_REDUCTION": 32,
+    "SHOOTING__SELF_TIMER": 49,
+    "SHOOTING__SHADOW_TONE": 30,
+    "SHOOTING__SHARPNESS": 28,
+    "SHOOTING__SHUTTER_TYPE": 154,
+    "SHOOTING__WHITE_BALANCE": 31,
+    "SHOOTING__WIRELESS_COMMUNICATION": 93
+   },
+   "status": "reviewed"
+  }
+ }
+}

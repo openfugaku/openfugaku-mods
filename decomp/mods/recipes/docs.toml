@@ -1,0 +1,177 @@
+manual_page = 'edit-save-custom-setting'
+
+[[feature]]
+id = 'recipes'
+name = 'Recipes'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+group = 'recipes'
+order = 10
+icon = 'recipes'
+summary = 'Keep up to 255 named custom settings on an SD card, with seven favorites for Q and Fn. Each one stores white balance and white balance shift.'
+where = 'recipes_library'
+[[feature.controls]]
+menu = 'recipes_root'
+primary = true
+actions = ['SAVE CURRENT AS NEW', 'AUTO-UPDATE CURRENT', 'UNSELECT', 'MY RECIPES', 'BY NAME', 'BY FILM SIMULATION', 'BY AUTHOR', 'ANY COLOR', 'ANY MONOCHROME', 'USES CUSTOM FILM', 'HIDDEN', 'ERASE HIDDEN', 'ENTER AUTHOR INFO']
+[[feature.controls]]
+menu = 'recipes_setting_page'
+actions = ['SELECT AS CURRENT', 'EDIT/CHECK', 'SAVE THE CHANGES', 'RESET THE CHANGES', 'COMPARE WITH CURRENT', 'COPY', 'PROTECT', 'ERASE', 'EDIT CUSTOM NAME']
+[[feature.controls]]
+menu = 'recipes_edit_page'
+actions = ['SAVE ALL']
+
+[[card]]
+id = 'recipes_library'
+menu = 'recipes_edit_save'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = "Store up to 255 custom settings, or recipes, in your LIBRARY on the SD card. Move settings to your FAVORITES (C1-C7) for quick access. Download and share recipes in JSON format, browse BY AUTHOR and remix the original to make it your own. Each custom setting includes WHITE BALANCE SHIFT."
+
+[[card]]
+menu = 'recipes_setting_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'SELECT AS CURRENT loads the saved file. SAVE THE CHANGES writes live differences to CURRENT; RESET THE CHANGES restores its saved values. Selecting the already-current file does not reload it. With AUTO-UPDATE CURRENT off, switching to a different file with unsaved live changes opens Save Changes To <name>?: Save writes before switching, Discard switches without saving, and BACK cancels. Q/Fn previews do not show this prompt. MOVE TO FAVORITES assigns one C1–C7 slot per file; replacing a favorite moves the previous file to LIBRARY. MOVE TO LIBRARY and MOVE TO HIDDEN change its place. COPY creates an unprotected file in LIBRARY or a favorite slot. PROTECT/UNPROTECT controls file changes; ERASE asks for confirmation. EDIT CUSTOM NAME changes the display name, not the filename.'
+
+[[card]]
+menu = 'recipes_edit_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'EDIT/CHECK changes the saved file one choice at a time. Each choice writes immediately, without a draft or a save-on-exit prompt. It never changes the live camera settings, even when editing CURRENT. Use RESET THE CHANGES on CURRENT to apply its saved values.'
+
+[[card]]
+menu = 'recipes_setting_compare'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'COMPARE WITH CURRENT compares a non-current file with the live camera settings. Select a value row to write that live value into the file, or SAVE ALL to write every differing field. The live camera settings stay unchanged.'
+
+[[card]]
+id = 'setting_control'
+menu = 'recipes_root_control'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+summary = 'Choose, for each setting FujiMod adds, whether custom settings carry it.'
+[card.choices]
+'FROM CUSTOM SETTING' = 'Each custom setting has its own value, saved and recalled with it.'
+'GLOBAL' = 'Custom settings never change the setting. It stays as the shooting menu left it, whichever custom setting is selected.'
+
+[[hide]]
+menu = 'recipes_root'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+children = true
+
+[[hide]]
+menu = 'recipes_setting_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+
+[[row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES']
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+title = '{favorite}'
+kind = 'page'
+order = 0
+summary = 'Open the recipe in C1–C7. An empty slot offers CREATE NEW.'
+
+# Drawn from the page's shared rows, so the build's inventory does not name it.
+[[row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES', '{favorite}', 'COMPARE WITH CURRENT']
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+title = 'SAVE ALL'
+kind = 'command'
+order = 0
+summary = 'Save all differing current settings to the selected recipe.'
+
+[[page]]
+menu = 'recipes_edit_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+under = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES', '{favorite}']
+
+[[page]]
+menu = 'recipes_author_info_page'
+targets = ['x70-110', 'x100t-111', 'xe2-411', 'xe2s-111', 'x30-103', 'xt10-131', 'x100f-212', 'xe3-132', 'xh1-215', 'xpro2-511', 'xt2-441', 'xt20-211']
+under = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING']
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'CURRENT']
+page = 'edit-save-custom-setting'
+summary = "Manage the selected recipe and the current shooting settings."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'CURRENT', 'SAVE CURRENT AS NEW']
+page = 'edit-save-custom-setting'
+summary = "Save the current shooting settings as a new recipe."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'CURRENT', 'AUTO-UPDATE CURRENT']
+page = 'edit-save-custom-setting'
+summary = "Choose whether changes to shooting settings are saved to the current recipe automatically."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'CURRENT', 'UNSELECT']
+page = 'edit-save-custom-setting'
+summary = "Clear the current recipe selection."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'ENTER AUTHOR INFO', 'NAME']
+page = 'edit-save-custom-setting'
+summary = "Enter the name to use when crediting the recipe author."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'ENTER AUTHOR INFO', 'URL']
+page = 'edit-save-custom-setting'
+summary = "Enter the recipe author’s website."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES']
+page = 'edit-save-custom-setting'
+summary = "Open the recipes assigned to C1 through C7."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'FAVORITES', '{favorite}', 'COMPARE WITH CURRENT', 'SAVE ALL']
+page = 'edit-save-custom-setting'
+summary = "Save all differing current settings to the selected recipe."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY']
+page = 'edit-save-custom-setting'
+summary = "Browse and organize recipes stored on the SD card."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'MY RECIPES']
+page = 'edit-save-custom-setting'
+summary = "Show recipes you created."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'BY NAME']
+page = 'edit-save-custom-setting'
+summary = "Browse recipes by name."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'BY FILM SIMULATION']
+page = 'edit-save-custom-setting'
+summary = "Browse recipes by film simulation."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'BY AUTHOR']
+page = 'edit-save-custom-setting'
+summary = "Browse recipes by author."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'ANY COLOR']
+page = 'edit-save-custom-setting'
+summary = "Show recipes that use a color film simulation."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'ANY MONOCHROME']
+page = 'edit-save-custom-setting'
+summary = "Show recipes that use a monochrome film simulation."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'USES CUSTOM FILM']
+page = 'edit-save-custom-setting'
+summary = "Show recipes that use a custom film simulation."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'HIDDEN']
+page = 'edit-save-custom-setting'
+summary = "Show recipes you moved to HIDDEN."
+
+[[manual_row]]
+path = ['SHOOTING MENU', 'EDIT/SAVE CUSTOM SETTING', 'LIBRARY', 'ERASE HIDDEN']
+page = 'edit-save-custom-setting'
+summary = "Erase recipes in HIDDEN."

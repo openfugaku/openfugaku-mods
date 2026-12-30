@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the filter chain's entry and continue, which the generation's parts that draw records of their own link against.",
+  "prefix": "FM_StockDisplay"
+}

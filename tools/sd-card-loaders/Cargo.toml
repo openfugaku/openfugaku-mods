@@ -1,0 +1,12 @@
+[package]
+name = "sd-card-loaders"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[workspace]
+
+[dependencies]
+object = { version = "0.38", default-features = false, features = ["read", "std"] }
+serde_json = { version = "1", features = ["preserve_order"] }

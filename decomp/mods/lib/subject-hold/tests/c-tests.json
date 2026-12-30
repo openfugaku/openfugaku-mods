@@ -1,0 +1,5 @@
+{
+  "subject-hold-choice": {"sources": ["scenes.c"], "includes": ["../include"], "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-DPART=1"], "libraries": ["m"]},
+  "subject-hold-crossing": {"sources": ["scenes.c"], "includes": ["../include"], "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-DPART=2"], "libraries": ["m"]},
+  "subject-hold-pull": {"sources": ["scenes.c"], "includes": ["../include"], "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror", "-DPART=4"], "libraries": ["m"]}
+}

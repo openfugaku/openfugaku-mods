@@ -1,0 +1,11 @@
+{
+  "layer": "interface",
+  "description": "Effects drawn over a finished photo, left off for photos that will be combined and drawn on the combined one.",
+  "prefix": "FM_PictureEffects",
+  "flags": "-Os -std=gnu99",
+  "events": [
+    "FM_PictureSeriesAsked",
+    "FM_PictureEffectsAsked",
+    "FM_PictureEffectsFinish"
+  ]
+}

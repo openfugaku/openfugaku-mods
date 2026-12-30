@@ -1,0 +1,65 @@
+{
+  "description": "Opt-in graphics slots, native proportional text and stock key hints in an existing live-view overlay. The consumer owns content, input and lifetime; CANVAS-ADAPTER.md and CANVAS-TEXT.md.",
+  "sources": [
+    "../canvas.c",
+    "../canvas_text.c",
+    "../canvas_hints.c"
+  ],
+  "libs": [
+    "menu",
+    "spare-memory"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "target_libs": {
+    "x100s-121": [
+      "menu/canvas/x70"
+    ],
+    "x100t-111": [
+      "menu/canvas/xt10"
+    ],
+    "x100vi-131": [
+      "menu/canvas/x70"
+    ],
+    "x20-103": [
+      "menu/canvas/x70"
+    ],
+    "x30-103": [
+      "menu/canvas/x30"
+    ],
+    "x70-110": [
+      "menu/canvas/x70"
+    ],
+    "xa1-150": [
+      "menu/canvas/x70"
+    ],
+    "xa2-130": [
+      "menu/canvas/x70"
+    ],
+    "xe2-411": [
+      "menu/canvas/x70"
+    ],
+    "xe2s-111": [
+      "menu/canvas/x70"
+    ],
+    "xm1-150": [
+      "menu/canvas/x70"
+    ],
+    "xm5-130": [
+      "menu/canvas/x70"
+    ],
+    "xq1-121": [
+      "menu/canvas/x70"
+    ],
+    "xq2-101": [
+      "menu/canvas/x70"
+    ],
+    "xt1-552": [
+      "menu/canvas/x70"
+    ],
+    "xt10-131": [
+      "menu/canvas/xt10"
+    ]
+  }
+}

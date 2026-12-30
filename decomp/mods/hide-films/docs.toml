@@ -1,0 +1,16 @@
+manual_page = 'film-simulation'
+
+[[feature]]
+id = 'hide_films'
+menu = 'hide_films_item'
+group = 'recipes'
+order = 25
+summary = 'Choose which film simulations appear in the pickers.'
+
+[[card]]
+menu = 'hide_films_item'
+summary = 'Every installed stock, built-in and card film is listed with SHOW or HIDE. Hidden films leave every film picker. Without a saved choice, MONOCHROME and SEPIA start hidden.'
+
+[[hide]]
+menu = 'hide_films_item'
+children = true

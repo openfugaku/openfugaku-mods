@@ -1,0 +1,5 @@
+{
+  "description": "Bounded EL1 write access to checked stage-1 read-only block or page entries, with a fault-free write translation check.",
+  "architectures": ["aarch64"],
+  "flags": "-mgeneral-regs-only"
+}

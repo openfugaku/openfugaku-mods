@@ -1,0 +1,6 @@
+{
+  "name": "log-aarch64-fixture",
+  "description": "AArch64 event log payload link check.",
+  "targets": ["xh2-530"],
+  "entrypoints": ["log_aarch64_fixture_start"]
+}

@@ -1,0 +1,19 @@
+{
+  "matte-inset": {
+    "sources": ["render.c", "../inset.c", "../bilinear.c", "../../../capture-crop/composition.c"],
+    "includes": ["../include", "../../../capture-crop/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-O2"],
+    "libraries": ["-lm"]
+  },
+  "matte-inset-batches": {
+    "sources": ["batches.c"],
+    "includes": ["../include", "../../../capture-crop/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-parentheses", "-O2"],
+    "libraries": ["-lm"]
+  },
+  "matte-canvas-frame": {
+    "sources": ["canvas_check.c", "../frame.c"],
+    "includes": ["../include", "../../../capture-crop/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror", "-Wno-parentheses", "-O2"]
+  }
+}

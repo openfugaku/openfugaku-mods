@@ -1,0 +1,103 @@
+{
+  "name": "date-stamp-xpp",
+  "arm_o2": true,
+  "description": "DATE STAMP controls in the native shooting menu and a seven-segment date or time from the camera clock on still JPEGs",
+  "targets": [
+    "x100f-212",
+    "xt20-211",
+    "xt2-441",
+    "xe3-132"
+  ],
+  "sources": [
+    "date_stamp.c",
+    "../stamp.c",
+    "../pass.c",
+    "../pass_a7.c"
+  ],
+  "audit": {
+    "modes": [
+      "REC",
+      "SETUP_REC"
+    ],
+    "persistent_writes": []
+  },
+  "libs": [
+    "picture-effects",
+    "color",
+    "seven-segment",
+    "libc",
+    "menu",
+    "menu-shooting",
+    "settings",
+    "xpp-settings",
+    "still-passes"
+  ],
+  "symbols": [
+    "calendar_read"
+  ],
+  "xpp_targets": {
+    "xe3-132": {
+      "libs": [
+        "custom-settings",
+        "color",
+        "seven-segment",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "still-passes"
+      ],
+      "audit": {
+        "modes": ["REC"],
+        "persistent_writes": []
+      }
+    },
+    "xt20-211": {
+      "data_text_sources": ["date_stamp.c", "../stamp.c", "../pass.c"],
+      "libs": [
+        "picture-effects",
+        "custom-settings",
+        "color",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "still-passes",
+        "xpp-icons/stock-feel",
+        "seven-segment"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    },
+    "xt2-441": {
+      "libs": [
+        "custom-settings",
+        "color",
+        "libc",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "still-passes",
+        "xpp-icons/stock-feel",
+        "seven-segment"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  }
+}

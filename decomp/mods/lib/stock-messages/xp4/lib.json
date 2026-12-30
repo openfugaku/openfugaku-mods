@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: the call with which stock's message send takes a block of the mailbox's pool from the kernel. When the pool is empty and the target lists the sending task and the mailbox (stock_message_waits), the task sleeps in the kernel's own get with a timeout. It also reads how many blocks the listed mailboxes have free.",
+  "stock_package": "target",
+  "target_fields": ["stock_message_waits"]
+}

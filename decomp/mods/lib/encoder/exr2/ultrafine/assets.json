@@ -1,0 +1,6 @@
+{
+  "prefix": "jpeg_max",
+  "generate": [
+    {"script": "generate.py", "target": true}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "backends": ["arm32"],
+  "prefix": "matte",
+  "icons": {
+    "matte_item.menu.icon": {"svg": "icons/matte.svg"}
+  }
+}

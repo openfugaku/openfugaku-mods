@@ -1,0 +1,20 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_lut3d_delta.py", "tests/test_lut3d_neon.py", "tests/test_lut3d_dense.py"],
+  "description": "Integer 3D table of delta nodes over the RGB cube, applied to still-plane YCbCr pairs; no camera maps, allocation or device access.",
+  "aarch64": {
+    "sources": [
+      "lut3d.c",
+      "lut3d_dense.c",
+      "lut3d_reuse.c"
+    ]
+  },
+  "xpp_targets": {
+    "xt20-211": {"cold_text_sources": ["lut3d_reuse.c"]}
+  },
+  "flags": "-std=gnu99 -O3 -fomit-frame-pointer",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

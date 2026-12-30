@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: whether the owner has set the date and time, from stock's own setting.",
+  "prefix": "FM_CalendarXp5ClockSet",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "setting_clock_set"
+  ]
+}

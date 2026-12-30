@@ -1,0 +1,53 @@
+{
+  "description": "X-T20 2.11 binding of lib/films' stock-choice code (xpp/choice.c, xpp/cards.c, xpp/film_labels.c): the film property and keys, the recipe type, the card-film conversion and the rows' labels. README.md of lib/films/picker/xpp.",
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "x100f-212",
+    "xe3-132",
+    "xpro2-511"
+  ],
+  "xpp": {
+    "target_sources": {
+      "xt20-211": [
+        "rec_icon.c"
+      ]
+    },
+    "sources": ["rows.c"]
+  },
+  "xpp_targets": {
+    "xpro2-511": {
+      "sources": [
+        "xpro2-511/quick_icon.c",
+        "rows.c"
+      ],
+      "libs": [
+        "film-groups",
+        "films/xt20",
+        "films/xt20-icons",
+        "menu-stock-choices",
+        "menu-stock-choices/film",
+        "menu"
+      ]
+    }
+  },
+  "target_libs": {
+    "xt20-211": [
+      "xpp-icons/xt20-status"
+    ],
+    "xt2-441": [],
+    "x100f-212": [],
+    "xe3-132": [],
+    "xpro2-511": []
+  },
+  "sources": [
+    "rec_icon.c"
+  ],
+  "libs": [
+    "film-groups",
+    "films/xt20",
+    "films/xt20-icons",
+    "menu-stock-choices",
+    "menu-stock-choices/film"
+  ]
+}

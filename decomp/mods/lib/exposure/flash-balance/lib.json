@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Set the background below the metered exposure while a metered flash lights the subject.",
+  "prefix": "FM_FlashBalance",
+  "flags": "-std=gnu99 -Os"
+}

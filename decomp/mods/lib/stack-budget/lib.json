@@ -1,0 +1,9 @@
+{
+  "layer": "pure",
+  "description": "Declarations the stack budget check reads from objects: a function's bounded recursion depth, and the stack a task's entry runs on.",
+  "tests": [
+    "tests/test_recursion.py",
+    "tests/test_task.py",
+    "tests/test_task_declarations.py"
+  ]
+}

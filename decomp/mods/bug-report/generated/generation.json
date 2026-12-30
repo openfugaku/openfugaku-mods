@@ -1,0 +1,18 @@
+{
+  "generator": "570075656a080a6756add4dc209d8f8d5ed4c0da",
+  "schemas": {
+    "manifest.schema.json": "fca7ab1432d5ad217710206abf38ae024364708ba473702ea1c8ef13ba99f77a",
+    "state.schema.json": "1778c2b3bf4bf8452ec02bac59b32c8e5c59c8c445404279c6d01877dd55d116",
+    "link.schema.json": "aa4aa9db2cd8815d08efaf4a5d7e7f51385659cf1751cce0023fa9496c603994"
+  },
+  "outputs": {
+    "brand.h": "fc6322fac8db716836b56a06dfd9fc0b6e3bc31146c8cc066c5b4b14642bbcac",
+    "font.h": "bff849202679ea851d1ace9306b1646ff5b66ab6257602746ee96014608b1ebb",
+    "link.c": "292cf1392a304182d625dea63014dfb66dcbc93e65a8f7a75e1d30d8d97ca6f7",
+    "link.h": "ad9bdbf83b82a13b2397c585eef3c3d68f4f8d7f8bff60997274b27971a97640",
+    "manifest.c": "032e1fa5d00d47e628af431ae773041cdfb4fd5a7117eeaa6e44afda70b160c5",
+    "manifest.h": "dfd13ce027e3e3ecafdafc831fe10fbcd0eddff32b71f4b65c0b8195773251d1",
+    "state.c": "2b11b1f6143da52eb25e7859421a8380b91afbc21d90cd5ed874036c6e22fbcf",
+    "state.h": "f127d4465b78b71705479736f5da9e3d07a41ded5dd0445cca984d8ffdb6ef20"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_CameraConfig",
+  "description": "Read and set configuration bytes. Apply saves a changed value where persistence is available."
+}

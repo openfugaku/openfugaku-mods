@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "firmware": "xt1-552",
+ "firmware_sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+ "exports": [
+  {
+   "name": "xt1_cfgdata_read_byte_direct",
+   "unit": "main",
+   "address_fact": "cfgdata_reader",
+   "locator": "remote_menu.cfgdata_reader",
+   "address": "0x00875310",
+   "ranges": [
+    [
+     "0x00875310",
+     "0x00875334"
+    ]
+   ],
+   "sha256": "d310ef8dc4d97d9bd668a3c22a544de5c671ebf9fbcd5cdd84c4337b17ee1a4c",
+   "semantics": "xt1-direct-cfgdata-byte-read",
+   "review": "reviewed"
+  },
+  {
+   "name": "xt1_stock_text_draw_bytes",
+   "proof": {
+    "type": "corpus-function-body-v1",
+    "unit": "overlay46",
+    "entry": "0x01976180",
+    "ranges": [
+     [
+      "0x01976180",
+      "0x019761dc"
+     ]
+    ],
+    "sha256": "22a4d0fd18a63b1eb0f3fea9e1a9038882d2cea839c28fa3978a983c57f21f8b"
+   },
+   "semantics": "xt1-overlay46-byte-text-draw",
+   "review": "reviewed"
+  }
+ ]
+}

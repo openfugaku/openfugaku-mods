@@ -1,0 +1,16 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 movie recording notices: an entry hook on the recorder state machine that compares its state byte before and after each message (NOTES.md).",
+  "prefix": "FM_MovieRecordXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "movie_record_state"
+  ],
+  "events": [
+    "FM_MovieRecordStarted",
+    "FM_MovieRecordEnded"
+  ]
+}

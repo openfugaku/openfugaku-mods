@@ -1,0 +1,8 @@
+{
+  "name": "disposable",
+  "layer": "feature",
+  "description": "DISPOSABLE: a roll of 12, 24, 27, 36 or 72 exposures with a shots-left counter, playback locked until the roll is finished, a recipe kept for the roll, a roll that can be left and resumed, and film to wind on with the dial after each picture",
+  "feature": {
+    "key": 80
+  }
+}

@@ -1,0 +1,2 @@
+/* Public ID, adapter, menu item, label resource, Q records, capacity. */
+ACTION(SELECT_RECIPE, recall_adapter, recipes_recall, recipes_qfn_label, recall_q_records, 9, X70_QFN_ASSIGN_BOTH)

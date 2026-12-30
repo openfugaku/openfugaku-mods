@@ -1,0 +1,48 @@
+{
+  "description": "The UI toolkit: component state, input routing, focus, scroll view and lazy list over layout and the layer tree",
+  "sources": [
+    "ui.c",
+    "animation.c",
+    "identity.c",
+    "timer.c",
+    "transition.c",
+    "retained.c",
+    "scroll_view.c",
+    "lazy_list.c",
+    "list_paging.c",
+    "scroll_physics.c",
+    "navigation.c",
+    "presentation.c",
+    "sheet.c",
+    "focus.c",
+    "control.c",
+    "asset_collector.c",
+    "layout_text.c",
+    "asset_preparation.c",
+    "page_vectors.c",
+    "content.c"
+  ],
+  "libs": [
+    "elapsed",
+    "libc",
+    "focal/layer-layout",
+    "focal/motion",
+    "focal/row-window",
+    "glyphs",
+    "vectors",
+    "icons"
+  ],
+  "flags": "-Os -fomit-frame-pointer -std=gnu99 -Wno-missing-braces",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  },
+  "xpp": {
+    "compile_flags": [
+      "-Os"
+    ]
+  }
+}

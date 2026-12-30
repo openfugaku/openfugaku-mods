@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "options_bytes": 616,
+  "fields": {
+    "color": 260,
+    "kind": 232,
+    "automatic": 236,
+    "film": 264,
+    "marker": 276
+  },
+  "bodies": {
+    "x70-110": {
+      "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+      "options": 22958676,
+      "cfg_pointer": 12466684,
+      "cfg_bytes": 4325376,
+      "routines": {
+        "read_cfgdata_byte": {
+          "address": 9720600,
+          "size": 32,
+          "sha256": "c47970b9741973b3b808cca197ab7811feffec60ffc7aaec802b43a9a8c8befc"
+        },
+        "write_cfgdata_byte_ram": {
+          "address": 9721024,
+          "size": 36,
+          "sha256": "da2fb6d0ce28635a59bea4de727e0fa7fd6eec84ef79307dcd09725aae61f44e"
+        },
+        "scan_compute_signed_coefficients": {
+          "address": 17412596,
+          "size": 1384,
+          "sha256": "67dda8afe16cc484cf64ebeb1fc98f46c8236d13ffc14f7ad2190fe9143057dd"
+        },
+        "scan_compute_four_key_values": {
+          "address": 17400532,
+          "size": 152,
+          "sha256": "340817fb0c74234921ea31a77983d581805b4c654c2085dcf0ffefb2e594a6c2"
+        },
+        "dcfu_import_scan_configuration": {
+          "address": 18854144,
+          "size": 1208,
+          "sha256": "de5f6ebdc1dd09027b2c0e875b59b6e8a29f6d29ade8c0c943bd280886a542d0"
+        },
+        "dcfu_import_scan_record": {
+          "address": 18855356,
+          "size": 1128,
+          "sha256": "a0fcc22a45e32aad919db41ab0ed5e79124709e02639b6a0d6eb49a0a0b0d180"
+        },
+        "scan_set_option_108": {
+          "address": 17459980,
+          "size": 20,
+          "sha256": "1de4629d631f5ad7ecb5f6fa4b5635d87036b76180059150922aa095c4ce6ad9"
+        },
+        "scan_set_option_114": {
+          "address": 17458632,
+          "size": 20,
+          "sha256": "1bb4688be1a920dab9360d74524726b7e916eb095f1013a42cb88771b12f366e"
+        },
+        "configuration_set_fieldec": {
+          "address": 17458268,
+          "size": 24,
+          "sha256": "2a5b767baebff1d9a4c2e1e6e3a38af7ab3168374449c99f2b0b320f1240ae6c"
+        },
+        "initialize_cfgdata_ram": {
+          "address": 9722192,
+          "size": 244,
+          "sha256": "0c709225fa0b288ea0ff3b172372b137493b5c4340eec81f0cacc44fc9f376a3"
+        }
+      }
+    },
+    "xe2-411": {
+      "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+      "options": 23092816,
+      "cfg_pointer": 12572972,
+      "cfg_bytes": 4325376,
+      "routines": {
+        "read_cfgdata_byte": {
+          "address": 9717420,
+          "size": 32,
+          "sha256": "7f266ed07bc79a432cc5a8e75538fbecc9eb8a9d23a55c5fdbec85d870049387"
+        },
+        "write_cfgdata_byte_ram": {
+          "address": 9717912,
+          "size": 36,
+          "sha256": "4bf5d26d22da23ceeb4775e1e46a6609c529e1cc53999581c1784ba34eeb69c7"
+        },
+        "scan_compute_signed_coefficients": {
+          "address": 17500708,
+          "size": 1384,
+          "sha256": "eb6ccd8c9fe245cda91a0726757028635fbe00df3f1eac98ae4d7772713a3ccc"
+        },
+        "scan_compute_four_key_values": {
+          "address": 17488644,
+          "size": 152,
+          "sha256": "409a8c123c3867a85c8e7989067286005179431a4ffd30814b56e417ced128c1"
+        },
+        "dcfu_import_scan_configuration": {
+          "address": 18969792,
+          "size": 1208,
+          "sha256": "b7b1bdac2b087ad87cc7ccc72ffa546efff5d897d75a2b3284b5236fd59fe100"
+        },
+        "dcfu_import_scan_record": {
+          "address": 18971004,
+          "size": 1128,
+          "sha256": "4b16d728432f2ce57b8880ffdad799c3f519e788bd571f2f48491ff4f78cca25"
+        },
+        "scan_set_option_108": {
+          "address": 17548056,
+          "size": 20,
+          "sha256": "1de4629d631f5ad7ecb5f6fa4b5635d87036b76180059150922aa095c4ce6ad9"
+        },
+        "scan_set_option_114": {
+          "address": 17546708,
+          "size": 20,
+          "sha256": "1bb4688be1a920dab9360d74524726b7e916eb095f1013a42cb88771b12f366e"
+        },
+        "configuration_set_fieldec": {
+          "address": 17546344,
+          "size": 24,
+          "sha256": "2a5b767baebff1d9a4c2e1e6e3a38af7ab3168374449c99f2b0b320f1240ae6c"
+        },
+        "initialize_cfgdata_ram": {
+          "address": 9719072,
+          "size": 312,
+          "sha256": "dcaab15f09cc77b93308201703767cb445f5164b403dc6d5759ec0694cfbf991"
+        }
+      }
+    },
+    "xe2s-111": {
+      "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+      "options": 23172400,
+      "cfg_pointer": 12581772,
+      "cfg_bytes": 4325376,
+      "routines": {
+        "read_cfgdata_byte": {
+          "address": 9717680,
+          "size": 32,
+          "sha256": "602230d862ad4639ac7a6612f12f1187f0e638c804c3317bc0cdb1bab9266353"
+        },
+        "write_cfgdata_byte_ram": {
+          "address": 9718172,
+          "size": 36,
+          "sha256": "473b9612385fbeed5f790f2bfa9b7c98621796ea0eaf018364aa1d49643023bf"
+        },
+        "scan_compute_signed_coefficients": {
+          "address": 17561216,
+          "size": 1384,
+          "sha256": "7c605acfa224b95a16eb598a4d800cdc24401cebf91b1d0757d6738c78ef6f3a"
+        },
+        "scan_compute_four_key_values": {
+          "address": 17549152,
+          "size": 152,
+          "sha256": "588763673dd0c1adb4b5def14cad1550458366cde686cf212c5e1d7f99e03986"
+        },
+        "dcfu_import_scan_configuration": {
+          "address": 19030684,
+          "size": 1208,
+          "sha256": "e5710e3f4cda2c81ac3f06d5072b049dba688c5a0eea8bb0ff8f81e28c3142a8"
+        },
+        "dcfu_import_scan_record": {
+          "address": 19031896,
+          "size": 1128,
+          "sha256": "4b7b0b280e960acf6ff2eec50c3b5ff4a33f51972e1883576de096e3d2e44eff"
+        },
+        "scan_set_option_108": {
+          "address": 17608564,
+          "size": 20,
+          "sha256": "1de4629d631f5ad7ecb5f6fa4b5635d87036b76180059150922aa095c4ce6ad9"
+        },
+        "scan_set_option_114": {
+          "address": 17607216,
+          "size": 20,
+          "sha256": "1bb4688be1a920dab9360d74524726b7e916eb095f1013a42cb88771b12f366e"
+        },
+        "configuration_set_fieldec": {
+          "address": 17606852,
+          "size": 24,
+          "sha256": "2a5b767baebff1d9a4c2e1e6e3a38af7ab3168374449c99f2b0b320f1240ae6c"
+        },
+        "initialize_cfgdata_ram": {
+          "address": 9719332,
+          "size": 312,
+          "sha256": "c58d85e07e3583669fd07d87dccdbd9e01760ece380f2182f90f61255c8f5ce5"
+        }
+      }
+    },
+    "x30-103": {
+      "firmware_sha256": "76c9fcbdd6d02ca0b376146fd326927e1ea7a5b0055daac755eb8c152e983084",
+      "options": 23201132,
+      "cfg_pointer": 12702092,
+      "cfg_bytes": 4325376,
+      "routines": {
+        "read_cfgdata_byte": {
+          "address": 9727732,
+          "size": 32,
+          "sha256": "21e0488b96cb6472a56c3cdddcc921d521cdede2764dc39de301f0f2c8951031"
+        },
+        "write_cfgdata_byte_ram": {
+          "address": 9728156,
+          "size": 36,
+          "sha256": "22338be2a0792ca1d1840d76f372193dae1ee9a18e876c402f6b1fe8bb91cb30"
+        },
+        "scan_compute_signed_coefficients": {
+          "address": 17645124,
+          "size": 1384,
+          "sha256": "056459ebcfebe2f060fec061fa508a4ba8311b6dab67ec169143cd5a177f4720"
+        },
+        "scan_compute_four_key_values": {
+          "address": 17633060,
+          "size": 152,
+          "sha256": "7c8973f967f283f16c626f5c0df659970d37b06d78d83a11b1885b19521adc9a"
+        },
+        "dcfu_import_scan_configuration": {
+          "address": 19097372,
+          "size": 1200,
+          "sha256": "530d4856f81f7f02ac4a0c3c7c582e69a2f874baf214aeea8d43c2b6fe9f8b3e"
+        },
+        "dcfu_import_scan_record": {
+          "address": 19098576,
+          "size": 1128,
+          "sha256": "c7a5e1cb51e6255007f9b39132a963bad363215a4c8b15df1fa18befc6d46556"
+        },
+        "scan_set_option_108": {
+          "address": 17692440,
+          "size": 20,
+          "sha256": "303c129d070c7f99fc3d8855ecee0540169e9ab2b4cb3995b7175cd3dc8df586"
+        },
+        "scan_set_option_114": {
+          "address": 17691092,
+          "size": 20,
+          "sha256": "1bb4688be1a920dab9360d74524726b7e916eb095f1013a42cb88771b12f366e"
+        },
+        "configuration_set_fieldec": {
+          "address": 17690736,
+          "size": 24,
+          "sha256": "2a5b767baebff1d9a4c2e1e6e3a38af7ab3168374449c99f2b0b320f1240ae6c"
+        },
+        "initialize_cfgdata_ram": {
+          "address": 9729324,
+          "size": 216,
+          "sha256": "c912f057b767385291c986801d617f7ba7e117c06ba8657585f6dff79eb13882"
+        }
+      }
+    },
+    "x100t-111": {
+      "firmware_sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+      "options": 22998852,
+      "cfg_pointer": 12453704,
+      "cfg_bytes": 4325376,
+      "routines": {
+        "configuration_set_fieldec": {
+          "address": 17448104,
+          "size": 24,
+          "sha256": "2a5b767baebff1d9a4c2e1e6e3a38af7ab3168374449c99f2b0b320f1240ae6c"
+        },
+        "dcfu_import_scan_configuration": {
+          "address": 18833244,
+          "size": 1216,
+          "sha256": "4f4220dc9be55fd37befd363cc8fbd45322a43e1cb839a658365e88e95766641"
+        },
+        "dcfu_import_scan_record": {
+          "address": 18834464,
+          "size": 1136,
+          "sha256": "6261c8f2dc4bc338bf0b3a278bc8dfdc89fb39e9cb8779c7fc35566c6c74e6a9"
+        },
+        "initialize_cfgdata_ram": {
+          "address": 9732360,
+          "size": 272,
+          "sha256": "f58238898385f03a978ae8ec2ee072fa8c120b0291169dd1ea50b7aabfda54a0"
+        },
+        "read_cfgdata_byte": {
+          "address": 9730768,
+          "size": 32,
+          "sha256": "8b82f2aeefb08dc4e20eee682bc01641ea30072e889aaabdc860f72e7716b50f"
+        },
+        "scan_compute_four_key_values": {
+          "address": 17390428,
+          "size": 152,
+          "sha256": "7489a6a1edfd37eb70b5d4a5087bc0c853b4dedfd5e3d933049fb6592b743951"
+        },
+        "scan_compute_signed_coefficients": {
+          "address": 17402492,
+          "size": 1384,
+          "sha256": "16f19286f9d85b9987f8f551da8bd66b30cfecb500c833820480d67e70b0f542"
+        },
+        "scan_set_option_108": {
+          "address": 17449784,
+          "size": 20,
+          "sha256": "508e9cd44ce8a4e9468ba0dbe28bfbf30303b789de6c641aac6a3395d4dc02df"
+        },
+        "scan_set_option_114": {
+          "address": 17448468,
+          "size": 20,
+          "sha256": "1bb4688be1a920dab9360d74524726b7e916eb095f1013a42cb88771b12f366e"
+        },
+        "write_cfgdata_byte_ram": {
+          "address": 9731192,
+          "size": 36,
+          "sha256": "02c65a4515c65e67599639feefde06e9621ecd74fc2752b6e5206d30b77547af"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Last Summer Roll",
+  "author": "DE LUCA EMANUELE (@emadeluca89)",
+  "author_url": "https://instagram.com/emadeluca89",
+  "source_url": "https://filmsimrecipes.com/project/last-summer-roll/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "auto",
+    "shift_red": 3,
+    "shift_blue": -5
+  },
+  "highlight": -2,
+  "shadow": 0.5,
+  "color": 4,
+  "sharpness": 0,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 640,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "shadow": 1
+    }
+  },
+  "description": "Approximation: NR -4 -> -2 with LUMA NR OFF; Smooth Skin Effect unavailable. Typical exposure compensation 0 to 1"
+}

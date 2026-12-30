@@ -1,0 +1,13 @@
+manual_page = 'focus'
+
+[[feature]]
+id = 'snap_focus'
+menu = 'snap_focus_distance_item'
+group = 'photography'
+order = 20
+summary = 'In manual focus mode, press a button assigned to SNAP FOCUS to focus at a preset distance.'
+inspired_by = ['Ricoh GRIII']
+
+[[card]]
+menu = 'snap_focus_distance_item'
+summary = 'Choose the distance used by the SNAP FOCUS action in manual focus mode.'

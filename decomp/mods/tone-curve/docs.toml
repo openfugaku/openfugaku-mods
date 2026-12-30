@@ -1,0 +1,16 @@
+manual_page = 'tone'
+
+[[feature]]
+id = 'tone_curve'
+menu = 'tone_curve_item'
+group = 'recipes'
+order = 62
+icon = 'tone-curve'
+summary = 'Set HIGHLIGHTS and SHADOWS together on one page, as on the X100VI.'
+[[feature.controls]]
+menu = 'tone_curve_item'
+primary = true
+
+[[card]]
+menu = 'tone_curve_item'
+summary = 'Adjusts HIGHLIGHTS and SHADOWS from -2 to +2 on one screen, replacing HIGHLIGHT TONE and SHADOW TONE.'

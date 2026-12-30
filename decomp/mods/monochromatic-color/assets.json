@@ -1,0 +1,6 @@
+{
+  "prefix": "monochromatic_color",
+  "icons": {
+    "monochromatic_color_item.menu.icon": {"svg": "icons/monochromatic_color.svg"}
+  }
+}

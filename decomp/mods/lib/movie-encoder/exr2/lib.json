@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II movie encoder: the 1080p bit rate in capture_pipeline_start's setup record",
+  "prefix": "FM_MovieEncoderExr2",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "stock_package": "target"
+}

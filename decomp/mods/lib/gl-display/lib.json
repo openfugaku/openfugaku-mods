@@ -1,0 +1,12 @@
+{
+  "description": "Full-screen GL display sessions through lib/screen",
+  "libs": ["gpu", "rect", "gl", "allocators", "screen", "lifetime", "work", "lifetime/work", "menu", "tasks", "caches", "timer-clock"],
+  "target_fields": ["uncached_alias"],
+  "soc_sources": {
+    "exr2": ["exr2/gpu_calibration_commands.c", "exr2/gpu_calibration_upload.c"]
+  },
+  "flags": "-O2",
+  "architecture_flags": {
+    "arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Edit a saved photo at full size in playback and save it where stock RESIZE saves its reduced copy.",
+  "prefix": "FM_PlaybackEdit",
+  "flags": "-std=gnu99"
+}

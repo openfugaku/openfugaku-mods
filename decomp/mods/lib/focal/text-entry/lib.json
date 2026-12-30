@@ -1,0 +1,16 @@
+{
+  "layer": "feature",
+  "description": "Present the shared text entry session in a Focal UI overlay.",
+  "libs": [
+    "focal/components",
+    "focal/ui",
+    "focal/motion",
+    "clay",
+    "text-entry",
+    "libc",
+    "rect"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

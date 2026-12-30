@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "firmware_id": "x30-103",
+ "registration": {
+  "address": "0x9d0410",
+  "size": 44,
+  "sha256": "48c4a768cd2b22310cfd4bfde6336d22f769b40a9d09464027794866db1b7059"
+ },
+ "producer": {
+  "address": "0x9cff1c",
+  "size": 264,
+  "sha256": "920d1000f8ba1a15ea11e2ae564e30e2071a5dc387e442cd343fc345851fa54c"
+ },
+ "wrapper": {
+  "address": "0x9d03a4",
+  "size": 28,
+  "sha256": "c20e14e419d0f09f866bb30ef3050aa488a129a73da0f80a9fb84bae7505b5a7"
+ }
+}

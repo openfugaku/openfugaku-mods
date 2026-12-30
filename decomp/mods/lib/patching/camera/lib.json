@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Freestanding stage 3 installation and resident grouped application in mapped memory.",
+  "flags": "-std=gnu99 -O2"
+}

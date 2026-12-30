@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "Puts a film's look on a stock film slot in the X-Processor Pro profile builders",
+  "prefix": "FM_FilmXpp",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99",
+  "events": [
+    "FM_FilmXppStillBuilding",
+    "FM_FilmXppTableAsked",
+    "FM_FilmXppProfileBuilt"
+  ]
+}

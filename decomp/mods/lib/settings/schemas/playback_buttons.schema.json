@@ -1,0 +1,17 @@
+{
+  "$id": "settings_playback_buttons",
+  "x-output-basename": "playback_buttons.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "bluetooth": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 255,
+      "default": 255
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

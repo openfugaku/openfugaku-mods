@@ -1,0 +1,4 @@
+{
+  "prefix": "development_strong_tone",
+  "generate": [{"script": "generate.py", "target": true, "ninja_plan": "asset_inputs.py"}]
+}

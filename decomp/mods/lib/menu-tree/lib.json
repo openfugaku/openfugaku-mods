@@ -1,0 +1,50 @@
+{
+  "description": "The menu tree: node types, the linked body interface and reading functions, and the declared menus merged with the body's pages. A part per processor installs the declared rows in stock's own menus.",
+  "sources": [
+    "fm_menu.c",
+    "fm_mod_menu.c",
+    "fm_declared_menus.c",
+    "fm_stock_names.c",
+    "fm_menu_back.c",
+    "fm_menu_shown.c"
+  ],
+  "flags": "-Os -DFM_MENU_BUILD_SELECTION",
+  "compile_flags": [
+    "-DFM_MENU_BUILD_SELECTION"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  },
+  "libs": [
+    "actions",
+    "elapsed",
+    "event",
+    "libc",
+    "menu-kind",
+    "stock-menu"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "layer": "interface",
+  "declaration_tables": true,
+  "soc_libs": {
+    "exr2": [
+      "menu-tree/exr2"
+    ],
+    "xpp": [
+      "menu-tree/xpp"
+    ],
+    "xp4": [
+      "menu-tree/xpp"
+    ],
+    "xp5": [
+      "menu-tree/xp5"
+    ]
+  },
+  "events": [
+    "FM_MenuBack",
+    "FM_MenuShown"
+  ]
+}

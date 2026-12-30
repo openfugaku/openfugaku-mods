@@ -1,0 +1,10 @@
+{
+  "description": "X-Processor Pro LUT provider. engine.c is the shared engine (requests, settings, banks, prepared files) and touches the camera only through fm_luts_provider.h; platform.c answers that contract from stock's film and D-RANGE settings and owns the recipes the camera's engine develops with; live.c and profile.c publish the LUT in live view and in the profile builders.",
+  "layer": "implementation",
+  "flags": "-Os -mgeneral-regs-only",
+  "stock_package": "target",
+  "events": ["FM_Lv3dProductUnpinned"],
+  "cold_text_sources": [
+    "render_settings.c"
+  ]
+}

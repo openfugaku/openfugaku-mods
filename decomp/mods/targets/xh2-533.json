@@ -1,0 +1,59 @@
+{
+  "name": "xh2-533",
+  "firmware": "xh2-533",
+  "firmware_sha256": "6f9d3d86e5a93ffc3666712e31c9bb83cb798bfaec581fa27fc5a21882546d58",
+  "log_ring_capacity": 256,
+  "osd_linear_abgr": 0,
+  "shared_session_bytes": 16384,
+  "arch": "aarch64",
+  "library_wiring": "xh2-533",
+  "abi": "aapcs64-lp64-le",
+  "hook_record_version": 2,
+  "xh2_card_loader_firmware": "0x533",
+  "debug_agent_payload_address": "0x21000000",
+  "debug_agent_payload_end": "0x21400000",
+  "debug_agent_live_address": "0x22400000",
+  "debug_agent_live_end": "0x22e00000",
+  "debug_agent_staging_address": "0x22f00000",
+  "debug_agent_address": "0x23300000",
+  "debug_agent_end": "0x23500000",
+  "regions": [
+    {
+      "name": "emulator-low-ram-probe",
+      "address": "0x200000",
+      "size": "0x10000"
+    }
+  ],
+  "region": {
+    "name": "ddr-probe",
+    "address": "0x20000000",
+    "size": "0x10000"
+  },
+  "island": {
+    "address": "0x20010000",
+    "size": "0x0"
+  },
+  "card_region": {
+    "address": "0x2d458e0",
+    "size": "0x2de0",
+    "sha256": "bc37184e02ccb1cdaaa1be2db86ecfdae111221ade751a93323bce3655e34bfc",
+    "description": "reviewed"
+  },
+  "card_bss": {
+    "address": "0x3bf2000",
+    "size": "0x1000",
+    "description": "reviewed"
+  },
+  "payload_region": {
+    "address": "0x22000000",
+    "size": "0x200000",
+    "description": "reviewed"
+  },
+  "payload_island": {
+    "address": "0x3192fd0",
+    "size": "0x30",
+    "description": "reviewed"
+  },
+  "config_blob_pointer": "0x020bf458",
+  "config_read_byte_word": "0xa9be7bfd"
+}

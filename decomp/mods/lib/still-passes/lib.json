@@ -1,0 +1,7 @@
+{
+  "layer": "interface",
+  "description": "Developed still pictures before encoding, offered once to an ordered chain of passes that may change their pixels",
+  "prefix": "FM_Still",
+  "events": ["FM_StillFilmAsked", "FM_StillFilmNameAsked", "FM_StillEffectsAsked"],
+  "flags": "-Os -std=gnu99"
+}

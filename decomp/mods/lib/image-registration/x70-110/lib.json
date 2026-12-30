@@ -1,0 +1,49 @@
+{
+  "description": "X70 1.10 stock hardware registration and pyramid preparation",
+  "sources": [
+    "requests.c",
+    "native_requests.c",
+    "engine.c",
+    "reduction.c",
+    "affine.c",
+    "preparation.c",
+    "pyramid.c",
+    "warp.c",
+    "stack_policy.c",
+    "stack.c"
+  ],
+  "aliases": {
+    "registration_crop_state": "image_async_requests:image_crop_request"
+  },
+  "symbols": [
+    "record_background_build_planes32",
+    "image_estimate_affine_transform",
+    "record_copy_shifted_word_pairs",
+    "record_geometry_inverse",
+    "image_conversion_initialize",
+    "image_conversion_get_parameters",
+    "image_conversion_prepare_mode",
+    "image_conversion_finish_primary",
+    "image_conversion_finish_secondary",
+    "image_conversion_begin",
+    "image_conversion_wait",
+    "image_conversion_release",
+    "image_crop_initialize",
+    "image_crop_submit",
+    "image_crop_begin",
+    "image_crop_wait",
+    "image_crop_release",
+    "dispatch_enter_nested_critical",
+    "dispatch_leave_nested_critical",
+    "dispatch_current_task",
+    "kernel0_interrupt_nesting",
+    "kernel1_interrupt_nesting",
+    "image_scale_initialize",
+    "image_scale_configure",
+    "image_scale_start",
+    "image_scale_cancel",
+    "image_scale_release"
+  ],
+  "flags": "-Os -std=gnu99",
+  "allow_raw": true
+}

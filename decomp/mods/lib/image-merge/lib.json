@@ -1,0 +1,9 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_average.py"],
+  "description": "Bounded binary-tree image averaging with explicit raster ownership and completed transfers",
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

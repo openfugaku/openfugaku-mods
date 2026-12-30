@@ -1,0 +1,5 @@
+{
+  "backends": ["arm32", "xpp", "xp4"],
+  "prefix": "shape_stock_ids",
+  "generate": [{"script": "generate.py", "target": true}]
+}

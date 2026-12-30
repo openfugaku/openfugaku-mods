@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Switch to a 16-byte aligned AAPCS64 stack.",
+  "local_symbols": [
+    "FM_Tasks_callOnStack"
+  ]
+}

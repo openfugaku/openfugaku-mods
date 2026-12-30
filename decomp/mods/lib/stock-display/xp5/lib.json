@@ -1,0 +1,12 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the filter chain in front of the stock widget draw (record layout in include/target/fm_stock_display_packet.h).",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_draw_word"
+  ]
+}

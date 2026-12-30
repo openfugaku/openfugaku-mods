@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "Checked native heap wrappers for lifetime-owned blocks on X-Processor Pro and GFX100S.",
+  "stock_package": "target",
+  "owns_stock": [
+    "xpp_native_heap_allocate",
+    "xpp_native_heap_release"
+  ]
+}

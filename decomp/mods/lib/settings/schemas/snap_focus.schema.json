@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_snap_focus",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "distance_m": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 1,
+      "description": "Focus distance in meters; zero means infinity."
+    },
+    "enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "hyperfocal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Snap to the hyperfocal distance of the current aperture instead of distance_m."
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

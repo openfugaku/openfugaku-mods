@@ -1,0 +1,16 @@
+{
+  "decode": {
+    "sources": [
+      "quirc_test.c",
+      "../scanner.c",
+      "../upstream_context.c",
+      "../upstream_identify.c",
+      "../upstream_decode.c",
+      "../upstream_versions.c",
+      "../math.c",
+      "../../qrcode/qrcode.c"
+    ],
+    "includes": ["../include", "../private", "../../qrcode/include"],
+    "flags": ["-std=gnu99", "-O1", "-DQUIRC_MAX_REGIONS=1024", "-Wall", "-Wextra", "-Wno-unused-parameter", "-Wno-sign-compare"]
+  }
+}

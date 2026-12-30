@@ -1,0 +1,10 @@
+{
+  "prefix": "qfn_menu",
+  "generate": [
+    {
+      "script": "generate.py",
+      "ninja_plan": "asset_inputs.py",
+      "target": true
+    }
+  ]
+}

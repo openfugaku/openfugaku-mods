@@ -1,0 +1,8 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_glyphs.py"],
+  "description": "Portable one-byte alpha glyph atlas, measurement and missing-glyph queues",
+  "flags": "-O2",
+  "libs": ["libc"],
+  "architectures": ["arm32", "aarch64"]
+}

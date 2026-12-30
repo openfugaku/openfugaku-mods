@@ -1,0 +1,11 @@
+{
+  "description": "Pinned upstream microtar streaming writer; freestanding formatting adapter, no filesystem backend.",
+  "libs": [
+    "libc"
+  ],
+  "private_include_dirs": ["private"],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

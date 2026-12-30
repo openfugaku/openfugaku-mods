@@ -1,0 +1,4 @@
+{
+  "description": "QUICK START: POWER OFF sleeps (RAM and FujiMod kept) for a chosen window without HIGH PERFORMANCE. Implemented for X70 1.10 (quick-start/x70-110); the wiring of a body that has it selects the part, and the others build without the row. README.md.",
+  "architectures": ["arm32", "aarch64"]
+}

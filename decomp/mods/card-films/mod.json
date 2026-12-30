@@ -1,0 +1,6 @@
+{
+  "name": "card-films",
+  "layer": "feature",
+  "description": "CARD FILMS: the films of the SD card's FUJIMOD/FILMS folder, and LEICA X, among the film simulations",
+  "feature": {"key": 33}
+}

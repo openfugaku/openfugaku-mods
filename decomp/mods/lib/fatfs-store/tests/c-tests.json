@@ -1,0 +1,38 @@
+{
+  "$inputs": {
+    "settings": "../../settings/host_inputs.py"
+  },
+  "overwrite": {
+    "sources": [
+      "overwrite_check.c",
+      "../store.c",
+      "../overwrite.c",
+      "../../fatfs/fatfs.c",
+      "../../fatfs/diskio.c",
+      "../../fatfs/upstream/ff.c"
+    ],
+    "includes": [
+      "../include",
+      "../../fatfs/include",
+      "../../fatfs/private",
+      "../../sd-boot-v2-store/include",
+      "../../sd-boot-v2-health/include",
+      "../../boot-message/include",
+      "$settings",
+      "../../settings/include",
+      "../../json/include",
+      "../../sd-boot-v2-documents/include",
+      "../../sd-boot-v2-documents/generated"
+    ],
+    "flags": [
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-misleading-indentation",
+      "-Wno-unused-function",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

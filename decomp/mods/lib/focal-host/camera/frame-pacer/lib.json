@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The output boundary a moving frame waits for, given by a timer when the display brings none",
+  "prefix": "FM_FocalHostPacer",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

@@ -1,0 +1,70 @@
+#!/bin/sh
+# The host C compiler for checks and previews: clang wherever it is installed,
+# for its capability analysis (-Wthread-safety). Prefer the mise-managed conda
+# Clang so every host uses one compiler; its AddressSanitizer runtime works on
+# macOS 27. Homebrew LLVM is next. Apple clang's ASan runtime deadlocks before
+# main on macOS 27, and the checks build with ASan. On macOS some LLVM builds
+# name an SDK macOS 27 does not ship, so the installed SDK is passed. Otherwise
+# the first clang on PATH that targets this host (Emscripten's has no host
+# target), then the system cc; tools/ctest drops flags a compiler rejects.
+#
+# `clang` here is this file, so a plain `clang` is the host compiler too. Asked
+# for its target by the PATH search below, in this checkout or another, it
+# names none, so the search never picks a wrapper.
+[ -z "$HOST_CC_SEARCH" ] || exit 1
+mise_data=${MISE_DATA_DIR:-$HOME/.local/share/mise}
+# On Linux the conda Clang defaults to its own sysroot, whose older glibc
+# headers mix badly with system packages (libjpeg, OpenSSL) found under
+# /usr/include. A host compile uses the system as its sysroot, so headers,
+# multiarch directories and libraries all come from the distribution; another
+# target keeps the compiler's own.
+if [ "$(uname -s)" = Linux ]; then
+    multiarch=$(/usr/bin/cc -print-multiarch 2>/dev/null) || multiarch=
+    host_cpu=${multiarch%%-*}
+    [ -n "$host_cpu" ] || host_cpu=$(uname -m)
+    cross=
+    expect_target=
+    for argument in "$@"; do
+        if [ -n "$expect_target" ]; then
+            target=$argument
+            expect_target=
+        else
+            case $argument in
+                --target=*) target=${argument#--target=} ;;
+                --target|-target) expect_target=1; continue ;;
+                *) continue ;;
+            esac
+        fi
+        case $target in
+            "$host_cpu"-*linux*) ;;
+            *) cross=1 ;;
+        esac
+    done
+    if [ -z "$cross" ]; then
+        set -- --sysroot=/ "$@"
+    fi
+fi
+for compiler in "$mise_data"/installs/conda-clang/*/bin/clang \
+        /opt/homebrew/opt/llvm/bin/clang /usr/local/opt/llvm/bin/clang \
+        /home/linuxbrew/.linuxbrew/opt/llvm/bin/clang; do
+    if [ -x "$compiler" ]; then
+        sdk=$(xcrun --show-sdk-path 2>/dev/null)
+        if [ -n "$sdk" ]; then exec "$compiler" -isysroot "$sdk" "$@"; fi
+        exec "$compiler" "$@"
+    fi
+done
+set -f
+IFS=:
+for directory in $PATH; do
+    clang=${directory:-.}/clang
+    [ -x "$clang" ] || continue
+    case $(HOST_CC_SEARCH=1 "$clang" -print-target-triple 2>/dev/null) in
+        ''|unknown*|wasm*) ;;
+        *)
+            sdk=$(xcrun --show-sdk-path 2>/dev/null)
+            if [ -n "$sdk" ]; then exec "$clang" -isysroot "$sdk" "$@"; fi
+            exec "$clang" "$@"
+            ;;
+    esac
+done
+exec /usr/bin/cc "$@"

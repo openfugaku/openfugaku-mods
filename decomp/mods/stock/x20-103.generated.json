@@ -1,0 +1,19 @@
+{
+  "firmware": "x20-103",
+  "firmware_sha256": "7e3dd41696b6ffbd02a8d4b6555eba766a4850b18cbc0f69939f6487d8e0914b",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "x20-103": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/x20-103/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/x20-103/facts.generated.json"
+      }
+    }
+  }
+}

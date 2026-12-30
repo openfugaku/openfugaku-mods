@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "USB Video Class over one bulk IN endpoint, MJPEG: the configuration, device and string descriptors a camera presents, the PROBE/COMMIT control requests, and the packetizer that turns one JPEG held in several memory chunks into bulk transfers. No camera in it: buffers are passed in."
+}

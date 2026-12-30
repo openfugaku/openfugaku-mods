@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "A bracket whose frames develop with a custom setting each.",
+  "prefix": "FM_SettingBracket"
+}

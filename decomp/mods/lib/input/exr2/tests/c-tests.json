@@ -1,0 +1,41 @@
+{
+  "stock_hold": {
+    "sources": [
+      "../touch/stock_hold.c",
+      "stock_hold_check.c"
+    ],
+    "includes": [
+      "host",
+      "../touch/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "touch_check_wait": {
+    "sources": [
+      "../touch/stock_hold.c",
+      "../../contacts.c",
+      "touch_check_wait_check.c"
+    ],
+    "includes": [
+      "touch-host",
+      "host",
+      "../touch/include",
+      "../../include",
+      "../../../timer-clock/include",
+      "../../../../include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

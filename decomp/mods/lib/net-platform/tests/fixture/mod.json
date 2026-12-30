@@ -1,0 +1,6 @@
+{
+  "name": "net-platform-fixture",
+  "description": "Test-only entry points for the X70 network platform bindings.",
+  "libs": ["event", "net-platform", "net-worker"],
+  "flags": "-Imodinc/../lib/nuttx-net/include -Imodinc/../lib/nuttx-net/private -Imodinc/../lib/nuttx-net/private/arm -Imodinc/../lib/mbedtls/include"
+}

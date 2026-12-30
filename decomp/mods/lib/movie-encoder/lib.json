@@ -1,0 +1,5 @@
+{
+  "description": "Ask the camera's movie encoder for a target bitrate and a longest clip at the next recording",
+  "layer": "interface",
+  "prefix": "FM_MovieEncoder"
+}

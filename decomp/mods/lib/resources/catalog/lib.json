@@ -1,0 +1,11 @@
+{
+  "description": "Shared supplementary text and bitmap catalog owner.",
+  "libs": [
+    "resources",
+    "event"
+  ],
+  "symbols": [
+    "ov48b_supplementary_resources",
+    "ov48b_final_bitmap_resource"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "xt10-131",
+  "model": "X-T10",
+  "model_slug": "x-t10",
+  "version": "1.31",
+  "generation": {
+    "sensor": "X-Trans CMOS II",
+    "sensor_id": "x-trans-ii-apsc",
+    "processor": "EXR Processor II",
+    "x70_family": true
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7; exact state usage not assessed",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": "0x40000000"
+  },
+  "source": {
+    "path": "firmware/x-t10/1.31/original/FWUP0007.DAT",
+    "filename": "FWUP0007.DAT",
+    "size": 53085156,
+    "sha256": "aa58f0ff3878b5ced79bb53a2e85dea3946be169dbc7416f0c896d4c5d7f4a8b",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t10-131-p9j2em3l/FWUP0007.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-t10/",
+    "downloaded_at": "2026-10-17",
+    "release_date": "2018-07-24",
+    "outer_type": 4
+  },
+  "unpack": {
+    "raw_units": [
+      {
+        "name": "kernel0",
+        "method": "inner-header",
+        "dat_offset": "0x8025c",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0xdba0",
+        "entry_point": "0x40020",
+        "sha256": "399c48c26c1b09e8dafcf666fe0efa62619f9cdcaa27166fb8f6d864a3d8d6f0"
+      },
+      {
+        "name": "kernel1",
+        "method": "inner-header",
+        "dat_offset": "0xa025c",
+        "header_word_bits": 32,
+        "base": "0xd0000",
+        "initialized_size": "0xdb80",
+        "entry_point": "0xd0020",
+        "sha256": "6db7ca9ec6d87124d830acbbf452c9f2d57fb26089766c2a88e0c5503d7de128"
+      }
+    ],
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-0016025c",
+        "dat_offset": "0x16025c",
+        "packed_size": 1779517,
+        "decoded_size": 3522720,
+        "sha256": "8b8e0cfc5729523da8078a4fc311265fd0ba0c87ed79837fd6da78751075d9c4",
+        "header_word_bits": 32,
+        "base": "0x8a0400",
+        "initialized_size": "0x35c0c8",
+        "executable": true
+      },
+      {
+        "name": "stream-0032025c",
+        "dat_offset": "0x32025c",
+        "packed_size": 3407077,
+        "decoded_size": 6054336,
+        "sha256": "733e26645bd47ee93dc8fa15df9d3c3ddacd8e055a4c9e2733b9ea83c856d1ba",
+        "header_word_bits": 32,
+        "base": "0xf79500",
+        "initialized_size": "0x5c61c0",
+        "executable": true
+      }
+    ],
+    "overlays": {
+      "method": "section-table-32",
+      "dat_offset": "0x14025c",
+      "base": "0x8a0000",
+      "size": "0x400",
+      "sha256": "af21ae6af6b955d920ab3509d1d3a37407b6b2a93c5cb0ee1caa535f1a5eed4b",
+      "flash_dat_bias": "0x25c",
+      "section_id": 6,
+      "units": [
+        {
+          "name": "overlay48",
+          "logical_id": 0,
+          "semaphore": "0x48",
+          "address": "0x19c0000",
+          "size": "0x2e60e0",
+          "dat_offset": "0x66025c",
+          "sha256": "02d1ed5abf7635709389f27112ad4383ad98d1a88f92b4e0df04bd86fe7e71d8"
+        },
+        {
+          "name": "overlay4a",
+          "logical_id": 2,
+          "semaphore": "0x4a",
+          "address": "0x1cc0000",
+          "size": "0x1d2e0",
+          "dat_offset": "0x96025c",
+          "sha256": "5d06272cd6c773fd4b88564d72f43316ac45eb0d58a80c855a53b9a3deee5f97"
+        },
+        {
+          "name": "overlay4b",
+          "logical_id": 3,
+          "semaphore": "0x4b",
+          "address": "0x1ce0000",
+          "size": "0x27a1a0",
+          "dat_offset": "0x98025c",
+          "sha256": "0e31995d8159d4e4bf208abada1362b9e6009ecd4876eec460d9e949a72a6429"
+        }
+      ]
+    }
+  },
+  "boot_reference": "x70-110",
+  "paths": {
+    "mapped": ".tools/firmware/xt10-131"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "service": null,
+  "browser_usb": {
+    "configuration_id": "xt10-131-driver",
+    "private_overlays": [
+      "xt10-131-browser-usb-inputs"
+    ]
+  },
+  "configuration_id": "xt10-131-driver"
+}

@@ -1,0 +1,203 @@
+{
+  "name": "Chris Classic",
+  "author": "Chris Rahim (@chris.rahim)",
+  "description": "Approximation: Kelvin 6500 -> 6300. Typical exposure compensation +1 to 0",
+  "source_url": "https://filmsimrecipes.com/project/chris-classic/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "author_url": "https://instagram.com/chris.rahim",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr400",
+  "white_balance": "kelvin",
+  "wb_kelvin": 6300,
+  "color": 1,
+  "iso": -1,
+  "highlight": -1,
+  "shadow": -1,
+  "auto_iso1": {
+    "base": 640,
+    "maximum": 1600
+  },
+  "grain_roughness": "weak"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

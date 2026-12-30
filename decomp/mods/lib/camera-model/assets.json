@@ -1,0 +1,10 @@
+{
+  "prefix": "fm_camera_model",
+  "generate": [
+    {
+      "script": "camera_model.py",
+      "ninja_plan": "camera_model_inputs.py",
+      "target": true
+    }
+  ]
+}

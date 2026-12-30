@@ -1,0 +1,5 @@
+{
+  "description": "Run code in a task context: the mod's own tasks, parking and waking them, and which task is running.",
+  "layer": "interface",
+  "flags": "-ffunction-sections -fdata-sections"
+}

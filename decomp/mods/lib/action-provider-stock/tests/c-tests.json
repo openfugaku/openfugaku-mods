@@ -1,0 +1,59 @@
+{
+  "stock_action": {
+    "sources": [
+      "../fm_stock_action.c",
+      "../../menu-provider-stock/fm_stock_menu.c",
+      "../../menu-tree/fm_menu.c",
+      "../../actions/fm_menu_revision.c",
+      "../../menu-tree/fm_mod_menu.c",
+      "../../menu-tree/exr2/fm_projection.c",
+      "../../menu/arch/arm32/feature_hidden.c",
+      "../../menu-tree/exr2/tests/closed_menu.c",
+      "../../actions/tests/host/registered_actions.c",
+      "stock_action_check.c",
+      "../../menu-tree/tests/no_declarations.c",
+      "../../menu/rows/row_bounds.c",
+      "../../menu/rows/tests/generations.c"
+    ],
+    "includes": [
+      "../include",
+      "../../menu-provider-stock/include",
+      "../../menu-tree/include",
+      "../../menu-tree/exr2/include",
+      "../../actions/include",
+      "../../event/include",
+      "../../../include",
+      "../../menu/include",
+      "../../menu-kind/include",
+      "../../menu/rows/include",
+      "../../stock-menu/exr2/abi/include",
+      "../../settings/include",
+      "../../json/include",
+      "../../../../../repos/utest.h",
+      "../../resources/include",
+      "../../stock-resources/include",
+      "../../stock-settings/include",
+      "../../stock-menu/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-braces",
+      "-Wno-missing-field-initializers",
+      "-Wno-unused-parameter",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fPIC"
+    ],
+    "libraries": [],
+    "generated": [
+      {
+        "script": "../../stock-menu/exr2/abi/generate.py",
+        "firmware": "x70-110"
+      }
+    ]
+  }
+}

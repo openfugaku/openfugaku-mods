@@ -1,0 +1,52 @@
+{
+ "kind": "xpp-sd-autostart",
+ "format_version": 1,
+ "firmware_id": "xe3-132",
+ "source_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+ "rom_sha256": "781bd91b2fd60f659016f9070bc03dec5e0325064d649d00f8016f38ead9c1e6",
+ "block": {
+  "mapped_address": 4026531840,
+  "size": 131072,
+  "active_size": 2976,
+  "active_sha256": "9978a663252f742d73b417364cd41d1a377848f7ec5ebb24bb65d861cb302522",
+  "redirect_offset": 44,
+  "stock_copy": 4026532288,
+  "stub_offset": 4096,
+  "stub_max_size": 8192
+ },
+ "rom": {
+  "handoff": 4293919208,
+  "sd_state": 4293975916,
+  "sd_host": 4294516736,
+  "sd_gpio": 4293968524,
+  "sd_gpio_mask": 320,
+  "sd_mux": {
+   "address": 4293959792,
+   "mask": 2728
+  },
+  "sd_gate": {
+   "address": 4293959688,
+   "mask": 524288
+  }
+ },
+ "sram": {
+  "bounce": 4293971968,
+  "stack_top": 4293974016
+ },
+ "sd_card": {
+  "ram_dest": 1073741824,
+  "max_ffboot_bytes": 67108864,
+  "detect": {
+   "input": 4293968532,
+   "mask": 16,
+   "absent": 16
+  }
+ },
+ "stage1": {
+  "cpu_hz": 476190476,
+  "marker_address": 80748544,
+  "pmu_start": 4293926460,
+  "pmu_stop": 4293926480,
+  "pmu_read": 4293926508
+ }
+}

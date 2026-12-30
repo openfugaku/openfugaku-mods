@@ -1,0 +1,4 @@
+{
+  "description": "Private FAT/exFAT directory cursors on the stock storage task and short-name decoding.",
+  "flags": "-Os"
+}

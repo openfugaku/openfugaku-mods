@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "properties": {
+    "function": {
+      "$ref": "controls_function.schema.json"
+    },
+    "dial": {
+      "$ref": "controls_dial.schema.json"
+    },
+    "quick_menu": {
+      "$ref": "controls_quick_menu.schema.json"
+    }
+  }
+}

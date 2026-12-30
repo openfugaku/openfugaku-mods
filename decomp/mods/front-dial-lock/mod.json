@@ -1,0 +1,8 @@
+{
+  "name": "front-dial-lock",
+  "layer": "feature",
+  "description": "FRONT DIAL LOCK: with the row ON, pressing the front command dial on the shooting display locks and unlocks it; while locked its turns do nothing and a padlock shows in the viewfinder and on the rear screen",
+  "feature": {
+    "key": 4188
+  }
+}

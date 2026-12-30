@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: the held key, the two forced setting reads and stock's own refresh, on the X-H2S 7.30.",
+  "prefix": "FM_QuietShootingXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ]
+}

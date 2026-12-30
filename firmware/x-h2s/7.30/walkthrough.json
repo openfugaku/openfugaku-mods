@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "firmware_id": "xh2s-730",
+  "firmware_sha256": "87c566c1ff6343e4c7463a4ef968183f41d1f24cc63d610433d3a387b13f731b",
+  "body_id": "xh2s",
+  "implementations": {
+    "camera": "emulator.viewer.xp5.walkthrough:XP5Camera",
+    "inventory": "emulator.viewer.xp5.mod_build:ModBuild"
+  },
+  "profile": {
+    "kind": "configuration",
+    "configuration_id": "xh2s-730",
+    "overlays": []
+  },
+  "modes": {
+    "record": 3,
+    "play": 4
+  },
+  "inputs": {
+    "roles": {
+      "back": "disp_back_button",
+      "quick_menu": "quick_menu_button"
+    },
+    "bindings": {
+      "iso_button": "ISO",
+      "wb_button": "WB",
+      "secondary_monitor_backlight_button": "LIGHT",
+      "menu_ok_button": "MENU",
+      "disp_back_button": "BACK",
+      "playback_button": "PLAY",
+      "drive_delete_button": "DRIVE",
+      "quick_menu_button": "Q",
+      "view_mode_button": "VIEW",
+      "ael_button": "AEL",
+      "af_on_button": "AFON",
+      "fn1_button": "FN1",
+      "fn2_button": "FN2",
+      "fn3_button": "FN3",
+      "focus_stick": "STICK_PUSH",
+      "movie_recording_button": "REC",
+      "selector_up_button": "UP",
+      "selector_down_button": "DOWN",
+      "selector_left_button": "LEFT",
+      "selector_right_button": "RIGHT"
+    },
+    "pads": {
+      "focus_stick": {
+        "up": "STICK_UP",
+        "down": "STICK_DOWN",
+        "left": "STICK_LEFT",
+        "right": "STICK_RIGHT",
+        "up_left": "STICK_UL",
+        "up_right": "STICK_UR",
+        "down_left": "STICK_DL",
+        "down_right": "STICK_DR"
+      }
+    },
+    "turns": {
+      "rear_command_dial": {
+        "increase": "REAR+",
+        "decrease": "REAR-"
+      },
+      "front_command_dial": {
+        "increase": "FRONT+",
+        "decrease": "FRONT-"
+      }
+    },
+    "positions": {
+      "mode_dial": {
+        "dial": "mode",
+        "positions": {
+          "P": "P",
+          "S": "S",
+          "A": "A",
+          "M": "M",
+          "C1": "C1",
+          "C2": "C2",
+          "C3": "C3",
+          "C4": "C4",
+          "C5": "C5",
+          "C6": "C6",
+          "C7": "C7",
+          "FILTER": "FILTER",
+          "F": "F"
+        }
+      }
+    },
+    "menu_keys": {
+      "selector_left_button": "LEFT",
+      "selector_right_button": "RIGHT",
+      "selector_up_button": "UP",
+      "selector_down_button": "DOWN"
+    },
+    "routes": {
+      "capture_mode": {
+        "still": {
+          "control": "mode_dial",
+          "position": "P"
+        },
+        "movie": {
+          "control": "mode_dial",
+          "position": "F"
+        }
+      },
+      "flog_hlg_recording": {
+        "setting": {
+          "address": 43273421,
+          "width": 1
+        },
+        "route": {
+          "id": "flog-hlg-recording",
+          "tab_down": 0,
+          "rows": [
+            8
+          ],
+          "order": [
+            1,
+            0,
+            5,
+            8,
+            2
+          ]
+        },
+        "values": {
+          "off": 1,
+          "flog": 0,
+          "flog2": 5,
+          "flog2c": 8,
+          "hlg": 2
+        },
+        "basis": "reviewed"
+      }
+    },
+    "key_hold_seconds": 0.2,
+    "shutter": {
+      "half": [
+        0,
+        0
+      ],
+      "full": [
+        0,
+        1
+      ],
+      "pressed_high": false,
+      "basis": "reviewed"
+    },
+    "acceptance": {
+      "keys": {
+        "ISO": 62,
+        "WB": 20,
+        "LIGHT": 191,
+        "MENU": 13,
+        "BACK": 15,
+        "PLAY": 14,
+        "DRIVE": 16,
+        "Q": 17,
+        "VIEW": 28,
+        "AEL": 19,
+        "AFON": 18,
+        "FN1": 25,
+        "FN2": 27,
+        "REC": 63,
+        "UP": 21,
+        "DOWN": 22,
+        "LEFT": 23,
+        "RIGHT": 24,
+        "STICK_UP": 41,
+        "STICK_DOWN": 42,
+        "STICK_RIGHT": 43,
+        "STICK_LEFT": 44,
+        "STICK_UR": 45,
+        "STICK_DR": 46,
+        "STICK_UL": 47,
+        "STICK_DL": 48,
+        "STICK_PUSH": 40,
+        "REAR+": 140,
+        "REAR-": 139,
+        "FRONT+": 142,
+        "FRONT-": 141,
+        "FN3": 26
+      },
+      "positions": {
+        "mode": {
+          "P": [
+            49,
+            1,
+            19
+          ],
+          "S": [
+            50,
+            1,
+            18
+          ],
+          "A": [
+            51,
+            1,
+            17
+          ],
+          "M": [
+            52,
+            1,
+            16
+          ],
+          "C1": [
+            53,
+            1,
+            15
+          ],
+          "C2": [
+            54,
+            1,
+            14
+          ],
+          "C3": [
+            55,
+            1,
+            13
+          ],
+          "C4": [
+            56,
+            1,
+            12
+          ],
+          "C5": [
+            57,
+            1,
+            11
+          ],
+          "C6": [
+            58,
+            1,
+            10
+          ],
+          "C7": [
+            59,
+            1,
+            9
+          ],
+          "F": [
+            60,
+            1,
+            8
+          ],
+          "FILTER": [
+            61,
+            1,
+            7
+          ]
+        }
+      },
+      "scanner": {
+        "base": 32955672,
+        "stride": 40,
+        "stable_offset": 33
+      },
+      "basis": "reviewed"
+    },
+    "unsupported": {
+      "aperture_ring": "No checked native input.",
+      "battery_chamber_cover_latch": "No checked native input.",
+      "battery_latch": "No checked native input.",
+      "bluetooth_button": "No checked native input.",
+      "dial_lock_release": "No checked native input.",
+      "diopter_adjustment_control": "No checked native input.",
+      "eye_sensor": "No checked native input.",
+      "iso_button": "No checked native input.",
+      "lcd_touchscreen": "No checked native input.",
+      "lens_release_button": "No checked native input.",
+      "memory_card_slot_cover_latch": "No checked native input.",
+      "power_switch": "No checked native input.",
+      "secondary_monitor_backlight_button": "No checked native input.",
+      "wb_button": "No checked native input."
+    },
+    "key_basis": "reviewed",
+    "position_basis": "reviewed",
+    "control_input": {
+      "wiring": "physical_ladders",
+      "playback": "playback_button",
+      "basis": "reviewed"
+    }
+  },
+  "execution": {
+    "max_render_instructions": 1500000000,
+    "step_instructions": 10000000,
+    "scheduling_quantum": 100,
+    "walkthrough_cpu_seconds": 7200,
+    "engine": "unicorn",
+    "execution_policy": "exact",
+    "basis": "reviewed"
+  },
+  "stock_budget": {
+    "guest_seconds": 120,
+    "host_cpu_seconds": 1800,
+    "basis": "reviewed"
+  },
+  "boot": {
+    "budget": 12000000000,
+    "rec_settle_seconds": 2.0,
+    "ready_seconds": 23.0,
+    "camera_settings": {
+      "setup": "done",
+      "language": "en"
+    },
+    "positions": {
+      "mode_dial": "P"
+    },
+    "run_defaults": {},
+    "environment": {
+      "XT5_STILL_PATH": "real",
+      "XT5_MOVIE_PATH": "real",
+      "XT5_LENS": "xf18-55"
+    },
+    "picture": "bars",
+    "picture_focus": "50%",
+    "card_files": {
+      "FUJIMOD.TXT": "FujiMod X-H2S stock walkthrough SD card\n"
+    },
+    "second_card_files": {},
+    "ready_basis": "reviewed",
+    "basis": "reviewed"
+  },
+  "observation": {
+    "display_output": 1,
+    "jpeg_decoder": "xp5-jpeg-decoder",
+    "movie_extension": ".MOV",
+    "basis": "reviewed",
+    "card_slots": {
+      "nodes": [
+        "0xff9b0000"
+      ]
+    },
+    "key_event": {
+      "pointer": 37309360,
+      "handlers": [
+        23446692,
+        50685632
+      ],
+      "arguments": [
+        "x0",
+        "x1"
+      ],
+      "basis": "reviewed"
+    },
+    "menu": {
+      "settle_seconds": 0.6,
+      "reenters_on_row": true,
+      "active": {
+        "address": 41206800,
+        "width": 4,
+        "closed": 0,
+        "basis": "reviewed"
+      },
+      "ready_seconds": 1.0,
+      "reopens_in_list": false,
+      "basis": "reviewed"
+    }
+  }
+}

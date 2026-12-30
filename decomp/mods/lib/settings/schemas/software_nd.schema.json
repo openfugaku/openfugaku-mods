@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_software_nd",
+  "x-output-basename": "software_nd.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "strength": {"type": "string", "enum": ["auto", "nd2", "nd4", "nd8", "nd16"], "default": "auto"},
+    "selected": {"type": "boolean", "default": false}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

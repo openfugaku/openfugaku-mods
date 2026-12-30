@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "The C-41 inversion's tables, linked where the target header places them."
+}

@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bank copy, native profile reads, and checked bank writes.",
+  "aliases": {
+    "custom_bank_copy_aborted": "g_00be210c"
+  },
+  "prefix": "FM_CustomSlotsExr2",
+  "target_fields": ["custom_slot_live_profile", "custom_slot_current_selector"],
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

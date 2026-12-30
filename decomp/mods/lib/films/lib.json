@@ -1,0 +1,10 @@
+{
+  "layer": "interface",
+  "description": "Every film by stable identity, in one order, and which one stills and movies use.",
+  "prefix": "FM_Film",
+  "flags": "-Os -std=gnu99",
+  "translated_text": {
+    "description": {"file": "descriptions.json", "field": "films"}
+  },
+  "events": ["FM_FilmsChanged", "FM_FilmMovieRequestChanged"]
+}

@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the digital teleconverter's window in the RAW file's tags and preview, where a feature asks for it",
+  "prefix": "FM_capture_crop_raw",
+  "events": [
+    "FM_RawZoomQuery"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_image_waits": {
+    "sources": ["check.c", "../waits.c", "../../image.c"],
+    "includes": ["../../../../include", "../../tests/stub", "../../../../../timer-clock/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "layer": "interface",
+  "description": "The camera's operating mode and still-shot state, read, sampled and observed through one revisioned snapshot.",
+  "prefix": "FM_CameraState",
+  "events": [
+    "FM_CameraStateChanged"
+  ]
+}

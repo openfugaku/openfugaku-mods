@@ -1,0 +1,28 @@
+{
+  "capture": {
+    "sources": [
+      "capture_check.c",
+      "../capture.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../include",
+      "../../focal-host/include",
+      "../../focal/ui/include",
+      "../../focal/motion/include",
+      "../../clay/include",
+      "../../gpu/include",
+      "../../screen/include",
+      "../../rect/include",
+      "../../../../../repos/utest.h"
+    ],
+    "flags": [
+      "-std=gnu99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ],
+    "libraries": []
+  }
+}

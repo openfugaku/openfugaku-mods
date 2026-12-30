@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Whether live view is idle, from stock's mode and REC state machine",
+  "flags": "-Os",
+  "stock_package": "target"
+}

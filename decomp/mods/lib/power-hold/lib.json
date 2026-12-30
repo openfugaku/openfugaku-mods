@@ -1,0 +1,17 @@
+{
+  "description": "Holds off stock auto power-off while long jobs run (backup, Wi-Fi, updates, photo sync); counted, so overlapping jobs share one hold.",
+  "sources": [
+    "power_hold.c",
+    "arch/arm32/timer.c"
+  ],
+  "aarch64": {
+    "sources": [
+      "power_hold.c",
+      "arch/aarch64/timer.c"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

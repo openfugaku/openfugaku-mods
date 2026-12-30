@@ -1,0 +1,23 @@
+{
+  "focus_xp5_cancel_mask": {
+    "sources": ["../xp5/mask.c", "cancel_mask.c"],
+    "includes": ["../xp5/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "focus_drive_events": {
+    "sources": ["../drive_events.c", "../../event/dispatch.c", "drive_events.c"],
+    "includes": ["../include", "../../../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror",
+      "-include", "fm_event_host.h"]
+  },
+  "focus_xp4_miss_events": {
+    "sources": ["../xp4/miss-events/miss.c", "../../event/dispatch.c", "miss_events_xp4.c"],
+    "includes": ["host", "../include", "../../../include", "../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror",
+      "-include", "fm_event_host.h"]
+  },
+  "focus_xp4_following": {
+    "sources": ["../xp4/preset/following.c", "following_xp4.c"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "prefix": "halation",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "halation_item.menu.icon": {
+      "library": "halation"
+    }
+  }
+}

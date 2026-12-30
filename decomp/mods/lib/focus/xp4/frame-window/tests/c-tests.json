@@ -1,0 +1,17 @@
+{
+  "grid": {
+    "sources": [
+      "grid_check.c"
+    ],
+    "includes": [
+      "../../../../picture-shape/include"
+    ],
+    "flags": [
+      "-std=c99",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  }
+}

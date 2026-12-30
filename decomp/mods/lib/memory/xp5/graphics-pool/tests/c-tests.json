@@ -1,0 +1,11 @@
+{
+  "graphics_pool": {
+    "sources": ["pool_check.c", "../pool.c"],
+    "includes": ["stub"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "graphics_pool_mapping": {
+    "sources": ["mapping_check.c", "../mapping.c"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

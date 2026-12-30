@@ -1,0 +1,11 @@
+{
+  "layer": "feature",
+  "description": "Ask the recipes mod which recipe is loaded, what the settings are now, in the recipe files' terms, and which recipes C1 to C7 hold, and have it select one of them",
+  "events": [
+    "FM_RecipeInUseQuery",
+    "FM_RecipeNameQuery",
+    "FM_RecipeSlotsQuery",
+    "FM_RecipeSlotNameQuery",
+    "FM_RecipeSlotSelectAsked"
+  ]
+}

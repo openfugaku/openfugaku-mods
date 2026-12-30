@@ -1,0 +1,6 @@
+{
+  "layer": "pure",
+  "description": "Silent mode: when a held key switches it, and which settings then read differently.",
+  "prefix": "FM_SilentMode",
+  "flags": "-Os -std=gnu99 -ffreestanding"
+}

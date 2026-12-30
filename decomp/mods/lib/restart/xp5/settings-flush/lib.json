@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: a restart finishes a pending settings save first, on bodies that save settings."
+}

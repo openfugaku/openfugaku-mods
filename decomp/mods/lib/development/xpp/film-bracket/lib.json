@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-T20: each frame of FILM SIMULATION BKT developed with a whole custom setting, its white balance included.",
+  "prefix": "FM_Development",
+  "stock_package": "target",
+  "events": ["FM_BracketSettingsAsked", "FM_BracketShiftAsked"]
+}

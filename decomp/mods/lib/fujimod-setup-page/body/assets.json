@@ -1,0 +1,5 @@
+{
+  "backends": ["arm32", "xpp", "xp4"],
+  "prefix": "fujimod_setup",
+  "icons": {"fujimod_setup_item.menu.icon": {"svg": "icons/fujimod_setup.svg"}}
+}

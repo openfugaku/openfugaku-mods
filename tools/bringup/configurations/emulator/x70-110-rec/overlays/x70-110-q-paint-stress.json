@@ -1,0 +1,26 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "x70-110-q-paint-stress",
+  "configuration_id": "x70-110-rec",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "instructions_per_tick": 6
+      },
+      "execution": {
+        "mode": "strict",
+        "engine": "unicorn",
+        "quantum": 1000,
+        "instructions_per_tick": {
+          "numerator": 6,
+          "denominator": 1
+        }
+      },
+      "limits": [
+        "Timing stress: six instruction entries per 12 MHz guest tick, not a measured camera CPU rate. Devices, stock scheduling and native physical inputs are unchanged."
+      ]
+    }
+  }
+}

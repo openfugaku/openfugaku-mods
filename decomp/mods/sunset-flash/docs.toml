@@ -1,0 +1,25 @@
+manual_page = 'exposure'
+
+[[feature]]
+id = 'sunset_flash'
+menu = 'sunset_flash_item'
+group = 'photography'
+order = 40
+summary = 'Deep, saturated backgrounds with people in focus and lit by the flash, indoors and out.'
+[[feature.controls]]
+menu = 'sunset_flash_item'
+primary = true
+targets = ['xs10-311']
+choices = ['OFF', 'ON']
+[[feature.controls]]
+menu = 'sunset_flash_level_item'
+targets = ['xs10-311']
+choices = ['+2/3 EV', '+1/3 EV', 'AUTO', '-1/3 EV', '-2/3 EV', '-1 EV']
+[[card]]
+menu = 'sunset_flash_item'
+targets = ['xs10-311']
+summary = 'Darken the background, focus on faces and light them with the flash. Works while the flash is raised.'
+[[card]]
+menu = 'sunset_flash_level_item'
+targets = ['xs10-311']
+summary = 'Make the background darker or lighter than the camera chooses.'

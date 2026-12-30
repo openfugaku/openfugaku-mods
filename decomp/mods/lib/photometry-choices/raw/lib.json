@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "RAW HIGHLIGHT in PHOTOMETRY, on the bodies whose exposure input and RAW clipping point are located.",
+  "prefix": "FM_PhotometryChoices"
+}

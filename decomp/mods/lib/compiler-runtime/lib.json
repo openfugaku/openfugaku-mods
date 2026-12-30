@@ -1,0 +1,10 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_arithmetic.py"],
+  "description": "Freestanding ARM soft-float conversions, ordered comparison and integer division for mod code.",
+  "local_symbols": [
+    "__aeabi_idiv0",
+    "__aeabi_ldiv0"
+  ],
+  "flags": "-marm"
+}

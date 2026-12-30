@@ -1,0 +1,7 @@
+{
+  "stock_display_xp5_image_order": {
+    "sources": ["check.c", "../order.c", "../../image.c"],
+    "includes": ["../../../../include", "stub", "../../tests/stub"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

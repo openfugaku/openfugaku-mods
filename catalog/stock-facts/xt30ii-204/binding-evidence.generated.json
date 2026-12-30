@@ -1,0 +1,210 @@
+{
+ "schema": 1,
+ "firmware": "xt30ii-204",
+ "rows": [
+  {
+   "name": "conv_lookup",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x102315c"
+  },
+  {
+   "name": "dispatch_current_task",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1288c38"
+  },
+  {
+   "name": "fn_button_press",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1fd0a18"
+  },
+  {
+   "name": "fn_dispatch_value_call",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1fcb264"
+  },
+  {
+   "name": "fn_list_icon_setp_get_call",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3b7c7ec"
+  },
+  {
+   "name": "fn_open_chooser",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x2029a68"
+  },
+  {
+   "name": "kernel_task_blocks",
+   "verdict": "confirmed",
+   "other_unit": "kernel",
+   "other_address": "0x657c4"
+  },
+  {
+   "name": "menu_row_info_shown_return",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1e21cd4"
+  },
+  {
+   "name": "menu_shown_value",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x2070ea0"
+  },
+  {
+   "name": "menucom_request",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x205ccc8"
+  },
+  {
+   "name": "nr_chroma_build",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x208905c"
+  },
+  {
+   "name": "nr_luma_build",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x2086e88"
+  },
+  {
+   "name": "setp_apply_row",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x20485c8"
+  },
+  {
+   "name": "setp_get_body",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x113bfc8"
+  },
+  {
+   "name": "storage_context_slot",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xe82d80"
+  },
+  {
+   "name": "storage_entry_async",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12864ec"
+  },
+  {
+   "name": "storage_media_queue",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xe82d85"
+  },
+  {
+   "name": "storage_media_ready",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xe30ef0"
+  },
+  {
+   "name": "storage_open_file_async",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1286380"
+  },
+  {
+   "name": "storage_read_async_wrapper",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x128645c"
+  },
+  {
+   "name": "storage_seek_async",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x128658c"
+  },
+  {
+   "name": "storage_send_request_packet",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0xe3286c"
+  },
+  {
+   "name": "storage_write_file_async",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x12864a4"
+  },
+  {
+   "name": "ui_commit_pending_frame_mode",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x1162bfc"
+  },
+  {
+   "name": "ui_post_message",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x129d54c"
+  },
+  {
+   "name": "ui_screen_request_send",
+   "verdict": "confirmed",
+   "other_unit": "main",
+   "other_address": "0x20e8c24"
+  },
+  {
+   "name": "uilib_text_box_id_guard",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb3094"
+  },
+  {
+   "name": "uilib_text_create_id_guard",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb2520"
+  },
+  {
+   "name": "uilib_text_id_bound_xt3_511_33d2978",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3b42c50"
+  },
+  {
+   "name": "uilib_text_id_bound_xt3_511_33d2cac",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3b42f7c"
+  },
+  {
+   "name": "uilib_text_id_bound_xt3_511_36cb0ac",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb12c8"
+  },
+  {
+   "name": "uilib_text_lines",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb69f0"
+  },
+  {
+   "name": "uilib_text_lines_dynamic",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb6bd0"
+  },
+  {
+   "name": "uilib_text_scale_dynamic",
+   "verdict": "confirmed",
+   "other_unit": "stream-00b00274",
+   "other_address": "0x3eb6e24"
+  }
+ ]
+}

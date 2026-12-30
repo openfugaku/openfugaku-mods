@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "A text list of defect pixels, read, sorted and given to the camera's own repair of stills.",
+  "prefix": "FM_DefectText"
+}

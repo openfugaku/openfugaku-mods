@@ -1,0 +1,811 @@
+{
+ "schema": 1,
+ "firmware": "xt20-211",
+ "firmware_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+ "fields": {
+  "record_mode": {
+   "address": "0x1158d54",
+   "width": 1,
+   "setter": "0xbf2bbc",
+   "label": "eRecordMode"
+  },
+  "record_func_option": {
+   "address": "0x1158d55",
+   "width": 1,
+   "setter": "0xbf2c5c",
+   "label": "eModeRecordFuncOption"
+  },
+  "auto_lever": {
+   "address": "0x1158d56",
+   "width": 1,
+   "setter": "0xbf2cfc",
+   "label": "boAutoLever"
+  },
+  "srauto": {
+   "address": "0x1158d57",
+   "width": 1,
+   "setter": "0xbf3aac",
+   "label": "eModeSRAuto"
+  },
+  "cont_mode": {
+   "address": "0x1158d58",
+   "width": 1,
+   "setter": "0xbf2ec8",
+   "label": "eContMode"
+  },
+  "macro_mode": {
+   "address": "0x1158d59",
+   "width": 1,
+   "setter": "0xbf2f68",
+   "label": "eMacroMode"
+  },
+  "photometry": {
+   "address": "0x1158d90",
+   "width": 1,
+   "setter": "0xbf328c",
+   "label": "ePhotometry"
+  },
+  "ae_area_linkage_af_area": {
+   "address": "0x1158d91",
+   "width": 1,
+   "setter": "0xbf332c",
+   "label": "eAeAreaLinkageAfArea"
+  },
+  "white_balance": {
+   "address": "0x1158d92",
+   "width": 1,
+   "setter": "0xbf33cc",
+   "label": "eWhiteBalance"
+  },
+  "color_temperature": {
+   "address": "0x1158d93",
+   "width": 1,
+   "setter": "0xbf346c",
+   "label": "eModeColorTemperature"
+  },
+  "focus_mode": {
+   "address": "0x1158d9c",
+   "width": 1,
+   "setter": "0xbf350c",
+   "label": "eFocusMode"
+  },
+  "ea_pixel": {
+   "address": "0x1158d9d",
+   "width": 1,
+   "setter": "0xbf38cc",
+   "label": "eaPixel"
+  },
+  "ea_pixel_movie": {
+   "address": "0x1158d9e",
+   "width": 1,
+   "setter": "0xbf396c",
+   "label": "eaPixel(Movie)"
+  },
+  "quality": {
+   "address": "0x1158d9f",
+   "width": 1,
+   "setter": "0xbf3bec",
+   "label": "eQuality"
+  },
+  "movie_fps": {
+   "address": "0x1158da0",
+   "width": 1,
+   "setter": "0xbf3c8c",
+   "label": "eMovieFps"
+  },
+  "aspect": {
+   "address": "0x1158da1",
+   "width": 1,
+   "setter": "0xbf3d2c",
+   "label": "eAspect"
+  },
+  "ccd_raw": {
+   "address": "0x1158da2",
+   "width": 1,
+   "setter": "0xbf3e6c",
+   "label": "eCcdRaw"
+  },
+  "sharpness": {
+   "address": "0x1158da4",
+   "width": 1,
+   "setter": "0xbf404c",
+   "label": "eSharpness"
+  },
+  "bracket_mode": {
+   "address": "0x1158da5",
+   "width": 1,
+   "setter": "0xbf42cc",
+   "label": "eBracketMode"
+  },
+  "iso_bracket": {
+   "address": "0x1158da6",
+   "width": 1,
+   "setter": "0xbf85d8",
+   "label": "eModeIsoBracket"
+  },
+  "wb_bracket": {
+   "address": "0x1158da7",
+   "width": 1,
+   "setter": "0xbf8678",
+   "label": "eModeWbBracket"
+  },
+  "saturation": {
+   "address": "0x1158da8",
+   "width": 1,
+   "setter": "0xbf45ec",
+   "label": "eSaturation"
+  },
+  "contrast": {
+   "address": "0x1158da9",
+   "width": 1,
+   "setter": "0xbf468c",
+   "label": "eContrast"
+  },
+  "iso": {
+   "address": "0x1158daa",
+   "width": 1,
+   "setter": "0xbf472c",
+   "label": "eISO"
+  },
+  "fsim": {
+   "address": "0x1158dab",
+   "width": 1,
+   "setter": "0xbf760c",
+   "label": "eModeFsim"
+  },
+  "drange": {
+   "address": "0x1158dac",
+   "width": 1,
+   "setter": "0xbf7774",
+   "label": "eModeDRange"
+  },
+  "color": {
+   "address": "0x1158dad",
+   "width": 1,
+   "setter": "0xbf490c",
+   "label": "eColor"
+  },
+  "exposure": {
+   "address": "0x1158dae",
+   "width": 1,
+   "setter": "0xbf4f4c",
+   "label": "eExposure"
+  },
+  "through_exp_prev": {
+   "address": "0x1158daf",
+   "width": 1,
+   "setter": "0xbf364c",
+   "label": "eModeThroughExpPrev"
+  },
+  "long_shutter_mode": {
+   "address": "0x1158db1",
+   "width": 1,
+   "setter": "0xbf5094",
+   "label": "eLongShutterMode"
+  },
+  "multi_exposure_mode": {
+   "address": "0x1158db2",
+   "width": 1,
+   "setter": "0xbf5134",
+   "label": "eMultiExposureMode"
+  },
+  "slow_shutter_speed_limit": {
+   "address": "0x1158db8",
+   "width": 1,
+   "setter": "0xbf486c",
+   "label": "eSlowShutterSpeedLimit"
+  },
+  "shutter_type": {
+   "address": "0x1158db9",
+   "width": 1,
+   "setter": "0xbf53a8",
+   "label": "eShutterType"
+  },
+  "af_area_x": {
+   "address": "0x1158dc8",
+   "width": 1,
+   "setter": "0xbf591c",
+   "label": "bAfAreaX"
+  },
+  "af_area_y": {
+   "address": "0x1158dc9",
+   "width": 1,
+   "setter": "0xbf59b0",
+   "label": "bAfAreaY"
+  },
+  "af_area_size_x": {
+   "address": "0x1158dca",
+   "width": 1,
+   "setter": "0xbf62f4",
+   "label": "ubAfAreaSizeX"
+  },
+  "af_area_size_y": {
+   "address": "0x1158dcb",
+   "width": 1,
+   "setter": "0xbf6380",
+   "label": "ubAfAreaSizeY"
+  },
+  "area_ranging_rate": {
+   "address": "0x1158dcc",
+   "width": 1,
+   "setter": "0xbf6268",
+   "label": "eAreaRangingRate"
+  },
+  "caf_ctrl_flag": {
+   "address": "0x1158dce",
+   "width": 2,
+   "setter": "0xbf5a44",
+   "label": "eCafCtrlFlag"
+  },
+  "pre_afmode": {
+   "address": "0x1158dd0",
+   "width": 1,
+   "setter": "0xbf35ac",
+   "label": "ePreAFMode"
+  },
+  "release_focus_priority_saf": {
+   "address": "0x1158dd1",
+   "width": 1,
+   "setter": "0xbf378c",
+   "label": "eReleaseFocusPrioritySaf"
+  },
+  "release_focus_priority_caf": {
+   "address": "0x1158dd2",
+   "width": 1,
+   "setter": "0xbf382c",
+   "label": "eReleaseFocusPriorityCaf"
+  },
+  "view_mode": {
+   "address": "0x1158dd8",
+   "width": 2,
+   "setter": "0xbf5b84",
+   "label": "eViewMode"
+  },
+  "pc_control_mode": {
+   "address": "0x1158dda",
+   "width": 1,
+   "setter": "0xbf5c24",
+   "label": "ePcControlMode"
+  },
+  "disp_mode": {
+   "address": "0x1158ddb",
+   "width": 1,
+   "setter": "0xbf5d64",
+   "label": "eDispMode"
+  },
+  "ovf_eco_power": {
+   "address": "0x1158dde",
+   "width": 1,
+   "setter": "0xbf8a88",
+   "label": "eOvfEcoPower"
+  },
+  "lens_eco_power": {
+   "address": "0x1158ddf",
+   "width": 1,
+   "setter": "0xbf8b28",
+   "label": "eLensEcoPower"
+  },
+  "menu_display_mode": {
+   "address": "0x1158de1",
+   "width": 1,
+   "setter": "0xbf5ae4",
+   "label": "eMenuDisplayMode"
+  },
+  "histogram_mode": {
+   "address": "0x1158de4",
+   "width": 1,
+   "setter": "0xbfea1c",
+   "label": "eHistogramMode"
+  },
+  "histogram_data": {
+   "address": "0x1158de8",
+   "width": 4,
+   "setter": "0xbf5ea4",
+   "label": "uwHistogramData"
+  },
+  "pinp_mode": {
+   "address": "0x1158dec",
+   "width": 1,
+   "setter": "0xbf5f30",
+   "label": "ePinpMode"
+  },
+  "lcd_gain_mode": {
+   "address": "0x1158ded",
+   "width": 1,
+   "setter": "0xbf640c",
+   "label": "eLcdGainMode"
+  },
+  "lcd_evf_mode": {
+   "address": "0x1158dee",
+   "width": 1,
+   "setter": "0xbf64ac",
+   "label": "eLcdEvfMode"
+  },
+  "av_out_mode": {
+   "address": "0x1158def",
+   "width": 1,
+   "setter": "0xbf660c",
+   "label": "eAvOutMode"
+  },
+  "nt_pal": {
+   "address": "0x1158df0",
+   "width": 2,
+   "setter": "0xbf66ac",
+   "label": "eNtPal"
+  },
+  "lens_barrier": {
+   "address": "0x1158df2",
+   "width": 1,
+   "setter": "0xbf674c",
+   "label": "eLensBarrier"
+  },
+  "shutter_volume_mode": {
+   "address": "0x1158df3",
+   "width": 1,
+   "setter": "0xbf67ec",
+   "label": "eShutterVolumeMode"
+  },
+  "shutter_sound_mode": {
+   "address": "0x1158df4",
+   "width": 1,
+   "setter": "0xbf688c",
+   "label": "eShutterSoundMode"
+  },
+  "af_assist_led_mode": {
+   "address": "0x1158df5",
+   "width": 1,
+   "setter": "0xbf692c",
+   "label": "eAfAssistLedMode"
+  },
+  "adpt_ring": {
+   "address": "0x1158df6",
+   "width": 1,
+   "setter": "0xbf69cc",
+   "label": "eAdptRing"
+  },
+  "zoom_pos_mem": {
+   "address": "0x1158df7",
+   "width": 1,
+   "setter": "0xbf6a6c",
+   "label": "eZoomPosMem"
+  },
+  "ele_zoom": {
+   "address": "0x1158df8",
+   "width": 1,
+   "setter": "0xbf6b0c",
+   "label": "eEleZoom"
+  },
+  "uh_ele_zoom_pos": {
+   "address": "0x1158dfa",
+   "width": 2,
+   "setter": "0xbf7814",
+   "label": "uhEleZoomPos"
+  },
+  "blurring_correct": {
+   "address": "0x1158dfd",
+   "width": 1,
+   "setter": "0xbf706c",
+   "label": "eModeBlurringCorrect"
+  },
+  "move_detect": {
+   "address": "0x1158dfe",
+   "width": 1,
+   "setter": "0xbf710c",
+   "label": "eModeMoveDetect"
+  },
+  "ele_blurring_correct": {
+   "address": "0x1158dff",
+   "width": 1,
+   "setter": "0xbf724c",
+   "label": "eModeEleBlurringCorrect"
+  },
+  "enhanced_mod": {
+   "address": "0x1158e00",
+   "width": 1,
+   "setter": "0xbf738c",
+   "label": "eModeEnhancedMod"
+  },
+  "jpeg_inner_jpeg": {
+   "address": "0x1158e01",
+   "width": 1,
+   "setter": "0xbf74cc",
+   "label": "eModeJpegInnerJpeg"
+  },
+  "self_timer": {
+   "address": "0x1158e02",
+   "width": 1,
+   "setter": "0xbf798c",
+   "label": "eModeSelfTimer"
+  },
+  "lcd_brightness": {
+   "address": "0x1158e03",
+   "width": 1,
+   "setter": "0xbf7bd8",
+   "label": "eLcdBrightness"
+  },
+  "stop_lcd_back_light": {
+   "address": "0x1158e04",
+   "width": 1,
+   "setter": "0xbf7c78",
+   "label": "eStopLcdBackLight"
+  },
+  "film_simulation_reflection": {
+   "address": "0x1158e09",
+   "width": 1,
+   "setter": "0xbf7d18",
+   "label": "eFilmSimulationReflection"
+  },
+  "cont_af_chase": {
+   "address": "0x1158e0a",
+   "width": 1,
+   "setter": "0xbf7db8",
+   "label": "eContAfChase"
+  },
+  "fulltime_mf": {
+   "address": "0x1158e0b",
+   "width": 1,
+   "setter": "0xbf44ac",
+   "label": "eFulltimeMf"
+  },
+  "ui_disp_face_detect_mode": {
+   "address": "0x1159107",
+   "width": 1,
+   "setter": "0xbf51d4",
+   "label": "eUiDispFaceDetectMode"
+  },
+  "face_detect_side": {
+   "address": "0x1159108",
+   "width": 1,
+   "setter": "0xbf742c",
+   "label": "eModeFaceDetectSide"
+  },
+  "eye_af": {
+   "address": "0x1159109",
+   "width": 1,
+   "setter": "0xbf5274",
+   "label": "eEyeAf"
+  },
+  "synthesized_red_eye_save": {
+   "address": "0x115910b",
+   "width": 1,
+   "setter": "0xbf6bac",
+   "label": "eSynthesizedRedEyeSave"
+  },
+  "blurring_correct_prev": {
+   "address": "0x115910c",
+   "width": 1,
+   "setter": "0xbf72ec",
+   "label": "eModeBlurringCorrectPrev"
+  },
+  "dcn_strength": {
+   "address": "0x115910d",
+   "width": 1,
+   "setter": "0xbf4ff4",
+   "label": "eModeDcnStrength"
+  },
+  "noise_reduction": {
+   "address": "0x115910e",
+   "width": 1,
+   "setter": "0xbf3fac",
+   "label": "eNoiseReduction"
+  },
+  "synthesized_dcnsave": {
+   "address": "0x115910f",
+   "width": 1,
+   "setter": "0xbf6f2c",
+   "label": "eSynthesizedDCNSave"
+  },
+  "synthesized_dissave": {
+   "address": "0x1159110",
+   "width": 1,
+   "setter": "0xbf6fcc",
+   "label": "eSynthesizedDISSave"
+  },
+  "synthesized_seamless_panorama_save": {
+   "address": "0x1159111",
+   "width": 1,
+   "setter": "0xbf6d4c",
+   "label": "eSynthesizedSeamlessPanoramaSave"
+  },
+  "face_recog": {
+   "address": "0x115921a",
+   "width": 1,
+   "setter": "0xbf6dec",
+   "label": "eModeFaceRecog"
+  },
+  "auto_face_regist": {
+   "address": "0x115921b",
+   "width": 1,
+   "setter": "0xbf6e8c",
+   "label": "eModeAutoFaceRegist"
+  },
+  "turning_angle": {
+   "address": "0x115921c",
+   "width": 1,
+   "setter": "0xbf8038",
+   "label": "eModeTurningAngle"
+  },
+  "turning_direction": {
+   "address": "0x115921d",
+   "width": 1,
+   "setter": "0xbf7e58",
+   "label": "eModeTurningDirection"
+  },
+  "gpsset": {
+   "address": "0x115921e",
+   "width": 1,
+   "setter": "0xbf49ac",
+   "label": "eModeGPSSet"
+  },
+  "gpslog": {
+   "address": "0x115921f",
+   "width": 1,
+   "setter": "0xbf4a4c",
+   "label": "eModeGPSLog"
+  },
+  "rec_fps": {
+   "address": "0x1159220",
+   "width": 1,
+   "setter": "0xbf83f8",
+   "label": "eModeRecFps"
+  },
+  "cont_num": {
+   "address": "0x1159221",
+   "width": 1,
+   "setter": "0xbf8498",
+   "label": "eModeContNum"
+  },
+  "before_rec_num": {
+   "address": "0x1159222",
+   "width": 1,
+   "setter": "0xbf8538",
+   "label": "eModeBeforeRecNum"
+  },
+  "adv_dis": {
+   "address": "0x1159223",
+   "width": 1,
+   "setter": "0xbf7f98",
+   "label": "eModeAdvDis"
+  },
+  "rec_hight_light": {
+   "address": "0x1159224",
+   "width": 1,
+   "setter": "0xbf80d8",
+   "label": "eModeRecHightLight"
+  },
+  "rec_shadow": {
+   "address": "0x1159225",
+   "width": 1,
+   "setter": "0xbf8178",
+   "label": "eModeRecShadow"
+  },
+  "rec_nd_filter": {
+   "address": "0x1159226",
+   "width": 1,
+   "setter": "0xbf440c",
+   "label": "eModeRecNdFilter"
+  },
+  "lens_conv_setting": {
+   "address": "0x1159227",
+   "width": 1,
+   "setter": "0xbf436c",
+   "label": "eLensConvSetting"
+  },
+  "color_space": {
+   "address": "0x1159228",
+   "width": 1,
+   "setter": "0xbf8218",
+   "label": "eModeColorSpace"
+  },
+  "kb_correct": {
+   "address": "0x1159229",
+   "width": 1,
+   "setter": "0xbf82b8",
+   "label": "eModeKbCorrect"
+  },
+  "mv_stl_frame": {
+   "address": "0x115922b",
+   "width": 1,
+   "setter": "0xbf3a0c",
+   "label": "eMvStlFrame"
+  },
+  "rec_check_depth": {
+   "address": "0x1159230",
+   "width": 1,
+   "setter": "0xbf60b0",
+   "label": "eRecCheckDepth"
+  },
+  "expand_mag": {
+   "address": "0x1159231",
+   "width": 1,
+   "setter": "0xbf7a2c",
+   "label": "ubExpandMag"
+  },
+  "isolimit": {
+   "address": "0x1159232",
+   "width": 1,
+   "setter": "0xbf47cc",
+   "label": "eISOLimit"
+  },
+  "super_resolution_zoom": {
+   "address": "0x1159233",
+   "width": 1,
+   "setter": "0xbf40ec",
+   "label": "eSuperResolutionZoom"
+  },
+  "super_resolution_quality": {
+   "address": "0x1159234",
+   "width": 1,
+   "setter": "0xbf422c",
+   "label": "eSuperResolutionQuality"
+  },
+  "water_proof": {
+   "address": "0x1159235",
+   "width": 1,
+   "setter": "0xbf8948",
+   "label": "eModeWaterProof"
+  },
+  "super_resolution_zoom_step": {
+   "address": "0x1159236",
+   "width": 1,
+   "setter": "0xbf418c",
+   "label": "eSuperResolutionZoomStep"
+  },
+  "adv_filter": {
+   "address": "0x1159237",
+   "width": 1,
+   "setter": "0xbf89e8",
+   "label": "eModeAdvFilter"
+  },
+  "stand_by": {
+   "address": "0x1159238",
+   "width": 1,
+   "setter": "0xbf5cc4",
+   "label": "eModeStandBy"
+  },
+  "lens": {
+   "address": "0x1159243",
+   "width": 1,
+   "setter": "0xbf8bc8",
+   "label": "eModeLens"
+  },
+  "aperture_ring": {
+   "address": "0x1159244",
+   "width": 1,
+   "setter": "0xbf8c60",
+   "label": "eModeApertureRing"
+  },
+  "manual_zoom": {
+   "address": "0x1159245",
+   "width": 1,
+   "setter": "0xbf8cf8",
+   "label": "eModeManualZoom"
+  },
+  "date_print": {
+   "address": "0x1159247",
+   "width": 1,
+   "setter": "0xbf4b8c",
+   "label": "eDatePrint"
+  },
+  "date_print_order": {
+   "address": "0x1159248",
+   "width": 1,
+   "setter": "0xbf4eac",
+   "label": "eDatePrintOrder"
+  },
+  "gpspos_print": {
+   "address": "0x1159249",
+   "width": 1,
+   "setter": "0xbf4aec",
+   "label": "eModeGPSPosPrint"
+  },
+  "mode3d2recsequence": {
+   "address": "0x115924b",
+   "width": 1,
+   "setter": "0xbf7ef8",
+   "label": "eMode3d2recsequence"
+  },
+  "manner_mode": {
+   "address": "0x115924c",
+   "width": 1,
+   "setter": "0xbf300c",
+   "label": "eMannerMode"
+  },
+  "mf_assist_type": {
+   "address": "0x115924d",
+   "width": 1,
+   "setter": "0xbf4c2c",
+   "label": "eModeMfAssistType"
+  },
+  "mf_assist_peaking": {
+   "address": "0x115924f",
+   "width": 1,
+   "setter": "0xbf4d6c",
+   "label": "eModeMfAssistPeaking"
+  },
+  "mf_assist_peaking_color": {
+   "address": "0x1159250",
+   "width": 1,
+   "setter": "0xbf4e0c",
+   "label": "eModeMfAssistPeakingColor"
+  },
+  "lens_adpt": {
+   "address": "0x1159251",
+   "width": 1,
+   "setter": "0xbf8d90",
+   "label": "eModeLensAdpt"
+  },
+  "performance": {
+   "address": "0x115925c",
+   "width": 1,
+   "setter": "0xbf5e04",
+   "label": "ePerformance"
+  },
+  "quick_init": {
+   "address": "0x115925d",
+   "width": 1,
+   "setter": "0xbf30ac",
+   "label": "eQuickInit"
+  },
+  "eye_sensor": {
+   "address": "0x115925e",
+   "width": 1,
+   "setter": "0xbf656c",
+   "label": "eModeEyeSensor"
+  },
+  "lens_support_leq": {
+   "address": "0x1159261",
+   "width": 1,
+   "setter": "0xbf8ec0",
+   "label": "boLensSupportLeq"
+  },
+  "leq": {
+   "address": "0x1159262",
+   "width": 1,
+   "setter": "0xbf8358",
+   "label": "eLeq"
+  },
+  "media_write": {
+   "address": "0x115926b",
+   "width": 1,
+   "setter": "0xbf8ff0",
+   "label": "eModeMediaWrite"
+  },
+  "live_view": {
+   "address": "0x115926c",
+   "width": 1,
+   "setter": "0xbf61c8",
+   "label": "eModeLiveView"
+  },
+  "lens_blurring_kind": {
+   "address": "0x115926f",
+   "width": 1,
+   "setter": "0xbf8e28",
+   "label": "eModeLensBlurringKind"
+  },
+  "lens_ois_mode": {
+   "address": "0x1159270",
+   "width": 1,
+   "setter": "0xbf71ac",
+   "label": "eLensOisMode"
+  },
+  "finder": {
+   "address": "0x1159271",
+   "width": 1,
+   "setter": "0xbf8f58",
+   "label": "eModeFinder"
+  },
+  "remote_rec": {
+   "address": "0x1159272",
+   "width": 1,
+   "setter": "0xbfb0e4",
+   "label": "eModeRemoteRec"
+  },
+  "remote_rec_sts": {
+   "address": "0x1159273",
+   "width": 1,
+   "setter": "0xbfb184",
+   "label": "eModeRemoteRecSts"
+  }
+ }
+}

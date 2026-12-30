@@ -1,0 +1,9 @@
+{
+  "prefix": "native_state",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

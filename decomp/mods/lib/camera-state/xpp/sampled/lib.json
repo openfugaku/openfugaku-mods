@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro and 4 bodies whose mode stores are not located: the mode and, where the target names its state word, whether the shooting controller is idle, read when asked. Nothing is published, so FM_CameraStateChanged never comes.",
+  "prefix": "FM_CameraStateXpp",
+  "stock_package": "target"
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "The golden ratio, golden spiral and dynamic symmetry guides as stock canvas packets.",
+  "prefix": "FM_CanvasGuides",
+  "stock_package": "target"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "canvas-host",
+  "description": "Full live-overlay host fixture: navigation, focus/repeats, busy notices, popup boundary and held streams.",
+  "libs": ["menu-shooting", "menu/canvas-host"]
+}

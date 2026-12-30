@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II bodies with a touch panel: lib/input's contact records as Focal touch frames",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

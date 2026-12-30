@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_eye_sensor_delay",
+  "x-output-basename": "eye_sensor_delay.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "delay": {"type": "string", "enum": ["off", "0.3sec", "0.6sec"], "default": "0.3sec"}
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

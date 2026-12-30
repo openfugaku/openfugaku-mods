@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "AF calculations over explicit inputs: a drive target bounded to the focus limits, a phase estimate from failed lines, the large-defocus drive correction, the scan near-limit clamp, sums over repeated exposures, and the X-E2/X-T1 phase minimum and line quality. No stock state, configuration reads or storage."
+}

@@ -1,0 +1,7 @@
+{
+  "instax_share": {
+    "sources": ["check.c", "../instax_share.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

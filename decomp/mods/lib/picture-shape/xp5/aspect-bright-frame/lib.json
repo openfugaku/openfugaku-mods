@@ -1,0 +1,31 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 Classic Display, Surround View LINE and Sports Finder frames for added aspects.",
+  "prefix": "FM_Xp5AspectBrightFrame",
+  "stock_package": "target",
+  "flags": "-Oz -mgeneral-regs-only",
+  "target_fields": [
+    "aspect_bright_frame_site",
+    "aspect_bright_frame_word",
+    "aspect_bright_frame_resume",
+    "aspect_bright_frame_classic_return",
+    "aspect_bright_frame_half_press_return",
+    "aspect_bright_frame_classic_display_mode",
+    "aspect_classic_pictures",
+    "aspect_classic_pictures_contrast_count",
+    "aspect_classic_pictures_variant_count",
+    "aspect_classic_pictures_record_bytes",
+    "aspect_classic_pictures_variant_dimensions",
+    "aspect_sports_dimensions_site",
+    "aspect_sports_dimensions_word",
+    "aspect_sports_dimensions_resume",
+    "aspect_sports_rescale_site",
+    "aspect_sports_rescale_word",
+    "aspect_sports_rescale_skip",
+    "aspect_sports_rescale_apply",
+    "uilib_text_ready",
+    "aspect_ui_state_aspect_offset",
+    "aspect_ui_state_display_offset",
+    "aspect_ui_state_dtc_offset"
+  ]
+}

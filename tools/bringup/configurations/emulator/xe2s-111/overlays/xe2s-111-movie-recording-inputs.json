@@ -1,0 +1,19 @@
+{
+  "$schema": "https://fujimod.com/schemas/emulator-run-overlay.schema.json",
+  "schema": 1,
+  "id": "xe2s-111-movie-recording-inputs",
+  "configuration_id": "xe2s-111-driver",
+  "change": {
+    "kind": "preset",
+    "preset": {
+      "factory_options": {
+        "sensor_frame_clock": "sensor",
+        "face_result_profile": "empty",
+        "audio_input_profile": "declared-silent-stereo-pcm48000",
+        "video_encoder_backend": "software",
+        "raw_readback_ticks": 100000,
+        "image_work_data_ticks": 100000
+      }
+    }
+  }
+}

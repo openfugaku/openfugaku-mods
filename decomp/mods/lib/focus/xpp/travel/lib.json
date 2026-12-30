@@ -1,0 +1,9 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro focus travel: call hooks at the contrast search's window, start and steps, and at the lens drives of phase detection and of continuous AF bursts.",
+  "prefix": "FM_FocusTravelXpp",
+  "stock_package": "target",
+  "tests": [
+    "tests/test_travel.py"
+  ]
+}

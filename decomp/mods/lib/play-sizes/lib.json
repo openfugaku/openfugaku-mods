@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Movie frame sizes of a mod that stock's in-camera playback accepts.",
+  "prefix": "FM_StockPlaySize"
+}

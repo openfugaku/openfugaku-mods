@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: F-Log movies as words of the live film bank, DR100 and an exposure offset.",
+  "prefix": "FM_Development",
+  "stock_package": "target"
+}

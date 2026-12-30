@@ -1,0 +1,19 @@
+{
+  "firmware": "xa2-130",
+  "firmware_sha256": "1fcde48563d31bf387f65e326592ecff0eb3eebf14f6ba5a8b4145b9cfc722bf",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xa2-130": {
+      "headers": [
+        "catalog/stock-facts/x70-110/declarations/include",
+        "catalog/stock-facts/x70-110/declarations/app"
+      ],
+      "layout_fields": {
+        "map": "catalog/stock-facts/xa2-130/mod-layout.generated.json"
+      },
+      "symbols": {
+        "located_map": "catalog/stock-facts/xa2-130/facts.generated.json"
+      }
+    }
+  }
+}

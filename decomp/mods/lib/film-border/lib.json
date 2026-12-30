@@ -1,0 +1,9 @@
+{
+  "layer": "pure",
+  "description": "Film borders on packed Y0 Y1 Cb Cr rasters: 35 mm negative and slide rebates with sprocket holes and edge printing, instant-film and thin black frames, a full-bleed 35-to-120 conversion, drawn procedurally over the picture's edges. Caller owns the raster and its caches.",
+  "flags": "-Os -fno-strict-aliasing",
+  "tests": [
+    "tests/test_border.py",
+    "tests/test_labels.py"
+  ]
+}

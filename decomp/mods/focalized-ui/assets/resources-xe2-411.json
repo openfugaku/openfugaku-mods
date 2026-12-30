@@ -1,0 +1,1029 @@
+{
+  "resources": {
+    "ERASE_TITLE": {
+      "id": "0x767",
+      "english_text": "ERASE",
+      "glyphs": [
+        "U+F0A6"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x613f18",
+        "catalog_record_sha256": "46a7a6e919932c52fe95eac4818c7cd65bd0adcbefc22df4770d36f0bdc2fb27"
+      }
+    },
+    "ERASE_ONE_QUESTION": {
+      "id": "0x771",
+      "english_text": "ERASE OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613f68",
+        "catalog_record_sha256": "3fb25c2a3f9f853c4b73f4e222e339954d5763b8576c31b7c4995d227bba5080"
+      }
+    },
+    "ERASE_ALL_QUESTION": {
+      "id": "0x775",
+      "english_text": "ERASE ALL OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613f88",
+        "catalog_record_sha256": "bb7a86bf89cf3cb41c4bb373b2ae6e0010a4b35fdfa8648e0aeaa753d5b38738"
+      }
+    },
+    "ERASE_ALL_WARNING": {
+      "id": "0x778",
+      "english_text": "ERASE ALL FRAMES",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613fa0",
+        "catalog_record_sha256": "f4ea40518c1ea5499160eb5931e69d0eed26c017e33c8e16d466adc7c0fc43ec"
+      }
+    },
+    "ERASE_SELECTED_QUESTION": {
+      "id": "0x77e",
+      "english_text": "ERASE SELECTED FRAMES OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613fd0",
+        "catalog_record_sha256": "7e61ba2fec63a680f1b2ae5a4bdda2c106f2abb20db2af65749e6b7a5b957049"
+      }
+    },
+    "ERASE_SELECTED_WARNING": {
+      "id": "0x781",
+      "english_text": "IT MAY TAKE A WHILE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613fe8",
+        "catalog_record_sha256": "a3246c472d088b3e4427fe13b8e1fc7e956829e5499a830bee443a6f378fc134"
+      }
+    },
+    "SELECT_FRAMES_KEYS": {
+      "id": "0x77d",
+      "english_text": "SELECT  FINISH/CANCEL",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x613fc8",
+        "catalog_record_sha256": "3f5adab95f719fd34e3c1841c843759304afb990801e04f1f65040173d2dc3b6"
+      }
+    },
+    "PROTECT_TITLE": {
+      "id": "0x7a6",
+      "english_text": "PROTECT",
+      "glyphs": [
+        "U+F0B1"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614110",
+        "catalog_record_sha256": "2a671a03126361743d5c6d644df7ba485a2e501acf9997d720e58fc2cda4cbec"
+      }
+    },
+    "PROTECT_ALL_QUESTION": {
+      "id": "0x7ad",
+      "english_text": "SET ALL OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614148",
+        "catalog_record_sha256": "0ae8e7adc3e49ed5ce8fa6f8d4f226c815300f9335d08442a305795eaa9e5ad5"
+      }
+    },
+    "UNPROTECT_ALL_QUESTION": {
+      "id": "0x7ae",
+      "english_text": "RESET ALL OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614150",
+        "catalog_record_sha256": "6d1425c8773e93f0d6da0302edf2bdf4f0d3d11380689c04d59873c27df6108d"
+      }
+    },
+    "PROTECT_ALL_DETAIL": {
+      "id": "0x7af",
+      "english_text": "IT MAY TAKE A WHILE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614158",
+        "catalog_record_sha256": "f5c3f3ccab14b238dde52ac1c4d9abdf196345b60f44ee27abc124d0a0eff822"
+      }
+    },
+    "PROTECT_QUESTION": {
+      "id": "0x7aa",
+      "english_text": "PROTECT OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614130",
+        "catalog_record_sha256": "03ed5112c68b4874ce751f13c9aaf9aeecfcbdc0049e0961713a495c9d40d286"
+      }
+    },
+    "UNPROTECT_QUESTION": {
+      "id": "0x7ab",
+      "english_text": "UNPROTECT OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614138",
+        "catalog_record_sha256": "479c8214eac8bc43e85e68f10a909bbac447fa39a7fb30b82165cb70bafd8419"
+      }
+    },
+    "RED_EYE_TITLE": {
+      "id": "0x4de",
+      "english_text": "RED EYE REMOVAL",
+      "glyphs": [
+        "U+F19C"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x612ad0",
+        "catalog_record_sha256": "2c592e089be7627311c5e53f743706d21cfef94c91b98292188a1fb3216f339c"
+      }
+    },
+    "RED_EYE_QUESTION": {
+      "id": "0x4df",
+      "english_text": "REMOVAL OK?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x612ad8",
+        "catalog_record_sha256": "6f6c9f46bdba3645da1e5aff709fae7deb2f431b49974c5e8605554822dee569"
+      }
+    },
+    "RED_EYE_UNDETECTABLE": {
+      "id": "0x4e5",
+      "english_text": "CANNOT DETECT",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x612b08",
+        "catalog_record_sha256": "df765044f63a58d476572efd22190a3b9526428e0dfe0dd59e93448f10991216"
+      }
+    },
+    "FORMAT_TITLE": {
+      "id": "0x8f8",
+      "english_text": "FORMAT",
+      "glyphs": [
+        "U+F0CE"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614ba0",
+        "catalog_record_sha256": "29f14d55ed2512ef704d567eba35cd4353e45a8f2002f0ea51a31aaa005d726a"
+      }
+    },
+    "FORMAT_QUESTION": {
+      "id": "0x8f9",
+      "english_text": "FORMAT OK?",
+      "glyphs": [
+        "U+F0BB"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614ba8",
+        "catalog_record_sha256": "442fc75b3c34e1a530ce8f841f7c4f2de2c742ca1691485cc16feb1a30dcedfd"
+      }
+    },
+    "FORMAT_WARNING": {
+      "id": "0x8fb",
+      "english_text": "ERASE ALL DATA",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614bb8",
+        "catalog_record_sha256": "bd55b185e6ec073ccf3785a7589d2d36082a3db9e0203fd9e1facbef5c0ca687"
+      }
+    },
+    "CONFIRM_ACCEPT": {
+      "id": "0x8fc",
+      "english_text": "OK",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614bc0",
+        "catalog_record_sha256": "39430cb44e3a775fc533b4a16633c935482efc95248a5af4bb116941b3a594ae"
+      }
+    },
+    "CONFIRM_CANCEL": {
+      "id": "0x8fd",
+      "english_text": "CANCEL",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x614bc8",
+        "catalog_record_sha256": "dc516f4bf0f9c716bc0bdd0394d7508a80877a98ef81c8bf502c2da2a4da7bcf"
+      }
+    },
+    "WIRELESS_RESET_TITLE": {
+      "id": "0xae3",
+      "english_text": "RESET WIRELESS SETTINGS",
+      "glyphs": [
+        "U+F250"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x615af8",
+        "catalog_record_sha256": "29bd659e2bf1bfdc108f937c243199591834b3f49feb1848aee5a214bbfc5bee"
+      }
+    },
+    "WIRELESS_RESET_QUESTION": {
+      "id": "0xae4",
+      "english_text": "RESET WIRELESS SETTINGS",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x615b00",
+        "catalog_record_sha256": "fe0d380bf1484ebe63f5167604ee97acd1ea3e5c55554ae011f7c5c1e6f74fb0"
+      }
+    },
+    "LCD_BRIGHTNESS_TITLE": {
+      "id": "0x51",
+      "english_text": "LCD BRIGHTNESS",
+      "glyphs": [
+        "U+F12E"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x610668",
+        "catalog_record_sha256": "1e0219b73e68b29005aa3adc9bbcd4687b62757f4d5c02a36ca085173ad20208"
+      }
+    },
+    "LCD_COLOR_TITLE": {
+      "id": "0x5e",
+      "english_text": "LCD COLOR",
+      "glyphs": [
+        "U+F2CD"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x6106d0",
+        "catalog_record_sha256": "5e3ebe0573d5caae8f254f63a18b40720eb238cbb1ca6f50647705f3d99c5743"
+      }
+    },
+    "LCD_SLIDER_HINTS": {
+      "id": "0x924",
+      "english_text": "SET  CANCEL",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614d00",
+        "catalog_record_sha256": "c6fad353a76beabb8803c91561e0ba17763e27eb2f88109349ee81581bce39fd"
+      }
+    },
+    "SHOOTING_SPECIAL_HEADING": {
+      "id": "0xdde",
+      "english_text": "?AM?",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x3726cc",
+        "catalog_record_sha256": "b7e3bfa5ec378460a32eaf77e4414a5b2b3cb35eabdd24cd04b779e95d9a4cf9"
+      }
+    },
+    "SHOOTING_AUTO": {
+      "id": "0x12d",
+      "english_text": "AUTO",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d48",
+        "catalog_record_sha256": "c056f144e9ceea08179cd14e56afa1331dd6023ea015496b1a7b3b83d999e67a"
+      }
+    },
+    "SHOOTING_ADVANCED_SR_AUTO": {
+      "id": "0x125",
+      "english_text": "ADVANCED SR AUTO",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d08",
+        "catalog_record_sha256": "d84a5be62a44fa8c7bca0df29d739a3b0fc8353c9b59f0ff2b221e5e39080945"
+      }
+    },
+    "SHOOTING_PORTRAIT": {
+      "id": "0x12e",
+      "english_text": "PORTRAIT",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d50",
+        "catalog_record_sha256": "d69c80a7c288890a9f4c0470f5dba2322706f42ff655da30aef4fd51502f628b"
+      }
+    },
+    "SHOOTING_LANDSCAPE": {
+      "id": "0x12f",
+      "english_text": "LANDSCAPE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d58",
+        "catalog_record_sha256": "9f2b47003caefa39cc7d2fbafdd86024b9d3442ef41f8df35c046f57b1414fc4"
+      }
+    },
+    "SHOOTING_SPORT": {
+      "id": "0x130",
+      "english_text": "SPORT",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d60",
+        "catalog_record_sha256": "6267247c970b88941a1f7fe5a1fd1007a3887e25bc8867d78a986e1173c581b2"
+      }
+    },
+    "SHOOTING_PANORAMA": {
+      "id": "0x12b",
+      "english_text": "MOTION PANORAMA",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d38",
+        "catalog_record_sha256": "a2b10eca64f2f030d9b3c78b9325d59759b51d9ed29ffecd891ac6e322482cd0"
+      }
+    },
+    "SHOOTING_MULTIPLE_EXPOSURE": {
+      "id": "0xf4",
+      "english_text": "MULTIPLE EXPOSURE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610b80",
+        "catalog_record_sha256": "54a5af164215110d429679210458a40559fb22e068f28ccefa2dd344d930984d"
+      }
+    },
+    "SHOOTING_ADVANCED_FILTER": {
+      "id": "0x131",
+      "english_text": "ADVANCED FILTER",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d68",
+        "catalog_record_sha256": "1ea72ab9cf7da352feaca9a294e547a4f717721f4bb6ab728b691b08e8224027"
+      }
+    },
+    "SHOOTING_PROGRAM": {
+      "id": "0x128",
+      "english_text": "PROGRAM AE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d20",
+        "catalog_record_sha256": "baf2c87ec82d5bcc38db5de2a1c262fbb66fec3c1ab40acc3d706257550b9ea7"
+      }
+    },
+    "SHOOTING_SHUTTER_PRIORITY": {
+      "id": "0x129",
+      "english_text": "SHUTTER PRIORITY AE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d28",
+        "catalog_record_sha256": "5051c9490dca917f5e301cf5351d265396dc0fa1505e4d8fdf7610298abb15bf"
+      }
+    },
+    "SHOOTING_APERTURE_PRIORITY": {
+      "id": "0x12a",
+      "english_text": "APERTURE PRIORITY AE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d30",
+        "catalog_record_sha256": "adeccfe936dc9a6b42630291a6540d04ebe826e338573580f191019b39375d99"
+      }
+    },
+    "SHOOTING_MANUAL": {
+      "id": "0x127",
+      "english_text": "MANUAL",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d18",
+        "catalog_record_sha256": "f14f40ce0a1237843813a07dc027c01cb51c605deb2922dd854a44205bb45639"
+      }
+    },
+    "SHOOTING_MOVIE": {
+      "id": "0x126",
+      "english_text": "MOVIE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610d10",
+        "catalog_record_sha256": "7c33d47a1e69cbe9701fdae1e3f8780623ada47d3934e23b1a00e9739cfc45c7"
+      }
+    },
+    "SET_END_HINTS": {
+      "id": "0x67",
+      "english_text": "SET  END",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x610718",
+        "catalog_record_sha256": "aad1a5e415e046a299d107286bd147459d078988ed0869ebd3b67fb253ba2153"
+      }
+    },
+    "SET_CANCEL_HINTS": {
+      "id": "0x37",
+      "english_text": "SET  CANCEL",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x610598",
+        "catalog_record_sha256": "b7ad14d994cd60c467aa6eb3aacbbc5ead528cfdbe412895baa536bbea56c909"
+      }
+    },
+    "INTERVAL_END_HINTS": {
+      "id": "0x73b",
+      "english_text": "END  CANCEL",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x613db8",
+        "catalog_record_sha256": "18a30a223678b6f56606ec029f696d06804648469f4b395c4bc4f06ddb1ab1ae"
+      }
+    },
+    "INTERVAL_START_HINTS": {
+      "id": "0x741",
+      "english_text": "START  CANCEL",
+      "glyphs": [
+        "U+F001",
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x613de8",
+        "catalog_record_sha256": "1a7c58824683a3b425a696964db30b5dca8fd6fb4bd2bc3f3ac006d6f9353744"
+      }
+    },
+    "INTERVAL_SECTION": {
+      "id": "0x739",
+      "english_text": "INTERVAL",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613da8",
+        "catalog_record_sha256": "d0b5b32dd74d691891260b93d4500f8cbac446d941b1953a2c4d0f62d19a5c5d"
+      }
+    },
+    "INTERVAL_COUNT_SECTION": {
+      "id": "0x73a",
+      "english_text": "NUMBER OF TIMES",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613db0",
+        "catalog_record_sha256": "c198d723b21126c565f308f9786c54c7f5e3222918884854bc71661fa2eee01c"
+      }
+    },
+    "INTERVAL_LATER": {
+      "id": "0x73d",
+      "english_text": "LATER",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613dc8",
+        "catalog_record_sha256": "6484a815cfc1c3dda3456869f70726bc7aa7f55bcdec4d995f957b4f5d99eec1"
+      }
+    },
+    "INTERVAL_ESTIMATED_START": {
+      "id": "0x73e",
+      "english_text": "ESTIMATED START TIME",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613dd0",
+        "catalog_record_sha256": "14c0335d2f091e4876a46cd494183a046d6b029c9b9f90166354a6efa24fbb1d"
+      }
+    },
+    "INTERVAL_TITLE": {
+      "id": "0x738",
+      "english_text": "INTERVAL/NUMBER OF TIMES",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613da0",
+        "catalog_record_sha256": "515a70e5398965e5fe3fe2b6587c6e845904782e6ce16c2486c143cb936c6a22"
+      }
+    },
+    "INTERVAL_START_TITLE": {
+      "id": "0x73c",
+      "english_text": "START WAITING TIME",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x613dc0",
+        "catalog_record_sha256": "fe79296cf2bca945c5b1d894fde06a79a8c7f9f16cbb905feb0c11a5c0abe9d3"
+      }
+    },
+    "FILM_SIMULATION_TITLE": {
+      "id": "0xc27",
+      "english_text": "FILM SIMULATION",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x616518",
+        "catalog_record_sha256": "d9a921fdcfc4c6b5847751ebd48c80b7943fca13f1256fb6b18f56e0512474c9"
+      }
+    },
+    "WHITE_BALANCE_SHIFT_TITLE": {
+      "id": "0x37c",
+      "english_text": "WB SHIFT",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x611fc0",
+        "catalog_record_sha256": "27725204e9c70f91fe7d47b82580f75a78ad6ea16c5396768ce856c5242ebff3"
+      }
+    },
+    "WHITE_BALANCE_TITLE": {
+      "id": "0xc2f",
+      "english_text": "WHITE BALANCE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x616558",
+        "catalog_record_sha256": "9c70f0dbdde39665b82b8ca794124e0446731322e386bfc4bb82afe97deb0139"
+      }
+    },
+    "SET_WORD": {
+      "id": "0x5",
+      "english_text": "SET",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610408",
+        "catalog_record_sha256": "39b3800ffd4e11514aee74110f26854f4edfe6462e4969d89cdd6c82378e4451"
+      }
+    },
+    "SHIFT_WORD": {
+      "id": "0x6",
+      "english_text": "SHIFT",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610410",
+        "catalog_record_sha256": "55c59a453dfb3b47fc5944f9f5def27255774302db5a0df9171940136e406873"
+      }
+    },
+    "SHOOTING_MENU_TITLE": {
+      "id": "0x122",
+      "english_text": "SHOOTING MENU",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x610cf0",
+        "catalog_record_sha256": "334087f4b87e5e45a3970dbeec0be83313c8a53bc4cc3b6c6f6dbbfad65bd54c"
+      }
+    },
+    "DATE_TIME_TITLE": {
+      "id": "0x87c",
+      "english_text": "DATE/TIME",
+      "glyphs": [
+        "U+F0C2"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x6147c0",
+        "catalog_record_sha256": "5e4d7a9692631a850d61662616aa92165ffb3e4992a5bda2104f40016acb179f"
+      }
+    },
+    "TIME_DIFFERENCE_TITLE": {
+      "id": "0x894",
+      "english_text": "TIME DIFFERENCE",
+      "glyphs": [
+        "U+F0C3"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614880",
+        "catalog_record_sha256": "7276a841c4840bea4ccf6106cd7cdaa4fa67b8d11582258841ebae21f6faab64"
+      }
+    },
+    "FN_SETTING_TITLE": {
+      "id": "0xa3f",
+      "english_text": "FUNCTION (Fn) SETTING",
+      "glyphs": [
+        "U+F19A"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x6155d8",
+        "catalog_record_sha256": "6c8f6277e7c05d768cf6440dcafe3bcae853a258fd7731fea90365fb24fc3a92"
+      }
+    },
+    "COLOR_TEMPERATURE": {
+      "id": "0x37b",
+      "english_text": "COLOR TEMPERATURE",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x611fb8",
+        "catalog_record_sha256": "65f4331ae880d7426cd2b8cc117706a21bdb7c0ba4ab5b5797895b20f9495df1"
+      }
+    },
+    "CHECKLIST_TITLE": {
+      "id": "0x952",
+      "english_text": "DISPLAY CUSTOM SETTING",
+      "glyphs": [
+        "U+F1C0"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614e70",
+        "catalog_record_sha256": "cb7f42ced73da8d3388002cb51ce7e95473127f1938c3e283030bc35da415258"
+      }
+    },
+    "CHECKLIST_EXIT_HINT": {
+      "id": "0x814",
+      "english_text": "EXIT",
+      "glyphs": [
+        "U+F000"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x614480",
+        "catalog_record_sha256": "95e12a2d960d8fe250aaa37bf558cb3d8b8374db59a44c63ea44552a1c141c0a"
+      }
+    },
+    "Q_SET_HINT": {
+      "id": "0x9df",
+      "english_text": "SET",
+      "glyphs": [
+        "U+F22F"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x6152d8",
+        "catalog_record_sha256": "b12af674e193f953088b29a95ddde8e3f6050c47abdb247d46a04dea7cf4f946"
+      }
+    },
+    "INSTAX_PRINTER_TITLE": {
+      "id": "0xd71",
+      "english_text": "PRINTER CONNECTION SETTING",
+      "glyphs": [
+        "U+F2B1"
+      ],
+      "evidence": {
+        "catalog_record_address": "0x616f68",
+        "catalog_record_sha256": "03948330b375f6f8966726dca2d5d15e20a3308c62ef22af67b7f51abf7d44e0"
+      }
+    },
+    "INSTAX_SSID": {
+      "id": "0xb15",
+      "english_text": "SSID",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x615c88",
+        "catalog_record_sha256": "95c6df96df5ef4d3ac556ef14e2288364fafae04cfb91623e9b59cf890eed48d"
+      }
+    },
+    "INSTAX_PASSWORD": {
+      "id": "0xb14",
+      "english_text": "PASSWORD",
+      "glyphs": [],
+      "evidence": {
+        "catalog_record_address": "0x615c80",
+        "catalog_record_sha256": "401cd880bde9e2603e851f5dee16bc3084b8d22587d1a171751d397a76817c4d"
+      }
+    }
+  },
+  "key_glyphs": {
+    "SPACER": {
+      "id": "0xe120",
+      "code_point": "U+E120",
+      "record_offset": "0x3dced",
+      "record_sha256": "43dfec77203c6d197ea13c6658164769926ed0d70d6375bf1a59abb03f173d1d",
+      "program_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "program_size": 0
+    },
+    "CANCEL": {
+      "id": "0xf000",
+      "code_point": "U+F000",
+      "record_offset": "0x435d7",
+      "record_sha256": "7063f20821a1536d72b119fa0c6d1b0f4c1f9f15fddde393a6364efd04b4587f",
+      "program_sha256": "7063f20821a1536d72b119fa0c6d1b0f4c1f9f15fddde393a6364efd04b4587f",
+      "program_size": 481
+    },
+    "CONFIRM": {
+      "id": "0xf001",
+      "code_point": "U+F001",
+      "record_offset": "0x437b8",
+      "record_sha256": "26c91876dcf981df66a994f978f8bb77a5ff5d5b96456f8ba384ecda2526096c",
+      "program_sha256": "26c91876dcf981df66a994f978f8bb77a5ff5d5b96456f8ba384ecda2526096c",
+      "program_size": 256
+    },
+    "DISPLAY": {
+      "id": "0xf003",
+      "code_point": "U+F003",
+      "record_offset": "0x43a6a",
+      "record_sha256": "cf4b894870291eebc15e05d765bd1df7f363cf20c86fb6315583dacaa5754ae7",
+      "program_sha256": "cf4b894870291eebc15e05d765bd1df7f363cf20c86fb6315583dacaa5754ae7",
+      "program_size": 399
+    },
+    "DOWN": {
+      "id": "0xf004",
+      "code_point": "U+F004",
+      "record_offset": "0x43bf9",
+      "record_sha256": "0fc6e76a100135f812b50342beeaa651a49a1ff003debb362deeb30d41c3b77f",
+      "program_sha256": "0fc6e76a100135f812b50342beeaa651a49a1ff003debb362deeb30d41c3b77f",
+      "program_size": 114
+    },
+    "LEFT": {
+      "id": "0xf005",
+      "code_point": "U+F005",
+      "record_offset": "0x43c6b",
+      "record_sha256": "4d95b3393c2ae50a9db0e9a5defe8ca2f5ed550ca4258f6cf65c1273a5274ea3",
+      "program_sha256": "4d95b3393c2ae50a9db0e9a5defe8ca2f5ed550ca4258f6cf65c1273a5274ea3",
+      "program_size": 100
+    },
+    "RIGHT": {
+      "id": "0xf006",
+      "code_point": "U+F006",
+      "record_offset": "0x43ccf",
+      "record_sha256": "2506a601c9da1e534b66426575725ef1fbb3efb5457aa98a0e714f646d2f2f71",
+      "program_sha256": "2506a601c9da1e534b66426575725ef1fbb3efb5457aa98a0e714f646d2f2f71",
+      "program_size": 100
+    },
+    "UP": {
+      "id": "0xf007",
+      "code_point": "U+F007",
+      "record_offset": "0x43d33",
+      "record_sha256": "24543117163e5ca5836e0073ad1bd9e06346959e7ec1a706b58813dd377ecc2e",
+      "program_sha256": "24543117163e5ca5836e0073ad1bd9e06346959e7ec1a706b58813dd377ecc2e",
+      "program_size": 114
+    }
+  },
+  "key_vectors": {
+    "CANCEL": {
+      "id": "0xff00003b",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x20d00c",
+      "data_size": 1536,
+      "data_sha256": "78ecedf7a9f6a385f5fa421e073d2cdb05c821de1d05e25ae0469f58c27c17ed"
+    },
+    "CONFIRM": {
+      "id": "0xff00003a",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x2fa36c",
+      "data_size": 1112,
+      "data_sha256": "29249c9e1799daed0cf34060be7a680487c7aff67ecdadf9ec0cbdd71dae9e0d"
+    },
+    "DOWN": {
+      "id": "0xff000044",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x369240",
+      "data_size": 500,
+      "data_sha256": "88bcd0a62159eb859f0c5f5aa1564d90cdaca74bfef481b4b88c9d074720eedb"
+    },
+    "LEFT": {
+      "id": "0xff00003c",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x2a8818",
+      "data_size": 500,
+      "data_sha256": "5e10739d1367dcf87d938db6fd8c509bfadf90c195780b980381810224ae695a"
+    },
+    "RIGHT": {
+      "id": "0xff000042",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x196840",
+      "data_size": 500,
+      "data_sha256": "50ed1c912fddddf18ba16b6ac1462b11a9bb0dd946e5f2451efc4c89d27dd01c"
+    },
+    "UP": {
+      "id": "0xff000043",
+      "width": 30,
+      "height": 30,
+      "kind": 1,
+      "data_address": "0x2bc40c",
+      "data_size": 500,
+      "data_sha256": "dc79c2e13e5e18e78813afd032291ed1e0c70a7a7f523ec0dc7aced1a28364e1"
+    }
+  },
+  "badge_glyphs": {
+    "SHUTTER_PRIORITY": {
+      "id": "0xf030",
+      "code_point": "U+F030",
+      "record_offset": "0x47290",
+      "record_sha256": "affc809f0447a055ec2d0d0308d81eae0123cada4c68afe5b0ed9073fc8b4473",
+      "program_sha256": "affc809f0447a055ec2d0d0308d81eae0123cada4c68afe5b0ed9073fc8b4473",
+      "program_size": 202
+    },
+    "APERTURE_PRIORITY": {
+      "id": "0xf02d",
+      "code_point": "U+F02D",
+      "record_offset": "0x4716e",
+      "record_sha256": "bc85f0a033cf6a5716c1439cb55f90093aed3146ecff95f51bf2e0fd93434cd4",
+      "program_sha256": "bc85f0a033cf6a5716c1439cb55f90093aed3146ecff95f51bf2e0fd93434cd4",
+      "program_size": 74
+    },
+    "MANUAL": {
+      "id": "0xf02e",
+      "code_point": "U+F02E",
+      "record_offset": "0x471b8",
+      "record_sha256": "9566c44012d61dc9dcdd947ef9961c59bc3a2a764d281656cb02f4aaa5256317",
+      "program_sha256": "9566c44012d61dc9dcdd947ef9961c59bc3a2a764d281656cb02f4aaa5256317",
+      "program_size": 102
+    },
+    "PROGRAM": {
+      "id": "0xf02f",
+      "code_point": "U+F02F",
+      "record_offset": "0x4721e",
+      "record_sha256": "6114546c757a5af18562e7123ea66bf541c41c97dd4681461075ec7ceef541fe",
+      "program_sha256": "6114546c757a5af18562e7123ea66bf541c41c97dd4681461075ec7ceef541fe",
+      "program_size": 114
+    },
+    "QUICK_MENU": {
+      "id": "0xf2b5",
+      "code_point": "U+F2B5",
+      "record_offset": "0x76ee2",
+      "record_sha256": "756bca0969d55333df80ba996323a70126f5490c0e26211cc23f169a773d524a",
+      "program_size": 230,
+      "program_sha256": "756bca0969d55333df80ba996323a70126f5490c0e26211cc23f169a773d524a"
+    },
+    "COLOR_TEMPERATURE": {
+      "id": "0xf1c4",
+      "code_point": "U+F1C4",
+      "record_offset": "0x60dc5",
+      "record_sha256": "5b99c1391b29fb4dde957026f12eb4f5eba0be03c914b046771c2f96cd9af1be",
+      "program_size": 166,
+      "program_sha256": "5b99c1391b29fb4dde957026f12eb4f5eba0be03c914b046771c2f96cd9af1be"
+    }
+  },
+  "font_tracking": -2,
+  "evidence": {
+    "resources": "The English pointer catalog is anchored by the stock edit-custom-settings rows. Captions and private-use glyph units are read from its selected DAT span or the supplementary table.",
+    "keys": "The X-E2 and X-E2S vector and FONT_ICON spans match byte for byte. The vector entries are also checked against the X-E2 GVFF descriptors and payloads.",
+    "badges": "Code points and FONT_ICON record/program hashes read with FDL.glyph; mode-to-glyph behavior is documented in badge_x70_110.c.",
+    "font_tracking": "lib/glyphs/include/x70_glyphs.h X70_GLYPHS_TRACKING.",
+    "encoding": {
+      "revision": "adaed18b2f9aa3ca0e85de26904823c422a931c9",
+      "sources": {
+        "decomp/mods/focalized-ui/menu_rows.c": "b9cde4634f333b1f4549dafa00ad9e9920c2109980155609e7f7b92e4cefbd6e",
+        "decomp/mods/focalized-ui/q_menu_ui.c": "3c1669bdbfcdc2e4ae17cee56229ec00e399cda8cae965fdf36ad08fe9374aef"
+      },
+      "scope": "Resource dispatch boundaries inherited from menu_rows.c and q_menu_ui.c. CAPTION_LAST matches ov48b_classify_resource; byte glyphs are the FONT_ICON Latin-byte page. ICON_LAST is the row icon acceptance limit, not the last populated font glyph. GLYPH_LAST is the 16-bit glyph namespace limit. VECTOR_TAG_MASK and VECTOR_TAG select the stock bitmap resource namespace.",
+      "font_sha256": "a5dce9efdb1f6e2449bd085a29ae3ad28d802a2b23f0a55250f1b730fcfc1ad3",
+      "classifier": {
+        "symbol": "ov48b_classify_resource",
+        "address": "0x1b386e4",
+        "last_caption_kind": 1,
+        "following_id_kind": 0,
+        "execution": "FirmwareHarness (DriverHarness), no patches, payloads, RAM fixture or callee substitutions; max_instructions=1000, record_stores=True."
+      }
+    },
+    "vectors": "E-X2S menu_resources table (2343556, stride 12): width/height/kind/data pointer, payload size and SHA-256 from menu_layout.resources records."
+  },
+  "source_revision": "68c59e85ad73e973997d95cc55a45fcdf60b68cb",
+  "source_sha256": {
+    "decomp/mods/focalized-ui/rows_x70_110.c": "88ad76b5b3bde19a8c5a490e83825e54cfd5e0efbb15d165521c71ddeb40472b",
+    "decomp/mods/focalized-ui/live_slider_x70_110.c": "57f628a1dc1f340962517dbb9a340bfb4a35d6f33f4934657eda56a2f2a03161",
+    "decomp/mods/focalized-ui/component_key_action_row.c": "a5d97ae90479a4698c7ed854b33cfd0452bf0820ac033d2f436e0415fc69f7b2",
+    "decomp/mods/focalized-ui/component_title_bar.c": "5412b0961b5b912592b5a718036621f1ffa2af7f90454720e3d499dcc971a4a7",
+    "decomp/mods/focalized-ui/assets_x70_110.h": "5fe7935d444f4bc34864fab282b73be6c39f5ea6630e276028771aef520272b6",
+    "decomp/mods/lib/glyphs/include/x70_glyphs.h": "0fed41b229df0472c7eb2427aa3828919a8e7d0db9df7c21b1dccda86cf1aa20"
+  },
+  "firmware_id": "xe2-411",
+  "firmware_sha256": "d324e1475dd99d5ebace3bf689262df671829adb32262ba13cd9b0743ca99bb7",
+  "catalog_observation": {
+    "source": "Static X-E2 English caption table, supplementary captions, GVFF catalog, and FONT_ICON; no native catalog capture.",
+    "english_table_dat_offset": "0x175063c",
+    "english_table_address": "0x6103e0",
+    "english_table_anchors": {
+      "SAVE": 1313,
+      "ISO": 1314,
+      "DR": 1344,
+      "FILM": 1350,
+      "WB": 1361,
+      "COLOR": 1372,
+      "SHARPNESS": 1378,
+      "HIGHLIGHT": 1384,
+      "SHADOW": 1390,
+      "NR": 1396,
+      "RESET": 1402
+    },
+    "vector_span_sha256": "30b6467d5f3c10f34334ab904503bd52858b690cc306a25b55e56c951245e552",
+    "font_span_sha256": "d6151afefc17b30d8eb2f194582d891de9b16b04eebea6aebbe39a88e67cb1af"
+  },
+  "encoding": {
+    "CAPTION_LAST": {
+      "id": "0xdde",
+      "evidence": "The X-E2 4.11 resource catalog ends with the supplementary caption at 0xdde.",
+      "english_text": "?AM?"
+    },
+    "GLYPH_FIRST": {
+      "id": "0xe000",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    },
+    "GLYPH_LAST": {
+      "id": "0xffff",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    },
+    "ICON_LAST": {
+      "id": "0xfaff",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    },
+    "BYTE_GLYPH_FIRST": {
+      "id": "0xe100",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace.",
+      "page_glyph_count": 192,
+      "page_records_sha256": "f9dfbebfdbc166d8d9e532dfdb21c211b0542d8db558a24dc68063a1609b3931"
+    },
+    "BYTE_GLYPH_LAST": {
+      "id": "0xe1ff",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    },
+    "VECTOR_TAG_MASK": {
+      "id": "0xffff0000",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    },
+    "VECTOR_TAG": {
+      "id": "0xff000000",
+      "evidence": "evidence.encoding; tests/test_resource_catalog.py checks the classifier boundary and the FONT_ICON/GVFF namespace."
+    }
+  },
+  "vectors": {
+    "CHECKBOX_ON": {
+      "id": "0xff0003c5",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x2d2cb8",
+      "data_size": 420,
+      "data_sha256": "ebfc9e01f59e5c72dd729730321936786ec9b4693ae0ca8a726fcfb76d6a0b86"
+    },
+    "CHECKBOX_OFF": {
+      "id": "0xff000665",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x1e51c8",
+      "data_size": 364,
+      "data_sha256": "31675c4a541143caa3fac2185e2038ffa7c2f5c3d427d824f455719a9bf6b70a"
+    },
+    "INTERVAL_CLOCK": {
+      "id": "0xff00046e",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x1cc468",
+      "data_size": 628,
+      "data_sha256": "366340f4e30ed1b55aee91bcfaa7ae7f3c2c2331231d398ac97253f53b219edd"
+    },
+    "INTERVAL_COUNT": {
+      "id": "0xff00046f",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x2628f8",
+      "data_size": 480,
+      "data_sha256": "beaf7c2633af821529d8d035f32e74f92816f373f214e18949f2d410fe1a0005"
+    },
+    "WHITE_BALANCE_SHIFT": {
+      "id": "0xff000270",
+      "width": 300,
+      "height": 300,
+      "kind": 2,
+      "data_address": "0x166640",
+      "data_size": 46892,
+      "data_sha256": "8f85326f9fcf68e5c78b14f78a397cd5e8ec9962e0a6b6fb48c57f6822dab0c8"
+    },
+    "FACE_DETECTION": {
+      "id": "0xff000420",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x1d3ba0",
+      "data_size": 736,
+      "data_sha256": "1704196e9993a611b89ff1db8973dbd190c9536ac46952b877076962a3e6c797"
+    },
+    "FN_BUTTONS": {
+      "id": "0xff00038d",
+      "width": 420,
+      "height": 408,
+      "kind": 2,
+      "data_address": "0x2c15e4",
+      "data_size": 71380,
+      "data_sha256": "f3d1de0cf46453b255a4ada3f49f8c85a516aa0d7e5c55d8cb6f63f16b8762d3"
+    },
+    "FN_LEADERS": {
+      "id": "0xff00038c",
+      "width": 420,
+      "height": 408,
+      "kind": 2,
+      "data_address": "0x2956ac",
+      "data_size": 1584,
+      "data_sha256": "d9c456e339d0e655918656d6300fe9e45b67c2f593aba29afaca337b78f68dfd"
+    },
+    "KEYBOARD_SPACE": {
+      "id": "0xff000490",
+      "width": 20,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x1accac",
+      "data_size": 384,
+      "data_sha256": "0edf4cda15c2c96e17d1095689f30ec45320c7f12d25772a9cd5a3a78d26bb0b"
+    },
+    "KEYBOARD_LEFT": {
+      "id": "0xff00048e",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x27327c",
+      "data_size": 376,
+      "data_sha256": "a3eea6e15858b0b389c9c9bb40d0d64656573866319fe608fe9bbbe9a22264b6"
+    },
+    "KEYBOARD_RIGHT": {
+      "id": "0xff00048f",
+      "width": 60,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x1aff20",
+      "data_size": 376,
+      "data_sha256": "601e064ad71be6bd631976f9206ec53b0b929453dc486f4a4e259fe43269917e"
+    },
+    "KEYBOARD_LEFT_MARK": {
+      "id": "0xff0003e0",
+      "width": 20,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x3561e0",
+      "data_size": 340,
+      "data_sha256": "b39f30fe8045cb1db83f49d5978868f6a6e714e541bdfa85da255ff2dc08de03"
+    },
+    "KEYBOARD_RIGHT_MARK": {
+      "id": "0xff0003e1",
+      "width": 20,
+      "height": 48,
+      "kind": 1,
+      "data_address": "0x35762c",
+      "data_size": 340,
+      "data_sha256": "0eb5f919b2ad22bc6e762434d56e94762f0b6ef3d6059f9ece3768fe9e9c6d47"
+    }
+  }
+}

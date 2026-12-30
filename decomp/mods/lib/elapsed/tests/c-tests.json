@@ -1,0 +1,8 @@
+{
+  "elapsed": {
+    "sources": ["elapsed_check.c"],
+    "includes": ["../include", "../../../../../repos/utest.h"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

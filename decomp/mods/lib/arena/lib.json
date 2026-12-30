@@ -1,0 +1,4 @@
+{
+  "layer": "pure",
+  "description": "First-fit arena over one caller-supplied buffer: 16-byte boundary-tagged blocks, constant-time coalescing, no storage of its own."
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Lines of text over live view: a guide, a warning, frames left.",
+  "flags": "-std=gnu99"
+}

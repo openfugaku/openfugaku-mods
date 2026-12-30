@@ -1,0 +1,7 @@
+{
+  "boot-message": {
+    "sources": ["boot_message_test.c", "../boot_message.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

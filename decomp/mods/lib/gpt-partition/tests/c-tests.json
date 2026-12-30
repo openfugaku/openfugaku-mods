@@ -1,0 +1,7 @@
+{
+  "gpt_partition": {
+    "sources": ["gpt_test.c", "../gpt.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "record-half-press-test",
+  "description": "Offline half-press request and completion observation checks",
+  "libs": ["record-half-press/x70-110"]
+}

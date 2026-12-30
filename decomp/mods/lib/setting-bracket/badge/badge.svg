@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="42" viewBox="0 0 150 42">
+<!-- The BKT SELECT column badge (xpp/menu.c): the [C] plate over a second plate,
+     the CUSTOM SETTINGS BKT symbol of custom_settings_bkt.svg, on the stock BKT
+     badges' own canvas and cell (main plate x 1..39, y 2..32; the plate behind
+     x 12.5..51.7, y 13.7..40.3, as stock 0xff0005eb..0xff0005ef draw theirs). -->
+<path fill-rule="evenodd" d="M2.15 2H39V32H1V3.67H2.15Z
+M12.52 8.67H27.48V13.67H17.12V20.33H27.48V25.33H12.52Z
+M42.45 13.67H51.7V40.33H12.52V35.33H42.45Z"/>
+</svg>

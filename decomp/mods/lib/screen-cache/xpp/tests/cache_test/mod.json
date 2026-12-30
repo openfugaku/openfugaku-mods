@@ -1,0 +1,7 @@
+{
+  "name": "screen-cache-xpp-test",
+  "description": "X-T20 test mod for lib/screen-cache's X-Processor Pro object: one presentation whose painter counts its calls",
+  "targets": [
+    "xt20-211"
+  ]
+}

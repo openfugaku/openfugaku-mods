@@ -1,0 +1,17 @@
+{
+  "description": "Bounded native menu routes on X-T20 2.11: find an installed row by declaration key or stock child table and open it with the commands stock's own key handlers record",
+  "include": "include",
+  "libs": [
+    "elapsed",
+    "menu"
+  ],
+  "targets": [
+    "xt20-211",
+    "xt2-441",
+    "xe3-132"
+  ],
+  "architectures": [
+    "arm32"
+  ],
+  "flags": "-O2 -std=gnu99 -mfloat-abi=softfp -mfpu=vfpv3-d16"
+}

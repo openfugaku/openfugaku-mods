@@ -1,0 +1,5 @@
+{
+  "name": "plane-bands-fixture",
+  "description": "Harness entry points for lib/plane-bands: a row-local pass over one geometry.",
+  "flags": "-Os"
+}

@@ -1,0 +1,13 @@
+{
+  "prefix": "focalized_ui_stock",
+  "backends": ["arm32", "arm32-emulator", "exrpro", "xpp", "xp4"],
+  "actions": {
+    "focalized_ae_bracket_step.menu.icon": {"svg": "icons/ae_bkt.svg"}
+  },
+  "generate": [
+    {"script": "gen_stock_screen.py", "target": true},
+    {"script": "gen_target_facts.py", "target": true},
+    {"script": "gen_assets.py", "target": true},
+    {"script": "gen_fn_diagram.py", "target": true}
+  ]
+}

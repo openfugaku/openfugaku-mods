@@ -1,0 +1,105 @@
+{
+  "firmware": "xt3-511",
+  "property": "0x2fc",
+  "extra_rows": 15,
+  "extra_rows_note": "5 added films (lib/films/xt3 XT3_FILM_COUNT) + 10 card films (XT3_FILM_CARDS), keys 0x20 up (lib/films/xt3-choice FILM_BODY_FIRST)",
+  "lists": {
+    "menu": {
+      "stem": "recmenu_fsim",
+      "headers": [
+        "recmenu_fsim_table",
+        "recmenu_fsim_alt_table"
+      ],
+      "children": {
+        "0x10": {
+          "table": "recmenu_fsim_acros_table",
+          "property": "0x2fd"
+        },
+        "0x7": {
+          "table": "recmenu_fsim_mono_table",
+          "property": "0x2fe"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": 1
+      },
+      "word_map": "verified",
+      "evidence": "X-T3 5.11 image: header 0x137cad8 (id 0x11a) and the alternate header 0x137caf8 (id 0xad), property 0x2fc, share rows 0x137c358 (10 rows: keys 0 3 1 e d c f 10 7 5; key 0x10 ACROS child 0x137c238 id 0x1a6 property 0x2fd, key 7 MONO child 0x137c810 id 0x1a7 property 0x2fe; key 0xf is ETERNA) and 0x30-byte records at 0x137c3b0. Records, words 0..4: title 0x483 in every row; word 1 list badge ff0008f5.. (zero in the child rows); word 2 name 0x4aa..; word 3 description 0x178..; word 4 picker icon ff000737.. (zero in the child rows). Dumped by decomp/mods/lib/menu-stock-choices/film-xt3/tests/test_menu_tables.py"
+    },
+    "fn": {
+      "stem": "fn_fsim",
+      "headers": [
+        "fn_fsim_table"
+      ],
+      "children": {
+        "0x10": {
+          "table": "fn_fsim_acros_table",
+          "property": "0x2fd"
+        },
+        "0x7": {
+          "table": "fn_fsim_mono_table",
+          "property": "0x2fe"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": -1
+      },
+      "word_map": "verified",
+      "evidence": "X-T3 5.11 image: header 0x135cac8 (id 0xe, parent 0), property 0x2fc, rows 0x135c280 (the same 10 keys; key 0x10 child 0x135c260 id 0x8f property 0x2fd, key 7 child 0x135c738 id 0x90 property 0x2fe), records 0x135c2d8; words as the I.Q. picker except word 1 is zero in every row."
+    },
+    "csave": {
+      "stem": "csave_fsim",
+      "headers": [
+        "csave_fsim_table"
+      ],
+      "children": {
+        "0x10": {
+          "table": "csave_fsim_acros_table",
+          "property": "0x2fd"
+        },
+        "0x7": {
+          "table": "csave_fsim_mono_table",
+          "property": "0x2fe"
+        }
+      },
+      "words": {
+        "text": 2,
+        "second": 3,
+        "icon": 4,
+        "tile": -1,
+        "badge": -1
+      },
+      "word_map": "verified",
+      "evidence": "X-T3 5.11 image: header 0x134ad88 (C_SAVE_PARAM_FSIM_TBL, id 597, parent CUSTOM_SAVE_PARAM_TBL 0x134e568), property 0x2fc, rows 0x134a9e8 (the same 10 keys; key 0x10 child 0x134a9c8 property 0x2fd, key 7 child 0x134ad68 property 0x2fe), records 0x134aa40 (0x30 bytes). Its pickers edit the live setting, which the edit page loads from the slot and SAVE copies back."
+    },
+    "quick": {
+      "stem": "quickmenu_fsim",
+      "headers": [
+        "quickmenu_fsim_table"
+      ],
+      "children": {},
+      "words": {
+        "text": -1,
+        "second": -1,
+        "icon": -1,
+        "tile": 4,
+        "badge": -1
+      },
+      "word_map": "unverified",
+      "evidence": "X-T3 5.11 image: header 0x136e5e0 (id 0x6c, parent 0x136b8a8), property 0x2fc, rows 0x136de50 (16 flat keys: 0 3 1 e d c f 11 13 12 14 8 a 9 b 5; the ACROS and MONO filters inline), records 0x136ded8. Word 0 is the title 0xbc0 in every row and word 4 a distinct icon ID ff0007ac..ff0007bb per row. That word 4 is the 80x48 Q tile icon (as on the X-T20) is NOT proven from code: no drawing routine for these records was traced."
+    }
+  },
+  "related_unbound": {
+    "bkt_fsim1_table": "film bracket picker (property 0x304): bracket lists are FS-L, not bound here",
+    "bkt_fsim2_table": "film bracket picker (property 0x305): bracket lists are FS-L, not bound here",
+    "bkt_fsim3_table": "film bracket picker (property 0x306): bracket lists are FS-L, not bound here"
+  }
+}

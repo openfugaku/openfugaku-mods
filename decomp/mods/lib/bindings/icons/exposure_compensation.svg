@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" viewBox="0 0 45 30">
+  <title>Exposure compensation: plus and minus across a diagonal</title>
+  <path fill-rule="evenodd" d="M3 0H41Q44 0 44 3V27Q44 30 41 30H3Q0 30 0 27V3Q0 0 3 0Z
+M11 5H14V9H18V12H14V16H11V12H7V9H11Z
+M27 19H37V22H27Z
+M30 4H33L14 26H11Z"/>
+</svg>

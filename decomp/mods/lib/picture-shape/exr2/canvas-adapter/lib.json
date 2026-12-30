@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: what the encoder's call sites need of the saved shape, and the canvas composed around the photograph.",
+  "prefix": "FM_Exr2Canvas",
+  "stock_package": "target"
+}

@@ -1,0 +1,33 @@
+{
+  "$inputs": {
+    "settings": "../../lib/settings/host_inputs.py"
+  },
+  "af-miss-settings": {
+    "sources": [
+      "saved_choice_check.c",
+      "../../lib/settings/json.c",
+      "../../lib/json/json.c",
+      "$settings/actions.c",
+      "$settings/bindings.c"
+    ],
+    "includes": [
+      "host",
+      "$settings",
+      "../../lib/event/include",
+      "../../lib/json/include",
+      "../../lib/settings/include",
+      "../../lib/actions/include",
+      "../../lib/menu-tree/include",
+      "../../lib/menu-kind/include",
+      "../../lib/stock-menu/include",
+      "../../lib/focus/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-missing-field-initializers"
+    ]
+  }
+}

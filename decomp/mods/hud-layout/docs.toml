@@ -1,0 +1,19 @@
+manual_page = 'hud-layout'
+
+[[feature]]
+id = 'hud_layout'
+name = 'HUD Layout'
+group = 'system'
+order = 35
+summary = 'Arrange the shooting display like a phone: the battery in the top-right corner, the film simulation and digital focal length in the bottom-right corner.'
+where = 'hud_layout_item'
+[[feature.controls]]
+menu = 'hud_layout_item'
+choices = ['STOCK', 'PHONE']
+
+[[card]]
+menu = 'hud_layout_item'
+summary = 'Choose where the shooting display shows the battery, the film simulation and the digital focal length.'
+[card.choices]
+'PHONE' = 'The battery sits in the top-right corner; the film simulation icon in the bottom-right corner, with the digital focal length (35mm or 50mm) just above it.'
+'STOCK' = 'The battery at the end of the bottom row and the film simulation and focal length at the top left, as before.'

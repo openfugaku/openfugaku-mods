@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "Publishes the movie film into the camera's input while it is in movie mode",
+  "prefix": "FM_FilmExr2",
+  "stock_package": "target",
+  "flags": "-Os -std=gnu99"
+}

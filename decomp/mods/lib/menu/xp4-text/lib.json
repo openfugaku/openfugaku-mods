@@ -1,0 +1,41 @@
+{
+  "libs": ["event", "art-substitutes", "text-substitutes"],
+ "events": ["FM_StockArtAsked", "FM_StockTextAsked"],
+ "description": "Mod text for the X-Processor 4 menus: the UILIB text resolver and its id guards answer resource words that name mod text. The card engine provides xpp_menu_word_text.",
+ "sources": [],
+ "xp4": {
+  "sources": [
+   "text.c"
+  ],
+  "libs": ["event", "art-substitutes", "text-substitutes"],
+  "target_libs": {
+   "gfx100s-213": [
+    "menu/xp4-text/xt4-212"
+   ],
+   "xe4-201": [
+    "menu/xp4-text/xe4-201"
+   ],
+   "xpro3-200-xp4": [
+    "menu/xp4-text/xpro3-200-xp4"
+   ],
+   "xt3-511": [
+    "menu/xp4-text/xt3-511"
+   ],
+   "xt30-201": [
+    "menu/xp4-text/xt30-201"
+   ],
+   "xt30ii-204": [
+    "menu/xp4-text/xt4-212"
+   ],
+   "xt4-212": [
+    "menu/xp4-text/xt4-212"
+   ],
+   "xs10-311": []
+  },
+  "target_sources": {
+   "xs10-311": [
+    "xs10-311/sites.c"
+   ]
+  }
+ }
+}

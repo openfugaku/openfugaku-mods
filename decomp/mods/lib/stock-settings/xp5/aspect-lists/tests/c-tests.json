@@ -1,0 +1,35 @@
+{
+  "xp5_aspect_list_shadow": {
+    "sources": [
+      "../lists.c",
+      "../rows.c",
+      "../../../../menu/xp5-registry/registry.c",
+      "../../../../menu/xp5-registry/nodes.c",
+      "../../../../menu/edit-shadow/shadow.c",
+      "../../../../menu/xp5-tree/tree.c",
+      "../../../../menu-row-order/menu_row_order.c",
+      "../../../../event/dispatch.c",
+      "shadow.c"
+    ],
+    "includes": [
+      "stub",
+      "../include",
+      "../../../../menu/xp5-registry/tests/stub",
+      "../../../../menu/xp5-registry",
+      "../../../../menu/xp5-registry/include",
+      "../../../../menu/edit-shadow/include",
+      "../../../../menu/xp5-tree/include",
+      "../../../../menu-row-order/include",
+      "../../../../event/include",
+      "../../../include"
+    ],
+    "flags": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "fm_event_host.h"
+    ]
+  }
+}

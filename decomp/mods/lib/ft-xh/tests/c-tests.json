@@ -1,0 +1,8 @@
+{
+  "shell": {
+    "sources": ["shell_check.c", "../shell.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-O1", "-Wall", "-Wextra", "-Werror"],
+    "libraries": []
+  }
+}

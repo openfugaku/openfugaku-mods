@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Freestanding code and data cache maintenance for resident boot patches.",
+  "flags": "-std=gnu99 -O2"
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "firmware_id": "xe2s-111",
+ "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "analysis_snapshot_sha256": "d26bfdb97d73d3d84067198110982bbde49dc9765640d95e289a137daf31868a",
+ "functions": {
+  "menu_cursor_dispatch_event": {
+   "entry": 16262004,
+   "ranges": [
+    [
+     16262004,
+     16262048
+    ],
+    [
+     16262348,
+     16263560
+    ]
+   ]
+  },
+  "menu_cursor_change_level": {
+   "entry": 16264428,
+   "ranges": [
+    [
+     16264428,
+     16264804
+    ]
+   ]
+  },
+  "ui_menu_update_input_state": {
+   "entry": 17475124,
+   "ranges": [
+    [
+     17475124,
+     17475152
+    ],
+    [
+     17475228,
+     17475732
+    ],
+    [
+     17476004,
+     17476232
+    ]
+   ]
+  },
+  "ui_input_swap_state": {
+   "entry": 9444552,
+   "ranges": [
+    [
+     9444552,
+     9444612
+    ]
+   ]
+  }
+ },
+ "calls": {
+  "menu_cursor_dispatch_event": [
+   16262552,
+   16262656
+  ],
+  "menu_cursor_change_level": [
+   16264768
+  ],
+  "ui_menu_update_input_state": [
+   17475232,
+   17475256,
+   17475420,
+   17475444,
+   17475480,
+   17475504,
+   17475516,
+   17475540,
+   17475708,
+   17476016,
+   17476040,
+   17476068,
+   17476092,
+   17476116,
+   17476140,
+   17476164,
+   17476200,
+   17476224
+  ]
+ }
+}

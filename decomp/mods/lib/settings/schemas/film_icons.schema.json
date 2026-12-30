@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_film_icons",
+  "x-output-basename": "film_icons.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "pack": {
+      "type": "string",
+      "enum": [
+        "stock",
+        "tiles",
+        "frames"
+      ],
+      "default": "stock"
+    }
+  },
+  "js2cSettings": {"includeExternalBuiltinsFile": "x70_json_builtins.h"}
+}

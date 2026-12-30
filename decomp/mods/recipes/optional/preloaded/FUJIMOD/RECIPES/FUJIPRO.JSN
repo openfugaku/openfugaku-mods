@@ -1,0 +1,44 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Fujicolor Pro (X-Trans III)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2023/05/08/fujicolor-pro-fujifilm-x-trans-iii-x-t3-x-t30-film-simulation-recipe/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Pro Neg. Std",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "strong",
+    "size": "small"
+  },
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 5900,
+    "shift_red": -2,
+    "shift_blue": 0
+  },
+  "highlight": -2,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: Grain size not given -> Small (X-Trans III grain); Shadow +3 -> +2; NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation +2/3 to +1 1/3"
+}

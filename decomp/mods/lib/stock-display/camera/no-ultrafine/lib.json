@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "Stock's quality items stay as they are: this body's are not located.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

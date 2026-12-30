@@ -1,0 +1,4 @@
+{
+  "description": "EXR II bodies whose still passes already run below the record dispatcher (at compression), or whose kernel priority call is not located: defer is unavailable.",
+  "layer": "implementation"
+}

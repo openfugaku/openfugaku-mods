@@ -1,0 +1,20 @@
+{
+  "description": "MOVIE SETTING > FILM SIMULATION (UI_SETP_FILM_SIM_MOVIE) as a stock option list for lib/menu-stock-choices: its MOVIE picker (and its alternate header), movie Fn chooser (and alternate header) and movie Q list, with the body's movie property in include/<target>/film_movie_body.h. X-T3 5.11: xt3-511/film_movie.c (property 0x2ff). X-S10 3.11: xs10-311/film_movie.generated.c, generated from xs10-311/menu_tables.json and the stock image by lib/films/picker/xpp/generate.py (property 0x449). added_films.c puts the added films of lib/films/picker in those lists (fm_stock_movie_film.h).",
+  "targets": ["xt3-511", "xs10-311", "xe4-201"],
+  "libs": ["films/picker", "menu-stock-choices", "stock-settings"],
+  "xp4": {
+    "audit": {
+      "persistent_writes": ["settings_bank0", "settings_bank_slots"],
+      "stock_reads": [
+        {"data": "xpp_stock_film_movie_menu_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_movie_fn_rows", "reader": "menu_table_boot_row_read"},
+        {"data": "xpp_stock_film_movie_quick_rows", "reader": "menu_table_boot_row_read"}
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xt3-511": {"sources": ["added_films.c", "xt3-511/film_movie.c"], "include": "include/xt3-511"},
+    "xs10-311": {"sources": ["added_films.c", "menu_reset.c", "xs10-311/film_movie.generated.c"], "include": "include/xs10-311"},
+    "xe4-201": {"sources": ["added_films.c", "xe4-201/film_movie.c"], "include": "include/xe4-201"}
+  }
+}

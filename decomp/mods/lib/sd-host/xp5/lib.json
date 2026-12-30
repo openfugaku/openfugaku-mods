@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "SDHCI PIO transfers, controller startup and vendor clocks for freestanding XP5 loaders.",
+  "flags": "-mgeneral-regs-only"
+}

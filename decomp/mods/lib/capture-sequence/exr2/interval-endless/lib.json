@@ -1,0 +1,11 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: infinity in stock's INTERVAL TIMER SHOOTING > NUMBER OF TIMES picker, and the shooting display's count of an endless run.",
+  "prefix": "FM_CaptureSequence",
+  "stock_package": "target",
+  "target_fields": [
+    "interval_times_setting",
+    "interval_count_setting"
+  ],
+  "flags": "-std=gnu99 -ffreestanding"
+}

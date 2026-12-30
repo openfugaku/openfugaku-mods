@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the photo shown after a shot, clipped on its display plane to what its JPEG keeps, and IMAGE DISP. CONTINUOUS drawn with the framing.",
+  "prefix": "FM_Exr2Framing",
+  "stock_package": "target"
+}

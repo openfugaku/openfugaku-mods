@@ -1,0 +1,28 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 movie noise reduction off: the neutral spatial preset in the ISP IQ builder and the temporal NR gate (NOTES.md).",
+  "prefix": "FM_MovieNrXp5",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "movie_nr_preset_site",
+    "movie_nr_preset_word",
+    "movie_nr_preset_caller",
+    "movie_nr_tnr_site",
+    "movie_nr_tnr_word",
+    "movie_nr_tnr_off",
+    "movie_nr_level",
+    "movie_nr_off_text",
+    "movie_nr_label_1",
+    "movie_nr_label_1_word",
+    "movie_nr_label_2",
+    "movie_nr_label_2_word",
+    "movie_nr_label_3",
+    "movie_nr_label_3_word"
+  ],
+  "events": [
+    "FM_MovieNrLevel"
+  ]
+}

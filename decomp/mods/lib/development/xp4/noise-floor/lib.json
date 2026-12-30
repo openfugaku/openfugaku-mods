@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 4: still luma offsets and chroma fields below -4 in the develop block, as an added choice over stock -4.",
+  "prefix": "FM_Development",
+  "stock_package": "target",
+  "target_fields": ["develop_profile_noise_level"],
+  "audit": {
+    "persistent_writes": [
+      "settings_bank0",
+      "settings_bank_slots"
+    ]
+  }
+}

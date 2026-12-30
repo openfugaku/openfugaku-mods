@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Declared MakerNote values and the accepted source for RAW CONVERSION",
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "prefix": "FM_PictureMetadata"
+}

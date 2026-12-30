@@ -1,0 +1,17 @@
+{
+  "layer": "pure",
+  "description": "Guarded writes into a preallocated FAT32 result file over explicit block I/O.",
+  "flags": "-std=gnu99",
+  "libs": [
+    "fatfs",
+    "checksum",
+    "libc"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only -DX70_FATFS_BOOT"
+  }
+}

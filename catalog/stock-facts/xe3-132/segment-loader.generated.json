@@ -1,0 +1,46 @@
+{
+ "format_version": 1,
+ "firmware_id": "xe3-132",
+ "source_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+ "device_selector": 2,
+ "stage2": {
+  "dat_offset": 53683880,
+  "size": 65536,
+  "sha256": "743e6ffd85ef509b98c7b7d11472621ff939ecd7879a2a04100d4cdd4c20f944",
+  "kernel_jump": {
+   "address": 380,
+   "word": 3785420803
+  },
+  "boot_source_flag": {
+   "address": 58804,
+   "value": 1
+  }
+ },
+ "ffsys": {
+  "dat_offset": 53553336,
+  "size": 2048,
+  "sha256": "7aa79e97c654e533889ecd2570892a05ccd0cd6b5f26aa6d62c214165b90d0c7"
+ },
+ "payload": {
+  "address": 133120,
+  "end": 262144
+ },
+ "early_units": [
+  0,
+  3,
+  4,
+  5
+ ],
+ "hooks": {
+  "unit6_loaded": {
+   "unit": 6,
+   "address": 13538276,
+   "word": 3904735728
+  },
+  "unit7_map": {
+   "unit": 7,
+   "address": 13641952,
+   "call": 13620632
+  }
+ }
+}

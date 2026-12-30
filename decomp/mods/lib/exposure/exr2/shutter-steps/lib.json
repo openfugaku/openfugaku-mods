@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II shutter speeds by step number (X70).",
+  "prefix": "FM_ExposureExr2",
+  "flags": "-std=gnu99 -Os",
+  "stock_package": "target"
+}

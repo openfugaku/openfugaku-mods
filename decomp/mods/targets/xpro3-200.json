@@ -1,0 +1,60 @@
+{
+  "name": "xpro3-200",
+  "firmware": "xpro3-200",
+  "ui_high_keys": [
+    "0x2011",
+    "0x2012",
+    "0x201e",
+    "0x2024",
+    "0x203c",
+    "0xa09e",
+    "0xa09f",
+    "0xa0a0",
+    "0xa0a1"
+  ],
+  "firmware_sha256": "30ca22af2e1341c65d8f0637cc5e3ec675628cee8f517de0f1275bb5725c9f39",
+  "library_wiring": "xp4",
+  "log_ring_capacity": 960,
+  "backend": "arm32-emulator",
+  "arch": "arm32",
+  "abi": "aapcs32-le",
+  "hook_record_version": 1,
+  "supported_modes": [
+    "emulator"
+  ],
+  "arena": {
+    "address": 46137344,
+    "size": 65536
+  },
+  "isolated_ram_size": 67108864,
+  "bindings": {
+    "file": "decomp/mods/targets/xpro3-200.bindings.json",
+    "sha256": "7023365727f2ad7ccba3eb21a5b22edb4386d7aae108382bc96120be1cd4f764"
+  },
+  "source_windows": [
+    {
+      "id": "codec-bank2-dat-window",
+      "offset": 17658484,
+      "address": 62910464,
+      "size": 28672,
+      "transform": "xor-ff",
+      "sha256": "cc13d9ebcc0a06612d7b1cd0211da704ed359a35fc6c853ca9d992116be4ae77"
+    }
+  ],
+  "registry_units": [
+    "main",
+    "kernel"
+  ],
+  "emulator_policy": {
+    "hooks": [
+      3,
+      4,
+      8
+    ],
+    "owned_state": true,
+    "immutable_address_imports": true
+  },
+  "net_worker_channel": "0x62",
+  "nuttx_task_channel_first": "0x64",
+  "nuttx_task_channel_second": "0x65"
+}

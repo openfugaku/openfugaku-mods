@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_PcConnection",
+  "description": "What a computer may do over the USB cable when the camera is set to USB RAW CONV./BACKUP RESTORE."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "semantic-artwork-fixture",
+  "description": "Independent menu and Q artwork for setting and option identities",
+  "libs": ["event", "menu-shooting", "resources/qfn-native"]
+}

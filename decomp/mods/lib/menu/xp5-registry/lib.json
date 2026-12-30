@@ -1,0 +1,81 @@
+{
+  "libs": [
+    "lifetime"
+  ],
+  "description": "Stock XP5 menu registry and cursor binding for the XP5 shadow tree.",
+  "architectures": [
+    "aarch64"
+  ],
+  "sources": [
+    "registry.c",
+    "cursor.S",
+    "nodes.c",
+    "position.c"
+  ],
+  "soc_libs": {
+    "xp5": [
+      "menu/edit-shadow"
+    ]
+  },
+  "target_fields": [
+    "menu_fujimod_tab_key",
+    "menu_page_key",
+    "menu_identity_key",
+    "menu_page_template",
+    "menu_cursor_store_saved",
+    "menu_cursor_store_parent",
+    "menu_cursor_store_child",
+    "menu_cancel_submit_call",
+    "menu_position_blocks",
+    "menu_position_depth_offset",
+    "menu_position_open_offset"
+  ],
+  "weak_calls": {
+    "FM_TetherEnabled": "The tether feature supplies the visibility gate when installed."
+  },
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  },
+  "firmware_target_fields": {
+    "xe5-112": [
+      "menu_playback_page",
+      "menu_connection_pages",
+      "menu_cursor_row",
+      "menu_selected_key",
+      "menu_print_selected",
+      "menu_print_transport",
+      "menu_print_confirm_first_site",
+      "menu_print_confirm_second_site",
+      "menu_print_selected_first_site",
+      "menu_print_selected_second_site",
+      "menu_print_transport_first_site",
+      "menu_print_transport_second_site",
+      "menu_draw_row_site",
+      "menu_draw_row_word",
+      "menu_draw_choice_site",
+      "menu_draw_choice_word",
+      "menu_draw_caption_site",
+      "menu_draw_caption_word",
+      "menu_draw_list_info_site",
+      "menu_draw_list_info_word",
+      "menu_tab_ordinal_site",
+      "menu_tab_key_site",
+      "menu_projection_roots",
+      "menu_projection_tab_key"
+    ],
+    "xm5-130": [
+      "menu_draw_row_site",
+      "menu_draw_row_word",
+      "menu_draw_choice_site",
+      "menu_draw_choice_word",
+      "menu_draw_caption_site",
+      "menu_draw_caption_word",
+      "menu_draw_list_info_site",
+      "menu_draw_list_info_word",
+      "menu_tab_ordinal_site",
+      "menu_tab_key_site",
+      "menu_projection_roots",
+      "menu_projection_tab_key"
+    ]
+  }
+}

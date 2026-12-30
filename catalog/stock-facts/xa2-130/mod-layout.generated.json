@@ -1,0 +1,1597 @@
+{
+ "schema": 1,
+ "firmware_id": "xa2-130",
+ "firmware_sha256": "1fcde48563d31bf387f65e326592ecff0eb3eebf14f6ba5a8b4145b9cfc722bf",
+ "fields": {
+  "FILM_BRACKET_STORES": {
+   "constants": {
+    "FIRST": 864,
+    "COUNT": 3
+   },
+   "status": "reviewed"
+  },
+  "FILM_COMPATIBILITY": {
+   "constants": {
+    "RESOLVER": 0
+   },
+   "status": "reviewed"
+  },
+  "INPUT_RECORD_MODE": {
+   "constants": {
+    "OFFSET": 0,
+    "WIDTH": 32,
+    "SHIFT": 0,
+    "MASK": 4294967295
+   },
+   "status": "reviewed"
+  },
+  "KERNEL_TIMER": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MATTE_COMPLETION": {
+   "constants": {
+    "NOTIFY": 14925668,
+    "HANDLES": 22409080
+   },
+   "status": "reviewed"
+  },
+  "MENU_CALLBACK_ICONS": {
+   "constants": {
+    "ROW_X": 100,
+    "ROW_Y": 9,
+    "ROW_WIDTH": 48,
+    "ROW_HEIGHT": 48,
+    "CHOICE_X": 266,
+    "CHOICE_WIDTH": 36,
+    "CHOICE_HEIGHT": 30,
+    "TRANSFORM_FLAGS": 1
+   },
+   "status": "reviewed"
+  },
+  "MENU_CURSOR_CLASSIFIER": {
+   "constants": {
+    "BASE": 9531328,
+    "NODE_OFFSET": 0,
+    "START_OFFSET": 8,
+    "SAVED_OFFSET": 368,
+    "SAVED_STRIDE": 4,
+    "SAVED_COUNT": 134,
+    "DEPTH_OFFSET": 1064,
+    "ACTIVE_OFFSET": 1072
+   },
+   "status": "reviewed"
+  },
+  "MENU_INTEGER_DIVISION": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_OBJECT": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_OBJECT_POOL": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_PALETTE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000298": {
+   "constants": {
+    "ID": 4278190163,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 72,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000299": {
+   "constants": {
+    "ID": 4278190164,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 72,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00029A": {
+   "constants": {
+    "ID": 4278190165,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 72,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002D4": {
+   "constants": {
+    "ID": 4278190282,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 80
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002D6": {
+   "constants": {
+    "ID": 4278190284,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 80
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002E9": {
+   "constants": {
+    "ID": 4278190312,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 408,
+    "PIXEL_WIDTH": 420
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002EA": {
+   "constants": {
+    "ID": 4278190306,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 384,
+    "PIXEL_WIDTH": 580
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002EB": {
+   "constants": {
+    "ID": 4278190307,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 384,
+    "PIXEL_WIDTH": 580
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002EC": {
+   "constants": {
+    "ID": 4278190311,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 384,
+    "PIXEL_WIDTH": 580
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002ED": {
+   "constants": {
+    "ID": 4278190315,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002EE": {
+   "constants": {
+    "ID": 4278190323,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 560
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002EF": {
+   "constants": {
+    "ID": 4278190336,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002F0": {
+   "constants": {
+    "ID": 4278190337,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002F5": {
+   "constants": {
+    "ID": 4278190371,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 560
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002F8": {
+   "constants": {
+    "ID": 4278190400,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002FA": {
+   "constants": {
+    "ID": 4278190402,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002FC": {
+   "constants": {
+    "ID": 4278190404,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0002FE": {
+   "constants": {
+    "ID": 4278190388,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000301": {
+   "constants": {
+    "ID": 4278190395,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000302": {
+   "constants": {
+    "ID": 4278190389,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000304": {
+   "constants": {
+    "ID": 4278190396,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000305": {
+   "constants": {
+    "ID": 4278190397,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000306": {
+   "constants": {
+    "ID": 4278190399,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000307": {
+   "constants": {
+    "ID": 4278190398,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000308": {
+   "constants": {
+    "ID": 4278190416,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 400
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030A": {
+   "constants": {
+    "ID": 4278190519,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030B": {
+   "constants": {
+    "ID": 4278190520,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030C": {
+   "constants": {
+    "ID": 4278190521,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030D": {
+   "constants": {
+    "ID": 4278190522,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030E": {
+   "constants": {
+    "ID": 4278190523,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00030F": {
+   "constants": {
+    "ID": 4278190524,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000310": {
+   "constants": {
+    "ID": 4278190525,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000311": {
+   "constants": {
+    "ID": 4278190526,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 480,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000313": {
+   "constants": {
+    "ID": 4278190537,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 96,
+    "PIXEL_WIDTH": 160
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00031B": {
+   "constants": {
+    "ID": 4278190565,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00031C": {
+   "constants": {
+    "ID": 4278190566,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00031D": {
+   "constants": {
+    "ID": 4278190567,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00031E": {
+   "constants": {
+    "ID": 4278190568,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00031F": {
+   "constants": {
+    "ID": 4278190569,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000320": {
+   "constants": {
+    "ID": 4278190570,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000321": {
+   "constants": {
+    "ID": 4278190571,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000322": {
+   "constants": {
+    "ID": 4278190572,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000323": {
+   "constants": {
+    "ID": 4278190573,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000324": {
+   "constants": {
+    "ID": 4278190574,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000325": {
+   "constants": {
+    "ID": 4278190575,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000326": {
+   "constants": {
+    "ID": 4278190576,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000327": {
+   "constants": {
+    "ID": 4278190577,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000328": {
+   "constants": {
+    "ID": 4278190578,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000329": {
+   "constants": {
+    "ID": 4278190579,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00032A": {
+   "constants": {
+    "ID": 4278190580,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00032B": {
+   "constants": {
+    "ID": 4278190581,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00032C": {
+   "constants": {
+    "ID": 4278190582,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00032D": {
+   "constants": {
+    "ID": 4278190583,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00032E": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00032F": {
+   "constants": {
+    "ID": 4278190584,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000330": {
+   "constants": {
+    "ID": 4278190585,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000331": {
+   "constants": {
+    "ID": 4278190586,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000332": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000333": {
+   "constants": {
+    "ID": 4278190588,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000334": {
+   "constants": {
+    "ID": 4278190589,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000335": {
+   "constants": {
+    "ID": 4278190590,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000336": {
+   "constants": {
+    "ID": 4278190591,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000337": {
+   "constants": {
+    "ID": 4278190592,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000338": {
+   "constants": {
+    "ID": 4278190593,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000339": {
+   "constants": {
+    "ID": 4278190594,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033A": {
+   "constants": {
+    "ID": 4278190595,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033B": {
+   "constants": {
+    "ID": 4278190596,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033C": {
+   "constants": {
+    "ID": 4278190597,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033D": {
+   "constants": {
+    "ID": 4278190598,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033E": {
+   "constants": {
+    "ID": 4278190599,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00033F": {
+   "constants": {
+    "ID": 4278190600,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000340": {
+   "constants": {
+    "ID": 4278190601,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000341": {
+   "constants": {
+    "ID": 4278190602,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000342": {
+   "constants": {
+    "ID": 4278190603,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000343": {
+   "constants": {
+    "ID": 4278190604,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000344": {
+   "constants": {
+    "ID": 4278190605,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000345": {
+   "constants": {
+    "ID": 4278190606,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000346": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000347": {
+   "constants": {
+    "ID": 4278190607,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000348": {
+   "constants": {
+    "ID": 4278190608,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000349": {
+   "constants": {
+    "ID": 4278190609,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00034A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_00034B": {
+   "constants": {
+    "ID": 4278190611,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00034C": {
+   "constants": {
+    "ID": 4278190612,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00034D": {
+   "constants": {
+    "ID": 4278190613,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00034E": {
+   "constants": {
+    "ID": 4278190614,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00034F": {
+   "constants": {
+    "ID": 4278190615,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000350": {
+   "constants": {
+    "ID": 4278190616,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000351": {
+   "constants": {
+    "ID": 4278190617,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000352": {
+   "constants": {
+    "ID": 4278190618,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000353": {
+   "constants": {
+    "ID": 4278190619,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000354": {
+   "constants": {
+    "ID": 4278190620,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000355": {
+   "constants": {
+    "ID": 4278190621,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000356": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000357": {
+   "constants": {
+    "ID": 4278190632,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000358": {
+   "constants": {
+    "ID": 4278190633,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000359": {
+   "constants": {
+    "ID": 4278190634,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035A": {
+   "constants": {
+    "ID": 4278190635,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035B": {
+   "constants": {
+    "ID": 4278190636,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035C": {
+   "constants": {
+    "ID": 4278190637,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035D": {
+   "constants": {
+    "ID": 4278190638,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035E": {
+   "constants": {
+    "ID": 4278190639,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00035F": {
+   "constants": {
+    "ID": 4278190640,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000360": {
+   "constants": {
+    "ID": 4278190641,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000361": {
+   "constants": {
+    "ID": 4278190642,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000362": {
+   "constants": {
+    "ID": 4278190643,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000363": {
+   "constants": {
+    "ID": 4278190644,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000364": {
+   "constants": {
+    "ID": 4278190645,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000365": {
+   "constants": {
+    "ID": 4278190646,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000366": {
+   "constants": {
+    "ID": 4278190647,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000367": {
+   "constants": {
+    "ID": 4278190648,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000368": {
+   "constants": {
+    "ID": 4278190649,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000369": {
+   "constants": {
+    "ID": 4278190650,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036A": {
+   "constants": {
+    "ID": 4278190651,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036B": {
+   "constants": {
+    "ID": 4278190652,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036C": {
+   "constants": {
+    "ID": 4278190653,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036D": {
+   "constants": {
+    "ID": 4278190654,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036E": {
+   "constants": {
+    "ID": 4278190655,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00036F": {
+   "constants": {
+    "ID": 4278190656,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000370": {
+   "constants": {
+    "ID": 4278190657,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000371": {
+   "constants": {
+    "ID": 4278190658,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000372": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000373": {
+   "constants": {
+    "ID": 4278190659,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000374": {
+   "constants": {
+    "ID": 4278190660,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000375": {
+   "constants": {
+    "ID": 4278190661,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000376": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_000377": {
+   "constants": {
+    "ID": 4278190662,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000378": {
+   "constants": {
+    "ID": 4278190663,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000379": {
+   "constants": {
+    "ID": 4278190664,
+    "KIND": 2,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 100
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_00037A": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_RESOURCE_0003D7": {
+   "constants": {
+    "ID": 4278190895,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0003D9": {
+   "constants": {
+    "ID": 4278190902,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0003E0": {
+   "constants": {
+    "ID": 4278190944,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0003E1": {
+   "constants": {
+    "ID": 4278190945,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004E4": {
+   "constants": {
+    "ID": 4278191649,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 40
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004E7": {
+   "constants": {
+    "ID": 4278191672,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004E8": {
+   "constants": {
+    "ID": 4278191673,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 48,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004EF": {
+   "constants": {
+    "ID": 4278191685,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004F0": {
+   "constants": {
+    "ID": 4278191686,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004F1": {
+   "constants": {
+    "ID": 4278191688,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004F2": {
+   "constants": {
+    "ID": 4278191690,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004F3": {
+   "constants": {
+    "ID": 4278191691,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004F4": {
+   "constants": {
+    "ID": 4278191693,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_0004FB": {
+   "constants": {
+    "ID": 4278191722,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 40
+   },
+   "status": "reviewed"
+  },
+  "MENU_RESOURCE_000639": {
+   "constants": {
+    "ID": 4278192196,
+    "KIND": 1,
+    "PIXEL_HEIGHT": 24,
+    "PIXEL_WIDTH": 20
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_CHILDREN": {
+   "constants": {
+    "SOURCE_BASE": 11070316,
+    "BASE": 7722592,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 63,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 16,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_NODE": {
+   "constants": {
+    "SOURCE_BASE": 11091936,
+    "BASE": 7725600,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 63,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 16,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_SETUP_RECORDS": {
+   "constants": {
+    "SOURCE_BASE": 11104668,
+    "BASE": 7714104,
+    "STOCK_ROWS": 19,
+    "ROOT_INDEX": 63,
+    "NODE_BYTES": 44,
+    "CHILDREN_OFFSET": 32,
+    "RECORDS_OFFSET": 36,
+    "CHILD_BYTES": 8,
+    "RECORD_BYTES": 16,
+    "END_KEY": 2147483646
+   },
+   "status": "reviewed"
+  },
+  "MENU_TEXT_ROLES": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_FOOTER_ICON_ROWS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_PRIMARY_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_SECONDARY_ICONS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "MENU_TREE_STATE": {
+   "constants": {
+    "SOURCE_BASE": 25457544,
+    "BASE": 22846268,
+    "PAGES_OFFSET": 4,
+    "ROOT_OFFSET": 28,
+    "PAGE_OFFSET": 55,
+    "PAGE_BYTES": 1
+   },
+   "status": "reviewed"
+  },
+  "MENU_VGC": {
+   "constants": {
+    "ALPHA_SHIFT": 24,
+    "BLUE_SHIFT": 16,
+    "CONTEXT_MODULES_OFFSET": 28,
+    "FILL_PAINT_OFFSET": 124,
+    "GREEN_SHIFT": 8,
+    "LINEAR": 6913,
+    "PACKED_COLOR_OFFSET": 12,
+    "PAINT_SIZE": 152,
+    "PAINT_TYPE_OFFSET": 8,
+    "RADIAL": 6914,
+    "RED_SHIFT": 0,
+    "SOLID": 6912,
+    "STROKE_PAINT_OFFSET": 120
+   },
+   "status": "reviewed"
+  },
+  "MENU_VGLIB_OBJECT": {
+   "constants": {
+    "AUXILIARY_PARAMETER_BYTES": 4,
+    "AUXILIARY_PARAMETER_OFFSET": 116,
+    "VISIBLE_BYTES": 1,
+    "VISIBLE_OFFSET": 71
+   },
+   "status": "reviewed"
+  },
+  "MENU_VGLIB_PARAMETERS": {
+   "constants": {
+    "CLIP_ENABLED_OFFSET": 21,
+    "CLIP_HEIGHT_OFFSET": 18,
+    "CLIP_WIDTH_OFFSET": 16,
+    "CLIP_X_OFFSET": 12,
+    "CLIP_Y_OFFSET": 14,
+    "GROUP_OFFSET": 20,
+    "HEIGHT_OFFSET": 10,
+    "MATRIX_ENABLED_OFFSET": 42,
+    "SIZE": 68,
+    "WIDTH_OFFSET": 8,
+    "X_OFFSET": 0,
+    "Y_OFFSET": 4
+   },
+   "status": "reviewed"
+  },
+  "RAF_PREVIEW": {
+   "constants": {
+    "WIDTH": 1920
+   },
+   "status": "reviewed"
+  },
+  "RAF_TAGS": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "RECORD_TRANSITION_STATE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "SETTINGS_TRANSLATE": {
+   "constants": {
+    "FORM": 1,
+    "DISPLAY_PHASE": 1,
+    "SELECT_PHASE": 14,
+    "CASE_FIRST": 5,
+    "CASE_COUNT": 643,
+    "DEFAULT_PURE": 1,
+    "DEFAULT_CASES_0": 2143942922,
+    "DEFAULT_CASES_1": 3221389016,
+    "DEFAULT_CASES_2": 4022369275,
+    "DEFAULT_CASES_3": 4294967183,
+    "DEFAULT_CASES_4": 3212836863,
+    "DEFAULT_CASES_5": 267399165,
+    "DEFAULT_CASES_6": 23037456,
+    "DEFAULT_CASES_7": 1105004786,
+    "DEFAULT_CASES_8": 4294901887,
+    "DEFAULT_CASES_9": 3770941423,
+    "DEFAULT_CASES_10": 4294949823,
+    "DEFAULT_CASES_11": 1071644257,
+    "DEFAULT_CASES_12": 4160749566,
+    "DEFAULT_CASES_13": 3753037823,
+    "DEFAULT_CASES_14": 4293394430,
+    "DEFAULT_CASES_15": 4294965923,
+    "DEFAULT_CASES_16": 3893775871,
+    "DEFAULT_CASES_17": 1878523907,
+    "DEFAULT_CASES_18": 4294598680,
+    "DEFAULT_CASES_19": 4294967295,
+    "DEFAULT_CASES_20": 3,
+    "DEFAULT_CASES_21": 0,
+    "DEFAULT_CASES_22": 0,
+    "DEFAULT_CASES_23": 0,
+    "DEFAULT_CASES_24": 0,
+    "DEFAULT_CASES_25": 0,
+    "DEFAULT_CASES_26": 0,
+    "DEFAULT_CASES_27": 0,
+    "DEFAULT_CASES_28": 0,
+    "DEFAULT_CASES_29": 0,
+    "DEFAULT_CASES_30": 0,
+    "DEFAULT_CASES_31": 0,
+    "DISPLAY_PURE_0": 4294967294,
+    "DISPLAY_PURE_1": 4227530718,
+    "DISPLAY_PURE_2": 4293132287,
+    "DISPLAY_PURE_3": 4294967279,
+    "DISPLAY_PURE_4": 4294967295,
+    "DISPLAY_PURE_5": 268054527,
+    "DISPLAY_PURE_6": 2170535440,
+    "DISPLAY_PURE_7": 4294963186,
+    "DISPLAY_PURE_8": 4294959103,
+    "DISPLAY_PURE_9": 4227596287,
+    "DISPLAY_PURE_10": 4294967295,
+    "DISPLAY_PURE_11": 4294967285,
+    "DISPLAY_PURE_12": 4294967294,
+    "DISPLAY_PURE_13": 4294967295,
+    "DISPLAY_PURE_14": 4294967295,
+    "DISPLAY_PURE_15": 4294967035,
+    "DISPLAY_PURE_16": 3963518975,
+    "DISPLAY_PURE_17": 1879047151,
+    "DISPLAY_PURE_18": 4294705148,
+    "DISPLAY_PURE_19": 4294967295,
+    "DISPLAY_PURE_20": 7,
+    "DISPLAY_PURE_21": 0,
+    "DISPLAY_PURE_22": 0,
+    "DISPLAY_PURE_23": 0,
+    "DISPLAY_PURE_24": 0,
+    "DISPLAY_PURE_25": 0,
+    "DISPLAY_PURE_26": 0,
+    "DISPLAY_PURE_27": 0,
+    "DISPLAY_PURE_28": 0,
+    "DISPLAY_PURE_29": 0,
+    "DISPLAY_PURE_30": 0,
+    "DISPLAY_PURE_31": 0
+   },
+   "status": "reviewed"
+  },
+  "STILL_ENCODE": {
+   "constants": {},
+   "status": "incomplete"
+  },
+  "STILL_INPUT_SETTINGS": {
+   "constants": {
+    "CONT_MODE": 12,
+    "CCD_RAW": 100
+   },
+   "status": "reviewed"
+  },
+  "STILL_PLANE": {
+   "constants": {
+    "MAX_WIDTH": 4896,
+    "MAX_HEIGHT": 3264,
+    "MAX_PITCH": 9984
+   },
+   "status": "reviewed"
+  },
+  "STOCK_OCCURRENCES": {
+   "constants": {
+    "RAW_CONVERSION__FILM_SIMULATION": 2,
+    "RAW_CONVERSION__SHARPNESS": 6,
+    "SETUP__POWER_MANAGEMENT": 116,
+    "SETUP__SCREEN_SET_UP": 115,
+    "SHOOTING__AE_AF_LOCK_BUTTON": 84,
+    "SHOOTING__COLOR": 2,
+    "SHOOTING__DYNAMIC_RANGE": 22,
+    "SHOOTING__FILM_SIMULATION": 20,
+    "SHOOTING__FILM_SIMULATION_BKT": 24,
+    "SHOOTING__HIGHLIGHT_TONE": 27,
+    "SHOOTING__IMAGE_QUALITY": 63,
+    "SHOOTING__IMAGE_SIZE": 61,
+    "SHOOTING__ISO": 1,
+    "SHOOTING__LONG_EXPOSURE_NR": 98,
+    "SHOOTING__MF_ASSIST": 124,
+    "SHOOTING__NOISE_REDUCTION": 30,
+    "SHOOTING__PHOTOMETRY": 19,
+    "SHOOTING__SCENE_POSITION": 51,
+    "SHOOTING__SELF_TIMER": 43,
+    "SHOOTING__SHADOW_TONE": 28,
+    "SHOOTING__SHARPNESS": 26
+   },
+   "status": "reviewed"
+  }
+ }
+}

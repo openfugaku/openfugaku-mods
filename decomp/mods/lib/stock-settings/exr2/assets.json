@@ -1,0 +1,4 @@
+{
+  "prefix": "fm_stock_action",
+  "generate": [{"script": "generate.py", "target": true}]
+}

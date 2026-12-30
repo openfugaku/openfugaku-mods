@@ -1,0 +1,19 @@
+{
+  "layer": "implementation",
+  "description": "Observe the X-Processor Pro mounted-lens transport and its stock decision points.",
+  "prefix": "FM_LensLinkXpp",
+  "stock_package": "target",
+  "flags": "-Os -mno-unaligned-access -mgeneral-regs-only",
+  "target_fields": [
+    "lens_preparation_state_offset",
+    "lens_link_reply_kind_offset",
+    "lens_link_reply_status_offset",
+    "lens_link_reply_result_offset",
+    "lens_link_reply_page_offset",
+    "lens_link_aperture_reply_busy_offset",
+    "lens_link_aperture_reply_code_offset"
+  ],
+  "tests": [
+    "tests/test_thunks.py"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "overlay-info-probe",
+  "description": "Stock film-picker canvas option: scoped renderer state and native live-view pixels.",
+  "libs": ["menu-shooting"]
+}

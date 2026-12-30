@@ -1,0 +1,17 @@
+manual_page = 'shape-aspect'
+
+[[feature]]
+id = 'desqueeze_jpeg'
+name = 'Desqueeze JPEG'
+group = 'photography'
+order = 80
+summary = 'Display and record pictures taken through an anamorphic adapter at their corrected width.'
+where = 'shape_item'
+[[feature.controls]]
+menu = 'shape_jpeg_item'
+choices = ['ON', 'OFF']
+
+
+[[card]]
+menu = 'shape_jpeg_item'
+summary = 'Choose whether JPEG pictures are also recorded at their corrected width.'

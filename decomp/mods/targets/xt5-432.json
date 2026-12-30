@@ -1,0 +1,16 @@
+{
+  "name": "xt5-432",
+  "firmware": "xt5-432",
+  "firmware_sha256": "99b8b71607b5cc94435447b704427c780669b94758e8cc8ffbc136f0ced885f9",
+  "log_ring_capacity": 256,
+  "arch": "aarch64",
+  "library_wiring": "xp5",
+  "abi": "aapcs64-lp64-le",
+  "hook_record_version": 2,
+  "resident_region": {
+    "address": "0x00c90000",
+    "size": "0x40000"
+  },
+  "osd_linear_abgr": 0,
+  "shared_session_bytes": 16384
+}

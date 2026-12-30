@@ -1,0 +1,5 @@
+{
+  "description": "X-T1 5.52 USB-debug SET-UP page frontend; registration and tree publication only.",
+  "libs": ["event", "menu-setup-xt1", "menu-resources-xt1", "usb-debug-setting"],
+  "architectures": ["arm32"]
+}

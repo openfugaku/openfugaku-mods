@@ -1,0 +1,11 @@
+{
+  "description": "SD card files the SD boot loader reads before stock runs, looked up by path until FM_BootBackground.",
+  "sources": [
+    "lookup.c",
+    "boot_files.c"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

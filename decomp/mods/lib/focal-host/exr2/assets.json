@@ -1,0 +1,4 @@
+{
+  "prefix": "focal_host",
+  "generate": [{"script": "gen_target_facts.py", "target": true}]
+}

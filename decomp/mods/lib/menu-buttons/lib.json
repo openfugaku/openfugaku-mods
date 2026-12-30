@@ -1,0 +1,83 @@
+{
+  "description": "Append unlocked controls to the located BUTTON/DIAL list, or reuse the SET-UP binding on X30 without replacing native Fn's button list.",
+  "sources": [
+    "buttons.c"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu/card-pages"
+  ],
+  "xpp": {
+    "include": "xpp/include",
+    "sources": [],
+    "target_sources": {
+      "xt20-211": [
+        "xpp/buttons.c"
+      ],
+      "xt2-441": [
+        "xpp/xt2-441/buttons.c"
+      ],
+      "xe3-132": [
+        "xpp/xe3-132/buttons.c"
+      ]
+    },
+    "libs": [
+      "menu"
+    ]
+  },
+  "target_libs": {
+    "x100s-121": [],
+    "x100t-111": [
+      "menu-setup"
+    ],
+    "x100vi-131": [],
+    "x20-103": [],
+    "x30-103": [
+      "menu-setup"
+    ],
+    "x70-110": [],
+    "xa1-150": [],
+    "xa2-130": [],
+    "xe2-411": [],
+    "xe2s-111": [],
+    "xm1-150": [],
+    "xm5-130": [],
+    "xq1-121": [],
+    "xq2-101": [],
+    "xt1-552": [],
+    "xt10-131": []
+  },
+  "xp4_targets": {
+    "xs10-311": {
+      "include": "xp4/include",
+      "sources": [
+        "xp4/buttons.c"
+      ]
+    },
+    "xt4-212": {
+      "include": "xp4/include",
+      "sources": [
+        "xp4/buttons.c"
+      ]
+    },
+    "xt3-511": {
+      "include": "xp4/include",
+      "sources": [
+        "xp4/buttons.c"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "xpp_menu_buttons_rows",
+            "reader": "menu_table_boot_row_read"
+          }
+        ]
+      }
+    }
+  }
+}

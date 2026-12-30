@@ -1,0 +1,5 @@
+manual_page = 'shape-aspect'
+
+[[card]]
+menu = 'digital_crop_item'
+summary = 'Save a centered crop of the picture at its own resolution, for a longer focal length than the lens gives. Each choice shows its 35 mm equivalent focal length with the attached lens. The RAW file keeps the full frame.'

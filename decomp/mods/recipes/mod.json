@@ -1,0 +1,289 @@
+{
+  "name": "recipes",
+  "description": "One list of named shooting recipes with seven camera favorites",
+  "unported": {
+    "xt30-201": "no setting ids for the X-T30 2.01 (lib/stock-settings/xp4/recipe-ids/property_ids.json lists the bodies that have them). Its ids are not the X-T3 5.11's: 13 of the 15 X-T3 ids name other settings there (UI_SETP names: 0x2fc is FILM_SIM_2_SELECT_3, 0x28e INTERVAL, 0x30d STILLCOLOR); its FILM_SIM is 0x2ef.",
+    "xpro3-200": "no setting ids for the X-Pro3 2.00 (lib/stock-settings/xp4/recipe-ids/property_ids.json lists the bodies that have them). Its ids are not the X-T3 5.11's: all 15 X-T3 ids name other settings there (UI_SETP names: 0x2fc is Q_MENU_SELECT10, 0x28e FRAME_LINE_COLOR_ALPHA_270, 0x30d Q_MENU12_SELECT11); its FILM_SIM is 0x3d4.",
+    "gfx100s-213": "no setting ids for the GFX100S 2.13 (lib/stock-settings/xp4/recipe-ids/property_ids.json lists the bodies that have them). Its ids are not the X-T3 5.11's; its FILM_SIM is 0x451."
+  },
+  "flags": "-Os -std=gnu99",
+  "feature": {
+    "key": 270
+  },
+  "sources": [
+    "format.c",
+    "upgrade.c",
+    "settings.c",
+    "select.c",
+    "card.c",
+    "menu.c",
+    "preview.c", "live_current.c",
+    "leaving.c",
+    "page.c",
+    "edit.c",
+    "edit_store.c",
+    "marks.c",
+    "in_use.c",
+    "slots.c",
+    "tone_capacity.S"
+  ],
+  "target_requires_mods": {
+    "x70-110": [
+      "color-chrome"
+    ]
+  },
+  "libs": [
+    "custom-settings",
+    "recipe-editor",
+    "recipe-codes",
+    "recipe-files",
+    "recipe-in-use",
+    "event",
+    "work", "lifetime/work",
+    "actions",
+    "menu-tree",
+    "stock-settings",
+    "films/picker",
+    "cardio",
+    "cardio/pace",
+    "camera-state",
+    "menu-dialog/card-pages",
+    "menu-text",
+    "menu/card-pages",
+    "resources/qfn-native",
+    "settings",
+    "tone-effects/text",
+    "text-entry",
+    "menu-shooting",
+    "lifetime",
+    "resources/native-state",
+    "owner",
+    "features",
+    "input",
+    "recipe-comment"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/lite.c",
+      "xpp/catalog.c",
+      "upgrade.c",
+      "xpp/fields.c",
+      "xpp/in_use.c",
+      "xpp/menu.c",
+      "xpp/isor.c",
+      "xpp/banner.c",
+      "receive.c",
+      "receive_fields.c"
+    ],
+    "libs": [
+      "custom-settings",
+      "exposure",
+      "recipe-codes",
+    "recipe-files",
+    "recipe-in-use",
+      "menu",
+      "menu/screen-overlays",
+      "menu-shooting",
+      "settings",
+      "film-look-xpp",
+      "xpp-settings",
+      "cardio",
+      "lifetime",
+      "tone-effects/text",
+      "acoustic-modem",
+      "recipe-share", "recipe-bundle",
+      "recipe-comment"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "sources": ["xpp/catalog.c", "upgrade.c", "xpp/fields.c", "xpp/in_use.c", "xpp/menu.c", "xpp/isor.c", "receive.c"],
+      "libs": ["exposure", "menu", "menu/screen-overlays", "menu-shooting", "settings", "film-look-xpp", "xpp-settings", "cardio", "lifetime",
+        "custom-settings", "tone-effects/text", "text-entry", "owner", "acoustic-modem", "recipe-share", "recipe-codes", "recipe-files", "recipe-in-use", "recipe-comment", "recipe-bundle"],
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+        "persistent_writes": [
+          "settings_bank0", "settings_bank_slots", "settings_bank0_mirror", "canonical_block",
+          "canonical_custom_slots", "custom_journal_buffers"
+        ],
+        "stock_reads": [
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_1"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_2"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_3"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_4"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_5"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_6"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_7"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_8"},
+          {"data": "cardio_find_first", "reader": "app_copy_bytes_read_9"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_1"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_2"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_3"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_4"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_5"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_6"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_7"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_8"},
+          {"data": "cardio_find_next", "reader": "app_copy_bytes_read_9"}
+        ]
+      }
+    },
+    "xt20-211": {
+      "data_text_sources": ["xpp/fields.c", "xpp/live_edit.c", "xpp/lut.c", "xpp/banner.c"],
+      "sources": [
+        "xpp/lite.c", "xpp/catalog.c", "xpp/continuation.c", "upgrade.c",
+        "xpp/fields.c", "xpp/live_edit.c", "xpp/lut.c", "xpp/in_use.c", "xpp/menu.c", "xpp/isor.c", "xpp/banner.c",
+        "receive.c", "receive_fields.c"
+      ],
+      "libs": ["exposure", "recipe-store", "focal-editor-json", "menu", "menu/screen-overlays", "menu-shooting", "settings", "film-look-xpp", "xpp-settings", "cardio", "lifetime", "work", "lifetime/work", "custom-settings", "tone-effects/text", "xpp-icons/stock-feel", "text-entry", "owner", "acoustic-modem", "recipe-share", "recipe-codes", "recipe-files", "recipe-in-use", "recipe-comment", "recipe-bundle", "film-recipe", "menu/navigation"],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0",
+          "settings_bank_slots",
+          "settings_bank0_mirror",
+          "canonical_block",
+          "canonical_custom_slots",
+          "custom_journal_buffers"
+        ],
+        "stock_reads": [
+          {
+            "data": "FM_cardio_delete_paths",
+            "reader": "storage_delete_drive_letter"
+          },
+          {
+            "data": "FM_cardio_delete_paths",
+            "reader": "storage_delete_drive_separator"
+          },
+          {
+            "data": "FM_cardio_delete_paths",
+            "reader": "storage_delete_path_word"
+          },
+          {
+            "data": "FM_cardio_delete_paths",
+            "reader": "storage_delete_path_tail"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_1"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_2"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_3"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_4"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_5"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_6"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_7"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_8"
+          },
+          {
+            "data": "cardio_find_first",
+            "reader": "app_copy_bytes_read_9"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_1"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_2"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_3"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_4"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_5"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_6"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_7"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_8"
+          },
+          {
+            "data": "cardio_find_next",
+            "reader": "app_copy_bytes_read_9"
+          }
+        ]
+      }
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xp4/catalog.c",
+      "upgrade.c",
+      "xp4/fields.c",
+      "xp4/in_use.c",
+      "xp4/recall.c",
+      "xp4/chooser.c"
+    ],
+    "libs": [
+      "event",
+      "recipe-codes",
+    "recipe-files",
+    "recipe-in-use",
+      "work",
+      "lifetime",
+      "settings",
+      "cardio",
+      "menu-shooting",
+      "menu-stock-choices",
+      "film-look-xpp",
+      "xpp-settings",
+      "compiler-runtime",
+      "custom-setting-extras",
+      "recipe-comment",
+      "tone-effects/text",
+      "stock-settings/xp4/recipe-ids"
+    ]
+  }
+}
+

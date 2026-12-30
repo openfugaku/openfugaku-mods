@@ -1,0 +1,5 @@
+{
+  "name": "menu-shooting-capacity-probe",
+  "description": "Thirteen direct SHOOTING MENU rows at the current binding capacity.",
+  "libs": ["menu-shooting"]
+}

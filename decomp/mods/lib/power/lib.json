@@ -1,0 +1,9 @@
+{
+  "layer": "interface",
+  "description": "Stock's power management while it runs. Today: the batteries' own values, a notice when stock has read them again, and FM_PowerOffStarting, announced before stock unmounts the SD card at power off.",
+  "prefix": "FM_Power",
+  "events": [
+    "FM_BatteryRefreshed",
+    "FM_PowerOffStarting"
+  ]
+}

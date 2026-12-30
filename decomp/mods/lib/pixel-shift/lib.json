@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "prefix": "FM_PixelShift",
+  "description": "Pixel shift in the camera: a set of single photos with a move of the sensor by half a pixel between them, also at several positions of the focus, with its screens. The feature owns the choices."
+}

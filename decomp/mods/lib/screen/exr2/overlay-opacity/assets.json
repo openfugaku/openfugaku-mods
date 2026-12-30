@@ -1,0 +1,4 @@
+{
+  "prefix": "overlay_opacity_abi",
+  "generate": [{"script": "generate.py", "target": true}]
+}

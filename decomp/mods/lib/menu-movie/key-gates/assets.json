@@ -1,0 +1,4 @@
+{
+  "prefix": "menu_movie_key_gates",
+  "generate": [{"script": "key_gates.py", "target": true}]
+}

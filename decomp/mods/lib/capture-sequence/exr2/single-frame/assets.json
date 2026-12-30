@@ -1,0 +1,9 @@
+{
+  "prefix": "capture_sequence_single_frame",
+  "generate": [
+    {
+      "script": "../../../stock-settings/exr2/input-fields/generate.py",
+      "target": true
+    }
+  ]
+}

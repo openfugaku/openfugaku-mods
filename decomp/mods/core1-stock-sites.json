@@ -1,0 +1,12 @@
+{
+  "exr2": {
+    "adjustment_capture_weighted_history": "the AE calculation task, on core 1: lib/metering's history hooks there, decomp/mods/lib/metering/metering.c",
+    "adjustment_capture_weighted_history_callback": "the AE calculation task, on core 1: lib/metering's highlight_capture_history, decomp/mods/lib/metering/metering.c",
+    "adjustment_dispatch_output_banks": "the exposure solver, on core 1: X-E2S 1.11 checked data caches, core 1 returns to 0x012c5628 from lib/exposure's movie shutter hook, and only core 1 did in four emulated recordings, decomp/mods/CROSS_CORE.md",
+    "adjustment_process_profile_history": "the AE calculation task, on core 1: lib/metering's highlight_calculation_report, decomp/mods/lib/metering/metering.c",
+    "adjustment_process_profile_history_callback": "the AE calculation task, on core 1: lib/metering's highlight_process_calculation, decomp/mods/lib/metering/metering.c",
+    "adjustment_read_bounded_profile_level": "the AE calculation task, on core 1: lib/metering's highlight_history_clamp, decomp/mods/lib/metering/metering.c",
+    "dispatch_poll_message": "core 1's tasks poll their messages here: lib/session-ui's override, decomp/mods/lib/session-ui/ui.c",
+    "dispatch_receive_message": "core 1's tasks receive their messages here: lib/session-ui's override, decomp/mods/lib/session-ui/ui.c"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "firmware_id": "x70-110",
+ "firmware_sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+ "root_table_address": 11887492,
+ "root_count": 188,
+ "root_table_sha256": "a6c60e3ed462483ba699a1cf80eec4a75eeb002ed088383fdc321b2522fa857d",
+ "fn_view_root": 166,
+ "picker_root": 168,
+ "menu_page_roots": [
+  161,
+  162,
+  165,
+  142
+ ]
+}

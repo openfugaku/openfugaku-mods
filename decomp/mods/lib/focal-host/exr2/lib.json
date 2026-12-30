@@ -1,0 +1,13 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the fixed arena's buffers, stock's UI task, UILIB and VGLIB with its priority while the GL layer is shown, the key filter chain, the settings and frame observers, and the LCD and viewfinder outputs.",
+  "prefix": "FM_FocalArena",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces",
+  "events": [
+    "FM_FocalArenaPlanned"
+  ],
+  "target_fields": [
+    "uncached_alias"
+  ]
+}

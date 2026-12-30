@@ -1,0 +1,15 @@
+manual_page = 'recipe-in-exif'
+
+[[feature]]
+id = 'recipe_exif'
+menu = 'recipe_exif_item'
+group = 'recipes'
+order = 30
+summary = "Write the active recipe's name and settings into each photo, so shared pictures carry their recipe."
+
+[[card]]
+menu = 'recipe_exif_item'
+summary = "Choose whether each JPEG records the active recipe and its settings in its EXIF User Comment."
+[card.choices]
+'ON' = 'Each photo records the recipe name, film simulation, tone and color settings, and the Fujimod effects that are on.'
+'OFF' = 'Photos are saved as on an unmodified camera.'

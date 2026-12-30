@@ -1,0 +1,7 @@
+{
+  "ladder-gauge": {
+    "sources": ["ladder_gauge_check.c", "../ladder_gauge.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

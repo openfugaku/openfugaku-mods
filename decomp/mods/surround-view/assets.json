@@ -1,0 +1,21 @@
+{
+  "backends": ["arm32", "xp4", "xpp"],
+  "prefix": "shape_surround_view",
+  "actions": {
+    "shape_surround.menu.icon": {
+      "resource": "shape_surround_icon"
+    },
+    "shape_surround.qtile.icon": {
+      "reuse": "shape_surround.menu.icon"
+    },
+    "shape_surround.black.qtile.icon": {
+      "resource": "shape_surround_black_icon"
+    },
+    "shape_surround.semi_transparent.qtile.icon": {
+      "resource": "shape_surround_semi_transparent_icon"
+    },
+    "shape_surround.line.qtile.icon": {
+      "resource": "shape_surround_line_icon"
+    }
+  }
+}

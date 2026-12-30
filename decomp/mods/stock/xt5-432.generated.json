@@ -1,0 +1,17 @@
+{
+  "firmware": "xt5-432",
+  "firmware_sha256": "99b8b71607b5cc94435447b704427c780669b94758e8cc8ffbc136f0ced885f9",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xt5-432": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xt5-432/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xt5-432/symbols.generated.tsv"
+      }
+    }
+  }
+}

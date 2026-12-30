@@ -1,0 +1,21 @@
+{
+  "description": "Schema-generated bounded readers and writers for latest.json, A.JSN/B.JSN, STATE.JSN, HEALTH.JSN and NETWORKS.JSN.",
+  "sources": [
+    "generated/ota-release-file.generated.c",
+    "generated/ota-release-manifest.generated.c",
+    "generated/ota-system-manifest.generated.c",
+    "generated/ota-state.generated.c",
+    "generated/ota-health.generated.c",
+    "generated/ota-networks.generated.c"
+  ],
+  "flags": "-std=gnu99 -Os",
+  "libs": [
+    "settings"
+  ],
+  "xpp": {
+    "compile_flags": ["-mfloat-abi=soft"]
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

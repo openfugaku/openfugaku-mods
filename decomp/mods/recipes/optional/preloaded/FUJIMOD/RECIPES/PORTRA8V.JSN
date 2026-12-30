@@ -1,0 +1,47 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Kodak Portra 800 (X100V)",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2020/11/03/fujifilm-x100v-film-simulation-recipe-kodak-portra-800/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Classic Chrome",
+  "dynamic_range": "dr400",
+  "grain": {
+    "roughness": "strong",
+    "size": "large"
+  },
+  "color_chrome_effect": "strong",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 5300,
+    "shift_red": 1,
+    "shift_blue": -5
+  },
+  "highlight": 1,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": -2,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "clarity": -4,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 6400,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Approximation: Kelvin 5200 -> 5300; NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation +1/3 to +1"
+}

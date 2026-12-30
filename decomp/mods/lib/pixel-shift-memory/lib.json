@@ -1,0 +1,5 @@
+{
+  "description": "What merging pixel-shift frames in the camera needs of its memory: whether the banks are on and a page is mapped, stock's switch of a page range between cached and uncached, the processor's counter, and the text builder and reader of the parts' files (header only).",
+  "layer": "interface",
+  "prefix": "FM_PixelShiftMemory"
+}

@@ -1,0 +1,182 @@
+{
+  "libs": ["makernote/short-value"],
+  "description": "Shared MakerNote readers of every parsed image and tags added to captured MakerNotes",
+  "architectures": ["arm32", "aarch64"],
+  "flags": "-std=gnu99 -Os",
+  "symbols": [
+    "exif_parse_ifd_chain",
+    "exif_parse_tiff_directory",
+    "exif_write_filtered_directory",
+    "exif_select_ifd_table",
+    "exif_ifd_table_count"
+  ],
+  "xpp": {
+    "sources": []
+  },
+  "xpp_targets": {
+    "xt20-211": {
+      "sources": [
+        "makernote.c"
+      ],
+      "libs": ["makernote/short-value"],
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_tag",
+            "offsets": [
+              0,
+              2
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_flags",
+            "offsets": [
+              2,
+              4
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_type",
+            "offsets": [
+              4,
+              6
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_limit",
+            "offsets": [
+              6,
+              8
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_callback",
+            "offsets": [
+              8,
+              12
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_first_half",
+            "offsets": [
+              0,
+              16
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_second_half",
+            "offsets": [
+              16,
+              32
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_value_offset",
+            "offsets": [
+              28,
+              32
+            ],
+            "stride": 32
+          }
+        ]
+      }
+    },
+    "xt2-441": {
+      "sources": [
+        "makernote.c"
+      ],
+      "libs": ["makernote/short-value"],
+      "audit": {
+        "stock_reads": [
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_tag",
+            "offsets": [
+              0,
+              2
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_flags",
+            "offsets": [
+              2,
+              4
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_type",
+            "offsets": [
+              4,
+              6
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_limit",
+            "offsets": [
+              6,
+              8
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_callback",
+            "offsets": [
+              8,
+              12
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_first_half",
+            "offsets": [
+              0,
+              16
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_second_half",
+            "offsets": [
+              16,
+              32
+            ],
+            "stride": 32
+          },
+          {
+            "data": "rules",
+            "reader": "makernote_writer_rule_value_offset",
+            "offsets": [
+              28,
+              32
+            ],
+            "stride": 32
+          }
+        ]
+      }
+    }
+  }
+}

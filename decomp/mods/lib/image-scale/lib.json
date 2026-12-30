@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "A picture in memory enlarged or reduced a little about its center, without the CPU.",
+  "prefix": "FM_ImageScale",
+  "flags": "-std=gnu99 -ffreestanding"
+}

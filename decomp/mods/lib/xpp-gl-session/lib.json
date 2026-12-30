@@ -1,0 +1,13 @@
+{
+  "description": "Scoped native XPP EGL context interface; XPP uses a pbuffer and a private FBO texture, while XP4 uses its pixmap surface provider",
+  "sources": [],
+  "xpp": {
+    "sources": ["pbuffer.c"]
+  },
+  "xp4": {
+    "sources": []
+  },
+  "libs": ["xpp-gl-session/api", "gpu", "xpp-gles", "libc"],
+  "architectures": ["arm32"],
+  "flags": "-O2 -std=gnu99"
+}

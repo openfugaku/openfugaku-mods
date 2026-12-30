@@ -1,0 +1,8 @@
+{
+  "prefix": "display_notes",
+  "images": [
+    {"name": "plate", "solid": "#0a1016", "alpha": 190, "width": 16},
+    {"name": "font", "file": "assets/glyphs.png", "tint": "#fafafa", "glyphs": "assets/glyphs.json", "coverage": true}
+  ],
+  "glyph_table": {"name": "glyphs", "from": "font", "capacity": 32}
+}

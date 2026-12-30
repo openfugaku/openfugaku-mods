@@ -1,0 +1,9 @@
+{
+  "prefix": "metering_readers",
+  "generate": [
+    {
+      "script": "generate_readers.py",
+      "target": true
+    }
+  ]
+}

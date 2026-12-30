@@ -1,0 +1,5 @@
+{
+  "configurable": {"FM_CAPTURE_PROGRESS": {"values": [0, 1], "default": 0}},
+  "description": "Reserve and release RAM by size, alignment and sharing; the provider chooses the source.",
+  "layer": "interface"
+}

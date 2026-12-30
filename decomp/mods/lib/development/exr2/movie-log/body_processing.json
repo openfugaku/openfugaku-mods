@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "description": "Per-body exceptions to processing.json. processing.json was qualified on the X70 camera in the X70 movie context. A listed field keeps the body's stock movie value because that body's stock movie context for the field differs from the X70 one the override was qualified in. Stock values: emulator movie bank at record mode 0x2c (exr2-isp-parameters device state), stock firmware code and DAT configuration data.",
+  "bodies": {
+    "x30-103": {
+      "keep_stock": {
+        "0x008": "Detail stage mode differs: X30 movie stock 0x00000121 sets bit8 (config +0x11, selection mode 51; packer X70 0x938c90 = X30 0x93a76c byte-identical); X70 movie stock 0x00000021 leaves it clear. The X70-qualified bit0 clear was never run with bit8 set.",
+        "0x110": "Live noise stage mode differs: X30 movie stock 0x100 = 0x00010001 (bit0 set), X70 0x00010000; X30 strengths 0x100/0xff (domain maximum), X70 0x80/0x80.",
+        "0x114": "Third strength of the same live noise stage as 0x110: X30 movie stock 0x00180100, X70 0x00180080.",
+        "0x600": "Not a change on X70: X70 movie stock is 0, equal to the override. X30 movie stock 0x408 comes from X30 configuration data (cfgdata selector by ISO index, byte triple at config +0xd8/+0xd9/+0xda; X30 0x10d47b8 equals X70 0x109bb68). Zeroing it on X30 is an unqualified change.",
+        "0x82c": "Gain of the detail stage kept stock for 0x008: X30 movie stock 0x8, X70 0x40."
+      }
+    }
+  }
+}

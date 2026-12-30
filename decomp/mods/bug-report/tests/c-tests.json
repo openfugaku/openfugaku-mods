@@ -1,0 +1,8 @@
+{
+  "paint": {
+    "sources": ["paint_check.c", "../paint.c", "../../lib/osd-surface/surface.c",
+                "../../lib/qrcode/qrcode.c", "../../lib/qrcode/grid.c"],
+    "includes": ["..", "../../lib/osd-surface/include", "../../lib/qrcode/include"],
+    "flags": ["-std=gnu99", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

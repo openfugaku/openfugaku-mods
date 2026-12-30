@@ -1,0 +1,8 @@
+{
+  "layer": "implementation",
+  "description": "Transform the serialized RAF directory using the target tag list.",
+  "stock_package": "target",
+  "target_fields": [
+    "raf_tag_count"
+  ]
+}

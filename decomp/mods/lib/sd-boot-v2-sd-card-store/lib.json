@@ -1,0 +1,17 @@
+{
+  "description": "x70_ota_file_ops over the stock file system service through lib/cardio, with a documented non-atomic write-twice rename fallback.",
+  "flags": "-std=gnu99 -O2",
+  "libs": [
+    "cardio",
+    "tasks",
+    "lifetime",
+    "sd-boot-v2-store",
+    "libc"
+  ],
+  "xpp": {
+    "compile_flags": ["-mfloat-abi=soft"]
+  },
+  "architectures": [
+    "arm32"
+  ]
+}

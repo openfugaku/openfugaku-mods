@@ -1,0 +1,11 @@
+{
+  "layer": "pure",
+  "description": "The compositor's layer tree: properties, display lists, damage and hit testing",
+  "libs": ["focal/display-list", "rect", "libc"],
+  "flags": "-std=gnu99",
+  "architecture_flags": {"arm32": "-mfloat-abi=softfp -mfpu=vfpv3-d16", "aarch64": "-O3"},
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

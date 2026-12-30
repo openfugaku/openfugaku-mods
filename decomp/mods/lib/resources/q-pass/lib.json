@@ -1,0 +1,3 @@
+{
+  "description": "Owner of the Quick Menu draw passes: recreates their VGL objects in submission order and runs an optional preparation before each pass."
+}

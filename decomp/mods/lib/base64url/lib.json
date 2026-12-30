@@ -1,0 +1,12 @@
+{
+  "layer": "pure",
+  "description": "Unpadded URL-safe Base64 codec",
+  "sources": [
+    "encode.c",
+    "decode.c"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

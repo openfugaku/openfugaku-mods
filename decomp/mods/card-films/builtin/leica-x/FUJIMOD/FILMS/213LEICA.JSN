@@ -1,0 +1,24 @@
+{
+  "name": "LEICA X",
+  "base": "classic-chrome",
+  "icon": "leica-x",
+  "description": "Leica X look.\nLEICA X recipe\nrecommended.",
+  "position": "after_color",
+  "matrix": [
+    1379,
+    -272,
+    -83,
+    17,
+    1025,
+    -18,
+    87,
+    -293,
+    1230
+  ],
+  "chroma": [
+    1178,
+    6,
+    100,
+    1232
+  ]
+}

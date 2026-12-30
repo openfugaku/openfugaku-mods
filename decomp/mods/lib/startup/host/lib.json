@@ -1,0 +1,5 @@
+{
+  "description": "Host delivery provider for startup contract checks",
+  "layer": "implementation",
+  "prefix": "FM_StartupHost"
+}

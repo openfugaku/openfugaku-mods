@@ -1,0 +1,28 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 still descriptor, Exif and preview geometry",
+  "prefix": "FM_StillXP5",
+  "stock_package": "target",
+  "flags": "-Oz -mgeneral-regs-only",
+  "events": ["FM_StillXP5WindowRequest"],
+  "target_fields": [
+    "shot_plane_selector",
+    "shot_primary_plane",
+    "shot_alternate_plane",
+    "jpeg_profile_entry",
+    "plane_address_offset",
+    "second_plane_offset",
+    "plane_size_offset",
+    "plane_stride_offset",
+    "plane_width_offset",
+    "plane_height_offset",
+    "plane_flags_offset",
+    "primary_selector_offset",
+    "secondary_selector_offset",
+    "heif_output_offset",
+    "plane_page_size",
+    "encoder_failure",
+    "max_workspace",
+    "still_sizes"
+  ]
+}

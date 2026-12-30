@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "An engine whose tables for a softer DR400 are not located: STRONG stays stock's DR400 at -2/-2.",
+  "prefix": "FM_Development"
+}

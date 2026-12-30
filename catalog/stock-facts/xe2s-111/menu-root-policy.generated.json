@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "firmware_id": "xe2s-111",
+ "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+ "root_table_address": 12024612,
+ "root_count": 188,
+ "root_table_sha256": "b13d90b950fd51d2816ba888691faeebc5028e958a23d0ac572401d6799812f0",
+ "fn_view_root": 166,
+ "picker_root": 168,
+ "menu_page_roots": [
+  161,
+  162,
+  165,
+  142
+ ]
+}

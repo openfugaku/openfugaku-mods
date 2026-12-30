@@ -1,0 +1,81 @@
+{
+  "name": "smooth-skin",
+  "description": "SMOOTH SKIN EFFECT (OFF, WEAK, STRONG) after COLOR CHROME and in RAW CONVERSION: the X100VI's per-band luma smoothing on still JPEGs, before grain",
+  "feature": {
+    "key": 370
+  },
+  "unported": {
+    "x100f-212": "The X100F lacks a still-pass conversion binding and the shooting.noise_reduction menu occurrence.",
+    "xe3-132": "The X-E3 still pipeline does not supply the native Smooth Skin bindings.",
+    "xt3-511": "The code is ported (README, X-T3 5.11), but the X-T3's menu tables hold 46 declared rows (menu_layout.capacity) and its release uses 45; this mod declares three.",
+    "xt4-212": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet.",
+    "xt30-201": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet.",
+    "xt30ii-204": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet.",
+    "xe4-201": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet.",
+    "xpro3-200": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet.",
+    "gfx100s-213": "Nobody has placed its row (XPP_SMOOTH_SKIN_AFTER_KEY) or checked a picture on this body yet."
+  },
+  "libs": [
+    "event",
+    "smooth-skin",
+    "still-passes",
+    "menu",
+    "menu-shooting",
+    "settings",
+    "json",
+    "menu-raw-conversion",
+    "raw-conversion-events",
+    "makernote",
+    "makernote/short-value",
+    "actions",
+    "menu-tree",
+    "custom-settings",
+    "features"
+  ],
+  "flags": "-Os",
+  "xpp_targets": {
+    "xt20-211": {
+      "libs": [
+        "event",
+        "smooth-skin",
+        "still-passes",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "json",
+        "makernote",
+        "makernote/short-value",
+        "actions",
+        "menu-tree",
+        "custom-settings",
+        "features",
+        "xpp-still/xt20-211-conversion"
+      ]
+    }
+  },
+  "xp4_targets": {
+    "xs10-311": {
+      "libs": [
+        "event",
+        "smooth-skin",
+        "still-passes",
+        "menu",
+        "menu-shooting",
+        "settings",
+        "xpp-settings",
+        "json",
+        "makernote",
+        "makernote/short-value",
+        "actions",
+        "menu-tree",
+        "custom-settings",
+        "features"
+      ]
+    }
+  },
+  "sources": [
+    "smooth_skin.c",
+    "still_pass.c"
+  ]
+}

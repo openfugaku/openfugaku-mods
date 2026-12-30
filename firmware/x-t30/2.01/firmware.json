@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "xt30-201",
+  "configuration_id": "xt30-201-cpu-entry",
+  "model": "X-T30",
+  "model_slug": "x-t30",
+  "version": "2.01",
+  "boot_reference": "xt3-511",
+  "boot_reference_basis": "No X-T30 boot ROM or power-on input read exists. The XP4 boot ROM is the registered X100V capture (SHA-256 2a8b69986dd3fad0b73808c44e0834fa95c7b4e4f84e6c8664d4b0a82f7b24a4), which the X-T3 reference resolves, and the ROM start inputs follow the X-T3's declared stand-ins; the strict SD boot reaches REC with them.",
+  "generation": {
+    "sensor": "X-Trans CMOS 4",
+    "sensor_id": "x-trans-4",
+    "processor": "X-Processor 4",
+    "x70_family": false
+  },
+  "cpu": {
+    "arch": "arm32",
+    "isa": "ARMv7; exact state usage not assessed",
+    "ghidra_language": "ARM:LE:32:v7",
+    "uncached_alias": null
+  },
+  "source": {
+    "path": "firmware/x-t30/2.01/original/FWUP0020.DAT",
+    "filename": "FWUP0020.DAT",
+    "size": 50119956,
+    "sha256": "68388ed62e4900955d0b617b90396262f01c32e3ea08ff1412025ae285435914",
+    "url": "https://dl.fujifilm-x.com/support/firmware/x-t30-201-jm7f4emq/FWUP0020.DAT",
+    "page": "https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-t30/",
+    "downloaded_at": "2026-10-18",
+    "release_date": "2023-07-04",
+    "outer_type": 6
+  },
+  "unpack": {
+    "flash_dat_bias": "0x274",
+    "method": "inner-header-scan",
+    "transform": "whole DAT XOR 0xff; method-4 LZ streams",
+    "streams": [
+      {
+        "name": "stream-00260274",
+        "dat_offset": "0x260274",
+        "packed_size": 2782635,
+        "decoded_size": 5833048,
+        "sha256": "4fdd7cff1699642b680337a9777b9548e77074eab5cbc9e7b90f1fe716891ff5",
+        "header_word_bits": 32,
+        "base": "0xf21000",
+        "initialized_size": "0x591000",
+        "executable": true
+      },
+      {
+        "name": "stream-00520274",
+        "dat_offset": "0x520274",
+        "packed_size": 4338326,
+        "decoded_size": 7774208,
+        "sha256": "3713beba3334d59a382b61ec24513b9cf80a8babbcf4874537a391f93d1db69f",
+        "header_word_bits": 32,
+        "base": "0x1af1000",
+        "initialized_size": "0x76a000",
+        "executable": true
+      }
+    ],
+    "entry_point": "0xf21000",
+    "raw_units": [
+      {
+        "name": "kernel",
+        "method": "inner-header",
+        "dat_offset": "0x60274",
+        "header_word_bits": 32,
+        "base": "0x40000",
+        "initialized_size": "0x1b080",
+        "entry_point": "0x5768c",
+        "sha256": "9fc88e75704d3d17761524a691c9335aa0ebdb9c90a5922b006f70186d4be3e4",
+        "executable": true
+      },
+      {
+        "name": "loader",
+        "method": "extent",
+        "dat_offset": "0x20274",
+        "base": "0x0",
+        "initialized_size": "0x12000",
+        "entry_point": "0x0",
+        "sha256": "dc550ab3302eb677ad8f1b43b8e656c74e76dcfd27ec7cc21529665b49ba597c",
+        "executable": true,
+        "basis": "stock load map"
+      },
+      {
+        "name": "setup",
+        "method": "extent",
+        "dat_offset": "0xa74",
+        "base": "0xfff10000",
+        "initialized_size": "0x1a60",
+        "entry_point": "0xfff10000",
+        "sha256": "1e533de536145a7f8b2c4e7e4a9b57f323a89ecd333468638d54c05668f35f0c",
+        "executable": true,
+        "basis": "stock load map"
+      },
+      {
+        "name": "overlay5b",
+        "method": "extent",
+        "dat_offset": "0x960274",
+        "base": "0x33ea000",
+        "initialized_size": "0x55a000",
+        "entry_point": "0x33ea000",
+        "sha256": "e14c6ba6485e25de0f0cabac61f75bf5e2213dd6543823dfcff1fb673170789e",
+        "executable": true,
+        "basis": "stock load map"
+      },
+      {
+        "name": "overlay5e",
+        "method": "extent",
+        "dat_offset": "0xec2274",
+        "base": "0x394c000",
+        "initialized_size": "0x36b000",
+        "entry_point": "0x394c000",
+        "sha256": "6100bc7c58d8be066c4b2224ae30e84bbb4091be9c0ba0aee997ab499a133a1d",
+        "executable": true,
+        "basis": "stock load map"
+      }
+    ],
+    "raw_regions": [
+      {
+        "name": "resident-descriptors",
+        "method": "extent",
+        "dat_offset": "0x140274",
+        "base": "0xd20000",
+        "size": "0x400",
+        "sha256": "6a75cd23fda3dbb0fd2eec19002ccbaf4766ea9d16a8d36ae399f8cc4f36fb4d",
+        "executable": false,
+        "basis": "stock load map"
+      },
+      {
+        "name": "resident-module-0",
+        "method": "extent",
+        "dat_offset": "0x160274",
+        "base": "0xd20400",
+        "size": "0x2c8a0",
+        "sha256": "b63ff4677f30d6331c110d31451b170c8b3b5f3821be1e92b64365b7972d6eed",
+        "executable": true,
+        "basis": "stock load map"
+      },
+      {
+        "name": "resident-module-1",
+        "method": "extent",
+        "dat_offset": "0x1e0274",
+        "base": "0xe20400",
+        "size": "0x2c8a0",
+        "sha256": "376f40ac893d3453ffed17322dd931665663899748064d2fc692292b3091c0c0",
+        "executable": true,
+        "basis": "stock load map"
+      },
+      {
+        "name": "section-1-data",
+        "method": "extent",
+        "dat_offset": "0x1800274",
+        "base": "0x1e0000",
+        "size": "0x55ff3c",
+        "sha256": "ed07daef71d6886c33337d6588e3c74bfffed9fc380243946d1458ed97fd6598",
+        "executable": false,
+        "basis": "stock load map"
+      },
+      {
+        "name": "fdl-fonts",
+        "method": "extent",
+        "dat_offset": "0x1dc0274",
+        "base": "0x7e0000",
+        "size": "0xa3ebd",
+        "sha256": "748de5756e3114a56ce6baeb86fd321e3ff2a036dd882a654d53c96534f8f844",
+        "executable": false,
+        "basis": "stock load map"
+      }
+    ]
+  },
+  "paths": {
+    "mapped": ".tools/firmware/xt30-201"
+  },
+  "decomp": {
+    "matching": false
+  },
+  "mods": null,
+  "emulator": null,
+  "service": null,
+  "walkthrough": {
+    "path": "firmware/x-t30/2.01/walkthrough.json",
+    "sha256": "21470ebd9652bccc86931c75ee1bc303f876840c558287991c282aed45ee2cc4"
+  }
+}

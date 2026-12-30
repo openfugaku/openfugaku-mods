@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Record Full HD movies from the 4K readout.",
+  "prefix": "FM_MovieSupersampling"
+}

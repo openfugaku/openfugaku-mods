@@ -1,0 +1,11 @@
+{
+  "description": "XP5 projection of declared menus onto the stock menu: the VALUE rows attached to the FUJIMOD page become a list under the FUJIMOD row, each row a detail node of the shared choice editor.",
+  "target_fields": [
+    "menu_projection_rows"
+  ],
+  "firmware_target_fields": {
+    "xe5-112": ["q_menu_node", "q_edit_node", "q_edit_item_node", "q_tiles_count", "film_simulation_setting", "stock_record_mode_movie"],
+    "xs20-330": ["q_menu_node", "q_edit_node", "q_edit_item_node", "q_tiles_count", "film_simulation_setting", "stock_record_mode_movie"]
+  },
+  "flags": "-mgeneral-regs-only"
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "X70 1.10: a sequence's icon, value and progress in place of stock's MULTIPLE EXPOSURE icon, and its shutter speed in stock's words and red.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target"
+}

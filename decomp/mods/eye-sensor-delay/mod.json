@@ -1,0 +1,6 @@
+{
+  "name": "eye-sensor-delay",
+  "layer": "feature",
+  "description": "EYE SENSOR DELAY in SCREEN SET-UP: the viewfinder takes over only after an eye has stayed at the eye sensor for 0.3 or 0.6 s; the LCD comes back as fast as stock",
+  "flags": "-std=gnu99 -ffreestanding"
+}

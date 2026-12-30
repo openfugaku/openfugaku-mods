@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 stock settings platform part: reads of the settings whose stock value table gives each choice its number.",
+  "stock_package": "target",
+  "target_fields": ["setting_color", "setting_sharpness", "setting_highlight_tone", "setting_shadow_tone"],
+  "flags": "-Os -std=gnu99 -mgeneral-regs-only"
+}

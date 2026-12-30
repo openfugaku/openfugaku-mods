@@ -1,0 +1,5 @@
+{
+  "layer": "feature",
+  "description": "Stock's menu catalog as the menu tree's base provider: the pages and rows stock-menu reads become menu nodes with stock's texts from stock-resources, and a setting row's choices the options of an action whose apply hands the change to stock by stock's own numbers (stock-settings' native call), refusing what stock's own menu would not offer now. Written once over the interfaces. include/fm_stock_menu_tree.h.",
+  "prefix": "FM_StockMenuTree"
+}

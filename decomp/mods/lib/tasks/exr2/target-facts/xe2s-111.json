@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "firmware_id": "xe2s-111",
+  "firmware_sha256": "a34859b8e7ad2b915bcb77b337ddca4799cc29141a57de88909ee5746c62d424",
+  "facts": {
+    "tasks_kernel0_running_task": {
+      "symbol": "kernel0_running_task",
+      "value": 0,
+      "kind": "stock-address"
+    },
+    "tasks_kernel0_interrupt_nesting": {
+      "symbol": "kernel0_interrupt_nesting",
+      "value": 0,
+      "kind": "stock-address"
+    }
+  },
+  "unphased_data": [
+    {
+      "name": "diagnostic_trace_tick_register",
+      "address": "0xfff00c04"
+    },
+    {
+      "name": "kernel0_interrupt_nesting",
+      "address": "0xfff0030c"
+    },
+    {
+      "name": "kernel0_running_task",
+      "address": "0xfff0042c"
+    },
+    {
+      "name": "kernel1_interrupt_nesting",
+      "address": "0xfff0090c"
+    },
+    {
+      "name": "kernel1_running_task",
+      "address": "0xfff00a2c"
+    },
+    {
+      "name": "kernel_timer_current",
+      "address": "0xfff91000"
+    },
+    {
+      "name": "ov48b_text_raster_buffer",
+      "address": "0x02568000"
+    }
+  ]
+}

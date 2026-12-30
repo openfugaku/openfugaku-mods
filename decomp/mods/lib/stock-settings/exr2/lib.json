@@ -1,0 +1,10 @@
+{
+  "layer": "implementation",
+  "description": "EXR II stock setting transactions and record-machine preview.",
+  "prefix": "FM_StockSettings",
+  "target_fields": ["custom_slot_live_profile"],
+  "flags": "-std=gnu99",
+  "stock_package": "target",
+  "events": ["FM_SettingApplied", "FM_StockSettingsReady"],
+  "aliases": {"stock_menu_cursor_dispatch_and_refresh": "menu_cursor_dispatch_and_refresh"}
+}

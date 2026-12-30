@@ -1,0 +1,68 @@
+{
+  "xp4_ultrafine_xt3": {
+    "sources": [
+      "ultrafine_check.c",
+      "../ultrafine.c",
+      "../output.c"
+    ],
+    "includes": [
+      "host",
+      "../../../xpp/ultrafine-choice/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unknown-pragmas",
+      "-DXPP_JPEG_CAPACITY_OFFSET=0xc8",
+      "-DXPP_JPEG_BOUND_OFFSET=0xcc",
+      "-DXPP_JPEG_OUTPUT_SEMAPHORE=0x80",
+      "-DXPP_JPEG_OUTPUT_DRAM_END=0xc0000000u",
+      "-DXPP_JPEG_OUTPUT_MAIN_MODE=10",
+      "-DXPP_JPEG_SHOT_SIZE_OFFSET=0x7de",
+      "-DXPP_JPEG_SHOT_FORMAT_OFFSET=0x385",
+      "-DXPP_JPEG_SHOT_ASPECT_OFFSET=0x37e",
+      "-DXPP_JPEG_SHOT_SPECIAL_OFFSET=0x3b68",
+      "-DXPP_JPEG_SHOT_SPECIAL_KIND_OFFSET=0x3d6"
+    ],
+    "platforms": [
+      "linux"
+    ]
+  },
+  "xp4_ultrafine_xs10": {
+    "sources": [
+      "ultrafine_check.c",
+      "../ultrafine.c",
+      "../output.c"
+    ],
+    "includes": [
+      "host",
+      "../../../xpp/ultrafine-choice/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-int-to-pointer-cast",
+      "-Wno-unknown-pragmas",
+      "-DXPP_JPEG_CAPACITY_OFFSET=0xc8",
+      "-DXPP_JPEG_BOUND_OFFSET=0xcc",
+      "-DXPP_JPEG_OUTPUT_SEMAPHORE=0x74",
+      "-DXPP_JPEG_OUTPUT_DRAM_END=0x80000000u",
+      "-DXPP_JPEG_OUTPUT_MAIN_MODE=0x42",
+      "-DXPP_JPEG_SHOT_SIZE_OFFSET=0xa26",
+      "-DXPP_JPEG_SHOT_FORMAT_OFFSET=0x5c5",
+      "-DXPP_JPEG_SHOT_ASPECT_OFFSET=0x5be",
+      "-DXPP_JPEG_SHOT_SPECIAL_OFFSET=0x3fc1",
+      "-DXPP_JPEG_SHOT_SPECIAL_KIND_OFFSET=0x612"
+    ],
+    "platforms": [
+      "linux"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "firmware": "xs20-330",
+  "firmware_sha256": "ca1c02452f8eb7763a5a4d2b042665dd10156d63dfa63b8da316e0385889ea8b",
+  "generated_by": "python -m decomp.tools.mod_stock_package",
+  "targets": {
+    "xs20-330": {
+      "headers": [
+        "decomp/mods/include/aarch64",
+        "catalog/stock-facts/xs20-330/api.generated.h"
+      ],
+      "layout_fields": {},
+      "symbols": {
+        "ledger": "catalog/stock-facts/xs20-330/symbols.generated.tsv"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "description": "The LUT catalog under FUJIMOD/LUTS: card scan, names, .CUB and .JSN parsing and the catalog settings",
+  "layer": "implementation",
+  "events": ["FM_LutEngineStartupLoadingAsked"],
+  "data_text_sources": [
+    "jsn.c",
+    "names.c",
+    "scan.c"
+  ],
+  "stock_package": "target"
+}

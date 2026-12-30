@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "The GL renderer: the layer tree drawn with OpenGL ES, and the glyphs and artwork layout measures, on generations with a GPU layer",
+  "prefix": "FM_FocalRenderer",
+  "stock_package": "target",
+  "flags": "-O2 -std=gnu99 -Wno-missing-braces"
+}

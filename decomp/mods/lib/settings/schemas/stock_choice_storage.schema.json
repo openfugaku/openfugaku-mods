@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "settings_stock_choice_storage",
+  "x-output-basename": "stock_choice_storage_profiles.generated",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "current": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c1": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c2": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c3": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c4": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c5": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c6": {
+      "$ref": "stock_choices.schema.json"
+    },
+    "c7": {
+      "$ref": "stock_choices.schema.json"
+    }
+  },
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  }
+}

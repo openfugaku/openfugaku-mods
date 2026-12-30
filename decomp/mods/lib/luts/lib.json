@@ -1,0 +1,10 @@
+{
+  "description": "LUTs from FUJIMOD/LUTS as a film look: the card catalog, preparation on demand, and the prepared LUT in effect for stills and live view. The contract is include/; fm_luts_provider.h is what the shared engine asks of a platform. The X-Processor Pro provider is xpp/.",
+  "layer": "interface",
+  "tests": [
+    "fixtures/tests/test_make_luts.py",
+    "tools/test_prepare.py",
+    "tools/test_live_residual.py",
+    "tools/test_add_live_fit.py"
+  ]
+}

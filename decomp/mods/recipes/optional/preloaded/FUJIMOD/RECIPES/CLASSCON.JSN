@@ -1,0 +1,52 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "Classic Continental",
+  "author": "Richard (@richardgphotos)",
+  "author_url": "https://instagram.com/richardgphotos",
+  "source_url": "https://filmsimrecipes.com/project/classic-continental/",
+  "source_attribution": "Filmsim Recipes; X70 mapping",
+  "film_simulation": "Classic Negative",
+  "dynamic_range": "dr_auto",
+  "grain": {
+    "roughness": "weak",
+    "size": "small"
+  },
+  "color_chrome_effect": "weak",
+  "color_chrome_fx_blue": "weak",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 6300,
+    "shift_red": 3,
+    "shift_blue": -2
+  },
+  "highlight": -1,
+  "shadow": -0.5,
+  "color": 1,
+  "sharpness": -1,
+  "stock_choices": {
+    "values": [
+      {
+        "setting": "noise_reduction",
+        "value": "luma_off"
+      }
+    ]
+  },
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 1600,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "overrides": {
+    "xprocessor4": {
+      "shadow": -1
+    }
+  },
+  "description": "Approximation: Kelvin 6500 -> 6300; NR -4 -> -2 with LUMA NR OFF. Typical exposure compensation 0 to +1"
+}

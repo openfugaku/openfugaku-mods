@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5 bodies whose SD card work or idle states are not located: sections keep the values built in and nothing is read or saved."
+}

@@ -1,0 +1,31 @@
+{
+  "sd-card-close-hold": {
+    "sources": [
+      "hold_check.c",
+      "../../fm_cardio_media.c",
+      "../../fm_cardio_queue.c",
+      "../../fm_cardio_files.c",
+      "../../fm_cardio_pacers.c",
+      "../../camera/requests.c",
+      "../../exr2/listing.c",
+      "../../exr2/stock-busy/stock_busy.c",
+      "../../exr2/reported-writes/reported_writes.c"
+    ],
+    "includes": [
+      ".",
+      "../host",
+      "../../include",
+      "../../exr2/include",
+      "../../../cardio-job-engine/include",
+      "../../../event/include",
+      "../../../directory/include"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function"
+    ]
+  }
+}

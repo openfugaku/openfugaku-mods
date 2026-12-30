@@ -1,0 +1,5 @@
+{
+  "description": "X-T3 5.11 and X-Pro3 2.00: the added films' picker (36x36), Q tile (80x48) and badge (150x42, menu row value) icons as mod icons (lib/xpp-icons, stock kind 1 GVFF): the X100VI 1.31's own artwork for Classic Neg., Bleach Bypass, Nostalgic Neg. and REALA ACE, Neutral cut from the X-T3's MONOCHROME canister in each size. generate.py writes them at build time; no extracted bytes are committed. The X-Pro3's 17 (film-sims' nine, KO's film sims' eight) are xpro3-200-xp4/generate.py (lib/films/picker/xpro3-200-xp4), which generate.py runs for that target; it also writes their SUB MONITOR boxes from xpro3-200-xp4/submon, packed with LZ4.",
+  "targets": ["xt3-511", "xpro3-200-xp4"],
+  "assets": true
+}

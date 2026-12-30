@@ -1,0 +1,32 @@
+{
+  "protected": true,
+  "schema_version": 2,
+  "name": "CineStill 800T",
+  "author": "Ritchie Roesch (Fuji X Weekly)",
+  "source_url": "https://fujixweekly.com/2021/09/26/fujifilm-x-t1-x-trans-ii-film-simulation-recipe-cinestill-800t/",
+  "source_attribution": "Fuji X Weekly; X70 mapping",
+  "film_simulation": "Pro Neg. Std",
+  "dynamic_range": "dr200",
+  "white_balance": {
+    "mode": "kelvin",
+    "kelvin": 4300,
+    "shift_red": -3,
+    "shift_blue": -3
+  },
+  "highlight": 2,
+  "shadow": 1,
+  "color": -1,
+  "sharpness": 0,
+  "noise_reduction": -2,
+  "shooting": {
+    "iso": "auto_1",
+    "auto_iso": {
+      "preset_1": {
+        "base": 200,
+        "maximum": 3200,
+        "min_shutter_denominator": 60
+      }
+    }
+  },
+  "description": "Typical exposure compensation 0 to +2/3"
+}

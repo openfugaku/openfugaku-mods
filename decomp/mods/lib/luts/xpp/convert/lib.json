@@ -1,0 +1,16 @@
+{
+  "description": "On-demand LUT preparation: .cube parsing, the camera model fit, the prepared recipe and companion output, and the card transaction on the converter task",
+  "layer": "implementation",
+  "flags": "-O2 -fno-math-errno -ffp-contract=off -fno-tree-vectorize",
+  "stock_package": "target",
+  "target_fields": [
+    "storage_write_full_status"
+  ],
+  "cold_text_sources": [
+    "cube.c",
+    "fit.c",
+    "model.c",
+    "output.c",
+    "convert.c"
+  ]
+}

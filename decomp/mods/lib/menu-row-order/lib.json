@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "Menu page row tables: row count, key lookup, path resolution and row ordering over an opaque tree supplied by the caller",
+  "flags": "-Os -std=gnu99"
+}

@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Noise reduction of the movie pipeline: whether the camera's lowest Video NR level turns it off.",
+  "prefix": "FM_MovieNr"
+}

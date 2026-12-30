@@ -1,0 +1,39 @@
+{
+  "name": "boot-setup",
+  "description": "BOOT SETUP on the FUJIMOD page: MANUAL or AUTOMATIC after a confirmation; AUTOMATIC backs up internal data to the SD card, then installs the NAND bootloader",
+  "requires_mods": [
+    "sd-boot-v2-stage1-internal-flash-install"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu/card-pages",
+    "menu-dialog/card-pages",
+    "fujimod-page",
+    "fujimod-setup/boot",
+    "nand-backup"
+  ],
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "aarch64": {
+    "requires_mods": [],
+    "sources": [
+      "arch/aarch64/boot_setup.c"
+    ],
+    "libs": [
+      "actions",
+      "event",
+      "fujimod-page",
+      "fujimod-setup",
+      "fujimod-setup/boot",
+      "menu-projection/xp5",
+      "menu-tree",
+      "nand-backup"
+    ]
+  },
+  "architecture_flags": {
+    "aarch64": "-mgeneral-regs-only"
+  }
+}

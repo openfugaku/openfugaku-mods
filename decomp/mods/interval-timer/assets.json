@@ -1,0 +1,7 @@
+{
+  "prefix": "interval_timer",
+  "actions": {
+    "interval_priority.menu.icon": {"svg": "icons/interval_priority.svg"},
+    "interval_smoothing.menu.icon": {"svg": "icons/interval_smoothing.svg"}
+  }
+}

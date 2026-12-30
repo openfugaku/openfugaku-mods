@@ -1,0 +1,904 @@
+{
+ "ui": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "ui_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c",
+   "../content.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "components": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "components_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../transition.c",
+   "../retained.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../navigation.c",
+   "../presentation.c",
+   "../focus.c",
+   "../control.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "gesture": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "gesture_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../focus.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "timer": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "timer_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../timer.c",
+   "../transition.c",
+   "../retained.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../navigation.c",
+   "../presentation.c",
+   "../focus.c",
+   "../control.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h",
+   "../../../elapsed/include"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "work": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "work_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "identity": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "identity_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "sheet": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "sheet_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../transition.c",
+   "../retained.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../navigation.c",
+   "../presentation.c",
+   "../sheet.c",
+   "../focus.c",
+   "../control.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "focus": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "focus_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../transition.c",
+   "../retained.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../navigation.c",
+   "../presentation.c",
+   "../focus.c",
+   "../control.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "frame_work": {
+  "sources": [
+   "../../../rect/rect.c",
+   "../../row-window/row_window.c",
+   "frame_work_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c",
+   "../content.c",
+   "../../gl-renderer/batch.c",
+   "../../geometry/corner_raster.c",
+   "../../geometry/corner_analytic.c",
+   "../../geometry/rim_mask.generated.c",
+   "../../gl-renderer/capacity.c",
+   "../../../glyphs/wants.c"
+  ],
+  "includes": [
+   "../../../rect/include",
+   "../../geometry/include",
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h",
+   "../../gl-renderer/include",
+   "../../../gpu/include",
+   "../../../screen/include",
+   "../../../gl-display/include"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "presentation_wait": {
+  "sources": [
+   "../../row-window/row_window.c",
+   "presentation_wait_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../transition.c",
+   "../retained.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../scroll_physics.c",
+   "../navigation.c",
+   "../presentation.c",
+   "../focus.c",
+   "../control.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "animation": {
+  "sources": [
+   "animation_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../motion/tracker.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../row-window/row_window.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../row-window/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "motion_relayout": {
+  "sources": [
+   "motion_relayout_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../motion/tracker.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../row-window/row_window.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../row-window/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers",
+   "-DX70MOD_DEBUG"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "motion_relayout_release": {
+  "sources": [
+   "motion_relayout_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../motion/tracker.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../row-window/row_window.c",
+   "../../layer/layer_tree.c",
+   "../../../rect/rect.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c"
+  ],
+  "includes": [
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../row-window/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../rect/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ },
+ "list_glide": {
+  "sources": [
+   "../../../rect/rect.c",
+   "../../row-window/row_window.c",
+   "list_glide_check.c",
+   "../ui.c",
+   "../identity.c",
+   "../animation.c",
+   "../../motion/table.c",
+   "../../motion/curve.c",
+   "../../motion/motion_math.c",
+   "../gestures/gesture.c",
+   "../../motion/tracker.c",
+   "../scroll_view.c",
+   "../lazy_list.c",
+   "../list_paging.c",
+   "../focus.c",
+   "../control.c",
+   "../scroll_physics.c",
+   "../../layer-layout/layer_layout.c",
+   "../../layer-layout/measure.c",
+   "../../layer-layout/tests/glyph_stubs.c",
+   "../../layer/layer_tree.c",
+   "../../display-list/display_list.c",
+   "../../../clay/clay.c",
+   "../content.c",
+   "../../gl-renderer/batch.c",
+   "../../geometry/corner_raster.c",
+   "../../geometry/corner_analytic.c",
+   "../../geometry/rim_mask.generated.c",
+   "../../gl-renderer/capacity.c",
+   "../../../glyphs/wants.c"
+  ],
+  "includes": [
+   "../../../rect/include",
+   "../../geometry/include",
+   "../../row-window/include",
+   "../include",
+   "../../motion/include",
+   "../../layer-layout/include",
+   "../../display-list/include",
+   "../../layer/include",
+   "../../../glyphs/include",
+   "../../../vectors/include",
+   "../../../clay/include",
+   "../../../../../../repos/clay",
+   "../../../../../../repos/utest.h",
+   "../../gl-renderer/include",
+   "../../../gpu/include",
+   "../../../screen/include",
+   "../../../gl-display/include"
+  ],
+  "flags": [
+   "-std=gnu99",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-Wno-missing-braces",
+   "-Wno-missing-field-initializers"
+  ],
+  "libraries": [
+   "m"
+  ],
+  "source_flags": {
+   "../../../clay/clay.c": [
+    "-std=gnu99",
+    "-O1",
+    "-Wno-missing-braces",
+    "-Wno-unused-variable",
+    "-Wno-unknown-pragmas"
+   ]
+  }
+ }
+}

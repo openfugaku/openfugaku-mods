@@ -1,0 +1,10 @@
+{
+  "backends": ["arm32", "xpp", "xp4"],
+  "prefix": "menu_shooting",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

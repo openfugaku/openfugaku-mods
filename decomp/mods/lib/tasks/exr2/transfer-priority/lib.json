@@ -1,0 +1,7 @@
+{
+  "layer": "implementation",
+  "description": "EXR II transfer task bindings and media priority arbitration.",
+  "prefix": "FM_RecPriority",
+  "stock_package": "target",
+  "flags": "-std=gnu99 -Os"
+}

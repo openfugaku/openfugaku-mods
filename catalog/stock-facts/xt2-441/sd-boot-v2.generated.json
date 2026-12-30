@@ -1,0 +1,57 @@
+{
+ "format_version": 1,
+ "firmware_id": "xt2-441",
+ "source_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+ "patch_file": {
+  "name": "FMPATCH.BIN",
+  "capacity": 4337664
+ },
+ "staging": {
+  "address": 16453632,
+  "size": 4337664
+ },
+ "resident_space": {
+  "address": 147456,
+  "size": 57344
+ },
+ "release_record_space": {
+  "address": 209024,
+  "size": 64
+ },
+ "immediate_ranges": [
+  {
+   "address": 48693248,
+   "size": 1638400
+  },
+  {
+   "address": 50331648,
+   "size": 1441792
+  }
+ ],
+ "triggers": [
+  {
+   "name": "kernel-handoff",
+   "kind": "once",
+   "address": 380,
+   "word": 3785420803
+  },
+  {
+   "name": "unit6-complete",
+   "kind": "once",
+   "address": 13517736,
+   "word": 3904735728
+  },
+  {
+   "name": "unit7-map",
+   "kind": "range",
+   "address": 13594860,
+   "base_register": 0,
+   "length_register": 1
+  }
+ ],
+ "apply_abi": {
+  "access": 0,
+  "once_base": 0,
+  "once_length": 4294967295
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: Background after the boot screen's first frame",
+  "prefix": "FM_Startup",
+  "stock_package": "target"
+}

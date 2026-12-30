@@ -1,0 +1,10 @@
+{
+  "layer": "interface",
+  "description": "What stock's instax PRINTER PRINT sends: a feature can give an SP-3 its square RGB picture.",
+  "prefix": "FM_InstaxPrint",
+  "requires_provider": true,
+  "flags": "-Os -std=gnu99 -ffreestanding",
+  "events": [
+    "FM_InstaxPrintToSp3"
+  ]
+}

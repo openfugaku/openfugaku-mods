@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "A kept OpenGL ES session on stock's graphics owner: a context of the mod's own beside stock's, opened once, given one bounded frame per stock composition into a stock picture's image or onto stock's output, and closed; any failed call ends the session as unavailable.",
+  "prefix": "FM_GpuSession"
+}

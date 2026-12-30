@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "Read a configuration byte through the stock offset remapper.",
+  "stock_package": "target"
+}

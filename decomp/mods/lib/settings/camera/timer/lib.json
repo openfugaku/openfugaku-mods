@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "Settings run on a self-arming one-shot timer until no document needs work"
+}

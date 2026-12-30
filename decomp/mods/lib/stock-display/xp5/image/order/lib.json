@@ -1,0 +1,24 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor 5: keeps a mod's pictures above the items stock creates on their layer, by ordering them each time stock's composing task takes the display lock, and places those made for another output than stock's for the new output's frame until their owner replaces them.",
+  "prefix": "FM_StockDisplay",
+  "stock_package": "target",
+  "compile_flags": [
+    "-mgeneral-regs-only"
+  ],
+  "target_fields": [
+    "stock_image_lock",
+    "stock_image_unlock",
+    "stock_image_layer_add",
+    "stock_image_layer_remove",
+    "stock_compose_lock_site",
+    "stock_compose_lock_word",
+    "stock_display_property_get",
+    "stock_display_output_property",
+    "stock_display_mode_size",
+    "stock_image_node_position",
+    "stock_image_node_pixels",
+    "stock_image_node_scale",
+    "stock_image_node_clip"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "layer": "interface",
+  "description": "Clarity's still-photo stages run faster than stock does, with stock's picture: its own DSP program, the halo beside the job, later stages while the camera is ready again, and stock's way for every photo it does not take",
+  "prefix": "FM_FastClarity",
+  "tests": ["tests/test_fast_clarity_words.py", "tests/test_generated.py"]
+}

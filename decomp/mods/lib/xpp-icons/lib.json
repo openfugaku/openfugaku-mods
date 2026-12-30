@@ -1,0 +1,17 @@
+{
+  "description": "Mod icons under stock icon IDs, drawn by stock code (word patches only): X-T20 2.11, X-E3 1.32, X-T2 4.41, X-H1 2.15, X-T3 5.11, X-T4 2.12, X-S10 3.11, X-T30 2.01, X-T30 II 2.04, X-Pro3 2.00 and X-E4 2.01. README.md.",
+  "targets": ["xt20-211", "xe3-132", "x100f-212", "xt2-441", "xh1-215", "xt3-511", "xt4-212", "xs10-311", "xt30-201", "xt30ii-204", "xpro3-200-xp4", "xe4-201"],
+  "sources": [],
+  "xpp": {
+    "libs": ["resources"],
+    "target_sources": {"xt20-211": ["xt20-211/icons.S", "canvas/canvas.c"], "x100f-212": ["xt20-211/icons.S", "canvas/canvas.c"],
+                       "xt2-441": ["xt2-441/icons.S", "canvas/canvas.c"], "xh1-215": ["xh1-215/icons.S"], "xe3-132": ["xt20-211/icons.S", "canvas/canvas.c"]}
+  },
+  "xp4": {
+    "target_sources": {"xt3-511": ["xt3-511/icons.S"], "xt30-201": ["xt30-201/icons.S"],
+                       "xt30ii-204": ["xt30ii-204/icons.S"],
+                       "xpro3-200-xp4": ["xpro3-200-xp4/icons.S"]}
+  },
+  "target_libs": {"xt20-211": [], "xe3-132": [], "x100f-212": [], "xt2-441": [], "xh1-215": [], "xt3-511": [], "xt4-212": ["xpp-icons/xp4"], "xs10-311": ["xpp-icons/xp4"],
+                 "xt30-201": [], "xt30ii-204": [], "xpro3-200-xp4": [], "xe4-201": ["xpp-icons/xp4"]}
+}

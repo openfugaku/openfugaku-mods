@@ -1,0 +1,7 @@
+{
+  "prefix": "d_range_priority",
+  "generate": [{"script": "icon.py", "ninja_plan": "icon_inputs.py"}],
+  "actions": {
+    "d_range_priority.menu.icon": {"resource": "d_range_priority_icon"}
+  }
+}

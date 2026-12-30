@@ -1,0 +1,7 @@
+{
+  "menu-row-order": {
+    "sources": ["menu_row_order_check.c", "../menu_row_order.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c11", "-O1", "-Wall", "-Wextra", "-Werror"]
+  }
+}

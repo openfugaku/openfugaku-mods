@@ -1,0 +1,5 @@
+{
+  "name": "ota-update-native",
+  "description": "DriverHarness fixture for the OTA update camera platform bindings",
+  "libs": ["lifetime", "power-hold"]
+}

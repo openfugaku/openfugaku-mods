@@ -1,0 +1,20 @@
+{
+  "description": "FreeRTOS coreHTTP 3.1.3 and llhttp over Mbed TLS 3.6, with trust anchors and keep-alive GET and POST requests.",
+  "sources": [
+    "src/fm_https.c",
+    "src/transport_mbedtls.c",
+    "src/net_sockets_bsd.c"
+  ],
+  "flags": "-std=gnu99 -O2 -Imodinc/../lib/corehttp/private -Imodinc/../../../repos/corehttp/source -Imodinc/../../../repos/corehttp/source/include -Imodinc/../../../repos/corehttp/source/interface -Imodinc/../../../repos/llhttp/include",
+  "architecture_flags": {
+    "arm32": "-DMBEDTLS_CONFIG_FILE=\\\"fm_tls_config.h\\\" -Imodinc/../lib/libc/include -Imodinc/../lib/corehttp/private/arm32 -Imodinc/../lib/bsd-sockets/include -Imodinc/../lib/mbedtls/private -Imodinc/../lib/mbedtls/include/freestanding -Imodinc/../../../repos/mbedtls/include -Imodinc/../../../repos/mbedtls/library -Imodinc/../../../repos/llhttp/src"
+  },
+  "libs": [
+    "mbedtls",
+    "bsd-sockets",
+    "libc"
+  ],
+  "architectures": [
+    "arm32"
+  ]
+}

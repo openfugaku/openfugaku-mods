@@ -1,0 +1,7 @@
+{
+  "description": "X-T1 5.52 stock-choice preview classification from its native cursor and node ABI.",
+  "libs": ["libc", "word-access"],
+  "architectures": [
+    "arm32"
+  ]
+}

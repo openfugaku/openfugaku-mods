@@ -1,0 +1,78 @@
+{
+  "xh2s-post": {
+    "sources": [
+      "post_check.c",
+      "../xp5/post.c",
+      "../xh2s-730/dispatch.c"
+    ],
+    "includes": [
+      "../include",
+      "host"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "xe5-post": {
+    "sources": [
+      "post_check.c",
+      "../xp5/post.c",
+      "../xe5-112/dispatch.c"
+    ],
+    "includes": [
+      "../include",
+      "host"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DTEST_XE5"
+    ]
+  },
+  "xpp-post": {
+    "sources": [
+      "xpp_post_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../include",
+      "host"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "uilib_test_target.h"
+    ]
+  },
+  "xpp-post-task": {
+    "sources": [
+      "xpp_post_check.c"
+    ],
+    "includes": [
+      "../include",
+      "../../../include",
+      "host"
+    ],
+    "flags": [
+      "-std=gnu11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-include",
+      "uilib_test_target.h",
+      "-DTEST_TASK_SOURCE"
+    ]
+  }
+}

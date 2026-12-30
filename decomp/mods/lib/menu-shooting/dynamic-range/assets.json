@@ -1,0 +1,9 @@
+{
+  "prefix": "menu_shooting_dynamic_range",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

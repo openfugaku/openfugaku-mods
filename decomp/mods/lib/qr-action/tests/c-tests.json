@@ -1,0 +1,7 @@
+{
+  "consent": {
+    "sources": ["check.c"],
+    "includes": ["../include", "../../event/include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

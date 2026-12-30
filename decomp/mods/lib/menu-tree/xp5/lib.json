@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "The menu tree on X-Processor 5: stock's menu cannot be left or closed from a declared command. Declared rows reach it through lib/menu-projection/xp5 on the bodies that select it."
+}

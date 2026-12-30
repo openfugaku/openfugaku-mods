@@ -1,0 +1,37 @@
+{
+  "description": "The internal flash (NAND or XP5 NOR) copied to /BACKUP/<BODY>NNN.IMG (X70_NNN.IMG, XS20_NNN.IMG) on the SD card, and the block buffer flash jobs share (README.md).",
+  "sources": [
+    "blocks.c",
+    "backup.c"
+  ],
+  "libs": [
+    "libc",
+    "cardio",
+    "checksum",
+    "caches",
+    "lifetime",
+    "spare-memory"
+  ],
+  "aarch64": {
+    "sources": [
+      "xp5/blocks.c",
+      "backup.c"
+    ],
+    "libs": [
+      "libc",
+      "cardio",
+      "checksum",
+      "caches",
+      "lifetime",
+      "build-info"
+    ],
+    "target_fields": [
+      "nor_flash_window",
+      "nor_flash_size"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ]
+}

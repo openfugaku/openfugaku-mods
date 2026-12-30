@@ -1,0 +1,5 @@
+{
+  "layer": "implementation",
+  "description": "The worker lists a folder through the storage task's directory requests, on bodies that have them.",
+  "stock_package": "target"
+}

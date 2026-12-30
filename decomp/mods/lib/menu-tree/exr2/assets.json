@@ -1,0 +1,6 @@
+{
+  "prefix": "fm_projection",
+  "generate": [
+    {"script": "generate_keys.py", "target": true}
+  ]
+}

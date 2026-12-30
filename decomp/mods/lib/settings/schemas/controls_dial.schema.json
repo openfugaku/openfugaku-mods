@@ -1,0 +1,579 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "js2cSettings": {
+    "includeExternalBuiltinsFile": "x70_json_builtins.h"
+  },
+  "$id": "settings_controls_dial",
+  "properties": {
+    "exposure_compensation_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_ev_binding_20_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "drive_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_10_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "command_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_turning_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        }
+      }
+    },
+    "control_ring": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_turning_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        }
+      }
+    },
+    "auto_mode_selector_lever": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_2_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "shutter_speed_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_17_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 17,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "aperture_ring": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_20_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "focus_mode_selector": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_3_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "af_ae_lock_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "snap_focus",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "ae_lock_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "af_lock_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "fn1_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "delete_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "selector_up_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "selector_right_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "selector_down_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "selector_left_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "drive_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "quick_menu_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "command_control_press": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "sensitivity_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_23_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 23,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "metering_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_control_binding_4_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "positions": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "maxLength": 63,
+            "default": ""
+          }
+        }
+      }
+    },
+    "fn2_button": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "focus_stick_press": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "hold_ms": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 2000,
+      "default": 400,
+      "js2cType": "uint32_t"
+    },
+    "double_tap_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "default": 300,
+      "js2cType": "uint32_t"
+    },
+    "command_dial": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_turning_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        }
+      }
+    },
+    "command_dial_press": {
+      "type": "object",
+      "additionalProperties": false,
+      "js2cType": "fujimod_button_binding_t",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stock"
+          ],
+          "default": "stock",
+          "js2cType": "fujimod_binding_t",
+          "x-binding": true
+        },
+        "action_selected": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "default": 0
+    }
+  }
+}

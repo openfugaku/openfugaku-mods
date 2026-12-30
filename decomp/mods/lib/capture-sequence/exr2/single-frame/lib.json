@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: whether one press takes one picture, from stock's DRIVE.",
+  "prefix": "FM_CaptureSequence",
+  "stock_package": "target"
+}

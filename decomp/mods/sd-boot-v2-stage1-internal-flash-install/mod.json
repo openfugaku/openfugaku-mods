@@ -1,0 +1,28 @@
+{
+  "name": "sd-boot-v2-stage1-internal-flash-install",
+  "description": "Install or remove the EXR II NAND bootloader in the two stage-1 blocks",
+  "requires_mods": [
+    "fujimod"
+  ],
+  "libs": [
+    "checksum",
+    "nand-backup",
+    "fujimod-setup/boot"
+  ],
+  "flags": "-std=gnu99 -O2",
+  "sources": [
+    "nand_bootloader_install.c"
+  ],
+  "target_sources": {
+    "xt10-131": [
+      "menu_stock.c"
+    ]
+  },
+  "target_libs": {
+    "xt10-131": [
+      "menu",
+      "menu-dialog/card-pages",
+      "work", "lifetime/work"
+    ]
+  }
+}

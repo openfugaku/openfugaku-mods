@@ -1,0 +1,19 @@
+{
+  "layer": "interface",
+  "description": "Learn that a picture was exposed and saved, and take a series of them.",
+  "flags": "-std=gnu99",
+  "tests": ["tests/test_series.py"],
+  "events": [
+    "FM_PictureExposed",
+    "FM_PictureSaved",
+    "FM_PictureSeriesEnded",
+    "FM_HalfPressStarting",
+    "FM_HalfPressReleasing",
+    "FM_HalfPressReleased",
+    "FM_HalfPressRequested",
+    "FM_HalfPressCompleted",
+    "FM_SettingsPublishRequested",
+    "FM_SettingsPublished",
+    "FM_ShootingSettingsReset"
+  ]
+}

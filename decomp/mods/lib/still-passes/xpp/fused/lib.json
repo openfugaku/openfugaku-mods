@@ -1,0 +1,4 @@
+{
+  "layer": "implementation",
+  "description": "One traversal of a still's plane for all of its passes, for a body whose cache is far smaller than the plane"
+}

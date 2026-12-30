@@ -1,0 +1,12 @@
+{
+  "shooting_plane": {
+    "sources": ["check.c", "../../../event/dispatch.c", "../../../osd-rle/osd_rle.c", "../../../osd-linear/header.c"],
+    "includes": [".", "../../include", "../../../event/include", "../../../event/host/include", "../../../osd-rle/include", "../../../osd-linear/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "shooting_plane_abgr": {
+    "sources": ["check.c", "../../../event/dispatch.c", "../../../osd-rle/osd_rle.c", "../../../osd-linear/header.c"],
+    "includes": [".", "../../include", "../../../event/include", "../../../event/host/include", "../../../osd-rle/include", "../../../osd-linear/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DSCREEN_XP5_OSD_LINEAR_ABGR=1"]
+  }
+}

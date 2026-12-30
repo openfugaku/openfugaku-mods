@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "tests": ["tests/test_dev_services_logic.py"],
+  "description": "Developer mailbox logic with no camera in it: the mailbox layout, the hang guard's countdown and firing latch, the Auto Power Off hold decision and the setting allowlist"
+}

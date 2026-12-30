@@ -1,0 +1,24 @@
+{
+  "description": "Monotonic timer composition with a checked target reader",
+  "soc_libs": {
+    "exr2": [
+      "timer-clock/exr2"
+    ],
+    "xpp": [
+      "timer-clock/xpp"
+    ],
+    "xp4": [
+      "timer-clock/xpp"
+    ],
+    "xp5": [
+      "timer-clock/xp5"
+    ]
+  },
+  "architectures": ["arm32", "aarch64"],
+  "layer": "interface",
+  "libs": ["libc"],
+  "prefix": "FM_TimerClock",
+  "tests": [
+    "tests/test_clock.py"
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "firmwares": {
+    "xt20-211": {
+      "firmware_sha256": "b37faf524e6e2c72410e615a48feff05d6d2236f73f5cc6027c25863d7d48fad",
+      "default": "stock",
+      "menu_order": "menu_order",
+      "rows": {
+        "setup.fn_ae_l_af_l_button_setting": {"list": "button_dial", "key": 240, "mode": "after"},
+        "shooting.mf_assist": {
+          "list": "af_mf",
+          "key": 125,
+          "mode": "after"
+        },
+        "shooting.image_size": {"list": "image", "key": 61, "mode": "after"},
+        "shooting.grain_effect": {
+          "list": "image",
+          "key": 201,
+          "mode": "after"
+        },
+        "raw_conversion.film_simulation": {
+          "list": "raw_conversion",
+          "key": 3,
+          "mode": "after"
+        },
+        "shooting.dynamic_range": {
+          "list": "image",
+          "key": 25,
+          "mode": "after"
+        },
+        "shooting.white_balance": {
+          "list": "image",
+          "key": 31,
+          "mode": "after"
+        },
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 32,
+          "mode": "after"
+        },
+        "raw_conversion.sharpness": {
+          "list": "raw_conversion",
+          "key": 7,
+          "mode": "after"
+        },
+        "movie.mic_remote_release": {
+          "list": "movie",
+          "key": 59,
+          "mode": "after"
+        },
+        "shooting.interval_timer_shooting": {
+          "list": "shooting_setting",
+          "key": 135,
+          "mode": "after"
+        },
+        "shooting.drive_setting": {
+          "list": "shooting_setting",
+          "key": 133,
+          "mode": "after"
+        },
+        "shooting.mount_adaptor_setting": {
+          "list": "shooting_setting",
+          "key": 11,
+          "mode": "after"
+        }
+      }
+    },
+    "xt2-441": {
+      "firmware_sha256": "dd02ec5a862cf0e6f03a519a600ed99435efa442848249945b13ca6d78fabb25",
+      "default": "stock",
+      "menu_order": "menu_order",
+      "rows": {
+        "shooting.mf_assist": {
+          "list": "image",
+          "mode": "append"
+        },
+        "shooting.grain_effect": {
+          "list": "image",
+          "key": 206,
+          "mode": "after"
+        },
+        "raw_conversion.film_simulation": {
+          "list": "raw_conversion",
+          "key": 3,
+          "mode": "after"
+        },
+        "shooting.dynamic_range": {
+          "list": "image",
+          "key": 28,
+          "mode": "after"
+        },
+        "shooting.white_balance": {
+          "list": "image",
+          "key": 34,
+          "mode": "after"
+        },
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 35,
+          "mode": "after"
+        },
+        "raw_conversion.sharpness": {
+          "list": "raw_conversion",
+          "key": 7,
+          "mode": "after"
+        },
+        "shooting.mount_adaptor_setting": {
+          "list": "shooting_setting",
+          "key": 13,
+          "mode": "after"
+        }
+      }
+    },
+    "x100f-212": {
+      "firmware_sha256": "c0d4c31985aaf793e060924fbfdfbd7cf205a27986cda43c1806688e01523f89",
+      "default": "iq_rows",
+      "menu_order": "iq_layout",
+      "rows": {
+        "shooting.grain_effect": {
+          "list": "image",
+          "key": 200,
+          "mode": "append"
+        },
+        "shooting.dynamic_range": {
+          "list": "image",
+          "key": 25,
+          "mode": "after"
+        },
+        "shooting.custom_setting": {
+          "list": "image",
+          "key": 95,
+          "mode": "append"
+        },
+        "shooting.sharpness": {
+          "list": "image",
+          "key": 28,
+          "mode": "layout",
+          "child": "recmenu_sharpness_table"
+        }
+      }
+    },
+    "xt4-212": {
+      "firmware_sha256": "853d273b5603d3a2b93493f0ebd6a762b0b4b6bdc70317777775ae5f8ed93bc5",
+      "default": "stock",
+      "rows": {
+        "shooting.image_size": {"list": "image", "key": 97, "mode": "after"},
+        "shooting.image_quality": {"list": "image", "key": 99, "mode": "after"},
+        "shooting.shadow_tone": {"list": "image", "key": 45, "mode": "after"},
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 53,
+          "mode": "after"
+        },
+        "shooting.clarity": {
+          "list": "image",
+          "key": 55,
+          "mode": "after"
+        },
+        "movie.movie_compression": {
+          "list": "movie",
+          "key": 181,
+          "mode": "after"
+        }
+      }
+    },
+    "xt3-511": {
+      "firmware_sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+      "default": "stock",
+      "rows": {
+        "shooting.image_size": {"list": "image", "key": 87, "mode": "after"},
+        "shooting.shadow_tone": {
+          "list": "image",
+          "key": 45,
+          "mode": "after"
+        },
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 49,
+          "mode": "after"
+        },
+        "custom_edit.noise_reduction": {
+          "list": "custom_save",
+          "key": 13,
+          "mode": "after"
+        },
+        "movie.movie_mode": {
+          "list": "movie",
+          "key": 6,
+          "mode": "after"
+        }
+      }
+    },
+    "xt30-201": {
+      "firmware_sha256": "68388ed62e4900955d0b617b90396262f01c32e3ea08ff1412025ae285435914",
+      "default": "stock",
+      "rows": {
+        "shooting.image_size": {
+          "list": "image",
+          "key": 86,
+          "mode": "after"
+        },
+        "shooting.image_quality": {
+          "list": "image",
+          "key": 88,
+          "mode": "after"
+        },
+        "shooting.film_simulation": {
+          "list": "image",
+          "key": 32,
+          "mode": "after"
+        },
+        "shooting.white_balance": {
+          "list": "image",
+          "key": 47,
+          "mode": "after"
+        },
+        "shooting.dynamic_range": {
+          "list": "image",
+          "key": 36,
+          "mode": "after"
+        },
+        "shooting.highlight_tone": {
+          "list": "image",
+          "key": 43,
+          "mode": "after"
+        },
+        "shooting.shadow_tone": {
+          "list": "image",
+          "key": 45,
+          "mode": "after"
+        },
+        "shooting.color": {
+          "list": "image",
+          "key": 3,
+          "mode": "after"
+        },
+        "shooting.sharpness": {
+          "list": "image",
+          "key": 41,
+          "mode": "after"
+        },
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 49,
+          "mode": "after"
+        },
+        "shooting.long_exposure_nr": {
+          "list": "image",
+          "key": 119,
+          "mode": "after"
+        }
+      }
+    },
+    "xe4-201": {
+      "firmware_sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+      "default": "stock",
+      "rows": {
+        "shooting.image_size": {"list": "image", "key": 100, "mode": "after"},
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 55,
+          "mode": "after"
+        }
+      }
+    },
+    "xe3-132": {
+      "firmware_sha256": "28a7786ee3cd86b44d714daaa19f82e0d61710798cffd0fa142c1a960a67830d",
+      "default": "stock",
+      "menu_order": "menu_order",
+      "rows": {
+        "shooting.mf_assist": {
+          "list": "af_mf",
+          "mode": "append"
+        },
+        "shooting.grain_effect": {
+          "list": "image",
+          "key": 204,
+          "mode": "after"
+        },
+        "shooting.dynamic_range": {
+          "list": "image",
+          "key": 26,
+          "mode": "after"
+        },
+        "shooting.white_balance": {
+          "list": "image",
+          "key": 32,
+          "mode": "after"
+        },
+        "shooting.noise_reduction": {
+          "list": "image",
+          "key": 33,
+          "mode": "after"
+        },
+        "setup.screen_set_up": {"list": "setup", "key": 114, "mode": "after"},
+        "setup.fn_ae_l_af_l_button_setting": {"list": "button_dial", "key": 243, "mode": "after"},
+        "raw_conversion.sharpness": {
+          "list": "raw_conversion",
+          "key": 7,
+          "mode": "after"
+        },
+        "af_mf.face_eye_detection": {
+          "list": "af_mf",
+          "key": 20,
+          "mode": "after"
+        },
+        "af_mf.af_c_custom_settings": {
+          "list": "af_mf",
+          "key": 43,
+          "mode": "after"
+        }
+      }
+    },
+    "xs10-311": {
+      "firmware_sha256": "141e8c3882dd456d3b954fd1dd3681b86e7d001f617dca2fb8d8dfd4f7eede53",
+      "default": "stock",
+      "rows": {
+        "shooting.mf_assist": {"list": "image", "mode": "append"},
+        "shooting.image_size": {"list": "image", "key": 100, "mode": "after"},
+        "shooting.shadow_tone": {"list": "image", "key": 47, "mode": "after"},
+        "shooting.noise_reduction": {"list": "image", "key": 55, "mode": "after"},
+        "movie.mic_remote_release": {"list": "movie", "key": 491, "mode": "after"},
+        "shooting.interval_timer_exposure_smoothing": {"list": "shooting_setting", "key": 182, "mode": "after"},
+        "shooting.photometry": {"list": "shooting_setting", "key": 33, "mode": "after"}
+      }
+    }
+  }
+}

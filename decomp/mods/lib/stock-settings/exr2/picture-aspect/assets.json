@@ -1,0 +1,9 @@
+{
+  "prefix": "fm_stock_picture_aspect",
+  "generate": [
+    {
+      "script": "../../../picture-shape/camera/generate.py",
+      "target": true
+    }
+  ]
+}

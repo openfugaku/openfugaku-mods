@@ -1,0 +1,22 @@
+{
+  "highlight-xp4-upkeep": {
+    "sources": ["diag_check.c", "diag_mode.c"],
+    "includes": [
+      "diag_host",
+      "../../../../../metering/xpp/include",
+      "../../../../../metering/history/include",
+      "../../../../../queue-tags/include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  },
+  "highlight-xp4-upkeep-debug": {
+    "sources": ["diag_check.c", "diag_mode.c"],
+    "includes": [
+      "diag_host",
+      "../../../../../metering/xpp/include",
+      "../../../../../metering/history/include",
+      "../../../../../queue-tags/include"
+    ],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DX70MOD_DEBUG"]
+  }
+}

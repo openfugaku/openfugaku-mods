@@ -1,0 +1,20 @@
+{
+  "layer": "implementation",
+  "description": "X-Processor Pro and 4 tasks over the stock automatic-id task calls.",
+  "prefix": "FM_TasksProvider",
+  "stock_package": "target",
+  "symbols": [
+    "dispatch_auto_task_activate",
+    "dispatch_auto_task_create",
+    "dispatch_auto_task_destroy",
+    "dispatch_auto_task_notify",
+    "dispatch_auto_task_wait",
+    "dispatch_current_task",
+    "dispatch_delay_request",
+    "dispatch_task_allowed_cores"
+  ],
+  "owns_stock": [
+    "dispatch_auto_task_create",
+    "dispatch_auto_task_destroy"
+  ]
+}

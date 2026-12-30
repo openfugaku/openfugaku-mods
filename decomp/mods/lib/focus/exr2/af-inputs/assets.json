@@ -1,0 +1,4 @@
+{
+  "prefix": "af_inputs",
+  "generate": [{"script": "generate.py", "target": true}]
+}

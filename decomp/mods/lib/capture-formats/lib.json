@@ -1,0 +1,6 @@
+{
+  "layer": "feature",
+  "description": "Aspect presets and custom ratio for framing and JPEG capture",
+  "prefix": "FM_CaptureFormats",
+  "flags": "-Os"
+}

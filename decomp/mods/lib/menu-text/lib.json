@@ -1,0 +1,5 @@
+{
+  "description": "Stock UILIB ASCII and native catalog text, shared UTF-8 decoder, overlay coordinates and palette-index colors. No hooks or menu dependency.",
+  "sources": ["text.c", "native.c"],
+  "xpp": {"sources": ["xpp/shooting.c"], "libs": ["shooting-text"]}
+}

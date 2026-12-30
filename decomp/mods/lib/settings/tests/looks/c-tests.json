@@ -1,0 +1,7 @@
+{
+  "settings_looks": {
+    "sources": ["check.c"],
+    "includes": [".", "../../include", "../../../lifetime/include", "../../../event/include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror", "-DA7_CARD_TARGET", "-DXPP_SETTINGS_LOOK_PERIOD_MS=50"]
+  }
+}

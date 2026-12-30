@@ -1,0 +1,7 @@
+{
+  "description": "Standard BSD socket calls over the X70 stock IPv4 stack, with select-based receive and send timeouts.",
+  "flags": "-std=gnu99",
+  "architectures": [
+    "arm32"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "prefix": "date_stamp",
+  "backends": ["arm32", "xpp", "xp4"],
+  "icons": {
+    "date_stamp_item.menu.icon": {
+      "resource": "date_stamp_icon"
+    }
+  }
+}

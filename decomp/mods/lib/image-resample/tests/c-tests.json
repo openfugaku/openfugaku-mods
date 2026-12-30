@@ -1,0 +1,7 @@
+{
+  "resample": {
+    "sources": ["resample_test.c", "../image_resample.c"],
+    "includes": ["../include"],
+    "flags": ["-std=c99", "-Wall", "-Wextra", "-Werror"]
+  }
+}

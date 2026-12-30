@@ -1,0 +1,5 @@
+{
+  "name": "menu-overlay-probe",
+  "description": "Live-view overlay fixture (x70_menu_overlay_open): an item whose draw counts calls and whose input records keys, taking 1-9 and passing everything else to stock.",
+  "libs": ["menu-shooting"]
+}

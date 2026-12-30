@@ -1,0 +1,4 @@
+{
+  "prefix": "fixed_memory",
+  "generate": [{"script": "generate.py", "target": true}]
+}

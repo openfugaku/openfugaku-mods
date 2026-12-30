@@ -1,0 +1,5 @@
+{
+  "name": "menu-teardown-probe",
+  "description": "Emulator fixture for custom ascent and stock teardown from list, card and popup contexts.",
+  "libs": ["menu-shooting", "menu/card-pages"]
+}

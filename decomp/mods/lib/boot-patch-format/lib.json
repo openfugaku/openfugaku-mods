@@ -1,0 +1,5 @@
+{
+  "layer": "pure",
+  "description": "FMBPATCH file validation, word decompression and byte checks using caller-owned storage.",
+  "flags": "-std=gnu99 -O2"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "The permanent image-resource DRAM arena, claimed from stock's first resource-set selection and never released.",
+  "flags": "-std=gnu99",
+  "architectures": ["arm32"],
+  "symbols": [
+    "record_select_object_group_set",
+    "dispatch_create_reserved_wait_object",
+    "record_object_group",
+    "record_canonical_object_group",
+    "record_object_group_state",
+    "record_group_reservations",
+    "record_object_slot_descriptors"
+  ]
+}

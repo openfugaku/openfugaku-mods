@@ -1,0 +1,66 @@
+{
+  "$schema": "https://fujimod.com/schemas/stock-symbols.generated.schema.json",
+  "schema": 1,
+  "id": "xt30-201-stock-symbols",
+  "firmware_id": "xt30-201",
+  "firmware_sha256": "68388ed62e4900955d0b617b90396262f01c32e3ea08ff1412025ae285435914",
+  "units": {
+    "kernel": {
+      "kernel_task_blocks": {"address":415076,"kind":"data","grade":"sibling-data"},
+      "storage_context_slot": {"address":14196908,"kind":"data","grade":"reference-verified"}
+    },
+    "main": {
+      "icon_last_gvff": {"address":6833096,"kind":"data","grade":"sibling-data"},
+      "storage_request_delete_path": {"address":13849920,"kind":"function","grade":"call-site","end":13850072},
+      "storage_media_queue": {"address":14196934,"kind":"data","grade":"sibling-data"},
+      "ui_set_execution": {"address":16735584,"kind":"function","grade":"call-site","end":16735740},
+      "ui_setting_bitset_word_index": {"address":16736028,"kind":"function","grade":"call-site","end":16736048},
+      "ui_setting_bitset_bit_mask": {"address":16736048,"kind":"function","grade":"call-site","end":16736076},
+      "ui_setting_mode_flag_is_set": {"address":16736076,"kind":"function","grade":"call-site","end":16736156},
+      "ui_setting_mode_flag_clear": {"address":16736216,"kind":"function","grade":"call-site","end":16736276},
+      "ui_map_direction_notification_code": {"address":16736276,"kind":"function","grade":"call-site","ranges":[[16736276,16736300],[16736348,16736460]]},
+      "ui_input_set_focus_mode": {"address":16750204,"kind":"function","grade":"call-site","end":16750352},
+      "ui_input_set_shutter_speed": {"address":16758544,"kind":"function","grade":"call-site","end":16758672},
+      "ui_input_set_disp_mode": {"address":16760724,"kind":"function","grade":"call-site","end":16760872},
+      "ui_input_set_fsim": {"address":16766720,"kind":"function","grade":"call-site","end":16766868},
+      "ui_commit_pending_frame_mode": {"address":16845856,"kind":"function","grade":"call-site","ranges":[[16845856,16845988],[16846004,16846264],[16846292,16846316],[16846368,16846576]]},
+      "touch_panel_task": {"address":17601140,"kind":"function","grade":"call-site","end":17603680},
+      "software_timer_start": {"address":17855508,"kind":"function","grade":"call-site","end":17856116},
+      "software_timer_cancel": {"address":17856132,"kind":"function","grade":"call-site","end":17856320},
+      "read_cfgdata_byte": {"address":17877656,"kind":"function","grade":"call-site","end":17877688},
+      "write_cfgdata_byte_ram": {"address":17878092,"kind":"function","grade":"call-site","end":17878128},
+      "dispatch_current_task": {"address":17962396,"kind":"function","grade":"call-site","end":17962412},
+      "dispatch_get_milliseconds": {"address":17966784,"kind":"function","grade":"call-site","end":17967188},
+      "app_fill_bytes": {"address":17977904,"kind":"function","grade":"call-site","end":17977980},
+      "cpu_driver_initialize_subsystems": {"address":18043428,"kind":"function","grade":"call-site","end":18043920},
+      "ui_setting_code_tables": {"address":21521712,"kind":"data","grade":"reference-verified"},
+      "ui_input_settings": {"address":25051916,"kind":"data","grade":"reference-verified"},
+      "frame_policy": {"address":25602088,"kind":"data","grade":"reference-verified"},
+      "ui_setting_current_value": {"address":30291108,"kind":"function","grade":"call-site","ranges":[[30291108,30291152],[30297168,30297180],[30316872,30316936]]},
+      "s53c_logarithm32": {"address":32349944,"kind":"function","grade":"call-site","end":32350096},
+      "profile_copy_template": {"address":32387088,"kind":"function","grade":"call-site","end":32387132},
+      "s53c_sort_profile_halfwords": {"address":32394944,"kind":"function","grade":"call-site","end":32395040},
+      "record_transition_state": {"address":39535856,"kind":"data","grade":"reference-verified"}
+    },
+    "overlay5b": {
+      "icon_id_bound_33b11fc": {"address":54436352,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_33b2d80": {"address":54443396,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_33b30bc": {"address":54444224,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_33b3320": {"address":54444836,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_33b3a78": {"address":54446720,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_36cbe00": {"address":57538896,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_36cbe7c": {"address":57539020,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_36d09b4": {"address":57558324,"kind":"data","grade":"sibling-data"},
+      "icon_width": {"address":57558928,"kind":"function","grade":"sibling-shape","end":57558944},
+      "icon_height": {"address":57559016,"kind":"function","grade":"sibling-shape","end":57559032},
+      "icon_kind": {"address":57559104,"kind":"function","grade":"sibling-shape","end":57559120},
+      "icon_data": {"address":57559192,"kind":"function","grade":"sibling-shape","end":57559208},
+      "icon_id_bound_36d0e7c": {"address":57559540,"kind":"data","grade":"sibling-data"},
+      "icon_id_bound_36d0f68": {"address":57559776,"kind":"data","grade":"sibling-data"}
+    },
+    "overlay5e": {
+      "wpa_msg": {"address":60463036,"kind":"function","grade":"call-site","end":60463052},
+      "supplicant_events:wpa_supplicant_event_disassoc": {"address":60848064,"kind":"function","grade":"call-site","end":60849176}
+    }
+  }
+}

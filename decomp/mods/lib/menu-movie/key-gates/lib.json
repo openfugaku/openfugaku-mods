@@ -1,0 +1,4 @@
+{
+  "description": "X30: stock MOVIE SET-UP BACK/LEFT finish their ascent only for listed stock row keys; lib rows lend a free listed key (key_gates.py) for the length of that key press.",
+  "libs": ["menu", "input", "event"]
+}

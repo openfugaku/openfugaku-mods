@@ -1,0 +1,157 @@
+{
+  "name": "tone-steps",
+  "description": "HIGHLIGHT and SHADOW in half steps from -2 to +4 and COLOR from -4 to +4, in SHOOTING MENU, the Q menu, custom settings and recipes",
+  "feature": {
+    "key": 293
+  },
+  "configurable": {
+    "FM_TONE_STEPS_DROP_FOLDED_PROCESSING_REQUEST_HOOK": {
+      "values": [0, 1],
+      "default": 0
+    }
+  },
+  "sources": [
+    "extensions.c",
+    "engine.c",
+    "live.c",
+    "recipe_capacity.S"
+  ],
+  "libs": [
+    "event",
+    "menu",
+    "menu-shooting",
+    "films/picker",
+    "menu-raw-conversion",
+    "raw-conversion-events",
+    "makernote",
+    "features",
+    "film-engine"
+  ],
+  "xpp": {
+    "sources": [
+      "xpp/tone_steps.c",
+      "xpp/values.c"
+    ],
+    "libs": [
+      "menu",
+      "settings",
+      "xpp-settings",
+      "lifetime"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ]
+    }
+  },
+  "xp4": {
+    "sources": [
+      "xp4/tone_steps.c",
+      "xp4/xt3-511/engine.c",
+      "xp4/xt3-511/custom.c",
+      "xpp/values.c"
+    ],
+    "libs": [
+      "event",
+      "menu-stock-choices",
+      "menu-stock-choices/tone-xt3",
+      "xpp-settings",
+      "custom-setting-extras",
+      "film-engine"
+    ],
+    "audit": {
+      "modes": [
+        "REC",
+        "PLAY",
+        "SETUP_REC",
+        "SETUP_PLAY"
+      ],
+      "persistent_writes": [
+        "settings_bank0",
+        "settings_bank_slots"
+      ],
+      "stock_reads": [
+        {
+          "data": "xpp_stock_highlight_menu_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_highlight_quick_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_shadow_menu_rows",
+          "reader": "menu_table_boot_row_read"
+        },
+        {
+          "data": "xpp_stock_shadow_quick_rows",
+          "reader": "menu_table_boot_row_read"
+        }
+      ]
+    }
+  },
+  "xpp_targets": {
+    "xe3-132": {
+      "audit": {
+        "modes": ["REC", "PLAY", "SETUP_REC", "SETUP_PLAY"],
+        "persistent_writes": ["settings_bank0", "settings_bank_slots", "settings_bank0_mirror"]
+      }
+    },
+    "xt20-211": {
+      "libs": [
+        "menu",
+        "settings",
+        "xpp-settings",
+        "lifetime",
+        "makernote",
+        "still-passes",
+        "films/picker"
+      ]
+    },
+    "x100f-212": {
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ],
+        "persistent_writes": [
+          "settings_bank0"
+        ]
+      }
+    }
+  },
+  "xp4_targets": {
+    "xpro3-200-xp4": {
+      "sources": [
+        "xp4/tone_steps.c",
+        "xp4/xpro3-200-xp4/curve_text.c",
+        "xp4/xpro3-200-xp4/engine.c",
+        "xpp/values.c"
+      ],
+      "libs": [
+        "event",
+        "menu-stock-choices",
+        "menu-stock-choices/tone-xt3",
+        "xpp-settings",
+        "film-engine"
+      ],
+      "audit": {
+        "modes": [
+          "REC",
+          "PLAY",
+          "SETUP_REC",
+          "SETUP_PLAY"
+        ]
+      }
+    }
+  }
+}

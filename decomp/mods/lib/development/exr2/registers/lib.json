@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II still-engine register copy sites and register bank.",
+  "stock_package": "target",
+  "allow_raw": true
+}

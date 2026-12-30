@@ -1,0 +1,61 @@
+{
+  "description": "Everything a mod starts in stock state (timers, tasks, stock stores), recorded so runtime TEARDOWN stops it before the installer frees the region.",
+  "sources": [
+    "lifetime.c",
+    "arch/arm32/timer.c",
+    "arch/arm32/task.c"
+  ],
+  "aarch64": {
+    "sources": [
+      "lifetime.c",
+      "arch/aarch64/timer.c",
+      "arch/aarch64/guard.c"
+    ]
+  },
+  "weak_calls": {
+    "FM_lifetime_heap_allocate": "Only images opting into the native or pool-backed memory provider have a heap. An absent provider refuses allocation.",
+    "FM_lifetime_heap_allocate_stock": "Only the XP4 pool-backed provider supports explicit stock heap admission.",
+    "FM_lifetime_heap_free": "the same provider returns blocks through this call; the weak pointer keeps a body's lifetime build linking without a heap provider."
+  },
+  "owns_stock": [
+    "ui_sys_start_timer",
+    "ui_sys_stop_timer",
+    "software_timer_start",
+    "software_timer_cancel",
+    "timer_delete_impl",
+    "dispatch_create_task",
+    "dispatch_terminate_task",
+    "tx_timer_create",
+    "tx_timer_activate",
+    "tx_timer_deactivate",
+    "tx_timer_delete",
+    "malloc",
+    "calloc",
+    "realloc",
+    "free"
+  ],
+  "xpp": {
+    "sources": [
+      "lifetime.c",
+      "arch/arm32/timer.c"
+    ]
+  },
+  "architectures": [
+    "arm32",
+    "aarch64"
+  ],
+  "target_sources": {
+    "xe5-112": [
+      "xe5-112/rollback_ready.c"
+    ],
+    "xq1-121": [
+      "arch/arm32/timer_oneshot_10e.c"
+    ],
+    "xq2-101": [
+      "arch/arm32/timer_oneshot_10e.c"
+    ],
+    "xt1-552": [
+      "arch/arm32/timer_oneshot_10e.c"
+    ]
+  }
+}

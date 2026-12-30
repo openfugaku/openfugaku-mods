@@ -1,0 +1,7 @@
+{
+  "stock_settings_xp5_unbound": {
+    "sources": ["../../../stock_settings.c", "../settings.c", "../unsupported.c", "check.c"],
+    "includes": ["../../../include", "../../..", "../../../../event/include"],
+    "flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

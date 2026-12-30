@@ -1,0 +1,9 @@
+{
+  "prefix": "xpp_menu_layout",
+  "generate": [
+    {
+      "script": "generate.py",
+      "target": true
+    }
+  ]
+}

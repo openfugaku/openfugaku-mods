@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "firmware_id": "xa3-222",
+  "firmware_sha256": "d51108e476e1028a18472df2797c8d81a22736e0b90a48b02b0ddc278ba91fba",
+  "body_id": "xa3",
+  "implementations": {
+    "camera": "emulator.viewer.xa3_222.walkthrough:XA3Camera"
+  },
+  "profile": {
+    "kind": "boot",
+    "configuration_id": "xa3-222",
+    "overlays": []
+  },
+  "inputs": {
+    "bindings": {
+      "shutter_half": "S1",
+      "shutter_full": "S2",
+      "playback": "K_PLAY",
+      "menu_ok": "EXE_M",
+      "up": "UP",
+      "down": "DOWN",
+      "left": "LEFT",
+      "right": "RIGHT",
+      "back": "DISP_B"
+    }
+  },
+  "execution": {
+    "max_render_instructions": 400000000
+  },
+  "modes": {
+    "record": 3,
+    "setup": 5,
+    "play": 4
+  },
+  "observation": {
+    "playback": {
+      "screen": {
+        "address": 3240095800,
+        "width": 1
+      },
+      "page": {
+        "address": 3240095804,
+        "width": 1
+      },
+      "info_off_screen": 218,
+      "info_off_drawn": 220,
+      "info_screens": {
+        "PLAYINFO": 228
+      }
+    },
+    "focus_result": {
+      "address": 3240095808,
+      "width": 1,
+      "focused": [
+        1
+      ]
+    }
+  }
+}

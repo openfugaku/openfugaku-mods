@@ -1,0 +1,5 @@
+{
+  "layer": "interface",
+  "description": "Bounded local and shared critical sections",
+  "prefix": "FM_Critical"
+}

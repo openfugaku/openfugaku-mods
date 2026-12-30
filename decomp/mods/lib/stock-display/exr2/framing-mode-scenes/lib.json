@@ -1,0 +1,6 @@
+{
+  "layer": "implementation",
+  "description": "EXR II: the information-off screens of the modes beside P, S, A and M.",
+  "prefix": "FM_Exr2Framing",
+  "stock_package": "target"
+}

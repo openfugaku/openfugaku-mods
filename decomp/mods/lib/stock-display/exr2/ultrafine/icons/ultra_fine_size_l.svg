@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="30" viewBox="0 0 67.5 30">
+  <title>Size L badge with the ULTRAFINE U</title>
+  <path id="badge" fill-rule="evenodd" d="M7 2H31A6 6 0 0 1 37 8V22A6 6 0 0 1 31 28H7A6 6 0 0 1 1 22V8A6 6 0 0 1 7 2Z
+M13 7H17V19H26V23H13Z"/>
+  <path id="ultra-u" d="M43 4H47V19.5A2.5 2.5 0 0 0 52 19.5V4H56V19.5A6.5 6.5 0 0 1 43 19.5Z"/>
+</svg>

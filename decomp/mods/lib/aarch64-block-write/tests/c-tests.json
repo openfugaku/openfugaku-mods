@@ -1,0 +1,7 @@
+{
+  "aarch64_block_walk": {
+    "sources": ["walk.c", "../block_walk.c"],
+    "includes": ["../include"],
+    "flags": ["-std=gnu11", "-Wall", "-Wextra", "-Werror"]
+  }
+}

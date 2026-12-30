@@ -1,0 +1,8 @@
+{
+  "layer": "interface",
+  "description": "Notify subscribers when stock has named a still image, before writing it.",
+  "prefix": "FM_PictureNaming",
+  "events": [
+    "FM_PictureNamed"
+  ]
+}

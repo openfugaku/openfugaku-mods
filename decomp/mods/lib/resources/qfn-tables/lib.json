@@ -1,0 +1,6 @@
+{
+  "description": "Checked selected-firmware Q/Fn table extents, native identities and physical selector fields.",
+  "architectures": [
+    "arm32"
+  ]
+}
