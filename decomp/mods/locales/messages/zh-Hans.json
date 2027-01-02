@@ -63,7 +63,7 @@
     "message": "弱"
   },
   "color-chrome/color_chrome_blue.label": {
-    "message": "彩色FX蓝色"
+    "message": "色彩效果（蓝色）"
   },
   "color-chrome/color_chrome_effect.choice.OFF": {
     "message": "关"
@@ -84,10 +84,10 @@
     "message": "位置"
   },
   "controls/controls.label": {
-    "message": "解锁的操作"
+    "message": "已解锁的控件"
   },
   "controls/next_photometry.label": {
-    "message": "下一测光模式"
+    "message": "切换测光模式"
   },
   "custom-settings-bkt/custom_settings_bkt.label": {
     "message": "自定义设置包围"
@@ -458,6 +458,9 @@
   "focalized-ui/text.EDIT PROFILE": {
     "message": "编辑配置"
   },
+  "focalized-ui/text.EXIT": {
+    "message": "退出"
+  },
   "focalized-ui/text.FAVORITE": {
     "message": "收藏"
   },
@@ -476,11 +479,14 @@
   "focalized-ui/text.MACRO": {
     "message": "微距"
   },
+  "focalized-ui/text.MOD": {
+    "message": "扩展功能"
+  },
   "focalized-ui/text.MOVE": {
     "message": "移动"
   },
   "focalized-ui/text.MOVIE": {
-    "message": "动画"
+    "message": "视频"
   },
   "focalized-ui/text.MY MENU": {
     "message": "我的菜单"
@@ -534,7 +540,7 @@
     "message": "已固定到"
   },
   "focalized-ui/text.PORTRAIT": {
-    "message": "肖像"
+    "message": "人像"
   },
   "focalized-ui/text.PROFILES": {
     "message": "配置"
@@ -582,31 +588,31 @@
     "message": "旅行"
   },
   "framing-guideline/next_framing_guideline.label": {
-    "message": "下一取景框"
+    "message": "切换构图线"
   },
   "framing-guideline/shape_guideline.choice.dynamic_symmetry": {
     "message": "动态对称"
   },
   "framing-guideline/shape_guideline.choice.golden_ratio": {
-    "message": "黄金比例"
+    "message": "黄金分割"
   },
   "framing-guideline/shape_guideline.choice.golden_spiral_bottom_left": {
-    "message": "黄金螺旋 - 左下"
+    "message": "黄金螺旋（左下）"
   },
   "framing-guideline/shape_guideline.choice.golden_spiral_bottom_right": {
-    "message": "黄金螺旋 - 右下"
+    "message": "黄金螺旋（右下）"
   },
   "framing-guideline/shape_guideline.choice.golden_spiral_top_left": {
-    "message": "黄金螺旋 - 左上"
+    "message": "黄金螺旋（左上）"
   },
   "framing-guideline/shape_guideline.choice.golden_spiral_top_right": {
-    "message": "黄金螺旋 - 右上"
+    "message": "黄金螺旋（右上）"
   },
   "framing-guideline/shape_guideline.choice.grid_24": {
-    "message": "显示24格"
+    "message": "24 格构图线"
   },
   "framing-guideline/shape_guideline.choice.grid_9": {
-    "message": "显示9格"
+    "message": "九宫格"
   },
   "framing-guideline/shape_guideline.choice.hd_framing": {
     "message": "HD 构图"
@@ -615,10 +621,10 @@
     "message": "无"
   },
   "framing-guideline/shape_guideline.label": {
-    "message": "取景框"
+    "message": "构图线"
   },
   "framing-guideline/shape_guideline.short_label": {
-    "message": "取景框"
+    "message": "构图线"
   },
   "fujimod/build_overlay.choice.OFF": {
     "message": "关"
@@ -708,34 +714,34 @@
     "message": "胶片效果"
   },
   "lib-films/description.acros": {
-    "message": "使用丰富细节和\n高锐度进行\n黑白拍摄。"
+    "message": "黑白影像细节丰富，\n轮廓清晰。"
   },
   "lib-films/description.acros-g": {
-    "message": "在人像拍摄中\n获得满意的\n皮肤色调。"
+    "message": "拍摄黑白人像时，\n肤色层次更自然。"
   },
   "lib-films/description.acros-r": {
-    "message": "强化对比度\n并大幅度\n暗化天空。"
+    "message": "增强反差，\n大幅压暗天空。"
   },
   "lib-films/description.acros-ye": {
-    "message": "稍微增强\n对比度和\n暗化天空。"
+    "message": "稍微增强反差，\n略微压暗天空。"
   },
   "lib-films/description.bleach-bypass": {
-    "message": "低饱和度高对比度的\n独特颜色。适用于\n静态图像和视频。"
+    "message": "低饱和度、高反差，\n色调独特。"
   },
   "lib-films/description.classic-neg": {
-    "message": "使用硬色调增强的\n色彩来增加\n图像深度。"
+    "message": "色彩浓郁，反差鲜明，\n画面更有层次。"
   },
   "lib-films/description.eterna": {
-    "message": "适用于影片外观视频\n的柔和颜色和\n丰富阴影色调。"
+    "message": "色彩柔和，暗部丰富，\n适合拍出电影感。"
   },
   "lib-films/description.neutral": {
-    "message": "平实色彩、无胶片\n风格，适合作为\n后期编辑的基础。"
+    "message": "色彩平实，反差较低，\n不带胶片风格，\n便于后期调整。"
   },
   "lib-films/description.nostalgic-neg": {
-    "message": "琥珀色高光和丰富的\n阴影色调可用于\n打印照片。"
+    "message": "高光略带琥珀色，\n暗部层次丰富，\n呈现相纸印放的质感。"
   },
   "lib-films/description.reala-ace": {
-    "message": "忠实的色彩再现、\n硬色调适合\n多种场景。"
+    "message": "色彩还原真实，\n明暗反差鲜明，\n适合多种场景。"
   },
   "lib-fujimod-setup-page/background_color.choice.BLACK": {
     "message": "黑色"
@@ -1137,7 +1143,7 @@
     "message": "USB调试"
   },
   "light-leaks/light_leaks.label": {
-    "message": "漏光"
+    "message": "漏光效果"
   },
   "light-leaks/light_leaks_color.choice.RAINBOW": {
     "message": "彩虹"
@@ -1172,11 +1178,17 @@
   "light-leaks/light_leaks_level.label": {
     "message": "漏光"
   },
+  "light-leaks/text.AGED FILM": {
+    "message": "老旧胶片"
+  },
   "light-leaks/text.EXPIRED": {
     "message": "过期胶片"
   },
+  "light-leaks/text.EXPIRED FILM": {
+    "message": "过期胶片"
+  },
   "matte/matte.label": {
-    "message": "画框"
+    "message": "遮幅"
   },
   "matte/matte_border.label": {
     "message": "边框大小"
@@ -1191,7 +1203,7 @@
     "message": "白色"
   },
   "matte/matte_color.label": {
-    "message": "画框颜色"
+    "message": "遮幅颜色"
   },
   "matte/matte_enabled.choice.OFF": {
     "message": "关"
@@ -1200,10 +1212,10 @@
     "message": "开"
   },
   "matte/matte_enabled.label": {
-    "message": "画框"
+    "message": "遮幅"
   },
   "matte/matte_ratio.label": {
-    "message": "画框长宽比"
+    "message": "遮幅比例"
   },
   "matte/matte_shrink.choice.OFF": {
     "message": "关"
@@ -1213,6 +1225,9 @@
   },
   "matte/matte_shrink.label": {
     "message": "缩小以适应"
+  },
+  "matte/text.OFF": {
+    "message": "关"
   },
   "menu-animations/menu_animations.choice.off": {
     "message": "关"
@@ -1236,7 +1251,7 @@
     "message": "场景位置"
   },
   "monochromatic-color/monochromatic_color.label": {
-    "message": "单色彩色"
+    "message": "黑白调色"
   },
   "monochromatic-color/monochromatic_magenta_green.label": {
     "message": "洋红-绿"
@@ -1266,7 +1281,7 @@
     "message": "像素映射"
   },
   "raw-view/raw_view.label": {
-    "message": "RAW查看"
+    "message": "RAW 预览"
   },
   "rec-delivery/companion_setup.count.label": {
     "message": "排队图像"
@@ -1308,7 +1323,7 @@
     "message": "开"
   },
   "recipe-exif/recipe_exif.label": {
-    "message": "EXIF中写入配方"
+    "message": "将配方写入 EXIF"
   },
   "recipes/recipes.control.label": {
     "message": "设置控制"
@@ -1449,7 +1464,7 @@
     "message": "全局"
   },
   "recipes/recipes_control_matte.label": {
-    "message": "画框"
+    "message": "遮幅"
   },
   "recipes/recipes_control_negative.choice.FROM CUSTOM SETTING": {
     "message": "跟随自定义设置"
@@ -1467,7 +1482,7 @@
     "message": "全局"
   },
   "recipes/recipes_control_smooth_skin.label": {
-    "message": "平滑皮肤效果"
+    "message": "美肌效果"
   },
   "recipes/recipes_copy.label": {
     "message": "复制"
@@ -1542,7 +1557,7 @@
     "message": "弱"
   },
   "smooth-skin/smooth_skin.label": {
-    "message": "平滑皮肤效果"
+    "message": "美肌效果"
   },
   "smooth-skin/smooth_skin_raw.choice.OFF": {
     "message": "关"
@@ -1554,10 +1569,10 @@
     "message": "弱"
   },
   "smooth-skin/smooth_skin_raw.label": {
-    "message": "平滑皮肤效果"
+    "message": "美肌效果"
   },
   "snap-focus/snap_focus_distance.label": {
-    "message": "MF快照对焦"
+    "message": "手动快拍对焦"
   },
   "software-nd/software_nd.label": {
     "message": "软件ND"
@@ -1599,7 +1614,7 @@
     "message": "严格 0.015"
   },
   "zone-focus/zone_coc.label": {
-    "message": "弥散圆"
+    "message": "弥散圆直径"
   },
   "zone-focus/zone_focus.label": {
     "message": "区域对焦"
@@ -1611,7 +1626,7 @@
     "message": "开"
   },
   "zone-focus/zone_in_af.label": {
-    "message": "在AF中显示"
+    "message": "自动对焦时显示"
   },
   "zone-focus/zone_readout.choice.OFF": {
     "message": "关"
@@ -1620,7 +1635,7 @@
     "message": "开"
   },
   "zone-focus/zone_readout.label": {
-    "message": "区域读数"
+    "message": "景深范围显示"
   },
   "zone-focus/zone_units.choice.FEET": {
     "message": "英尺"
